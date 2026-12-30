@@ -1,0 +1,37 @@
+                  source  species  woody_dicots  woody_with_margin  share_woody  herb_dicots  herb_with_margin  share_herb  untoothed_woody
+0                    wfo    72192         31754               7008     0.220697        19376              5353    0.276270         0.563499
+1             eflora-foc    28408          9005               2612     0.290061        11726              3305    0.281852         0.366960
+2             eflora-fna    10208          2010                797     0.396517         5716              2226    0.389433         0.378294
+3            kew-african     9001          3576                748     0.209172         3081               963    0.312561         0.382353
+4               nybg-naf     7365          2603                432     0.165962         2678               733    0.273712         0.371528
+5                   fdac     5391          2500                575     0.230000         2046               653    0.319159         0.400000
+6             eflora-fop     3153           732                226     0.308743         1599               491    0.307067         0.544248
+7         flora-zimbabwe     3126          1221                433     0.354627         1130               375    0.331858         0.556582
+8        flora-malesiana     2531          1604                348     0.216958          522               105    0.201149         0.606322
+9            flora-gabon     2468          1420                201     0.141549          354                85    0.240113         0.549751
+10      powo-neotropical     1853          1012                  0     0.000000          458                 0    0.000000              NaN
+11          eflora-other     1767           307                 67     0.218241          886               249    0.281038         0.305970
+12  illinois-wildflowers     1212           182                 82     0.450549          725               278    0.383448         0.091463
+13            collenette     1037           265                 13     0.049057          668                68    0.101796         0.230769
+14         flora-guianas      920           491                133     0.270876          285                66    0.231579         0.759398
+15           feis-plants      802           378                 48     0.126984          129                12    0.093023         0.333333
+          group                                                                                     set      n  photo_untoothed_prob  photo_untoothed_hard  flora_untoothed
+0  woody dicots                                                                     flora states margin   5784              0.490795              0.589903         0.508212
+1  woody dicots                                                           in a flora, margin not stated  14167              0.707729              0.843580              NaN
+2  woody dicots                                                                        not in any flora  21097              0.687206              0.815898              NaN
+3  woody dicots                             within family: stated minus unstated (photo hard untoothed)  19442                   NaN             -0.091824              NaN
+4  woody dicots  photo head against flora: accuracy; photo untoothed | flora toothed; | flora untoothed   5389              0.845055              0.243672         0.930708
+5   herb dicots                                                                     flora states margin   7275              0.423752              0.592852         0.438832
+6   herb dicots                                                           in a flora, margin not stated  13035              0.617804              0.803682              NaN
+7   herb dicots                                                                        not in any flora  19228              0.565710              0.761754              NaN
+8   herb dicots                             within family: stated minus unstated (photo hard untoothed)  20045                   NaN             -0.113443              NaN
+9   herb dicots  photo head against flora: accuracy; photo untoothed | flora toothed; | flora untoothed   6564              0.749695              0.363563         0.898484
+              count        mean  ...          75%      max
+woody_dicots  361.0  968.495845  ...  1123.000000  10686.0
+flora         361.0  209.479224  ...   249.000000   1905.0
+pred          361.0  349.933518  ...   349.000000   4134.0
+photo         361.0  594.382271  ...   725.000000   5322.0
+flora_share   361.0    0.318056  ...     0.437276      1.0
+
+[5 rows x 8 columns]
+countries with >=30 flora woody dicots 285 >=50 256 >=100 187

@@ -1,0 +1,195 @@
+t	clade	name	mate.sys	ms	genus	family	nat	area_km2	lat_span	lat_max	petal_length	flower_diameter	height	leaf_length	n_flowers	abslat	annual	lifeform	self	self3
+Amsinckia menziesii	amsinckia	Amsinckia menziesii	s	s	Amsinckia	Boraginaceae	14.0	6075858.683526235	28.502658140219324	52.50015564369808						40.214		annual	1.0	1.0
+Amsinckia tessellata	amsinckia	Amsinckia tessellata	s	s	Amsinckia	Boraginaceae	14.0	5257129.605291176	92.63551912805826	47.35896983387996			-0.2218	-1.0		37.651	1.0	annual	1.0	1.0
+Arabidopsis arenicola	arabidopsis	Arabidopsis arenicola	m	m	Arabidopsis	Brassicaceae	7.0	8296356.220924518	22.6628035342886	71.39536443450895	-2.3495		-0.699	-1.9749		58.959	0.0	perennial		0.5
+Arabidopsis lyrata	arabidopsis	Arabidopsis lyrata	m	m	Arabidopsis	Brassicaceae	65.0	29123830.70126328	44.888904330352666	68.56463965968415	-2.199		-0.301	-1.6858		48.692	0.0	biennial or perennial		0.5
+Arabidopsis thaliana	arabidopsis	Arabidopsis thaliana	s	s	Arabidopsis	Brassicaceae	85.0	47136377.30292936	74.58656211237154	67.42470345712408	-2.6109	-2.5546	-0.7614	-1.8495	1.3522	39.033	1.0	annual	1.0	1.0
+Capsella bursa-pastoris	capsella	Capsella bursa-pastoris	s	s	Capsella	Brassicaceae	93.0	54416551.102758214	52.06705675263166	67.42470345712408	-2.6021	-2.6021	-0.3468	-1.2927		43.302	0.3333333333333333	annual or biennial	1.0	1.0
+Clarkia affinis	clarkia	Clarkia affinis	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0625		-0.0969	-1.4894		37.174		annual	1.0	1.0
+Clarkia amoena	clarkia	Clarkia amoena	m	m	Clarkia	Onagraceae	4.0	1756799.4564031323	15.854032791966347	52.463492351798656	-1.5502		0.1505	-1.6109		45.807		annual		0.5
+Clarkia arcuata	clarkia	Clarkia arcuata	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7614		-1.0969	-1.5229		37.174		annual	0.0	0.0
+Clarkia australis	clarkia	Clarkia australis	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0713		0.0	-1.5		37.174		annual	1.0	1.0
+Clarkia biloba	clarkia	Clarkia biloba	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.801		0.0	-1.3979		37.174		annual	0.0	0.0
+Clarkia borealis	clarkia	Clarkia borealis	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.8037		0.0	-1.4604		37.174		annual	0.0	0.0
+Clarkia bottae	clarkia	Clarkia bottae	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7174		-0.1505	-1.3807		37.174		annual	0.0	0.0
+Clarkia breweri	clarkia	Clarkia breweri	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.713		-0.699	-1.5		37.174		annual	0.0	0.0
+Clarkia concinna	clarkia	Clarkia concinna	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7174		-0.3979	-1.6734		37.174		annual	0.0	0.0
+Clarkia cylindrica	clarkia	Clarkia cylindrica	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.728		-0.2218	-1.6109		37.174		annual	0.0	0.0
+Clarkia davyi	clarkia	Clarkia davyi	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.1298		-0.0458	-1.801		37.174		annual	1.0	1.0
+Clarkia delicata	clarkia	Clarkia delicata	s	s	Clarkia	Onagraceae	2.0	786440.0212284343	9.256061629846645	36.60945955983231	-2.0089		-0.1549	-1.6109		32.807		annual	1.0	1.0
+Clarkia dudleyana	clarkia	Clarkia dudleyana	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7614		-0.1549	-1.4894		37.174		annual	0.0	0.0
+Clarkia epilobioides	clarkia	Clarkia epilobioides	s	s	Clarkia	Onagraceae	3.0	1081847.3177895392	9.256061629846645	36.60945955983231			-0.1549	-1.713		33.31		annual	1.0	1.0
+Clarkia exilis	clarkia	Clarkia exilis	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0625		0.0	-1.6109		37.174		annual	1.0	1.0
+Clarkia franciscana	clarkia	Clarkia franciscana	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0935		-0.3979	-1.6789		37.174		annual	1.0	1.0
+Clarkia gracilis	clarkia	Clarkia gracilis	m	m	Clarkia	Onagraceae	3.0	826565.0143733101	10.749510274047651	47.35896983387996	-1.87		-0.0458	-1.4269		42.814		annual		0.5
+Clarkia imbricata	clarkia	Clarkia imbricata	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.6505		-0.2218	-1.6505		37.174		annual	0.0	0.0
+Clarkia lassenensis	clarkia	Clarkia lassenensis	s	s	Clarkia	Onagraceae	3.0	942943.1841730527	7.8262453104097816	44.43570487024209	-1.9464		-0.0458	-1.5		40.124		annual	1.0	1.0
+Clarkia lewisii	clarkia	Clarkia lewisii	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7614		-0.301	-1.5		37.174		annual	0.0	0.0
+Clarkia lingulata	clarkia	Clarkia lingulata	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.8495		-0.2218	-1.4604		37.174		annual	1.0	1.0
+Clarkia mildrediae	clarkia	Clarkia mildrediae	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7803		0.0	-1.3724		37.174		annual	0.0	0.0
+Clarkia modesta	clarkia	Clarkia modesta	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0089		-0.1549	-1.5485		37.174		annual	1.0	1.0
+Clarkia mosquinii	clarkia	Clarkia mosquinii	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.8495		0.0	-1.5		37.174		annual	0.0	0.0
+Clarkia prostrata	clarkia	Clarkia prostrata	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.912		-0.301	-1.801		37.174		annual	1.0	1.0
+Clarkia pulchella	clarkia	Clarkia pulchella	o	o	Clarkia	Onagraceae	7.0	2400537.1140204836	9.79695538483903	52.463492351798656	-1.7614		-0.301	-1.3979		46.42		annual	0.0	0.0
+Clarkia purpurea	clarkia	Clarkia purpurea	s	s	Clarkia	Onagraceae	6.0	2435134.197613308	25.110094421812992	52.463492351798656	-1.8125		0.0	-1.5374		40.998		annual	1.0	1.0
+Clarkia rhomboidea	clarkia	Clarkia rhomboidea	s	s	Clarkia	Onagraceae	10.0	3539821.4757481455	25.110094421812992	52.463492351798656	-2.0713		0.0	-1.6109		41.602		annual	1.0	1.0
+Clarkia rostrata	clarkia	Clarkia rostrata	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.801		-0.2218	-1.6109		37.174	1.0	annual	0.0	0.0
+Clarkia rubicunda	clarkia	Clarkia rubicunda	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7614		0.1761	-1.699		37.174		annual	0.0	0.0
+Clarkia similis	clarkia	Clarkia similis	s	s	Clarkia	Onagraceae	2.0	786440.0212284343	9.256061629846645	36.60945955983231	-2.1109		-0.0458	-1.5485		32.807		annual	1.0	1.0
+Clarkia speciosa	clarkia	Clarkia speciosa	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.801		-0.2218	-1.6109		37.174		annual	0.0	0.0
+Clarkia springvillensis	clarkia	Clarkia springvillensis	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.855		-0.0458	-1.3724		37.174		annual	1.0	1.0
+Clarkia tembloriensis	clarkia	Clarkia tembloriensis	s	s	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.801		-0.0969	-1.4269		37.174		annual	1.0	1.0
+Clarkia unguiculata	clarkia	Clarkia unguiculata	o	o	Clarkia	Onagraceae	2.0	786440.0212284343	9.256061629846645	36.60945955983231	-1.801		0.0	-1.6109		32.807		annual	0.0	0.0
+Clarkia virgata	clarkia	Clarkia virgata	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0044		0.0	-1.5		37.174		annual	0.0	0.0
+Clarkia williamsonii	clarkia	Clarkia williamsonii	o	o	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.7614		0.0	-1.4269		37.174		annual	0.0	0.0
+Clarkia xantiana	clarkia	Clarkia xantiana	m	m	Clarkia	Onagraceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.9604		-0.0969	-1.4604		37.174		annual		0.5
+Collinsia parviflora	collinsia	Collinsia parviflora	s	s	Collinsia	Plantaginaceae	26.0	10034560.551331406	31.556741734734516	64.24620515941714			-0.3979	-1.7614		46.045		annual	1.0	1.0
+Collinsia verna	collinsia	Collinsia verna	o	o	Collinsia	Scrophulariaceae	19.0	4157435.2927626553	18.647903116996577	48.73256090022035		-1.8082	-0.457	-1.3971		39.305	1.0	annual	0.0	0.0
+Collinsia violacea	collinsia	Collinsia violacea	o	o	Collinsia	Plantaginaceae	6.0	1544828.2141342529	9.2640803421686	39.34873812539237				-1.6109		36.487		annual	0.0	0.0
+Dalechampia affinis	dalechampia	Dalechampia affinis	m	m	Dalechampia	Euphorbiaceae	8.0	9439914.28194476	24.43162412936454	16.497340802180123						8.227		climbing shrub		0.5
+Dalechampia arenalensis	dalechampia	Dalechampia arenalensis	o	o	Dalechampia	Euphorbiaceae	1.0	53021.5475246949	0.0	9.657814082137941				-1.0379		10.074		climbing shrub	0.0	0.0
+Dalechampia armbrusteri	dalechampia	Dalechampia armbrusteri	m	m	Dalechampia	Euphorbiaceae	2.0	2471638.185979252	11.340845568773881	19.94760319753444						14.177		climbing shrub		0.5
+Dalechampia attenuistylus	dalechampia	Dalechampia attenuistylus	m	m	Dalechampia	Euphorbiaceae	4.0	4982396.275611882	11.704985057101247	7.934283327184417				-1.2614	0.7492	5.09		climbing subshrub		0.5
+Dalechampia brownsbergensis	dalechampia	Dalechampia brownsbergensis	m	m	Dalechampia	Euphorbiaceae	4.0	6445901.883896034	16.54104095594498	8.60675762876056						6.255		climbing shrub		0.5
+Dalechampia canescens	dalechampia	Dalechampia canescens	o	o	Dalechampia	Euphorbiaceae	7.0	3855155.6270824447	20.568141633557993	12.956715870610648						7.655		climbing shrub	0.0	0.0
+Dalechampia caperonioides	dalechampia	Dalechampia caperonioides	m	m	Dalechampia	Euphorbiaceae	2.0	2537181.179732073	4.625005019835855	19.94760319753444						17.482		subshrub		0.5
+Dalechampia cissifolia	dalechampia	Dalechampia cissifolia	s	s	Dalechampia	Euphorbiaceae	16.0	9735696.360699568	36.31684205675887	19.81950125457875						12.452		climbing shrub	1.0	1.0
+Dalechampia dioscoreifolia	dalechampia	Dalechampia dioscoreifolia	o	o	Dalechampia	Euphorbiaceae	10.0	8871582.764586361	29.45405667279077	16.497340802180123						7.941		climbing shrub	0.0	0.0
+Dalechampia ficifolia	dalechampia	Dalechampia ficifolia	m	m	Dalechampia	Euphorbiaceae	2.0	2471638.185979252	11.340845568773881	19.94760319753444						14.177		climbing shrub		0.5
+Dalechampia fragrans	dalechampia	Dalechampia fragrans	m	m	Dalechampia	Euphorbiaceae	2.0	226886.7086999159	0.5071265151515156	4.289758010268688						4.088		climbing shrub		0.5
+Dalechampia ilheotica	dalechampia	Dalechampia ilheotica	o	o	Dalechampia	Euphorbiaceae	3.0	3615945.086631067	24.374070034386595	19.94760319753444						10.864		climbing shrub	0.0	0.0
+Dalechampia juruana	dalechampia	Dalechampia juruana	m	m	Dalechampia	Euphorbiaceae	5.0	8285223.4314622395	24.43162412936454	16.497340802180123						8.47		climbing shrub		0.5
+Dalechampia liesneri	dalechampia	Dalechampia liesneri	m	m	Dalechampia	Euphorbiaceae	2.0	4755509.566911966	11.704985057101247	7.934283327184417						6.092		climbing shrub		0.5
+Dalechampia subintegra	dalechampia	Dalechampia luetzelburgii	m	m	Dalechampia	Euphorbiaceae	6.0	9419583.05416263	19.993674274965997	23.764376004882827						14.786		climbing shrub		0.5
+Dalechampia magnistipulata	dalechampia	Dalechampia magnistipulata	o	o	Dalechampia	Euphorbiaceae	2.0	401449.58228066104	0.0068306563926121555	19.81950125457875				-0.8495	1.0	19.059		climbing shrub	0.0	0.0
+Dalechampia magnoliifolia	dalechampia	Dalechampia magnoliifolia	o	o	Dalechampia	Euphorbiaceae	7.0	8202872.674268582	23.256881504883005	15.322598177698586						6.726		shrub	0.0	0.0
+Dalechampia megacarpa	dalechampia	Dalechampia megacarpa	o	o	Dalechampia	Euphorbiaceae	2.0	4755509.566911966	11.704985057101247	7.934283327184417				-0.8618		6.092		climber	0.0	0.0
+Dalechampia micrantha	dalechampia	Dalechampia micrantha	m	m	Dalechampia	Euphorbiaceae	6.0	6485663.298428096	15.545709090131762	7.934283327184417						5.729		climbing shrub		0.5
+Dalechampia osana	dalechampia	Dalechampia osana	m	m	Dalechampia	Euphorbiaceae	1.0	53021.5475246949	0.0	9.657814082137941				-0.801		10.074		climbing shrub		0.5
+Dalechampia papillistigma	dalechampia	Dalechampia papillistigma	o	o	Dalechampia	Euphorbiaceae	1.0	912634.2979550482	0.0	7.934283327184417					1.0	7.087		climbing shrub	0.0	0.0
+Dalechampia parvibracteata	dalechampia	Dalechampia parvibracteata	m	m	Dalechampia	Euphorbiaceae	5.0	5190937.366726302	11.704985057101247	7.934283327184417						5.031		climbing shrub		0.5
+Dalechampia pernambucensis	dalechampia	Dalechampia pernambucensis	m	m	Dalechampia	Euphorbiaceae	1.0	1546376.4446344872	0.0	8.60675762876056						8.671		climbing shrub		0.5
+Dalechampia scandens	dalechampia	Dalechampia scandens	s	s	Dalechampia	Euphorbiaceae	63.0	40889244.63515244	61.32624578802515	32.47227879900047			0.4771	-1.0577	1.1139	15.359	0.0	climbing perennial	1.0	1.0
+Dalechampia shankii	dalechampia	Dalechampia shankii	m	m	Dalechampia	Euphorbiaceae	6.0	1761257.3934524134	16.322069509677995	14.602716202751136				-0.7718		8.703		climbing shrub		0.5
+Dalechampia spathulata	dalechampia	Dalechampia spathulata	o	o	Dalechampia	Euphorbiaceae	9.0	2356088.081292038	27.430927017526095	19.81950125457875			0.0	-0.7481		15.212		subshrub or shrub	0.0	0.0
+Dalechampia stipulacea	dalechampia	Dalechampia stipulacea	o	o	Dalechampia	Euphorbiaceae	10.0	10228071.621223206	40.40656212618489	32.47227879900047						16.961		climbing shrub or liana	0.0	0.0
+Dalechampia tenuiramea	dalechampia	Dalechampia tenuiramea	s	s	Dalechampia	Euphorbiaceae	4.0	7458110.037495937	24.43162412936454	16.497340802180123						11.044		climbing shrub	1.0	1.0
+Dalechampia tiliifolia	dalechampia	Dalechampia tiliifolia	m	m	Dalechampia	Euphorbiaceae	21.0	14672740.215333354	43.945100701013196	23.997497503478755						12.732		climbing shrub		0.5
+Dalechampia triphylla	dalechampia	Dalechampia triphylla	m	m	Dalechampia	Euphorbiaceae	8.0	7414146.26938945	47.8556524940814	28.036151239502647						13.358		climbing shrub		0.5
+Dalechampia websteri	dalechampia	Dalechampia websteri	o	o	Dalechampia	Euphorbiaceae	3.0	254182.68697102804	4.551377059818494	12.956715870610648						10.482		climbing shrub	0.0	0.0
+Downingia bella	downingia	Downingia bella	o	o	Downingia	Campanulaceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.7696	-2.1109	0.699	37.174		annual	0.0	0.0
+Downingia bicornuta	downingia	Downingia bicornuta	o	o	Downingia	Campanulaceae	4.0	1158234.626658554	8.690574302941883	45.30003386277419			-0.6021	-2.0229	0.7404	41.185		annual	0.0	0.0
+Downingia concolor	downingia	Downingia concolor	o	o	Downingia	Campanulaceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.699	-2.0229	0.8751	37.174		annual	0.0	0.0
+Downingia cuspidata	downingia	Downingia cuspidata	o	o	Downingia	Campanulaceae	2.0	786440.0212284343	9.256061629846645	36.60945955983231			-0.6021	-2.2045	0.9031	32.807		annual	0.0	0.0
+Downingia elegans	downingia	Downingia elegans	o	o	Downingia	Campanulaceae	5.0	1972090.8988886336	15.854032791966347	52.463492351798656			-0.3495	-1.9515		45.52		annual	0.0	0.0
+Downingia insignis	downingia	Downingia insignis	o	o	Downingia	Campanulaceae	3.0	942943.1841730527	7.8262453104097816	44.43570487024209				-2.0625	0.6761	40.124		annual	0.0	0.0
+Downingia laeta	downingia	Downingia laeta	o	o	Downingia	Campanulaceae	10.0	3589657.641675498	17.205654092800977	53.815113652633286			-0.5229	-1.9515	0.7404	44.268		annual	0.0	0.0
+Downingia montana	downingia	Downingia montana	o	o	Downingia	Campanulaceae	2.0	652871.8417729936	7.8262453104097816	44.43570487024209			-0.8239	-2.0935	0.7404	40.537		annual	0.0	0.0
+Downingia pulchella	downingia	Downingia pulchella	o	o	Downingia	Campanulaceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.2218		-0.5	-2.1594	1.088	37.174		annual	0.0	0.0
+Downingia pusilla	downingia	Downingia pusilla	s	s	Downingia	Campanulaceae	4.0	1655450.807825109	85.72887988117071	49.119420321338396			-0.9208	-2.2764	0.6021	41.191		annual	1.0	1.0
+Downingia yina	downingia	Downingia yina	s	s	Downingia	Campanulaceae	3.0	826565.0143733101	10.749510274047651	47.35896983387996			-0.4559	-1.8676	1.243	42.814		annual	1.0	1.0
+Erodium botrys	erodium	Erodium botrys	s	s	Erodium	Geraniaceae	23.0	5934579.848885893	18.585795385517265	46.846249681129805				-1.5229		37.674	1.0	annual	1.0	1.0
+Erodium brachycarpum	erodium	Erodium brachycarpum	s	s	Erodium	Geraniaceae	8.0	4464210.866665869	12.345389597096371	40.60584389270891						33.525	1.0	annual	1.0	1.0
+Erodium chium	erodium	Erodium chium	m	m	Erodium	Geraniaceae	21.0	8128952.068928617	32.1546925268879	46.846249681129805						34.303	1.0	annual		0.5
+Erodium ciconium	erodium	Erodium ciconium	s	s	Erodium	Geraniaceae	42.0	19267862.169507854	25.392091223650823	49.456057155634745	-2.0706		-0.2218	-1.3239		37.849	1.0	annual or biennial	1.0	1.0
+Erodium cicutarium	erodium	Erodium cicutarium	s	s	Erodium	Geraniaceae	87.0	49519644.52940554	54.17901801463849	67.42470345712408	-2.1109	-1.8962	-0.8239	-1.2614	0.7386	42.028	0.5	annual or biennial	1.0	1.0
+Erodium crassifolium	erodium	Erodium crassifolium	s	s	Erodium	Geraniaceae	12.0	8498003.83731458	11.244049568478417	35.30801550046234						30.012		perennial or subshrub	1.0	1.0
+Erodium geoides	erodium	Erodium geoides	s	s	Erodium	Geraniaceae	5.0	3349432.4786124956	26.666205081417903	34.27763084436525	-2.2543				0.6021	27.439		annual or biennial	1.0	1.0
+Erodium glaucophyllum	erodium	Erodium glaucophyllum	s	s	Erodium	Geraniaceae	16.0	13764828.181906896	23.524891468693795	35.30801550046234						27.824	0.0	perennial	1.0	1.0
+Erodium laciniatum	erodium	Erodium laciniatum	m	m	Erodium	Geraniaceae	33.0	17368946.55063515	31.274316636139595	43.05744066790814			-1.301			32.555	1.0	annual or biennial		0.5
+Erodium malacoides	erodium	Erodium malacoides	s	s	Erodium	Geraniaceae	41.0	17652442.353532474	39.120375686012636	46.846249681129805			-0.2218	-1.6279	0.6532	33.312	1.0	annual or biennial	1.0	1.0
+Erodium moschatum	erodium	Erodium moschatum	s	s	Erodium	Geraniaceae	33.0	13783750.42734834	42.610976758385554	52.129005071684546			-0.2218	-0.5229		34.916		annual or biennial	1.0	1.0
+Erodium neuradifolium	erodium	Erodium neuradifolium	s	s	Erodium	Geraniaceae	21.0	15662220.30531394	32.87996989759174	40.60584389270891			-0.5229			28.765		annual or biennial	1.0	1.0
+Erodium stephanianum	erodium	Erodium stephanianum	s	s	Erodium	Geraniaceae	25.0	23823668.734717693	40.11890239957804	67.42470345712408	-2.228		-0.301	-1.2764	0.5441	42.731	0.0	annual or biennial	1.0	1.0
+Erodium texanum	erodium	Erodium texanum	s	s	Erodium	Geraniaceae	9.0	3648492.8597611194	15.574130522121145	39.5716280255999				-1.5625		34.0		annual or biennial	1.0	1.0
+Lasthenia burkei	lasthenia	Lasthenia burkei	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.5229			37.174	1.0		0.0	0.0
+Lasthenia californica	lasthenia	Lasthenia californica	o	o	Lasthenia	Asteraceae	2.0	652871.8417729936	7.8262453104097816	44.43570487024209	-2.0775		-0.6021	-1.3873		40.537	1.0		0.0	0.0
+Lasthenia chrysantha	lasthenia	Lasthenia chrysantha	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.5528	-1.5485		37.174	1.0		0.0	0.0
+Lasthenia conjugens	lasthenia	Lasthenia conjugens	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.3979			37.174	1.0		0.0	0.0
+Lasthenia coronaria	lasthenia	Lasthenia coronaria	o	o	Lasthenia	Asteraceae	2.0	786440.0212284343	9.256061629846645	36.60945955983231	-2.2614		-0.3979	-1.5229		32.807	1.0		0.0	0.0
+Lasthenia debilis	lasthenia	Lasthenia debilis	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.5229	-1.5485		37.174	1.0		0.0	0.0
+Lasthenia ferrisiae	lasthenia	Lasthenia ferrisiae	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.3979	-1.5485		37.174	1.0		0.0	0.0
+Lasthenia fremontii	lasthenia	Lasthenia fremontii	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.4559			37.174	1.0		0.0	0.0
+Lasthenia glaberrima	lasthenia	Lasthenia glaberrima	o	o	Lasthenia	Asteraceae	4.0	1756799.4564031323	15.854032791966347	52.463492351798656			-0.4894	-1.2544		45.807	1.0		0.0	0.0
+Lasthenia glabrata	lasthenia	Lasthenia glabrata	s	s	Lasthenia	Asteraceae	2.0	786440.0212284343	9.256061629846645	36.60945955983231	-2.1505		-0.2218	-1.1109		32.807	1.0		1.0	1.0
+Lasthenia gracilis	lasthenia	Lasthenia gracilis	o	o	Lasthenia	Asteraceae	3.0	1081847.3177895392	9.256061629846645	36.60945955983231			-0.3979	-1.7474		33.31			0.0	0.0
+Lasthenia leptalea	lasthenia	Lasthenia leptalea	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.8239	-2.1109		37.174	1.0		0.0	0.0
+Lasthenia maritima	lasthenia	Lasthenia maritima	s	s	Lasthenia	Asteraceae	4.0	1756799.4564031323	15.854032791966347	52.463492351798656	-2.5229		-0.6021	-1.5229		45.807			1.0	1.0
+Lasthenia microglossa	lasthenia	Lasthenia microglossa	s	s	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.6505	-1.4604		37.174	1.0		1.0	1.0
+Lasthenia minor	lasthenia	Lasthenia minor	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.5229	-1.5797		37.174	0.5		0.0	0.0
+Lasthenia ornduffii	lasthenia	Lasthenia ornduffii	o	o	Lasthenia	Asteraceae	1.0	249359.26519363042	0.0	44.43570487024209			-0.5528	-1.8099		43.899	0.0		0.0	0.0
+Lasthenia platycarpha	lasthenia	Lasthenia platycarpha	o	o	Lasthenia	Asteraceae	1.0	403512.5765793632	0.0	36.60945955983231			-0.5229			37.174	1.0		0.0	0.0
+Limnanthes alba	limnanthes	Limnanthes alba	o	o	Limnanthes	Limnanthaceae	2.0	652871.8417729936	7.8262453104097816	44.43570487024209	-1.9292		-0.3979	-1.3495		40.537	1.0	annual	0.0	0.0
+Limnanthes bakeri	limnanthes	Limnanthes bakeri	s	s	Limnanthes	Limnanthaceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.1003		-0.3979	-1.2614		37.174		annual	1.0	1.0
+Limnanthes douglasii	limnanthes	Limnanthes douglasii	o	o	Limnanthes	Limnanthaceae	2.0	652871.8417729936	7.8262453104097816	44.43570487024209	-1.9309		-0.4559	-1.1505		40.537	1.0	annual	0.0	0.0
+Limnanthes floccosa	limnanthes	Limnanthes floccosa	m	m	Limnanthes	Limnanthaceae	2.0	652871.8417729936	7.8262453104097816	44.43570487024209	-2.191		-0.6021	-1.5485		40.537	1.0	annual		0.5
+Limnanthes macounii	limnanthes	Limnanthes macounii	s	s	Limnanthes	Limnanthaceae	1.0	930234.4420298222	0.0	52.463492351798656	-2.3495		-1.1549	-1.5775		54.788	1.0	annual	1.0	1.0
+Limnanthes montana	limnanthes	Limnanthes montana	m	m	Limnanthes	Limnanthaceae	1.0	403512.5765793632	0.0	36.60945955983231	-2.0379		-0.3979	-1.1734		37.174		annual		0.5
+Limnanthes vinculans	limnanthes	Limnanthes vinculans	o	o	Limnanthes	Limnanthaceae	1.0	403512.5765793632	0.0	36.60945955983231	-1.8328		-0.5229	-1.3495		37.174		annual	0.0	0.0
+Medicago arabica	medicago	Medicago arabica	s	s	Medicago	Fabaceae	35.0	10019667.185154255	26.40138811498786	54.6618424106004			-0.355		0.5441	39.691	1.0	annual	1.0	1.0
+Medicago arborea	medicago	Medicago arborea	o	o	Medicago	Fabaceae	9.0	1687966.2749991834	7.718817852235347	43.05744066790814			0.301		0.9031	39.281	0.0	shrub	0.0	0.0
+Medicago edgeworthii	medicago	Medicago edgeworthii	o	o	Medicago	Fabaceae	6.0	4419720.580971805	6.914222742106492	35.06965650995094			-0.3979		0.301	31.159	0.0	perennial or annual	0.0	0.0
+Medicago falcata	medicago	Medicago falcata	o	o	Medicago	Fabaceae	56.0	28389497.839454815	43.41618968316142	65.5155490664479			0.0		1.1139	44.059	0.0	perennial	0.0	0.0
+Medicago laciniata	medicago	Medicago laciniata	s	s	Medicago	Leguminosae	36.0	24867911.911476865	65.36895505145117	35.30801550046234					0.1761	24.542	1.0	annual	1.0	1.0
+Medicago lupulina	medicago	Medicago lupulina	s	s	Medicago	Fabaceae	74.0	34350839.74493162	57.789675071330734	65.5155490664479			-0.2614		1.1761	39.516	1.0	annual or perennial	1.0	1.0
+Medicago minima	medicago	Medicago minima	s	s	Medicago	Fabaceae	67.0	35546020.56391688	53.81009324252962	61.53596723764679			-0.5229		0.6021	37.796	0.5	annual	1.0	1.0
+Medicago orbicularis	medicago	Medicago orbicularis	s	s	Medicago	Fabaceae	44.0	20632195.043004714	67.66201917714025	48.858293854075605			-0.3468		0.4771	35.54	1.0	annual	1.0	1.0
+Medicago platycarpos	medicago	Medicago platycarpos	o	o	Medicago	Fabaceae	13.0	16778677.73381928	26.405729748892163	67.42470345712408			-0.0969			53.578	0.0	perennial	0.0	0.0
+Medicago polymorpha	medicago	Medicago polymorpha	s	s	Medicago	Fabaceae	51.0	21867405.1100205	45.14381409730141	54.6618424106004			-0.1304		0.6215	35.127	0.5	annual or perennial	1.0	1.0
+Medicago praecox	medicago	Medicago praecox	s	s	Medicago	Fabaceae	14.0	2802544.7740358356	11.688218186012634	46.846249681129805			-0.699		0.1761	40.819	1.0	annual	1.0	1.0
+Medicago ruthenica	medicago	Medicago ruthenica	o	o	Medicago	Fabaceae	14.0	11242904.979255086	31.082226490202707	58.38802754774875			-0.1549		0.8751	44.36	0.0	perennial	0.0	0.0
+Medicago sativa	medicago	Medicago sativa	o	o	Medicago	Fabaceae	16.0	10780611.274450043	18.319667358958426	48.858293854075605			-0.041			40.048	0.0	perennial or annual	0.0	0.0
+Mimulus ringens	mimulus	Mimulus ringens	o	o	Mimulus	Scrophulariaceae	43.0	8718005.225082682	25.984896524571983	56.069554307795755			-0.0389	-1.0718		41.166	0.0	perennial	0.0	0.0
+Oenothera albicaulis	oenothera.anogra	Oenothera albicaulis	o	o	Oenothera	Onagraceae	16.0	5153401.958798163	23.14891990239147	47.146417405870224	-1.5775		-0.5229	-1.412		38.388	1.0	perennial	0.0	0.0
+Oenothera arizonica	oenothera.anogra	Oenothera arizonica	o	o	Oenothera	Onagraceae	2.0	678334.741210176	6.751567279975273	34.10496520996094	-1.6905		-0.4559			31.378		annual	0.0	0.0
+Oenothera coronopifolia	oenothera.anogra	Oenothera coronopifolia	o	o	Oenothera	Onagraceae	8.0	1969908.2559811475	12.610570438091564	45.30003386277419	-1.912		-0.2218	-1.4269		40.061	0.0	geophyte	0.0	0.0
+Oenothera deltoides	oenothera.anogra	Oenothera deltoides	o	o	Oenothera	Onagraceae	6.0	1840816.7195941969	17.082306940256426	44.43570487024209	-1.5704		-0.3099			37.076	0.5	perennial	0.0	0.0
+Oenothera engelmannii	oenothera.anogra	Oenothera engelmannii	o	o	Oenothera	Onagraceae	5.0	1663129.5203060247	8.578234558389997	38.66289234161377	-1.6734		-0.301	-1.4604		35.81	1.0	annual	0.0	0.0
+Oenothera neomexicana	oenothera.anogra	Oenothera neomexicana	s	s	Oenothera	Onagraceae	2.0	612525.1687100525	1.415501785278309	34.10496520996094	-1.6109		-0.2218	-1.2843		34.386	0.0	biennial or perennial	1.0	1.0
+Oenothera nuttallii	oenothera.anogra	Oenothera nuttallii	o	o	Oenothera	Onagraceae	12.0	4086220.5368808545	17.469960191584825	56.069554307795755	-1.6932		-0.0485	-1.4292		46.908	0.0	perennial	0.0	0.0
+Oenothera pallida	oenothera.anogra	Oenothera pallida	o	o	Oenothera	Onagraceae	17.0	5945141.847646032	28.4659948483199	52.463492351798656	-1.713		-0.301	-1.6505		39.162	0.5	geophyte	0.0	0.0
+Oenothera acutissima	oenothera.oenothera	Oenothera acutissima	o	o	Oenothera	Onagraceae	2.0	489537.8513336945	0.9720339093889692	39.5716280255999	-1.4269			-2.1505		39.163	0.0	perennial	0.0	0.0
+Oenothera affinis	oenothera.oenothera	Oenothera affinis	o	o	Oenothera	Onagraceae	9.0	5605435.431381856	17.780290042185126	34.27763084436525	-1.5485		0.1761	-1.0625		26.723	1.0	annual	0.0	0.0
+Oenothera argillicola	oenothera.oenothera	Oenothera argillicola	o	o	Oenothera	Onagraceae	4.0	309267.0741279029	3.332253264280105	41.11913270216722	-1.5189			-0.6734		38.916	0.0	biennial or perennial	0.0	0.0
+Oenothera speciosa	oenothera.oenothera	Oenothera berlandieri	o	o	Oenothera	Onagraceae	13.0	3592105.6828573644	22.636302100175588	41.933797499712774	-1.5669	-1.1726	-0.2218	-1.3411	0.301	33.942	0.0	perennial or rhizomatous geophyte	0.0	0.0
+Oenothera biennis	oenothera.oenothera	Oenothera biennis	s	s	Oenothera	Onagraceae	54.0	13105802.741483035	36.77205890825857	56.069554307795755	-1.7614		0.3147	-0.8704		40.977	0.0	biennial	1.0	1.0
+Oenothera clelandii	oenothera.oenothera	Oenothera clelandii	s	s	Oenothera	Onagraceae	14.0	2822770.891879487	13.9945851893061	48.73256090022035	-2.0485		-0.0969	-1.2536		41.105	0.5	biennial	1.0	1.0
+Oenothera drummondii	oenothera.oenothera	Oenothera drummondii	o	o	Oenothera	Onagraceae	9.0	2721407.207140306	16.57615512376141	35.31930659675734	-1.4987		-0.301	-1.313		28.062	0.5	perennial	0.0	0.0
+Oenothera elata	oenothera.oenothera	Oenothera elata	o	o	Oenothera	Onagraceae	21.0	5489501.054788461	38.95363102308781	47.35896983387996	-1.4254		0.3979			29.735		biennial or perennial	0.0	0.0
+Oenothera gaura	oenothera.oenothera	Oenothera gaura	s	s	Oenothera	Onagraceae	22.0	4590166.18865961	19.726009991653854	55.0453165884112	-2.0713		0.2553	-0.8979		41.657	0.5	annual or biennial	1.0	1.0
+Oenothera grandiflora	oenothera.oenothera	Oenothera grandiflora	o	o	Oenothera	Onagraceae	6.0	725587.9198474662	6.886239005698773	35.715291640337774	-1.4476		0.2386	-0.9604		33.22	0.0	biennial	0.0	0.0
+Oenothera grandis	oenothera.oenothera	Oenothera grandis	o	o	Oenothera	Onagraceae	11.0	3505047.4431068846	21.783228983723042	41.59589958190918	-1.5		-0.2218			33.593	1.0	annual	0.0	0.0
+Oenothera heterophylla	oenothera.oenothera	Oenothera heterophylla	o	o	Oenothera	Onagraceae	4.0	1076245.3636644653	4.653317927690477	34.73797571091425	-1.6003		-0.1549			32.525		annual or biennial	0.0	0.0
+Oenothera humifusa	oenothera.oenothera	Oenothera humifusa	s	s	Oenothera	Onagraceae	12.0	1157624.0718764323	12.29008006752822	41.11913270216722	-2.0357		-0.301	-1.5775		35.283	0.0	annual or perennial	1.0	1.0
+Oenothera kunthiana	oenothera.oenothera	Oenothera kunthiana	s	s	Oenothera	Onagraceae	11.0	2981379.7107803836	20.42684370108583	30.084657783223772	-1.8495		-0.3979	-1.6109		19.939	1.0	subshrub	1.0	1.0
+Oenothera laciniata	oenothera.oenothera	Oenothera laciniata	s	s	Oenothera	Onagraceae	44.0	7241983.41252987	31.30607909257123	47.146417405870224	-1.9793	-1.5952	-0.301	-0.9931		36.565	0.5	annual	1.0	1.0
+Oenothera lindheimeri	oenothera.oenothera	Oenothera lindheimeri	o	o	Oenothera	Onagraceae	2.0	804495.2230997348	0.1796466068753837	30.264304390099156	-1.912		0.1761	-1.6734		31.25	0.0	perennial	0.0	0.0
+Oenothera longissima	oenothera.oenothera	Oenothera longissima	o	o	Oenothera	Onagraceae	6.0	1795646.9390231692	6.882164600917271	39.5716280255999	-1.37		0.4771	-0.8506		37.262		biennial or perennial	0.0	0.0
+Oenothera nutans	oenothera.oenothera	Oenothera nutans	s	s	Oenothera	Onagraceae	26.0	3343710.9116644263	19.903508265581348	48.73256090022035	-1.728		0.301	-0.8539		39.294	0.0	biennial	1.0	1.0
+Oenothera oakesiana	oenothera.oenothera	Oenothera oakesiana	s	s	Oenothera	Onagraceae	25.0	5038901.383531779	18.28267486990864	56.069554307795755	-1.9269		-0.2218			43.536	0.0	biennial	1.0	1.0
+Oenothera parodiana	oenothera.oenothera	Oenothera parodiana	s	s	Oenothera	Onagraceae	6.0	4065981.2360765846	12.52467560146603	32.47227879900047						27.495		annual	1.0	1.0
+Oenothera ravenii	oenothera.oenothera	Oenothera ravenii	s	s	Oenothera	Onagraceae	7.0	3661054.156440466	29.171817123803955	49.119420321338396						31.283		annual or biennial	1.0	1.0
+Oenothera rhombipetala	oenothera.oenothera	Oenothera rhombipetala	o	o	Oenothera	Onagraceae	13.0	3173652.7274643206	16.951124911592824	47.0357826948166	-1.6765		0.0			39.559	0.0	biennial	0.0	0.0
+Oenothera serrulata	oenothera.oenothera	Oenothera serrulata	s	s	Oenothera	Onagraceae	24.0	7459266.244989497	32.072056804317	56.069554307795755	-2.1109	-1.4191	-0.2809	-1.287		41.501	0.0	perennial	1.0	1.0
+Oenothera stricta	oenothera.oenothera	Oenothera stricta	s	s	Oenothera	Onagraceae	4.0	1513343.7726631642	25.446369707742374	49.119420321338396	-1.713		0.0	-0.9476		37.837	0.3333333333333333	annual or biennial	1.0	1.0
+Oenothera toumeyi	oenothera.oenothera	Oenothera toumeyi	o	o	Oenothera	Onagraceae	4.0	1868387.9471167582	10.107467706482183	34.10496520996094	-1.8495		-0.1549	-1.728		30.77	0.5	annual or perennial	0.0	0.0
+Oenothera villosa	oenothera.oenothera	Oenothera villosa	s	s	Oenothera	Onagraceae	53.0	14495802.847531311	38.47998187646037	68.56463965968415	-1.9269		0.301	-0.8807		42.453	0.0	biennial	1.0	1.0
+Primula alcalina	primula	Primula alcalina	o	o	Primula	Primulaceae	2.0	595077.1415238099	0.6012096482249802	45.90124351099917		-2.1109	-0.6198	-1.699	0.8129	45.702		perennial	0.0	0.0
+Primula anvilensis	primula	Primula anvilensis	o	o	Primula	Primulaceae	1.0	1476224.4443738116	0.0	61.50213999819354		-2.199	-0.9031	-2.0	0.6021	64.376		perennial	0.0	0.0
+Primula borealis	primula	Primula borealis	o	o	Primula	Primulaceae	8.0	11161121.7355411	14.129320467340008	68.56463965968415		-1.9464	-1.0	-1.728	0.8129	63.283		perennial	0.0	0.0
+Primula capitellata	primula	Primula capitellata	o	o	Primula	Primulaceae	5.0	3654399.36135681	12.14660996063795	41.00057694966262			-0.7447	-1.5775		35.186		perennial	0.0	0.0
+Primula farinosa	primula	Primula farinosa	o	o	Primula	Primulaceae	41.0	26556082.690296922	28.513596962006915	67.42470345712408				-1.5775		51.986	0.0	perennial	0.0	0.0
+Primula incana	primula	Primula incana	s	s	Primula	Primulaceae	15.0	9053773.25754843	30.546392055314023	68.56463965968415		-2.2474	-0.3372	-1.6109	1.0607	50.872		perennial	1.0	1.0
+Primula laurentiana	primula	Primula laurentiana	s	s	Primula	Primulaceae	7.0	3173169.7494984567	11.037120238419185	55.9249367095219		-1.8979	-0.3188	-1.2614	0.8751	49.077		perennial	1.0	1.0
+Primula mistassinica	primula	Primula mistassinica	o	o	Primula	Primulaceae	23.0	12497547.395339247	30.475134797453165	69.82387292284554			-0.8239	-1.228	0.4771	51.168		perennial	0.0	0.0
+Primula specuicola	primula	Primula specuicola	o	o	Primula	Primulaceae	2.0	514946.09077207325	5.466662815638962	39.5716280255999			-0.6021	-0.9604	1.243	36.821		perennial or rhizomatous geophyte	0.0	0.0
+Primula stricta	primula	Primula stricta	s	s	Primula	Primulaceae	14.0	14164932.623234998	22.6628035342886	71.39536443450895			-0.8239	-1.6109	0.7404	61.199		perennial	1.0	1.0
+Schiedea diffusa	schiedea	Schiedea diffusa	s	s	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392				-1.1734		19.875			1.0	1.0
+Schiedea helleri	schiedea	Schiedea helleri	o	o	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392				-0.8539		19.875		climbing shrub	0.0	0.0
+Schiedea hookeri	schiedea	Schiedea hookeri	o	o	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392			-1.4559			19.875			0.0	0.0
+Schiedea kealiae	schiedea	Schiedea kealiae	o	o	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392				-1.3099		19.875			0.0	0.0
+Schiedea lydgatei	schiedea	Schiedea lydgatei	m	m	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392				-1.6109		19.875				0.5
+Schiedea menziesii	schiedea	Schiedea menziesii	m	m	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392			-0.5229	-1.2474		19.875				0.5
+Schiedea salicaria	schiedea	Schiedea salicaria	m	m	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392			-0.2218	-1.213		19.875				0.5
+Schiedea stellarioides	schiedea	Schiedea stellarioides	o	o	Schiedea	Caryophyllaceae	1.0	15886.030367025081	0.0	20.1086108392				-1.4348		19.875		subshrub	0.0	0.0
+Schizanthus pinnatus	schizanthus	Schizanthus pinnatus	o	o	Schizanthus	Solanaceae	2.0	465984.3612337017	14.841789476973148	49.119420321338396		-2.2051	0.1139	-1.4513		41.557	0.5	annual or biennial	0.0	0.0

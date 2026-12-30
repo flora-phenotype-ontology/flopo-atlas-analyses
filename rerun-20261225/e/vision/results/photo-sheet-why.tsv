@@ -1,0 +1,12 @@
+term	odds_ratio_sheet_wins	lo	hi	p	note
+const	1.3996	1.2871	1.5220	0.0000	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+organ size (z, within organ)	0.9941	0.9651	1.0240	0.6970	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+log10 photographs	0.8180	0.7971	0.8395	0.0000	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+log10 sheets	1.2007	1.1724	1.2297	0.0000	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+colour trait	0.2305	0.2081	0.2554	0.0000	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+flower trait (not colour)	0.8088	0.7252	0.9020	0.0001	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+fruit trait (not colour)	0.8584	0.7567	0.9737	0.0176	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+leaf trait	1.1061	1.0168	1.2033	0.0188	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+stem trait	0.5904	0.5238	0.6655	0.0000	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+tree or shrub	0.8964	0.8469	0.9487	0.0002	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+tropical	1.0144	0.9574	1.0749	0.6276	62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD

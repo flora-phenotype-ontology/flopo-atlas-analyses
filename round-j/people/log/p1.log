@@ -1,0 +1,47 @@
+tips 79874
+tips matched to our species 33927
+                                                test             pairs_set  pairs       b       z  same_sign  opposite_sign  p_sign
+0             range (log2 countries) on petal_length  pairs within a genus   4287 -0.0891 -2.1505       1776           1889  0.0643
+1             range (log2 countries) on petal_length             all pairs   5326 -0.1083 -3.3323       2211           2412  0.0033
+2                            any use on petal_length  pairs within a genus   4287  0.0323  4.2076        709            656  0.1593
+3                            any use on petal_length             all pairs   5326  0.0397  5.9197        938            844  0.0276
+4                           medicine on petal_length  pairs within a genus   4287  0.0186  2.4669        657            640  0.6569
+5                           medicine on petal_length             all pairs   5326  0.0215  3.2948        871            840  0.4683
+6           range (log2 summed area) on petal_length  pairs within a genus   4287 -0.0517 -1.1557       1933           2022  0.1617
+7           range (log2 summed area) on petal_length             all pairs   5326 -0.0825 -2.2473       2411           2565  0.0301
+8                range on petal_length, WCVP annuals  pairs within a genus    334 -0.4303 -4.6159        116            184  0.0001
+9                range on petal_length, WCVP annuals             all pairs    495 -0.2767 -4.0901        196            261  0.0027
+10                 range on petal_length, not annual  pairs within a genus   3888 -0.0263 -0.7109       1643           1655  0.8481
+11                 range on petal_length, not annual             all pairs   4830 -0.0436 -1.4924       2058           2099  0.5350
+12                range on printed high petal length  pairs within a genus   4045 -0.0018 -0.0444       1776           1684  0.1218
+13                range on printed high petal length             all pairs   5057 -0.0370 -1.1568       2217           2176  0.5462
+14  range on printed high petal length, WCVP annuals  pairs within a genus    318 -0.3004 -3.3188        128            159  0.0764
+15  range on printed high petal length, WCVP annuals             all pairs    478 -0.2123 -3.2305        208            235  0.2167
+16         range (log2 countries) on flower_diameter  pairs within a genus   1512 -0.0724 -1.3687        630            678  0.1937
+17         range (log2 countries) on flower_diameter             all pairs   1971 -0.0728 -1.8863        824            899  0.0746
+18                        any use on flower_diameter  pairs within a genus   1512  0.0481  2.6685        262            231  0.1766
+19                        any use on flower_diameter             all pairs   1971  0.0475  4.2677        379            309  0.0085
+20                       medicine on flower_diameter  pairs within a genus   1512  0.0342  2.1195        256            222  0.1311
+21                       medicine on flower_diameter             all pairs   1971  0.0354  3.3090        363            304  0.0246
+22                  range (log2 countries) on height  pairs within a genus   8519  0.1675  8.4543       3977           3205  0.0000
+23                  range (log2 countries) on height             all pairs  10438  0.1539  9.1447       4917           4006  0.0000
+24                                 any use on height  pairs within a genus   8519  0.0284  5.9957       1696           1090  0.0000
+25                                 any use on height             all pairs  10438  0.0318  7.6352       2156           1382  0.0000
+26                                medicine on height  pairs within a genus   8519  0.0244  5.2556       1591           1066  0.0000
+27                                medicine on height             all pairs  10438  0.0269  6.3740       2036           1375  0.0000
+28             range (log2 countries) on leaf_length  pairs within a genus   9842  0.1059  5.4435       4393           3958  0.0000
+29             range (log2 countries) on leaf_length             all pairs  11913  0.1050  6.1937       5408           4837  0.0000
+30                            any use on leaf_length  pairs within a genus   9842  0.0170  3.7970       1750           1438  0.0000
+31                            any use on leaf_length             all pairs  11913  0.0189  4.6443       2200           1807  0.0000
+32                           medicine on leaf_length  pairs within a genus   9842  0.0169  4.3073       1647           1352  0.0000
+33                           medicine on leaf_length             all pairs  11913  0.0156  4.2920       2059           1718  0.0000
+34               range (log2 countries) on n_flowers  pairs within a genus   3555  0.1176  5.3331       1581           1391  0.0005
+35               range (log2 countries) on n_flowers             all pairs   4496  0.1283  6.6071       2063           1782  0.0000
+36             range (log2 countries) on seed_length  pairs within a genus   2920 -0.2078 -3.9448       1241           1378  0.0079
+37             range (log2 countries) on seed_length             all pairs   3902 -0.1193 -3.0699       1698           1852  0.0102
+38            range (log2 countries) on fruit_length  pairs within a genus   5597 -0.0097 -0.3561       2429           2500  0.3187
+39            range (log2 countries) on fruit_length             all pairs   7139 -0.0157 -0.6257       3153           3211  0.4749
+40                           any use on fruit_length  pairs within a genus   5597  0.0205  2.4774        973            933  0.3717
+41                           any use on fruit_length             all pairs   7139  0.0320  4.3880       1326           1216  0.0306
+42                          medicine on fruit_length  pairs within a genus   5597  0.0242  3.1512        964            910  0.2208
+43                          medicine on fruit_length             all pairs   7139  0.0305  4.0916       1318           1209  0.0317

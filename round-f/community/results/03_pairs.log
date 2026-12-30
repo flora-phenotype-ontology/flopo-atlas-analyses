@@ -1,0 +1,6 @@
+/mnt/data1/leechuck/paper-f/community/scripts/clib.py:21: RuntimeWarning: Mean of empty slice
+  G = np.load(SENS + 'cru2_tmp.npy'); clim = np.nanmean(G[12:372].reshape(30, 12, 90, 180), 0); i = (g.cy.values.astype(int) + 45).clip(0, 89); j = (g.cx.values.astype(int) + 90).clip(0, 179)
+(13880697, 30) 2304045 reg
+N    2147662
+S     156383
+Name: pid, dtype: int64 2.333868794

@@ -1,0 +1,58 @@
+/mnt/data1/leechuck/paper-f/traitsens/07_followup.py:46: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  z = N[N.woody == 0].copy(); z['anomT'] = z[[f'aT{k}' for k in range(w_)]].mean(1); run(z, 'annual', f'annual (flora) among herbs, {w_}-month window', 'q10', tlib.BASE, 'photographs', models=('M2',))
+/mnt/data1/leechuck/paper-f/traitsens/07_followup.py:46: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  z = N[N.woody == 0].copy(); z['anomT'] = z[[f'aT{k}' for k in range(w_)]].mean(1); run(z, 'annual', f'annual (flora) among herbs, {w_}-month window', 'q10', tlib.BASE, 'photographs', models=('M2',))
+/mnt/data1/leechuck/paper-f/traitsens/07_followup.py:46: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  z = N[N.woody == 0].copy(); z['anomT'] = z[[f'aT{k}' for k in range(w_)]].mean(1); run(z, 'annual', f'annual (flora) among herbs, {w_}-month window', 'q10', tlib.BASE, 'photographs', models=('M2',))
+/mnt/data1/leechuck/paper-f/traitsens/07_followup.py:46: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  z = N[N.woody == 0].copy(); z['anomT'] = z[[f'aT{k}' for k in range(w_)]].mean(1); run(z, 'annual', f'annual (flora) among herbs, {w_}-month window', 'q10', tlib.BASE, 'photographs', models=('M2',))
+agreement flora / predicted annual on the same species 1.0 3
+agreement flora / WCVP annual 0.9840891010342084 1257
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-f/traitsens/07_followup.py", line 68, in <module>
+    run(z[z.woody_all != 1], 'w_geo', f'bulbous or tuberous geophyte against other perennial herbs, WCVP life form | {reg}', 'rel', ['anomP', 'yr'], 'sheets')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/traitsens/07_followup.py", line 20, in run
+    z = z[z[tr].notna()].copy(); n1 = z[z[tr] == 1].sp.nunique(); n0 = z[z[tr] == 0].sp.nunique()
+        ~^^^^^^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4321, in __getitem__
+    return self._getitem_bool_array(key)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4383, in _getitem_bool_array
+    return self.take(indexer, axis=0)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 4139, in take
+    new_data = self._mgr.take(
+        indices,
+        axis=self._get_block_manager_axis(axis),
+        verify=True,
+    )
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 1094, in take
+    return self.reindex_indexer(
+           ~~~~~~~~~~~~~~~~~~~~^
+        new_axis=new_labels,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        allow_dups=True,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 883, in reindex_indexer
+    blk.take_nd(
+    ~~~~~~~~~~~^
+        indexer,
+        ^^^^^^^^
+    ...<3 lines>...
+        ),
+        ^^
+    )
+    ^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 1074, in take_nd
+    new_values = algos.take_nd(
+        values, indexer, axis=axis, allow_fill=allow_fill, fill_value=fill_value
+    )
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/array_algos/take.py", line 127, in take_nd
+    return _take_nd_ndarray(arr, indexer, axis, fill_value, allow_fill)
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/array_algos/take.py", line 167, in _take_nd_ndarray
+    out = np.empty(out_shape, dtype=dtype)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.69 MiB for an array with shape (221140, 1) and data type float64

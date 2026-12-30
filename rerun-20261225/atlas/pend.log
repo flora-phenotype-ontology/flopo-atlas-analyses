@@ -1,0 +1,135 @@
+pending statements 1431026 floras 40
+                                       statements     share
+reason0                                                    
+no_ontology_term_for_quality               355130  0.248165
+missing_or_unsupported_bearer              316766  0.221356
+developmental_stage_context                288158  0.201365
+taxon_level_alternatives_or_continuum      238711  0.166811
+explicit_disjunction                       101685  0.071057
+negation_cue_not_in_source_span             25869  0.018077
+relation_to_another_part                    20955  0.014643
+no_ontology_term                            14312  0.010001
+measurement_missing_unit                    13979  0.009769
+count_or_non_length_measurement             13365  0.009339
+absence_of_another_part                     10838  0.007574
+count_container_not_grounded                 7015  0.004902
+process_or_event                             5613  0.003922
+absence_of_a_kind_of_the_part                5176  0.003617
+missing-part statements whose 'part' is a unit or empty (artefact of transcription): 35550 0.11222795375766338
+                term      n  floras     kind
+0              scale  38003      33     part
+1             rachis  28371      30     part
+2            segment  10941      31     part
+3         indumentum  10530      11  quality
+4               apex  10043      12  quality
+5               wing   9509      31     part
+6               cell   9414      31     part
+7             margin   6593      10  quality
+8               type   6182       7  quality
+9             sheath   6181      28     part
+10         appendage   5811      30     part
+11              base   4948      13  quality
+12            number   4872      17  quality
+13               rib   4636      31     part
+14      laminal cell   4570       6     part
+15              form   3955       2  quality
+16            callus   3727      21     part
+17           bristle   3705      24     part
+18              beak   3411      19     part
+19           tendril   2956      27     part
+20            margin   2614      23     part
+21           stalked   2530      26  quality
+22          distinct   2377      27  quality
+23             angle   2276      29     part
+24       thin-walled   2274      24  quality
+25      thick-walled   2263      22  quality
+26          trichome   2261       1  quality
+27           surface   2143       5  quality
+28  ovate-lanceolate   2085      19  quality
+29       arrangement   1935       6  quality
+30            lobule   1873      16     part
+31              axis   1790      21     part
+32        basal cell   1780       9     part
+33             habit   1675       7  quality
+34        attachment   1578       4  quality
+35           unknown   1572      17  quality
+36          venation   1556       8  quality
+37         oral seta   1513       4     part
+38           annulus   1509      13     part
+39        scale-like   1507      29  quality
+40          per side   1475      17     part
+41             naked   1366      26  quality
+42                by   1342       5     part
+43            absent   1330      30     part
+44             whorl   1313      29     part
+45          compound   1304      30  quality
+46            double   1290      21  quality
+47      lateral lobe   1247      14     part
+48             part:   1218      32     part
+49            acumen   1174      20     part
+    top_terms  quality_terms_share_of_missing_quality  part_terms_share_of_missing_part  both_share_of_term_gaps  both_share_of_all_pending  statements
+0           1                                0.029651                          0.135138                 0.059721                   0.026556       38003
+1           5                                0.107837                          0.342221                 0.153828                   0.068404       97888
+2          10                                0.152913                          0.430854                 0.213354                   0.094874      135767
+3          20                                0.205218                          0.514160                 0.280285                   0.124636      178358
+4          50                                0.280081                          0.611797                 0.362268                   0.161093      230528
+5         100                                0.347400                          0.686298                 0.426740                   0.189762      271554
+6         200                                0.414412                          0.753887                 0.497292                   0.221135      316450
+7         500                                0.510196                          0.833598                 0.588254                   0.261584      374333
+8        1000                                0.583223                          0.885490                 0.655925                   0.291675      417395
+9        2000                                0.656720                          0.927970                 0.721021                   0.320622      458819
+10       5000                                0.748999                          0.970948                 0.801405                   0.356367      509971
+11      10000                                0.813277                          0.994015                 0.855115                   0.380251      544149
+distinct missing quality words 62435 used once 41161 statements in words used once 0.11590403514206066 ; distinct missing part words 11683 used once 5196 0.018476900318616294
+quality terms needed for 50/80/90% of the statements: [454, 8625, 26922]
+part terms needed for 50/80/90% of the statements: [18, 333, 1249]
+missing quality statements whose word is hyphenated or contains a number: 0.244
+                      descriptions  median_characters  median_annotations  mean_annotations  annotations_per_1000_characters  pending_share  descriptions_without_annotation
+flora                                                                                                                                                                       
+wfo                       111454.0             1098.0                32.0         32.885648                        25.942691       0.179524                         0.017622
+eflora-foc                 34180.0             1851.5                37.0         35.886132                        18.626618       0.144271                         0.017379
+kew-african                12104.0              995.5                37.0         35.036517                        35.645467       0.115684                         0.006279
+eflora-fna                 11192.0             1473.0                33.0         33.191476                        20.723012       0.156649                         0.002323
+nybg-naf                   10895.0             1059.0                31.0         32.581000                        26.553398       0.136021                         0.001744
+fdac                        6570.0             1360.0                48.0         47.003501                        34.468656       0.120590                         0.006240
+flora-zimbabwe              5186.0              404.0                16.0         16.360393                        38.506294       0.120852                         0.002700
+eflora-other                3888.0             1337.5                23.0         24.348765                        16.551166       0.232902                         0.058128
+powo-neotropical            3855.0               16.0                 1.0          1.528664                        76.577220       0.009247                         0.005447
+eflora-fop                  3578.0             1100.5                31.0         30.630799                        25.131791       0.097631                         0.024315
+flora-gabon                 3112.0             1237.0                42.0         42.537918                        29.877722       0.121121                         0.004177
+flora-malesiana             2992.0             1432.0                43.0         41.856952                        28.781853       0.202863                         0.002674
+eflora-mfoc                 1655.0             1762.0                23.0         23.380060                        12.411307       0.316443                         0.001813
+smithsonian-botany          1383.0             1711.0                12.0         23.119306                         9.896053       0.226371                         0.134490
+collenette                  1239.0              255.0                 9.0          8.781275                        30.074357       0.053697                         0.002421
+illinois-wildflowers        1233.0             2323.0                39.0         38.693431                        16.403532       0.112204                         0.000811
+ncvc                        1204.0              273.0                 0.0          3.122924                        10.977846       0.235426                         0.750000
+flora-guianas               1162.0             1106.5                42.0         43.802926                        36.187408       0.130393                         0.000000
+fdac-genera                  891.0              912.0                33.0         34.677890                        32.929977       0.150756                         0.007856
+feis-plants                  849.0              933.0                15.0         16.202591                        11.345192       0.137720                         0.002356
+powo-ftea                    807.0             1272.0                45.0         45.365551                        34.550676       0.125754                         0.002478
+powo-fz                      765.0             1406.0                47.0         48.103268                        31.340436       0.122109                         0.000000
+usda-plants                  678.0              930.5                17.0         18.210914                        15.463672       0.113333                         0.000000
+africa-tree-db               642.0              480.5                21.0         21.830218                        44.715927       0.084968                         0.001558
+plazi                        562.0             4666.0                48.0         44.685053                         8.303317       0.144441                         0.074733
+plants-tibet                 443.0             1177.0                39.0         41.286682                        33.794208       0.138769                         0.000000
+powo-kew                     395.0             1382.0                41.0         37.600000                        23.955805       0.180563                         0.078481
+powo-ildis                   394.0               37.0                 3.0          2.700508                        68.729410       0.013378                         0.000000
+powo-fwta                    354.0              119.5                 5.0          5.570621                        43.123620       0.089195                         0.002825
+phytokeys                    283.0             2312.0                63.0         64.060071                        27.876059       0.131923                         0.000000
+powo-fsom                    231.0              643.0                28.0         27.454545                        40.195463       0.111809                         0.000000
+powo-tong                    206.0              876.0                30.0         30.402913                        33.026952       0.203401                         0.000000
+silvics-na                   184.0             3287.0                 9.0          9.527174                         2.460845       0.292400                         0.010870
+powo-cayman                  168.0              485.5                19.0         19.869048                        39.583062       0.105992                         0.000000
+korup-flora                  129.0             1108.0                36.0         43.162791                        28.435729       0.105381                         0.000000
+powo-cate                    111.0             1879.0                49.0         50.216216                        22.806874       0.238745                         0.009009
+powo-fiq                      82.0              742.0                31.0         30.878049                        36.633004       0.161523                         0.024390
+powo-grassbase                73.0             1812.0                65.0         65.630137                        35.481530       0.151521                         0.013699
+eflora-fom                    31.0             1591.0                33.0         35.774194                        12.744636       0.242568                         0.032258
+eflora-andes                  13.0             1920.0                37.0         36.769231                        17.294403       0.129326                         0.000000
+          descriptions  median_characters  median_annotations  mean_annotations  annotations_per_1000_characters  pending_share  descriptions_without_annotation
+language                                                                                                                                                        
+en            183600.0             1108.0                34.0         33.635969                        25.964411       0.155711                         0.015980
+es             27602.0             1689.0                15.0         20.367256                        11.878960       0.251490                         0.023585
+fr             13369.0             1330.0                46.0         45.744184                        32.607690       0.128674                         0.006807
+ar               602.0              253.0                 0.0          0.000000                         0.000000       0.000000                         1.000000
+all {'descriptions': 225173.0, 'median_characters': 1174.0, 'median_annotations': 32.0, 'mean_annotations': 32.63843800100367, 'annotations_per_1000_characters': 24.168042530206524, 'pending_share': 0.16182791886857764, 'descriptions_without_annotation': 0.018998725424451423}

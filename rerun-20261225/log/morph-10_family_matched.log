@@ -1,0 +1,3 @@
+{'k': 4, 'families_in_both': 91, 'species_per_zone': 466, 'forms_tropical': np.float64(135.825), 'forms_temperate': np.float64(132.375), 'ratio': np.float64(1.027339658179549), 'lo': np.float64(0.8826698065978323), 'hi': np.float64(1.193681113896464)}
+{'k': 6, 'families_in_both': 65, 'species_per_zone': 166, 'forms_tropical': np.float64(121.11), 'forms_temperate': np.float64(133.49), 'ratio': np.float64(0.9082498862964948), 'lo': np.float64(0.8045193563437427), 'hi': np.float64(1.0356551494046276)}
+{'k': 8, 'families_in_both': 38, 'species_per_zone': 64, 'forms_tropical': np.float64(59.77), 'forms_temperate': np.float64(62.52), 'ratio': np.float64(0.9563376564952617), 'lo': np.float64(0.860597631106125), 'hi': np.float64(1.0353021568952494)}

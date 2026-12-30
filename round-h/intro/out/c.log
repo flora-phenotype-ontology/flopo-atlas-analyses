@@ -1,0 +1,7 @@
+cells with climate 790 species 2763
+cells ti~fti, country controls {'n': 2708, 'fam': np.int64(142), 'b': np.float64(0.0631), 'se': np.float64(0.0178), 'z': np.float64(3.5449), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0062)}
+cells ti~fti, country+cell controls {'n': 2708, 'fam': np.int64(142), 'b': np.float64(0.0406), 'se': np.float64(0.0163), 'z': np.float64(2.4877), 'p_perm': np.float64(0.01), 'partial_r2': np.float64(0.003)}
+countries T_int~fti, country+cell controls {'n': 2708, 'fam': np.int64(142), 'b': np.float64(0.0327), 'se': np.float64(0.0162), 'z': np.float64(2.0116), 'p_perm': np.float64(0.0299), 'partial_r2': np.float64(0.0018)}
+cells pi~fri, country controls {'n': 2708, 'fam': np.int64(142), 'b': np.float64(0.1705), 'se': np.float64(0.0466), 'z': np.float64(3.6586), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0063)}
+cells pi~fri, country+cell controls {'n': 2708, 'fam': np.int64(142), 'b': np.float64(0.1467), 'se': np.float64(0.042), 'z': np.float64(3.4968), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0054)}
+countries P_int~fri, country+cell controls {'n': 2708, 'fam': np.int64(142), 'b': np.float64(0.0422), 'se': np.float64(0.0176), 'z': np.float64(2.4021), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.003)}

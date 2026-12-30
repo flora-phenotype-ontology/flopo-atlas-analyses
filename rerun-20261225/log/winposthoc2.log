@@ -1,0 +1,10 @@
+/mnt/data2/leechuck/paper-g/f/winners/02_models.py:26: RuntimeWarning: Mean of empty slice
+  clim = np.nanmean(np.load(lib2.SENS + 'cru2_tmp.npy')[12:372].reshape(30, 12, 90, 180), (0, 1)); B = pd.read_parquet('spcell.parquet'); B = B[B.n_all >= 5].copy()
+H3 native units: naturalised elsewhere (binary) ['T_conc'] {'T_natelse': (np.float64(0.21), np.float64(0.14)), 'T_conc': (np.float64(0.24), np.float64(1.15))}
+H3 native units: naturalised elsewhere (binary) ['T_conc', 'T_lnn', 'T_lall'] {'T_natelse': (np.float64(0.22), np.float64(0.14)), 'T_conc': (np.float64(0.37), np.float64(1.15)), 'T_lnn': (np.float64(0.27), np.float64(0.16)), 'T_lall': (np.float64(-0.19), np.float64(0.15))}
+H3 native units: per unit log(1 + GloNAF regions) ['T_conc'] {'T_lglon': (np.float64(0.09), np.float64(0.05)), 'T_conc': (np.float64(0.53), np.float64(1.18))}
+H3 native units: per unit log(1 + GloNAF regions) ['T_conc', 'T_lnn', 'T_lall'] {'T_lglon': (np.float64(0.1), np.float64(0.05)), 'T_conc': (np.float64(0.68), np.float64(1.17)), 'T_lnn': (np.float64(0.28), np.float64(0.16)), 'T_lall': (np.float64(-0.21), np.float64(0.15))}
+H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] ['T_conc'] {'T_trend': (np.float64(-0.29), np.float64(0.12)), 'T_conc': (np.float64(0.22), np.float64(1.14))}
+H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] ['T_conc', 'T_lnn', 'T_lall'] {'T_trend': (np.float64(-0.28), np.float64(0.12)), 'T_conc': (np.float64(0.34), np.float64(1.14)), 'T_lnn': (np.float64(0.19), np.float64(0.15)), 'T_lall': (np.float64(-0.1), np.float64(0.15))}
+H2 introduced vs native species ['T_conc'] {'T_intro': (np.float64(0.02), np.float64(0.16)), 'T_conc': (np.float64(0.29), np.float64(0.97))}
+H2 introduced vs native species ['T_conc', 'T_lnn', 'T_lall'] {'T_intro': (np.float64(0.04), np.float64(0.16)), 'T_conc': (np.float64(0.48), np.float64(0.96)), 'T_lnn': (np.float64(0.41), np.float64(0.15)), 'T_lall': (np.float64(-0.33), np.float64(0.14))}

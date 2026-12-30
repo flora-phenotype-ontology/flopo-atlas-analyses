@@ -1,0 +1,37 @@
+panel	source	quantity	estimate	lo	hi	species	units
+a	Photo- graphs, any fruit	flowering	-3.327	-3.883	-2.77	1350	33635
+a	Photo- graphs, any fruit	fruiting	-2.192	-2.786	-1.598	1350	33635
+b	Photo- graphs, any fruit	interval, 1 C before flowering	1.166	0.565	1.767	1350	33620
+b	Photo- graphs, any fruit	interval, 1 C after the flowering month	-0.31	-0.693	0.074	1350	33620
+b	Photo- graphs, any fruit	interval, 1 C in both	0.857	0.062	1.651	1350	33620
+-	Photo- graphs, any fruit	interval, T before flowering only	1.107	0.476	1.738	1350	33635
+a	USA-NPN, first fruit	flowering	-3.859	-4.484	-3.234	433	9889
+a	USA-NPN, first fruit	fruiting	-2.989	-3.902	-2.076	433	9889
+b	USA-NPN, first fruit	interval, 1 C before flowering	0.929	0.354	1.503	433	9889
+b	USA-NPN, first fruit	interval, 1 C after the flowering month	-0.717	-1.304	-0.13	433	9889
+b	USA-NPN, first fruit	interval, 1 C in both	0.212	-0.691	1.115	433	9889
+-	USA-NPN, first fruit	interval, T before flowering only	0.871	0.278	1.463	433	9889
+a	USA-NPN, ripe fruit	flowering	-3.892	-4.669	-3.116	395	7483
+a	USA-NPN, ripe fruit	fruiting	-2.474	-3.577	-1.371	395	7483
+b	USA-NPN, ripe fruit	interval, 1 C before flowering	1.612	0.83	2.393	395	7483
+b	USA-NPN, ripe fruit	interval, 1 C after the flowering month	-2.248	-3.416	-1.079	395	7483
+b	USA-NPN, ripe fruit	interval, 1 C in both	-0.636	-2.121	0.849	395	7483
+-	USA-NPN, ripe fruit	interval, T before flowering only	1.418	0.59	2.247	395	7483
+a	Reserves, unripe fruit	flowering	-2.561	-2.886	-2.236	224	11713
+a	Reserves, unripe fruit	fruiting	-2.112	-2.731	-1.492	224	11713
+b	Reserves, unripe fruit	interval, 1 C before flowering	0.438	0.022	0.855	224	11713
+b	Reserves, unripe fruit	interval, 1 C after the flowering month	-0.12	-0.423	0.183	224	11713
+b	Reserves, unripe fruit	interval, 1 C in both	0.318	-0.301	0.937	224	11713
+-	Reserves, unripe fruit	interval, T before flowering only	0.449	0.04	0.859	224	11713
+a	Reserves, ripe fruit	flowering	-3.004	-3.236	-2.771	412	22449
+a	Reserves, ripe fruit	fruiting	-2.605	-3.059	-2.15	412	22449
+b	Reserves, ripe fruit	interval, 1 C before flowering	0.467	0.204	0.731	412	22449
+b	Reserves, ripe fruit	interval, 1 C after the flowering month	-1.493	-1.759	-1.227	412	22449
+b	Reserves, ripe fruit	interval, 1 C in both	-1.026	-1.414	-0.637	412	22449
+-	Reserves, ripe fruit	interval, T before flowering only	0.399	0.047	0.751	412	22449
+a	Reserves, seed dispersal	flowering	-2.51	-2.821	-2.199	250	9845
+a	Reserves, seed dispersal	fruiting	-1.635	-2.358	-0.912	250	9845
+b	Reserves, seed dispersal	interval, 1 C before flowering	0.785	0.337	1.232	250	9845
+b	Reserves, seed dispersal	interval, 1 C after the flowering month	-1.431	-1.934	-0.928	250	9845
+b	Reserves, seed dispersal	interval, 1 C in both	-0.646	-1.432	0.14	250	9845
+-	Reserves, seed dispersal	interval, T before flowering only	0.875	0.29	1.46	250	9845

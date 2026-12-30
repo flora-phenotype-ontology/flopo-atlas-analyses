@@ -1,0 +1,18 @@
+test	n	clades	b	z	p_perm
+(a) petal length (doublings), selfer minus outcrosser	75	5	-0.8377	-5.585	0.0004998
+(a) flower diameter	8	2	-0.3696	-0.9866	0.4678
+(a) petal length, mixed = 0.5	83	6	-0.8498	-5.661	0.0004998
+(a) height (comparison)	122	10	-0.01683	-0.08778	0.9245
+(b) log2 countries, selfer minus outcrosser	147	11	0.8684	3.796	0.0009995
+(b) log2 summed area	147	11	0.8953	3.631	0.0009995
+(b) log2 latitudinal extent+1	147	11	1.083	5.098	0.0004998
+(b) highest latitude (deg)	147	11	4.541	2.601	0.001999
+(c) log2 countries per doubling of petal length, their clades	87	7	-0.4031	-1.909	0.07796
+(c) log2 summed area per doubling of petal length	87	7	-0.4166	-2.296	0.06247
+their range area (0.5 deg cells) against our countries: Spearman	122	14	0.5028		3.588e-09
+their range area against our summed area: Spearman	122	14	0.4766		2.872e-08
+same within genus (deviations): Spearman	119	11	0.3775		2.314e-05
+sister pairs s-o: log2 countries, selfer minus outcrosser (mean of clade means; p = sign test over clades)	50	7	0.6744	1.97	0.2188
+sister pairs s-o: log2 summed area (mean of clade means; p = sign test over clades)	50	7	0.4755	1.56	0.4531
+sister pairs s-o: petal length (doublings) (mean of clade means; p = sign test over clades)	33	4	-0.6775	-1.785	0.625
+sister pairs s-o: height (doublings) (mean of clade means; p = sign test over clades)	42	7	0.06123	0.1641	1

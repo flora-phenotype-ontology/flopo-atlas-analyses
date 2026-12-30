@@ -1,0 +1,459 @@
+flora photo {'set': 'flora', 'model': 'photo', 'trait': 'MEAN', 'species': 61775, 'classes': nan, 'chance': np.float64(0.32284798534798537), 'family_ba': np.float64(0.4867499960741152), 'model_ba': np.float64(0.7197895541747114), 'd3_ba': np.float64(0.7023076041918771), 'image_gain': np.float64(0.2330395581005963), 'gain_lo': np.float64(0.23056874109695122), 'gain_hi': np.float64(0.23548645917246336), 'lineage_share': np.float64(0.4129121855657218), 'family_acc': np.float64(0.6575678140718157), 'model_acc': np.float64(0.7105535759956295)}
+/mnt/data2/leechuck/paper-g/e/vision/06_bias.py:58: RuntimeWarning: Mean of empty slice
+  model_ba=np.mean([r['model_ba'] for r in mm]), d3_ba=np.nanmean([r['d3_ba'] for r in mm]), image_gain=np.mean([r['image_gain'] for r in mm]),
+flora sheet {'set': 'flora', 'model': 'sheet', 'trait': 'MEAN', 'species': 96579, 'classes': nan, 'chance': np.float64(0.32284798534798537), 'family_ba': np.float64(0.48358961249505383), 'model_ba': np.float64(0.7058086714269022), 'd3_ba': np.float64(nan), 'image_gain': np.float64(0.2222190589318481), 'gain_lo': np.float64(0.2199165372357542), 'gain_hi': np.float64(0.2246935409396608), 'lineage_share': np.float64(0.4197340170681238), 'family_acc': np.float64(0.6518930591736045), 'model_acc': np.float64(0.7101409072083815)}
+indep photo {'set': 'indep', 'model': 'photo', 'trait': 'MEAN', 'species': 6219, 'classes': nan, 'chance': np.float64(0.31731746031746033), 'family_ba': np.float64(0.49007222237832737), 'model_ba': np.float64(0.7655833946363043), 'd3_ba': np.float64(0.7380012061015193), 'image_gain': np.float64(0.27551117225797683), 'gain_lo': np.float64(0.25283485884942797), 'gain_hi': np.float64(0.29478500821988185), 'lineage_share': np.float64(0.3853845426005303), 'family_acc': np.float64(0.6735797836379126), 'model_acc': np.float64(0.7595431604444289)}
+/mnt/data2/leechuck/paper-g/e/vision/06_bias.py:58: RuntimeWarning: Mean of empty slice
+  model_ba=np.mean([r['model_ba'] for r in mm]), d3_ba=np.nanmean([r['d3_ba'] for r in mm]), image_gain=np.mean([r['image_gain'] for r in mm]),
+indep sheet {'set': 'indep', 'model': 'sheet', 'trait': 'MEAN', 'species': 7367, 'classes': nan, 'chance': np.float64(0.31731746031746033), 'family_ba': np.float64(0.48459259555321643), 'model_ba': np.float64(0.7350893990183733), 'd3_ba': np.float64(nan), 'image_gain': np.float64(0.2504968034651569), 'gain_lo': np.float64(0.23152328629527077), 'gain_hi': np.float64(0.2672013958676981), 'lineage_share': np.float64(0.4003982071077062), 'family_acc': np.float64(0.6732927398722078), 'model_acc': np.float64(0.7604608850761535)}
+austraits photo {'set': 'austraits', 'model': 'photo', 'trait': 'MEAN', 'species': 18031, 'classes': nan, 'chance': np.float64(0.3833333333333333), 'family_ba': np.float64(0.5559798028716673), 'model_ba': np.float64(0.8330966828394468), 'd3_ba': np.float64(0.8185659648643677), 'image_gain': np.float64(0.27711687996777945), 'gain_lo': np.float64(0.26916070184309465), 'gain_hi': np.float64(0.28555048879621325), 'lineage_share': np.float64(0.38386068968918335), 'family_acc': np.float64(0.5750406822977079), 'model_acc': np.float64(0.8590503299733834)}
+/mnt/data2/leechuck/paper-g/e/vision/06_bias.py:58: RuntimeWarning: Mean of empty slice
+  model_ba=np.mean([r['model_ba'] for r in mm]), d3_ba=np.nanmean([r['d3_ba'] for r in mm]), image_gain=np.mean([r['image_gain'] for r in mm]),
+austraits sheet {'set': 'austraits', 'model': 'sheet', 'trait': 'MEAN', 'species': 3922, 'classes': nan, 'chance': np.float64(0.3833333333333333), 'family_ba': np.float64(0.5427456732677519), 'model_ba': np.float64(0.8353615521993045), 'd3_ba': np.float64(nan), 'image_gain': np.float64(0.2926158789315527), 'gain_lo': np.float64(0.27215054112938536), 'gain_hi': np.float64(0.31227345295873027), 'lineage_share': np.float64(0.352660151028503), 'family_acc': np.float64(0.5792240668512745), 'model_acc': np.float64(0.8477183864704496)}
+gift photo {'set': 'gift', 'model': 'photo', 'trait': 'MEAN', 'species': 74650, 'classes': nan, 'chance': np.float64(0.30833333333333335), 'family_ba': np.float64(0.4247606848833323), 'model_ba': np.float64(0.6405410060171743), 'd3_ba': np.float64(0.623017873746426), 'image_gain': np.float64(0.21578032113384216), 'gain_lo': np.float64(0.20579187504057622), 'gain_hi': np.float64(0.2234568118340327), 'lineage_share': np.float64(0.3504655705553249), 'family_acc': np.float64(0.4783181860663598), 'model_acc': np.float64(0.6899161063806265)}
+/mnt/data2/leechuck/paper-g/e/vision/06_bias.py:58: RuntimeWarning: Mean of empty slice
+  model_ba=np.mean([r['model_ba'] for r in mm]), d3_ba=np.nanmean([r['d3_ba'] for r in mm]), image_gain=np.mean([r['image_gain'] for r in mm]),
+gift sheet {'set': 'gift', 'model': 'sheet', 'trait': 'MEAN', 'species': 51374, 'classes': nan, 'chance': np.float64(0.30833333333333335), 'family_ba': np.float64(0.43251102062598645), 'model_ba': np.float64(0.5913938774137408), 'd3_ba': np.float64(nan), 'image_gain': np.float64(0.15888285678775432), 'gain_lo': np.float64(0.1427522333246257), 'gain_hi': np.float64(0.16819787683896933), 'lineage_share': np.float64(0.4386965611758968), 'family_acc': np.float64(0.47728930887099447), 'model_acc': np.float64(0.617120112012332)}
+try photo {'set': 'try', 'model': 'photo', 'trait': 'MEAN', 'species': 25754, 'classes': nan, 'chance': np.float64(0.35416666666666663), 'family_ba': np.float64(0.5685846371489381), 'model_ba': np.float64(0.6931403045444094), 'd3_ba': np.float64(0.690075180016392), 'image_gain': np.float64(0.12455566739547125), 'gain_lo': np.float64(0.0769237219595795), 'gain_hi': np.float64(0.1540855769861568), 'lineage_share': np.float64(0.6325505777520238), 'family_acc': np.float64(0.6995950465516962), 'model_acc': np.float64(0.7012866464444427)}
+/mnt/data2/leechuck/paper-g/e/vision/06_bias.py:58: RuntimeWarning: Mean of empty slice
+  model_ba=np.mean([r['model_ba'] for r in mm]), d3_ba=np.nanmean([r['d3_ba'] for r in mm]), image_gain=np.mean([r['image_gain'] for r in mm]),
+try sheet {'set': 'try', 'model': 'sheet', 'trait': 'MEAN', 'species': 24721, 'classes': nan, 'chance': np.float64(0.35416666666666663), 'family_ba': np.float64(0.5639515114709055), 'model_ba': np.float64(0.727361254075244), 'd3_ba': np.float64(nan), 'image_gain': np.float64(0.16340974260433844), 'gain_lo': np.float64(0.09237423109696036), 'gain_hi': np.float64(0.1926818476236366), 'lineage_share': np.float64(0.5621326028894524), 'family_acc': np.float64(0.6879107211682116), 'model_acc': np.float64(0.7297004135062912)}
+westafrica photo {'set': 'westafrica', 'model': 'photo', 'trait': 'MEAN', 'species': 281, 'classes': nan, 'chance': np.float64(0.33095238095238094), 'family_ba': np.float64(0.5846813738985406), 'model_ba': np.float64(0.7341480865405347), 'd3_ba': np.float64(0.7242148790956473), 'image_gain': np.float64(0.14946671264199407), 'gain_lo': np.float64(0.1021864306686639), 'gain_hi': np.float64(0.17343174647857776), 'lineage_share': np.float64(0.6292948794581964), 'family_acc': np.float64(0.6633592522574734), 'model_acc': np.float64(0.7358003615778995)}
+/mnt/data2/leechuck/paper-g/e/vision/06_bias.py:58: RuntimeWarning: Mean of empty slice
+  model_ba=np.mean([r['model_ba'] for r in mm]), d3_ba=np.nanmean([r['d3_ba'] for r in mm]), image_gain=np.mean([r['image_gain'] for r in mm]),
+westafrica sheet {'set': 'westafrica', 'model': 'sheet', 'trait': 'MEAN', 'species': 255, 'classes': nan, 'chance': np.float64(0.34302721088435373), 'family_ba': np.float64(0.6019320946268041), 'model_ba': np.float64(0.7259451280102518), 'd3_ba': np.float64(nan), 'image_gain': np.float64(0.12401303338344775), 'gain_lo': np.float64(0.08671087141365934), 'gain_hi': np.float64(0.160024657534897), 'lineage_share': np.float64(0.6761367702136697), 'family_acc': np.float64(0.6752515556417826), 'model_acc': np.float64(0.7703091178268657)}
+photo genus branching (np.float64(0.7259193119169499), 345, 9997)
+photo genus corolla_shape (np.float64(0.6808987464445831), 384, 9199)
+photo genus flower_colour (np.float64(0.8294241081041941), 1299, 40729)
+photo genus flower_position (np.float64(0.773245151366241), 325, 7501)
+photo genus fruit_colour (np.float64(0.6108630935554824), 590, 14480)
+photo genus fruit_shape (np.float64(0.6118687655051084), 947, 27345)
+photo genus fruit_type (np.float64(0.5556146437320142), 133, 4084)
+photo genus habit (np.float64(0.8797209295920089), 635, 23585)
+photo genus inflorescence (np.float64(0.673300823197515), 827, 23335)
+photo genus leaf_apex (np.float64(0.733927397404726), 1004, 25097)
+photo genus leaf_arrangement (np.float64(0.7491401473573235), 243, 5602)
+photo genus leaf_attachment (np.float64(0.7774837827560235), 376, 7690)
+photo genus leaf_base (np.float64(0.7218512354233123), 881, 21116)
+photo genus leaf_complexity (np.float64(0.8177275956427079), 149, 6018)
+photo genus leaf_hair (np.float64(0.7667529005833646), 1083, 32018)
+photo genus leaf_margin (np.float64(0.7793640838270395), 639, 20276)
+photo genus leaf_persistence (np.float64(0.7556762108290745), 152, 4743)
+photo genus leaf_position (np.float64(0.7534156198427212), 96, 3091)
+photo genus leaf_shape (np.float64(0.7684413907545881), 1139, 29767)
+photo genus leaf_texture (np.float64(0.7265315051384408), 928, 24237)
+photo genus life_span (np.float64(0.907664897497374), 536, 23573)
+photo genus posture (np.float64(0.81081185278246), 676, 25690)
+photo genus spines (np.float64(0.7946068506564211), 80, 3041)
+photo genus stem_hair (np.float64(0.7635431194709252), 631, 18540)
+photo genus stem_shape (np.float64(0.6180800921255483), 265, 5237)
+photo genus substrate (np.float64(0.7973849836474423), 49, 2102)
+{'model': 'photo', 'level': 'genus', 'trait': 'MEAN', 'score': np.float64(0.7455099707366766), 'groups': 14412, 'pairs': 418093, 'lo': np.float64(0.7386538349382394), 'hi': np.float64(0.7524901202198832)}
+photo family branching (np.float64(0.7126771144979109), 92, 8167)
+photo family corolla_shape (np.float64(0.7367025235878595), 68, 7537)
+photo family flower_colour (np.float64(0.8468772036000796), 172, 20442)
+photo family flower_position (np.float64(0.7825452099477912), 108, 12608)
+photo family fruit_colour (np.float64(0.7035623567070104), 144, 14221)
+photo family fruit_shape (np.float64(0.6619666776874469), 189, 21198)
+photo family fruit_type (np.float64(0.7467819375285031), 111, 12582)
+photo family habit (np.float64(0.937563006753674), 160, 19200)
+photo family inflorescence (np.float64(0.7554892707198387), 158, 18055)
+photo family leaf_apex (np.float64(0.7719847686485501), 172, 17896)
+photo family leaf_arrangement (np.float64(0.758033994296481), 103, 9115)
+photo family leaf_attachment (np.float64(0.7390736481971549), 107, 9137)
+photo family leaf_base (np.float64(0.7658629766026727), 157, 17884)
+photo family leaf_complexity (np.float64(0.8195110839000516), 75, 6679)
+photo family leaf_hair (np.float64(0.7715237234267938), 166, 19434)
+photo family leaf_margin (np.float64(0.8017573772354056), 142, 15118)
+photo family leaf_persistence (np.float64(0.7973156203867319), 93, 6070)
+photo family leaf_position (np.float64(0.7542974590109554), 34, 2735)
+photo family leaf_shape (np.float64(0.8098688506515378), 175, 19280)
+photo family leaf_texture (np.float64(0.7420228633354116), 180, 18778)
+photo family life_span (np.float64(0.9130325455257563), 85, 10499)
+photo family posture (np.float64(0.8295873549118546), 134, 14928)
+photo family spines (np.float64(0.7862473733962085), 50, 3452)
+photo family stem_hair (np.float64(0.7716341506720897), 116, 12790)
+photo family stem_shape (np.float64(0.672368858517618), 81, 7676)
+photo family substrate (np.float64(0.8427899233218953), 26, 1912)
+{'model': 'photo', 'level': 'family', 'trait': 'MEAN', 'score': np.float64(0.778118379733357), 'groups': 3098, 'pairs': 327393, 'lo': np.float64(0.7683508653850364), 'hi': np.float64(0.788349990275188)}
+photo other branching (np.float64(0.7994407337786132), 188, 150018)
+photo other corolla_shape (np.float64(0.8577812125355447), 136, 302787)
+photo other flower_colour (np.float64(0.956558474945391), 291, 305353)
+photo other flower_position (np.float64(0.8861452877552918), 245, 193602)
+photo other fruit_colour (np.float64(0.8206842397819434), 248, 298638)
+photo other fruit_shape (np.float64(0.8189902115470045), 293, 261124)
+photo other fruit_type (np.float64(0.9677102680608487), 290, 311198)
+photo other habit (np.float64(0.9876863518697564), 343, 256504)
+photo other inflorescence (np.float64(0.9348308843104535), 286, 308014)
+photo other leaf_apex (np.float64(0.8460143985378574), 300, 269194)
+photo other leaf_arrangement (np.float64(0.8967024020872363), 233, 203906)
+photo other leaf_attachment (np.float64(0.8458956589056857), 217, 188593)
+photo other leaf_base (np.float64(0.8844643297846085), 293, 235014)
+photo other leaf_complexity (np.float64(0.9464461782483817), 198, 93308)
+photo other leaf_hair (np.float64(0.8680781328469854), 296, 189165)
+photo other leaf_margin (np.float64(0.9180683603733222), 296, 211292)
+photo other leaf_persistence (np.float64(0.8576430567119048), 194, 195779)
+photo other leaf_position (np.float64(0.877130450146787), 96, 147152)
+photo other leaf_shape (np.float64(0.9167606946624803), 308, 326144)
+photo other leaf_texture (np.float64(0.8587488251271083), 301, 270242)
+photo other life_span (np.float64(0.946898486178618), 226, 140109)
+photo other posture (np.float64(0.9336371919033181), 251, 207443)
+photo other spines (np.float64(0.8505281061474562), 135, 106418)
+photo other stem_hair (np.float64(0.8759330686330119), 229, 176300)
+photo other stem_shape (np.float64(0.8365096525845268), 174, 206266)
+photo other substrate (np.float64(0.9626204851181019), 56, 141615)
+{'model': 'photo', 'level': 'other', 'trait': 'MEAN', 'score': np.float64(0.8904579670223938), 'groups': 6123, 'pairs': 5695178, 'lo': np.float64(0.8877133267632508), 'hi': np.float64(0.8921265541879527)}
+d3 genus branching (np.float64(0.6729481838207213), 345, 9997)
+d3 genus corolla_shape (np.float64(0.665962518678087), 384, 9199)
+d3 genus flower_colour (np.float64(0.8052930845893032), 1299, 40729)
+d3 genus flower_position (np.float64(0.7354112470100114), 325, 7501)
+d3 genus fruit_colour (np.float64(0.610680479977949), 590, 14480)
+d3 genus fruit_shape (np.float64(0.6018752983233329), 947, 27345)
+d3 genus fruit_type (np.float64(0.5766703600826176), 133, 4084)
+d3 genus habit (np.float64(0.8338885232344061), 635, 23585)
+d3 genus inflorescence (np.float64(0.6823408674399141), 827, 23335)
+d3 genus leaf_apex (np.float64(0.7195160117136633), 1004, 25097)
+d3 genus leaf_arrangement (np.float64(0.7137184729357177), 243, 5602)
+d3 genus leaf_attachment (np.float64(0.7034034744441258), 376, 7690)
+d3 genus leaf_base (np.float64(0.7153010350905885), 881, 21116)
+d3 genus leaf_complexity (np.float64(0.8390129098354966), 149, 6018)
+d3 genus leaf_hair (np.float64(0.7320224055341888), 1083, 32018)
+d3 genus leaf_margin (np.float64(0.7851724335058445), 639, 20276)
+d3 genus leaf_persistence (np.float64(0.7226260844454536), 152, 4743)
+d3 genus leaf_position (np.float64(0.6937842400700193), 96, 3091)
+d3 genus leaf_shape (np.float64(0.748538075661451), 1139, 29767)
+d3 genus leaf_texture (np.float64(0.6770446978412327), 928, 24237)
+d3 genus life_span (np.float64(0.8659243400863716), 536, 23573)
+d3 genus posture (np.float64(0.7815364030595493), 676, 25690)
+d3 genus spines (np.float64(0.8136440287609641), 80, 3041)
+d3 genus stem_hair (np.float64(0.7542450692464914), 631, 18540)
+d3 genus stem_shape (np.float64(0.6014757642893854), 265, 5237)
+d3 genus substrate (np.float64(0.7973372453785781), 49, 2102)
+{'model': 'd3', 'level': 'genus', 'trait': 'MEAN', 'score': np.float64(0.7249758944252102), 'groups': 14412, 'pairs': 418093, 'lo': np.float64(0.7164459321614353), 'hi': np.float64(0.7320298197239676)}
+d3 family branching (np.float64(0.7150692096756974), 92, 8167)
+d3 family corolla_shape (np.float64(0.7229151054959084), 68, 7537)
+d3 family flower_colour (np.float64(0.8376491540830826), 172, 20442)
+d3 family flower_position (np.float64(0.742493967951386), 108, 12608)
+d3 family fruit_colour (np.float64(0.7199428308175877), 144, 14221)
+d3 family fruit_shape (np.float64(0.6611265164825098), 189, 21198)
+d3 family fruit_type (np.float64(0.7345162616951881), 112, 12782)
+d3 family habit (np.float64(0.9341632822994328), 160, 19200)
+d3 family inflorescence (np.float64(0.7730507512507284), 158, 18055)
+d3 family leaf_apex (np.float64(0.7591893050236664), 172, 17896)
+d3 family leaf_arrangement (np.float64(0.794509539246906), 103, 9115)
+d3 family leaf_attachment (np.float64(0.7249330836356886), 107, 9137)
+d3 family leaf_base (np.float64(0.7563108634468678), 157, 17884)
+d3 family leaf_complexity (np.float64(0.8222790786250269), 75, 6679)
+d3 family leaf_hair (np.float64(0.7739685478558752), 166, 19434)
+d3 family leaf_margin (np.float64(0.770221790541039), 142, 15118)
+d3 family leaf_persistence (np.float64(0.7438008935658186), 93, 6070)
+d3 family leaf_position (np.float64(0.6677021981955038), 34, 2735)
+d3 family leaf_shape (np.float64(0.8084888032623186), 175, 19280)
+d3 family leaf_texture (np.float64(0.6937859300182483), 180, 18778)
+d3 family life_span (np.float64(0.877839346739766), 85, 10499)
+d3 family posture (np.float64(0.8061826964878842), 134, 14928)
+d3 family spines (np.float64(0.8287319993241477), 50, 3452)
+d3 family stem_hair (np.float64(0.7491268120549275), 116, 12790)
+d3 family stem_shape (np.float64(0.6524254026290447), 81, 7676)
+d3 family substrate (np.float64(0.89395103616317), 26, 1912)
+{'model': 'd3', 'level': 'family', 'trait': 'MEAN', 'score': np.float64(0.767860554098747), 'groups': 3099, 'pairs': 327593, 'lo': np.float64(0.7589309887519077), 'hi': np.float64(0.777155821234413)}
+d3 other branching (np.float64(0.7642087407703053), 188, 150330)
+d3 other corolla_shape (np.float64(0.8629579667450265), 136, 302451)
+d3 other flower_colour (np.float64(0.9515319256385619), 291, 304943)
+d3 other flower_position (np.float64(0.8507168875455321), 245, 193545)
+d3 other fruit_colour (np.float64(0.8230829253263497), 248, 298606)
+d3 other fruit_shape (np.float64(0.8114771328762201), 293, 261642)
+d3 other fruit_type (np.float64(0.9629873838492736), 290, 311664)
+d3 other habit (np.float64(0.982259899774766), 343, 256622)
+d3 other inflorescence (np.float64(0.9334701751075921), 286, 307411)
+d3 other leaf_apex (np.float64(0.8340728883594535), 300, 268630)
+d3 other leaf_arrangement (np.float64(0.8908123090182559), 233, 204208)
+d3 other leaf_attachment (np.float64(0.8191125553788632), 217, 188023)
+d3 other leaf_base (np.float64(0.8745622976759659), 293, 234463)
+d3 other leaf_complexity (np.float64(0.9485675001598772), 198, 93822)
+d3 other leaf_hair (np.float64(0.8477188721369896), 296, 188569)
+d3 other leaf_margin (np.float64(0.9178020583807531), 296, 211234)
+d3 other leaf_persistence (np.float64(0.804494943570966), 194, 196087)
+d3 other leaf_position (np.float64(0.8385311324980657), 96, 147338)
+d3 other leaf_shape (np.float64(0.907319509983246), 308, 325295)
+d3 other leaf_texture (np.float64(0.8326911237863538), 301, 269642)
+d3 other life_span (np.float64(0.9178716947800319), 225, 140384)
+d3 other posture (np.float64(0.9167103977198869), 251, 207709)
+d3 other spines (np.float64(0.8486799803320851), 135, 105756)
+d3 other stem_hair (np.float64(0.8628008628519528), 229, 176160)
+d3 other stem_shape (np.float64(0.7950728235044139), 174, 207076)
+d3 other substrate (np.float64(0.9559237096399045), 56, 141879)
+{'model': 'd3', 'level': 'other', 'trait': 'MEAN', 'score': np.float64(0.8752091422081035), 'groups': 6122, 'pairs': 5693489, 'lo': np.float64(0.8726966637083535), 'hi': np.float64(0.8771582080073872)}
+sheet genus branching (np.float64(0.7500044641347616), 457, 17120)
+sheet genus corolla_shape (np.float64(0.5800574940684727), 527, 18964)
+sheet genus flower_colour (np.float64(0.600620207924673), 1946, 76955)
+sheet genus flower_position (np.float64(0.7358204814980175), 525, 19386)
+sheet genus fruit_colour (np.float64(0.5215054419284408), 908, 29686)
+sheet genus fruit_shape (np.float64(0.5521664446076078), 1424, 56819)
+sheet genus fruit_type (np.float64(0.563724188333801), 186, 6531)
+sheet genus habit (np.float64(0.790943751608573), 1053, 49051)
+sheet genus inflorescence (np.float64(0.66680563993805), 1208, 47893)
+sheet genus leaf_apex (np.float64(0.7270084165803722), 1574, 52313)
+sheet genus leaf_arrangement (np.float64(0.7793229858629969), 332, 10366)
+sheet genus leaf_attachment (np.float64(0.793296440592675), 510, 15178)
+sheet genus leaf_base (np.float64(0.7508069204549747), 1460, 51200)
+sheet genus leaf_complexity (np.float64(0.843770604539635), 200, 11301)
+sheet genus leaf_hair (np.float64(0.7380536527467284), 1648, 68436)
+sheet genus leaf_margin (np.float64(0.7923713300656607), 915, 37694)
+sheet genus leaf_persistence (np.float64(0.7822185352193249), 196, 7395)
+sheet genus leaf_position (np.float64(0.844071284221493), 116, 5023)
+sheet genus leaf_shape (np.float64(0.781997779903607), 1821, 64008)
+sheet genus leaf_texture (np.float64(0.7282217520996297), 1431, 59994)
+sheet genus life_span (np.float64(0.8798718735875729), 677, 33800)
+sheet genus posture (np.float64(0.7967574926261042), 940, 43163)
+sheet genus spines (np.float64(0.7542141207938967), 114, 5312)
+sheet genus stem_hair (np.float64(0.7353745012389924), 949, 35901)
+sheet genus stem_shape (np.float64(0.5804305247867941), 398, 11963)
+sheet genus substrate (np.float64(0.6930557587641742), 65, 3400)
+{'model': 'sheet', 'level': 'genus', 'trait': 'MEAN', 'score': np.float64(0.7216343110818089), 'groups': 21580, 'pairs': 838852, 'lo': np.float64(0.7147262633806134), 'hi': np.float64(0.7273065829937527)}
+sheet family branching (np.float64(0.695162136312429), 101, 9760)
+sheet family corolla_shape (np.float64(0.5946673335289165), 76, 8812)
+sheet family flower_colour (np.float64(0.6058284591020255), 187, 24567)
+sheet family flower_position (np.float64(0.7930314792862165), 127, 15401)
+sheet family fruit_colour (np.float64(0.5689621620364564), 164, 17497)
+sheet family fruit_shape (np.float64(0.5828693443627138), 199, 25281)
+sheet family fruit_type (np.float64(0.6986158907031217), 128, 16171)
+sheet family habit (np.float64(0.9025794565339825), 180, 24512)
+sheet family inflorescence (np.float64(0.7314932191032717), 179, 21495)
+sheet family leaf_apex (np.float64(0.7697400805472755), 200, 23595)
+sheet family leaf_arrangement (np.float64(0.8344227739455007), 113, 11268)
+sheet family leaf_attachment (np.float64(0.799611940391743), 120, 11746)
+sheet family leaf_base (np.float64(0.7823564463806307), 178, 22076)
+sheet family leaf_complexity (np.float64(0.846378018201927), 86, 8633)
+sheet family leaf_hair (np.float64(0.7526605875640191), 187, 23962)
+sheet family leaf_margin (np.float64(0.7994595201618793), 159, 18500)
+sheet family leaf_persistence (np.float64(0.7415848910445556), 103, 7882)
+sheet family leaf_position (np.float64(0.8410190866125525), 40, 3166)
+sheet family leaf_shape (np.float64(0.8028631186629175), 201, 23830)
+sheet family leaf_texture (np.float64(0.7446419142802201), 199, 23731)
+sheet family life_span (np.float64(0.889689512989084), 91, 11812)
+sheet family posture (np.float64(0.8147003230232677), 144, 17390)
+sheet family spines (np.float64(0.7287941478727559), 59, 4595)
+sheet family stem_hair (np.float64(0.7292588536042702), 130, 16402)
+sheet family stem_shape (np.float64(0.6380064212459998), 101, 10330)
+sheet family substrate (np.float64(0.6595131127608619), 30, 2627)
+{'model': 'sheet', 'level': 'family', 'trait': 'MEAN', 'score': np.float64(0.7441503934714844), 'groups': 3482, 'pairs': 405041, 'lo': np.float64(0.7342044582673343), 'hi': np.float64(0.7535385416567272)}
+sheet other branching (np.float64(0.8163880663546343), 201, 157035)
+sheet other corolla_shape (np.float64(0.816702588719698), 152, 300187)
+sheet other flower_colour (np.float64(0.8169747091255126), 306, 305802)
+sheet other flower_position (np.float64(0.8934494174474117), 268, 195433)
+sheet other fruit_colour (np.float64(0.7852233676975945), 264, 308169)
+sheet other fruit_shape (np.float64(0.7867749721713252), 313, 261421)
+sheet other fruit_type (np.float64(0.959758589615038), 306, 315148)
+sheet other habit (np.float64(0.9812046446777599), 360, 273259)
+sheet other inflorescence (np.float64(0.9207227258274879), 303, 308222)
+sheet other leaf_apex (np.float64(0.8576756310814935), 315, 265457)
+sheet other leaf_arrangement (np.float64(0.9517384916748286), 250, 204200)
+sheet other leaf_attachment (np.float64(0.8667599918630422), 238, 186802)
+sheet other leaf_base (np.float64(0.8927006108580775), 312, 232951)
+sheet other leaf_complexity (np.float64(0.9655802176489603), 210, 92810)
+sheet other leaf_hair (np.float64(0.8438648072019566), 313, 192170)
+sheet other leaf_margin (np.float64(0.9215485594572258), 305, 208116)
+sheet other leaf_persistence (np.float64(0.8556478439111725), 208, 196606)
+sheet other leaf_position (np.float64(0.9165887133053892), 102, 140041)
+sheet other leaf_shape (np.float64(0.9235392962028868), 330, 327907)
+sheet other leaf_texture (np.float64(0.8500296248160395), 308, 261605)
+sheet other life_span (np.float64(0.9428193301723705), 232, 139409)
+sheet other posture (np.float64(0.9396228121749356), 267, 221110)
+sheet other spines (np.float64(0.8158254451013225), 145, 117052)
+sheet other stem_hair (np.float64(0.8339743369618717), 250, 174726)
+sheet other stem_shape (np.float64(0.8538208753052503), 200, 209664)
+sheet other substrate (np.float64(0.9033663439509275), 66, 135310)
+{'model': 'sheet', 'level': 'other', 'trait': 'MEAN', 'score': np.float64(0.8812423851278542), 'groups': 6524, 'pairs': 5730612, 'lo': np.float64(0.8778439742310232), 'hi': np.float64(0.8835892594473205)}
+      set                       model             trait   pairs  unusual  true_share_usual  predicted_share_usual  over_prediction  over_lo  over_hi  recall_usual  recall_unusual  recall_unusual_lo  recall_unusual_hi  youden_J   J_lo   J_hi  ppv_npv_1  precision_unusual
+8   flora                       photo         stem_hair   12588     3824             0.696                  0.661           -0.036   -0.042   -0.028         0.824           0.713              0.700              0.727     0.537  0.521  0.553      0.506              0.638
+9   flora                       photo         substrate    2032      604             0.703                  0.707            0.004   -0.009    0.018         0.953           0.874              0.843              0.898     0.827  0.801  0.854      0.835              0.887
+10  flora                       photo        ALL BINARY   76541    22812             0.702                  0.677           -0.025   -0.029   -0.022         0.836           0.698              0.691              0.703     0.534  0.526  0.539      0.511              0.644
+11  flora                       photo   ALL MULTI-CLASS  215995    91568             0.576                  0.485           -0.091   -0.093   -0.089         0.699           0.525              0.522              0.528     0.224  0.220  0.228      0.493              0.663
+12  flora  photo, no rare-class shift         branching    7154     2151             0.699                  0.769            0.070    0.060    0.081         0.885           0.499              0.476              0.516     0.384  0.360  0.403      0.456              0.651
+13  flora  photo, no rare-class shift   flower_position    9198     2843             0.691                  0.694            0.003   -0.006    0.011         0.857           0.671              0.655              0.689     0.528  0.509  0.549      0.531              0.678
+14  flora  photo, no rare-class shift   leaf_attachment    6138     2308             0.624                  0.644            0.020    0.008    0.034         0.830           0.665              0.644              0.681     0.495  0.472  0.517      0.506              0.702
+15  flora  photo, no rare-class shift   leaf_complexity   11063     1270             0.885                  0.903            0.018    0.013    0.023         0.966           0.579              0.553              0.605     0.545  0.518  0.571      0.634              0.688
+16  flora  photo, no rare-class shift         leaf_hair   19912     7291             0.634                  0.664            0.031    0.025    0.037         0.854           0.664              0.652              0.674     0.518  0.505  0.529      0.539              0.724
+17  flora  photo, no rare-class shift  leaf_persistence    2771     1141             0.588                  0.612            0.023    0.006    0.043         0.820           0.685              0.658              0.713     0.505  0.474  0.538      0.515              0.727
+18  flora  photo, no rare-class shift     leaf_position    2635      838             0.682                  0.727            0.045    0.030    0.061         0.908           0.662              0.626              0.693     0.570  0.533  0.603      0.623              0.771
+19  flora  photo, no rare-class shift            spines    3050      542             0.822                  0.887            0.065    0.050    0.077         0.950           0.406              0.367              0.451     0.356  0.315  0.400      0.519              0.638
+20  flora  photo, no rare-class shift         stem_hair   12588     3824             0.696                  0.717            0.021    0.013    0.028         0.869           0.631              0.614              0.646     0.499  0.480  0.515      0.521              0.677
+21  flora  photo, no rare-class shift         substrate    2032      604             0.703                  0.728            0.025    0.016    0.038         0.969           0.843              0.815              0.870     0.812  0.785  0.837      0.856              0.920
+22  flora  photo, no rare-class shift        ALL BINARY   76541    22812             0.702                  0.730            0.028    0.025    0.031         0.887           0.639              0.633              0.644     0.525  0.518  0.531      0.558              0.705
+23  flora  photo, no rare-class shift   ALL MULTI-CLASS  215995    91568             0.576                  0.609            0.033    0.031    0.035         0.845           0.527              0.523              0.530     0.372  0.368  0.376      0.572              0.772
+24  flora                       sheet         branching    6868     2074             0.698                  0.661           -0.037   -0.048   -0.024         0.799           0.659              0.632              0.678     0.458  0.428  0.482      0.431              0.587
+25  flora                       sheet   flower_position    8838     2715             0.693                  0.718            0.025    0.015    0.033         0.889           0.667              0.649              0.685     0.555  0.535  0.574      0.584              0.726
+26  flora                       sheet   leaf_attachment    5878     2230             0.621                  0.660            0.039    0.029    0.049         0.866           0.677              0.659              0.695     0.543  0.524  0.568      0.570              0.755
+27  flora                       sheet   leaf_complexity   10614     1220             0.885                  0.837           -0.048   -0.054   -0.042         0.922           0.811              0.787              0.835     0.733  0.710  0.755      0.548              0.574
+28  flora                       sheet         leaf_hair   19068     6963             0.635                  0.699            0.064    0.058    0.071         0.867           0.593              0.582              0.606     0.460  0.448  0.474      0.507              0.719
+29  flora                       sheet  leaf_persistence    2625     1086             0.586                  0.627            0.040    0.021    0.057         0.863           0.708              0.679              0.738     0.571  0.537  0.603      0.592              0.785
+30  flora                       sheet     leaf_position    2539      806             0.683                  0.655           -0.027   -0.046   -0.014         0.872           0.810              0.787              0.836     0.682  0.652  0.716      0.654              0.746
+31  flora                       sheet            spines    2877      518             0.820                  0.640           -0.180   -0.196   -0.164         0.718           0.716              0.678              0.751     0.434  0.399  0.476      0.278              0.358
+32  flora                       sheet         stem_hair   12110     3677             0.696                  0.693           -0.003   -0.010    0.006         0.837           0.638              0.622              0.652     0.475  0.459  0.491      0.472              0.631
+33  flora                       sheet         substrate    1948      575             0.705                  0.717            0.012   -0.003    0.028         0.930           0.791              0.754              0.820     0.721  0.683  0.750      0.740              0.826
+34  flora                       sheet        ALL BINARY   73365    21864             0.702                  0.708            0.006    0.003    0.009         0.863           0.659              0.652              0.664     0.522  0.515  0.528      0.528              0.671
+35  flora                       sheet   ALL MULTI-CLASS  205803    87218             0.576                  0.521           -0.055   -0.058   -0.053         0.728           0.492              0.489              0.495     0.220  0.216  0.225      0.479              0.673
+36  flora  sheet, no rare-class shift         branching    6868     2074             0.698                  0.812            0.114    0.104    0.126         0.925           0.448              0.426              0.470     0.373  0.350  0.397      0.515              0.720
+37  flora  sheet, no rare-class shift   flower_position    8838     2715             0.693                  0.718            0.025    0.017    0.033         0.888           0.667              0.650              0.683     0.556  0.534  0.572      0.584              0.726
+38  flora  sheet, no rare-class shift   leaf_attachment    5878     2230             0.621                  0.660            0.039    0.029    0.050         0.865           0.676              0.659              0.693     0.541  0.521  0.563      0.568              0.754
+39  flora  sheet, no rare-class shift   leaf_complexity   10614     1220             0.885                  0.911            0.026    0.021    0.030         0.975           0.586              0.558              0.609     0.561  0.534  0.584      0.701              0.753
+40  flora  sheet, no rare-class shift         leaf_hair   19068     6963             0.635                  0.713            0.078    0.071    0.085         0.876           0.570              0.560              0.584     0.446  0.435  0.460      0.505              0.725
+41  flora  sheet, no rare-class shift  leaf_persistence    2625     1086             0.586                  0.625            0.039    0.021    0.052         0.861           0.709              0.683              0.735     0.570  0.536  0.600      0.590              0.783
+42  flora  sheet, no rare-class shift     leaf_position    2539      806             0.683                  0.741            0.058    0.046    0.074         0.942           0.692              0.660              0.724     0.635  0.603  0.672      0.716              0.848
+43  flora  sheet, no rare-class shift            spines    2877      518             0.820                  0.934            0.114    0.103    0.129         0.974           0.247              0.213              0.283     0.221  0.186  0.255      0.532              0.677
+44  flora  sheet, no rare-class shift         stem_hair   12110     3677             0.696                  0.780            0.083    0.076    0.092         0.898           0.490              0.475              0.506     0.388  0.371  0.404      0.478              0.676
+45  flora  sheet, no rare-class shift         substrate    1948      575             0.705                  0.778            0.073    0.063    0.088         0.966           0.673              0.635              0.704     0.640  0.599  0.676      0.770              0.894
+46  flora  sheet, no rare-class shift        ALL BINARY   73365    21864             0.702                  0.766            0.064    0.061    0.068         0.911           0.575              0.568              0.582     0.487  0.480  0.494      0.569              0.734
+47  flora  sheet, no rare-class shift   ALL MULTI-CLASS  205803    87218             0.576                  0.651            0.075    0.073    0.077         0.860           0.459              0.456              0.462     0.320  0.316  0.323      0.532              0.770
+      set                       model             trait  pairs  unusual  true_share_usual  predicted_share_usual  over_prediction  over_lo  over_hi  recall_usual  recall_unusual  recall_unusual_lo  recall_unusual_hi  youden_J   J_lo   J_hi  ppv_npv_1  precision_unusual
+48  indep                       photo         branching    244       42             0.828                  0.775           -0.053   -0.098   -0.004         0.881           0.738              0.576              0.854     0.619  0.462  0.736      0.505              0.564
+49  indep                       photo   flower_position    438      130             0.703                  0.696           -0.007   -0.041    0.039         0.873           0.723              0.630              0.805     0.596  0.502  0.681      0.589              0.707
+50  indep                       photo   leaf_attachment    265       69             0.740                  0.706           -0.034   -0.072    0.004         0.908           0.870              0.777              0.944     0.778  0.679  0.857      0.721              0.769
+51  indep                       photo   leaf_complexity   1154       51             0.956                  0.888           -0.068   -0.086   -0.051         0.922           0.843              0.758              0.930     0.765  0.672  0.856      0.326              0.333
+52  indep                       photo         leaf_hair   1175      342             0.709                  0.694           -0.014   -0.033    0.007         0.899           0.804              0.764              0.846     0.703  0.659  0.752      0.684              0.766
+53  indep                       photo  leaf_persistence    152       57             0.625                  0.618           -0.007   -0.059    0.046         0.916           0.877              0.797              0.960     0.793  0.700  0.888      0.788              0.862
+54  indep                       photo            spines    250       21             0.916                  0.744           -0.172   -0.232   -0.120         0.790           0.762              0.571              0.941     0.552  0.345  0.736      0.223              0.250
+55  indep                       photo         stem_hair    605      128             0.788                  0.731           -0.058   -0.079   -0.033         0.887           0.852              0.773              0.897     0.738  0.659  0.794      0.626              0.669
+56  indep                       photo        ALL BINARY   4344      849             0.805                  0.758           -0.047   -0.056   -0.037         0.895           0.807              0.779              0.832     0.702  0.674  0.731      0.601              0.651
+57  indep                       photo   ALL MULTI-CLASS  10962     3766             0.656                  0.540           -0.116   -0.124   -0.108         0.757           0.692              0.679              0.702     0.449  0.432  0.463      0.572              0.652
+58  indep  photo, no rare-class shift         branching    244       42             0.828                  0.869            0.041   -0.000    0.078         0.955           0.548              0.421              0.694     0.503  0.374  0.637      0.629              0.719
+59  indep  photo, no rare-class shift   flower_position    438      130             0.703                  0.692           -0.011   -0.048    0.023         0.867           0.723              0.654              0.800     0.590  0.501  0.675      0.577              0.696
+60  indep  photo, no rare-class shift   leaf_attachment    265       69             0.740                  0.706           -0.034   -0.072    0.008         0.908           0.870              0.788              0.938     0.778  0.680  0.858      0.721              0.769
+61  indep  photo, no rare-class shift   leaf_complexity   1154       51             0.956                  0.964            0.009    0.003    0.017         0.996           0.725              0.596              0.837     0.722  0.592  0.832      0.890              0.902
+62  indep  photo, no rare-class shift         leaf_hair   1175      342             0.709                  0.715            0.006   -0.013    0.028         0.918           0.781              0.734              0.829     0.699  0.646  0.744      0.708              0.797
+63  indep  photo, no rare-class shift  leaf_persistence    152       57             0.625                  0.618           -0.007   -0.046    0.039         0.916           0.877              0.796              0.955     0.793  0.705  0.881      0.788              0.862
+64  indep  photo, no rare-class shift            spines    250       21             0.916                  0.896           -0.020   -0.048    0.012         0.948           0.667              0.450              0.857     0.614  0.389  0.812      0.507              0.538
+65  indep  photo, no rare-class shift         stem_hair    605      128             0.788                  0.787           -0.002   -0.026    0.020         0.943           0.797              0.732              0.858     0.740  0.672  0.809      0.736              0.791
+66  indep  photo, no rare-class shift        ALL BINARY   4344      849             0.805                  0.805            0.000   -0.009    0.010         0.945           0.770              0.738              0.796     0.715  0.685  0.745      0.716              0.772
+67  indep  photo, no rare-class shift   ALL MULTI-CLASS  10962     3766             0.656                  0.654           -0.002   -0.009    0.005         0.899           0.721              0.708              0.734     0.621  0.604  0.635      0.711              0.808
+68  indep                       sheet         branching    237       39             0.835                  0.827           -0.008   -0.047    0.034         0.929           0.692              0.525              0.813     0.622  0.453  0.740      0.597              0.659
+69  indep                       sheet   flower_position    418      123             0.706                  0.742            0.036    0.005    0.069         0.929           0.707              0.639              0.775     0.636  0.564  0.715      0.689              0.806
+70  indep                       sheet   leaf_attachment    259       68             0.737                  0.718           -0.019   -0.054    0.016         0.921           0.853              0.754              0.923     0.774  0.670  0.849      0.741              0.795
+71  indep                       sheet   leaf_complexity   1132       50             0.956                  0.921           -0.034   -0.046   -0.024         0.960           0.920              0.847              0.982     0.880  0.810  0.947      0.513              0.517
+72  indep                       sheet         leaf_hair   1147      332             0.711                  0.752            0.041    0.024    0.060         0.936           0.702              0.646              0.752     0.638  0.579  0.699      0.703              0.818
+73  indep                       sheet  leaf_persistence    148       54             0.635                  0.676            0.041   -0.007    0.088         0.957           0.815              0.712              0.911     0.772  0.654  0.874      0.817              0.917
+74  indep                       sheet            spines    234       19             0.919                  0.607           -0.312   -0.385   -0.243         0.619           0.526              0.307              0.737     0.145 -0.093  0.368      0.045              0.109
+75  indep                       sheet         stem_hair    588      124             0.789                  0.774           -0.015   -0.043    0.007         0.907           0.726              0.646              0.807     0.633  0.541  0.716      0.602              0.677
+76  indep                       sheet        ALL BINARY   4223      818             0.806                  0.792           -0.014   -0.025   -0.004         0.918           0.733              0.707              0.762     0.652  0.625  0.684      0.618              0.683
+77  indep                       sheet   ALL MULTI-CLASS  10681     3661             0.657                  0.578           -0.079   -0.087   -0.072         0.792           0.662              0.646              0.679     0.454  0.430  0.476      0.576              0.676
+78  indep  sheet, no rare-class shift         branching    237       39             0.835                  0.920            0.084    0.046    0.127         0.975           0.359              0.225              0.477     0.334  0.194  0.457      0.622              0.737
+79  indep  sheet, no rare-class shift   flower_position    418      123             0.706                  0.739            0.033    0.005    0.067         0.925           0.707              0.615              0.785     0.633  0.537  0.708      0.682              0.798
+80  indep  sheet, no rare-class shift   leaf_attachment    259       68             0.737                  0.714           -0.023   -0.062    0.012         0.921           0.868              0.779              0.941     0.789  0.699  0.875      0.749              0.797
+81  indep  sheet, no rare-class shift   leaf_complexity   1132       50             0.956                  0.969            0.013    0.005    0.022         0.996           0.620              0.487              0.735     0.616  0.484  0.734      0.868              0.886
+82  indep  sheet, no rare-class shift         leaf_hair   1147      332             0.711                  0.769            0.058    0.038    0.075         0.950           0.675              0.624              0.726     0.624  0.576  0.679      0.723              0.845
+83  indep  sheet, no rare-class shift  leaf_persistence    148       54             0.635                  0.676            0.041   -0.014    0.088         0.957           0.815              0.710              0.913     0.772  0.663  0.879      0.817              0.917
+84  indep  sheet, no rare-class shift            spines    234       19             0.919                  0.944            0.026    0.004    0.051         0.991           0.579              0.363              0.800     0.570  0.356  0.791      0.810              0.846
+85  indep  sheet, no rare-class shift         stem_hair    588      124             0.789                  0.847            0.058    0.029    0.087         0.963           0.589              0.512              0.670     0.552  0.471  0.631      0.709              0.811
+86  indep  sheet, no rare-class shift        ALL BINARY   4223      818             0.806                  0.843            0.037    0.027    0.045         0.967           0.672              0.641              0.705     0.639  0.608  0.677      0.756              0.831
+87  indep  sheet, no rare-class shift   ALL MULTI-CLASS  10681     3661             0.657                  0.692            0.035    0.028    0.041         0.918           0.639              0.624              0.651     0.557  0.542  0.571      0.698              0.826
+    model        set            trait  species  pearson  pred_on_ref_all  pred_on_ref_within_family  pred_on_ref_within_genus  ref_on_pred_all  ref_on_pred_within_family  ref_on_pred_within_genus
+0   photo      flora  flower_diameter     6227    0.776            0.463                      0.377                     0.327            1.299                      1.081                     0.748
+1   photo      flora     fruit_length    24492    0.838            0.589                      0.427                     0.247            1.192                      1.004                     0.569
+2   photo      flora      fruit_width    19937    0.821            0.586                      0.422                     0.244            1.151                      1.067                     0.687
+3   photo      flora           height    39590    0.914            0.760                      0.633                     0.412            1.100                      1.104                     1.061
+4   photo      flora      leaf_length    42715    0.861            0.644                      0.511                     0.382            1.151                      1.139                     1.026
+5   photo      flora       leaf_width    37672    0.902            0.711                      0.603                     0.485            1.145                      1.150                     1.063
+6   photo      flora   leaflet_length     6300    0.892            0.702                      0.610                     0.421            1.133                      1.147                     1.021
+7   photo      flora    leaflet_width     5247    0.886            0.673                      0.611                     0.446            1.167                      1.186                     1.082
+8   photo      flora        n_carpels     1203    0.584            0.300                      0.143                     0.133            1.118                      0.615                     0.599
+9   photo      flora        n_flowers    16848    0.608            0.299                      0.235                     0.214            1.233                      1.164                     1.088
+10  photo      flora       n_leaflets     3624    0.833            0.547                      0.501                     0.373            1.269                      1.297                     1.026
+11  photo      flora         n_petals     5813    0.484            0.185                      0.054                     0.029            1.265                      0.454                     0.226
+12  photo      flora    n_ray_flowers     1596    0.718            0.348                      0.348                     0.284            1.481                      1.481                     1.049
+13  photo      flora          n_seeds     5056    0.458            0.198                      0.122                     0.085            1.058                      0.747                     0.497
+14  photo      flora         n_sepals     4832    0.358            0.136                      0.025                     0.012            0.941                      0.261                     0.107
+15  photo      flora        n_stamens     8945    0.578            0.278                      0.119                     0.089            1.198                      0.518                     0.283
+16  photo      flora         n_styles     3590    0.469            0.232                      0.065                     0.042            0.949                      0.320                     0.190
+17  photo      flora          n_veins     1880    0.698            0.413                      0.288                     0.262            1.183                      1.059                     0.883
+18  photo      flora     petal_length    18146    0.781            0.465                      0.396                     0.320            1.312                      1.191                     0.840
+19  photo      flora      seed_length    13859    0.837            0.622                      0.453                     0.263            1.126                      0.913                     0.518
+20  photo  austraits     fruit_length     9667    0.798            0.526                      0.375                     0.279            1.210                      1.018                     0.533
+21  photo  austraits      fruit_width     6491    0.831            0.572                      0.386                     0.243            1.208                      1.088                     0.854
+22  photo  austraits           height    14442    0.920            0.732                      0.638                     0.461            1.159                      1.133                     1.083
+23  photo  austraits      leaf_length    14236    0.851            0.611                      0.528                     0.402            1.188                      1.197                     1.053
+24  photo  austraits       leaf_width    13614    0.886            0.703                      0.623                     0.514            1.123                      1.191                     1.157
+25  photo  austraits      seed_length     7329    0.687            0.525                      0.385                     0.203            0.899                      0.836                     0.466
+26  photo       gift     fruit_length     2325    0.783            0.584                      0.361                     0.159            1.056                      1.055                     0.417
+27  photo       gift      fruit_width     1827    0.758            0.554                      0.306                     0.170            1.049                      1.041                     0.475
+28  photo       gift           height    40777    0.925            0.762                      0.657                     0.415            1.122                      1.106                     1.051
+29  photo       gift      leaf_length     8412    0.772            0.516                      0.315                     0.197            1.144                      1.138                     1.019
+30  photo       gift       leaf_width     6811    0.867            0.656                      0.573                     0.428            1.148                      1.160                     1.118
+31  photo        try     fruit_length      776    0.842            0.645                      0.370                     0.327            1.098                      0.990                     0.477
+32  photo        try      fruit_width      453    0.524            0.376                      0.237                     0.117            0.727                      0.918                     0.348
+33  photo        try           height    15930    0.922            0.688                      0.568                     0.337            1.235                      1.245                     1.188
+34  photo        try      leaf_length     6346    0.718            0.493                      0.368                     0.258            1.047                      1.107                     0.959
+35  photo        try       leaf_width     6017    0.853            0.637                      0.500                     0.380            1.145                      1.153                     0.992
+36  photo        try      seed_length      996    0.787            0.633                      0.328                     0.101            0.976                      0.834                     0.421
+37  sheet      flora  flower_diameter     8452    0.726            0.404                      0.332                     0.285            1.307                      1.033                     0.707
+38  sheet      flora     fruit_length    36216    0.822            0.568                      0.422                     0.252            1.189                      1.012                     0.600
+39  sheet      flora      fruit_width    31220    0.802            0.562                      0.409                     0.238            1.143                      1.060                     0.692
+40  sheet      flora           height    58306    0.900            0.728                      0.587                     0.356            1.113                      1.105                     1.003
+41  sheet      flora        leaf_area    57599    0.903            0.720                      0.652                     0.529            1.132                      1.117                     1.062
+42  sheet      flora      leaf_length    66550    0.862            0.653                      0.535                     0.407            1.138                      1.117                     1.033
+43  sheet      flora       leaf_width    60096    0.916            0.749                      0.660                     0.538            1.120                      1.114                     1.066
+44  sheet      flora     leaflet_area     8830    0.927            0.777                      0.711                     0.553            1.106                      1.129                     1.067
+45  sheet      flora   leaflet_length    10360    0.911            0.753                      0.670                     0.476            1.101                      1.119                     1.061
+46  sheet      flora    leaflet_width     9027    0.919            0.757                      0.700                     0.547            1.114                      1.137                     1.092
+47  sheet      flora        n_carpels     1955    0.521            0.274                      0.087                     0.066            0.970                      0.404                     0.280
+48  sheet      flora        n_flowers    26165    0.556            0.254                      0.193                     0.180            1.217                      1.132                     1.100
+49  sheet      flora       n_leaflets     5977    0.826            0.559                      0.540                     0.421            1.220                      1.218                     1.057
+50  sheet      flora         n_petals     9425    0.442            0.174                      0.055                     0.028            1.123                      0.384                     0.152
+51  sheet      flora    n_ray_flowers     1859    0.694            0.380                      0.380                     0.246            1.274                      1.274                     0.747
+52  sheet      flora          n_seeds     8224    0.501            0.211                      0.137                     0.083            1.191                      0.899                     0.594
+53  sheet      flora         n_sepals     7926    0.316            0.130                      0.021                    -0.002            0.774                      0.201                    -0.013
+54  sheet      flora        n_stamens    15011    0.516            0.251                      0.078                     0.080            1.058                      0.350                     0.238
+55  sheet      flora         n_styles     5324    0.342            0.147                      0.034                     0.041            0.795                      0.186                     0.208
+56  sheet      flora          n_veins     3972    0.761            0.473                      0.380                     0.335            1.223                      1.103                     0.962
+57  sheet      flora     petal_length    28022    0.749            0.434                      0.347                     0.286            1.293                      1.180                     0.761
+58  sheet      flora      seed_length    20647    0.839            0.624                      0.451                     0.250            1.130                      0.924                     0.487
+59  sheet  austraits     fruit_length     2383    0.855            0.563                      0.429                     0.309            1.298                      1.132                     0.684
+60  sheet  austraits      fruit_width     1588    0.878            0.596                      0.411                     0.285            1.294                      1.246                     0.981
+61  sheet  austraits           height     2764    0.905            0.662                      0.574                     0.376            1.237                      1.193                     1.186
+62  sheet  austraits      leaf_length     2988    0.852            0.617                      0.546                     0.408            1.174                      1.156                     1.129
+63  sheet  austraits       leaf_width     2865    0.885            0.718                      0.606                     0.526            1.091                      1.170                     1.134
+64  sheet  austraits      seed_length     1462    0.751            0.526                      0.405                     0.252            1.074                      0.997                     0.516
+65  sheet       gift     fruit_length     1355    0.791            0.548                      0.362                     0.197            1.139                      1.183                     0.568
+66  sheet       gift      fruit_width     1139    0.774            0.530                      0.290                     0.198            1.129                      1.224                     0.648
+67  sheet       gift           height    24659    0.920            0.752                      0.619                     0.323            1.126                      1.094                     0.933
+68  sheet       gift      leaf_length     2870    0.775            0.471                      0.262                     0.130            1.273                      1.106                     0.817
+69  sheet       gift       leaf_width     2276    0.854            0.632                      0.509                     0.386            1.154                      1.185                     1.156
+70  sheet        try     fruit_length      751    0.856            0.633                      0.249                     0.215            1.158                      1.146                     0.641
+71  sheet        try      fruit_width      466    0.434            0.338                      0.130                     0.109            0.557                      0.873                     0.572
+72  sheet        try           height    12834    0.912            0.656                      0.526                     0.282            1.267                      1.273                     1.171
+73  sheet        try      leaf_length     7233    0.719            0.504                      0.379                     0.284            1.026                      1.099                     0.974
+74  sheet        try       leaf_width     6950    0.873            0.673                      0.543                     0.428            1.135                      1.151                     1.055
+75  sheet        try      seed_length      875    0.779            0.633                      0.313                     0.093            0.958                      0.855                     0.386
+    model  reference         trait  species  naive_all  iv_all  iv_all_lo  iv_all_hi  ref_corr_all  naive_within_family  iv_within_family  iv_within_family_lo  iv_within_family_hi  ref_corr_within_family  naive_within_genus  iv_within_genus  iv_within_genus_lo  iv_within_genus_hi  ref_corr_within_genus
+0   photo  austraits  fruit_length     1501      0.600   0.621      0.584      0.659         0.962                0.471             0.507                0.471                0.560                   0.909               0.342            0.470               0.382               0.585                  0.729
+1   photo  austraits   fruit_width     1111      0.596   0.621      0.587      0.657         0.936                0.445             0.482                0.437                0.527                   0.882               0.341            0.395               0.320               0.488                  0.757
+2   photo  austraits        height     2201      0.741   0.796      0.759      0.830         0.930                0.637             0.740                0.711                0.774                   0.847               0.445            0.625               0.580               0.679                  0.699
+3   photo  austraits   leaf_length     2327      0.625   0.758      0.725      0.792         0.822                0.536             0.715                0.688                0.759                   0.743               0.448            0.682               0.629               0.740                  0.611
+4   photo  austraits    leaf_width     2066      0.737   0.851      0.817      0.878         0.892                0.604             0.752                0.716                0.781                   0.823               0.545            0.741               0.689               0.785                  0.737
+5   photo  austraits   seed_length      722      0.642   0.669      0.633      0.710         0.957                0.512             0.572                0.509                0.634                   0.894               0.435            0.597               0.460               0.704                  0.748
+6   photo       gift  fruit_length      635      0.585   0.627      0.555      0.699         0.904                0.416             0.483                0.414                0.555                   0.849               0.202            0.254               0.117               0.409                  0.589
+7   photo       gift   fruit_width      649      0.555   0.674      0.620      0.733         0.839                0.291             0.375                0.315                0.425                   0.775               0.221            0.234               0.172               0.318                  0.615
+8   photo       gift        height    13290      0.777   0.826      0.816      0.838         0.940                0.662             0.762                0.740                0.776                   0.871               0.420            0.594               0.563               0.628                  0.723
+9   photo       gift   leaf_length     1905      0.439   0.777      0.737      0.832         0.703                0.262             0.686                0.636                0.748                   0.522               0.135            0.765               0.629               0.970                  0.298
+10  photo       gift    leaf_width     1566      0.671   0.796      0.765      0.826         0.881                0.545             0.752                0.711                0.792                   0.781               0.441            0.752               0.697               0.826                  0.648
+11  photo        try        height     8416      0.698   0.773      0.762      0.785         0.920                0.571             0.718                0.700                0.732                   0.828               0.346            0.611               0.585               0.638                  0.641
+12  photo        try   leaf_length     4437      0.484   0.746      0.659      0.825         0.763                0.351             0.599                0.528                0.676                   0.690               0.233            0.487               0.388               0.615                  0.602
+13  photo        try    leaf_width     4010      0.652   0.760      0.723      0.805         0.889                0.507             0.678                0.627                0.721                   0.799               0.370            0.595               0.519               0.670                  0.718
+14  photo        try   seed_length      315      0.694   0.737      0.678      0.799         0.949                0.346             0.457                0.293                0.622                   0.778               0.124            0.186              -0.065               0.495                  0.676
+15  sheet  austraits  fruit_length     1491      0.575   0.595      0.558      0.632         0.962                0.456             0.496                0.460                0.549                   0.909               0.322            0.471               0.398               0.550                  0.728
+16  sheet  austraits   fruit_width     1102      0.579   0.600      0.564      0.632         0.936                0.439             0.470                0.426                0.515                   0.885               0.336            0.385               0.319               0.471                  0.758
+17  sheet  austraits        height     2194      0.678   0.728      0.690      0.764         0.931                0.595             0.686                0.647                0.719                   0.850               0.391            0.543               0.489               0.615                  0.708
+18  sheet  austraits   leaf_length     2327      0.653   0.790      0.757      0.829         0.824                0.581             0.772                0.736                0.820                   0.748               0.484            0.751               0.683               0.813                  0.614
+19  sheet  austraits    leaf_width     2066      0.752   0.864      0.833      0.898         0.893                0.638             0.788                0.753                0.817                   0.828               0.564            0.759               0.708               0.810                  0.741
+20  sheet  austraits   seed_length      717      0.621   0.651      0.613      0.692         0.957                0.494             0.563                0.509                0.628                   0.893               0.390            0.592               0.471               0.732                  0.721
+21  sheet       gift  fruit_length      678      0.558   0.592      0.533      0.664         0.908                0.398             0.449                0.374                0.517                   0.858               0.198            0.213               0.075               0.337                  0.616
+22  sheet       gift   fruit_width      695      0.530   0.634      0.574      0.708         0.839                0.283             0.349                0.288                0.400                   0.778               0.193            0.276               0.225               0.310                  0.616
+23  sheet       gift        height    14969      0.747   0.787      0.775      0.801         0.946                0.620             0.703                0.679                0.717                   0.876               0.355            0.491               0.466               0.515                  0.719
+24  sheet       gift   leaf_length     1936      0.420   0.742      0.697      0.798         0.707                0.261             0.682                0.630                0.756                   0.521               0.140            0.763               0.643               0.954                  0.302
+25  sheet       gift    leaf_width     1571      0.681   0.802      0.774      0.839         0.880                0.563             0.765                0.723                0.807                   0.782               0.449            0.761               0.699               0.824                  0.651
+26  sheet        try  fruit_length      321      0.598   0.674      0.526      0.759         0.887                0.223             0.261                0.171                0.344                   0.755               0.251            0.276               0.054               0.395                  0.639
+27  sheet        try        height    10206      0.662   0.732      0.715      0.743         0.922                0.520             0.651                0.628                0.669                   0.833               0.288            0.496               0.465               0.529                  0.656
+28  sheet        try   leaf_length     5741      0.497   0.770      0.688      0.855         0.765                0.367             0.618                0.531                0.701                   0.700               0.265            0.494               0.381               0.617                  0.650
+29  sheet        try    leaf_width     5259      0.690   0.784      0.747      0.824         0.905                0.556             0.710                0.669                0.752                   0.824               0.422            0.610               0.545               0.682                  0.764
+30  sheet        try   seed_length      331      0.686   0.739      0.682      0.803         0.942                0.285             0.422                0.262                0.576                   0.735               0.125            0.238               0.177               0.777                  0.678
+{'species': 38447, 'names': ['flora, all', 'flora, within family', 'prediction, all', 'prediction, within family'], 'slope_per_10deg': [np.float64(-0.19935085265967217), np.float64(-0.1468034537590777), np.float64(-0.18275714640027832), np.float64(-0.12751221030394755)], 'lo': [-0.22005652392697997, -0.1614888566731228, -0.2005419344713189, -0.14214604593223742], 'hi': [-0.1806994612614213, -0.125240854534909, -0.1659716498638715, -0.10807664730890268], 'ratio_all': np.float64(0.9167612977922783), 'ratio_all_ci': [0.8936620830008403, 0.937384610074291], 'ratio_within_family': np.float64(0.868591351489663), 'ratio_within_family_ci': [0.8435288093055283, 0.8892624269602012]}

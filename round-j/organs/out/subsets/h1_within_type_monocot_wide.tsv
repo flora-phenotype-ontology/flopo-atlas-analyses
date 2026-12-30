@@ -1,0 +1,5 @@
+quality_type	measure	reproductive	vegetative	diff	lo	hi	n_repro	n_veg
+shape	sG	0.332	0.517	-0.185	-0.376	0.008	5	6
+shape	sF	0.051	0.179	-0.128	-0.194	-0.062	5	6
+size	sG	0.818	0.693	0.125	-0.027	0.286	4	4
+size	sF	0.182	0.380	-0.199	-0.299	-0.046	4	4

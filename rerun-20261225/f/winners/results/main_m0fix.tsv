@@ -1,0 +1,3 @@
+test	term	est	lo	hi	se	species	units	model	outcome	species_in_group	units_in_group
+H1 same species, introduced vs native cell	T_intro	-0.2685870939050656	-0.7322936797672838	0.1951194919571526	0.23658499278684603	5205	243041	M0 + species-specific slopes, anomaly x continent, x preseason temperature, x SD	q10	646	44604
+H6 thermal position (0 cold edge, 1 warm edge), native units	T_pos	-0.551321440563472	-1.1817002681693203	0.07905738704237619	0.32162185081931033	3743	186235	M0 + anomaly x normal preseason temperature and its SD	q10	3742	186155

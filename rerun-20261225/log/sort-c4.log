@@ -1,0 +1,5 @@
+classes 2373 discoveries 2 confirmed 2 sd z 1.09 share perm p<0.05 0.078
+permuted years: discoveries [0, 0, 0] sd z [np.float64(0.98), np.float64(0.89), np.float64(0.96)] share p<0.05 [np.float64(0.052), np.float64(0.025), np.float64(0.042)]
+                        label     b     z   p_b  b_NAm  b_Eur  b_rest  n_with  families_mixed  confirmed     bT
+whole plant evergreen (plant) 0.050 4.490 0.003  0.053  0.006   0.024     343              83       True -0.003
+                branch amount 0.035 4.196 0.003  0.028  0.047   0.032     643             102       True  0.002

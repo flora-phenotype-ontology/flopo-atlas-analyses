@@ -1,0 +1,318 @@
+{
+ "try_records_used": {
+  "life cycle": 109948,
+  "deciduousness": 181885,
+  "growth form": 1489480,
+  "plant height": 251010,
+  "leaf length": 50120,
+  "leaf width": 38402,
+  "woodiness": 264157,
+  "seed length": 9427,
+  "fruit length": 15613,
+  "fruit type": 7267,
+  "fruit width": 5639
+ },
+ "datasets_left_out": [
+  "4",
+  "20",
+  "25",
+  "34",
+  "48",
+  "60",
+  "63",
+  "64",
+  "68",
+  "71",
+  "116",
+  "164",
+  "174",
+  "175",
+  "178",
+  "193",
+  "203",
+  "214",
+  "236",
+  "241",
+  "251",
+  "299",
+  "319",
+  "488",
+  "500",
+  "540",
+  "553",
+  "598",
+  "608",
+  "631",
+  "668",
+  "673",
+  "732",
+  "778",
+  "909"
+ ],
+ "plant height": {
+  "atlas": 53352,
+  "try": 17896,
+  "both": 6418,
+  "rho": 0.910789973874398,
+  "within2": 0.7480523527578685,
+  "median_ratio": 1.2000000000000002,
+  "try_median_in_atlas_range": 0.6545652851355562
+ },
+ "leaf length": {
+  "atlas": 72521,
+  "try": 3096,
+  "both": 1485,
+  "rho": 0.7642114070159235,
+  "within2": 0.7575757575757576,
+  "median_ratio": 1.2221950623319484,
+  "try_median_in_atlas_range": 0.7252525252525253
+ },
+ "leaf width": {
+  "atlas": 66676,
+  "try": 2798,
+  "both": 1333,
+  "rho": 0.8621804018160883,
+  "within2": 0.7321830457614403,
+  "median_ratio": 1.1764705882352942,
+  "try_median_in_atlas_range": 0.687171792948237
+ },
+ "seed length": {
+  "atlas": 19099,
+  "try": 1244,
+  "both": 221,
+  "rho": 0.9334927658766867,
+  "within2": 0.9140271493212669,
+  "median_ratio": 1.0857763300760042,
+  "try_median_in_atlas_range": 0.497737556561086
+ },
+ "fruit length": {
+  "atlas": 38655,
+  "try": 1567,
+  "both": 288,
+  "rho": 0.8970123806849195,
+  "within2": 0.8229166666666666,
+  "median_ratio": 1.0481508349492892,
+  "try_median_in_atlas_range": 0.5104166666666666
+ },
+ "fruit width": {
+  "atlas": 23184,
+  "try": 1168,
+  "both": 97,
+  "rho": 0.5789635724171106,
+  "within2": 0.6907216494845361,
+  "median_ratio": 1.1111111111111112,
+  "try_median_in_atlas_range": 0.41237113402061853
+ },
+ "growth form": {
+  "atlas": 49257,
+  "try": 147622,
+  "both": 25741,
+  "agree": 0.9656967483780738,
+  "top_conflicts": [
+   [
+    [
+     "shrub"
+    ],
+    [
+     "tree"
+    ],
+    279
+   ],
+   [
+    [
+     "shrub"
+    ],
+    [
+     "herb"
+    ],
+    260
+   ],
+   [
+    [
+     "herb"
+    ],
+    [
+     "shrub"
+    ],
+    193
+   ],
+   [
+    [
+     "tree"
+    ],
+    [
+     "shrub"
+    ],
+    84
+   ],
+   [
+    [
+     "herb"
+    ],
+    [
+     "tree"
+    ],
+    26
+   ]
+  ]
+ },
+ "woodiness": {
+  "atlas": 52147,
+  "try": 69368,
+  "both": 18176,
+  "agree": 0.9702904929577465,
+  "top_conflicts": [
+   [
+    [
+     "woody"
+    ],
+    [
+     "non-woody"
+    ],
+    326
+   ],
+   [
+    [
+     "non-woody"
+    ],
+    [
+     "woody"
+    ],
+    214
+   ]
+  ]
+ },
+ "life cycle": {
+  "atlas": 26366,
+  "try": 19493,
+  "both": 4905,
+  "agree": 0.9602446483180428,
+  "top_conflicts": [
+   [
+    [
+     "annual"
+    ],
+    [
+     "perennial"
+    ],
+    78
+   ],
+   [
+    [
+     "perennial"
+    ],
+    [
+     "annual"
+    ],
+    64
+   ],
+   [
+    [
+     "biennial"
+    ],
+    [
+     "perennial"
+    ],
+    33
+   ],
+   [
+    [
+     "biennial"
+    ],
+    [
+     "annual"
+    ],
+    11
+   ],
+   [
+    [
+     "biennial"
+    ],
+    [
+     "annual",
+     "perennial"
+    ],
+    3
+   ]
+  ]
+ },
+ "deciduousness": {
+  "atlas": 5734,
+  "try": 21912,
+  "both": 1720,
+  "agree": 0.8808139534883721,
+  "top_conflicts": [
+   [
+    [
+     "deciduous"
+    ],
+    [
+     "evergreen"
+    ],
+    148
+   ],
+   [
+    [
+     "evergreen"
+    ],
+    [
+     "deciduous"
+    ],
+    57
+   ]
+  ]
+ },
+ "fruit type": {
+  "atlas": 13657,
+  "try": 6798,
+  "both": 993,
+  "agree": 0.9617321248741189,
+  "top_conflicts": [
+   [
+    [
+     "drupe"
+    ],
+    [
+     "berry"
+    ],
+    14
+   ],
+   [
+    [
+     "capsule"
+    ],
+    [
+     "berry"
+    ],
+    8
+   ],
+   [
+    [
+     "drupe"
+    ],
+    [
+     "capsule"
+    ],
+    5
+   ],
+   [
+    [
+     "berry"
+    ],
+    [
+     "capsule"
+    ],
+    4
+   ],
+   [
+    [
+     "berry"
+    ],
+    [
+     "drupe"
+    ],
+    3
+   ]
+  ]
+ }
+}

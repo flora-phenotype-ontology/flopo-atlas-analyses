@@ -1,0 +1,316 @@
+           set             trait  species  photo_ba  sheet_ba  sheet_minus_photo     lo     hi  photo_acc  sheet_acc
+0        flora         branching     8309     0.759     0.783              0.024  0.014  0.033      0.751      0.783
+1        flora     corolla_shape     6601     0.534     0.492             -0.041 -0.057 -0.028      0.433      0.432
+2        flora     flower_colour    33329     0.596     0.383             -0.213 -0.221 -0.202      0.694      0.462
+3        flora   flower_position    11200     0.830     0.849              0.019  0.012  0.026      0.832      0.851
+4        flora      fruit_colour    11658     0.377     0.291             -0.086 -0.100 -0.073      0.474      0.405
+5        flora       fruit_shape    22532     0.586     0.574             -0.012 -0.020 -0.002      0.535      0.573
+6        flora        fruit_type    15610     0.646     0.646             -0.000 -0.018  0.018      0.630      0.624
+7        flora             habit    29799     0.892     0.879             -0.012 -0.017 -0.008      0.892      0.894
+8        flora     inflorescence    18947     0.601     0.601             -0.001 -0.008  0.007      0.608      0.611
+9        flora         leaf_apex    21230     0.629     0.661              0.032  0.019  0.045      0.594      0.693
+10       flora  leaf_arrangement     6752     0.705     0.763              0.059  0.042  0.076      0.706      0.808
+11       flora   leaf_attachment     7152     0.794     0.818              0.023  0.014  0.031      0.794      0.818
+12       flora         leaf_base    18964     0.624     0.654              0.030  0.021  0.038      0.513      0.582
+13       flora   leaf_complexity    11162     0.879     0.913              0.033  0.026  0.041      0.864      0.907
+14       flora         leaf_hair    26671     0.841     0.824             -0.016 -0.021 -0.011      0.839      0.827
+15       flora       leaf_margin    16266     0.748     0.774              0.026  0.018  0.034      0.717      0.775
+16       flora  leaf_persistence     3233     0.783     0.804              0.022  0.007  0.034      0.783      0.805
+17       flora     leaf_position     3294     0.836     0.864              0.028  0.012  0.041      0.839      0.875
+18       flora        leaf_shape    33819     0.684     0.691              0.007  0.002  0.013      0.674      0.695
+19       flora      leaf_texture    15363     0.638     0.642              0.004 -0.004  0.011      0.596      0.596
+20       flora         life_span    16653     0.808     0.818              0.010 -0.001  0.020      0.803      0.857
+21       flora           posture    20681     0.762     0.768              0.005 -0.001  0.011      0.757      0.780
+22       flora            spines     3288     0.771     0.738             -0.033 -0.053 -0.014      0.773      0.699
+23       flora         stem_hair    15202     0.830     0.816             -0.014 -0.019 -0.008      0.823      0.812
+24       flora        stem_shape     5555     0.690     0.708              0.018  0.008  0.030      0.666      0.659
+25       flora         substrate     2512     0.912     0.861             -0.051 -0.065 -0.038      0.924      0.877
+26       flora              MEAN    58319     0.721     0.716             -0.005 -0.008 -0.003      0.702      0.702
+27       indep         branching      255     0.798     0.776             -0.022 -0.091  0.040      0.859      0.882
+28       indep     corolla_shape      109     0.570     0.572              0.002 -0.142  0.083      0.541      0.514
+29       indep     flower_colour     1051     0.788     0.479             -0.309 -0.358 -0.209      0.821      0.549
+30       indep   flower_position      438     0.818     0.857              0.039  0.003  0.075      0.822      0.861
+31       indep      fruit_colour      319     0.475     0.262             -0.213 -0.289 -0.122      0.580      0.461
+32       indep       fruit_shape      924     0.580     0.622              0.042  0.020  0.075      0.523      0.581
+33       indep        fruit_type     1140     0.682     0.685              0.003 -0.038  0.049      0.610      0.626
+34       indep             habit     1850     0.929     0.901             -0.028 -0.072  0.008      0.949      0.953
+35       indep     inflorescence      796     0.687     0.671             -0.016 -0.067  0.033      0.714      0.729
+36       indep         leaf_apex      580     0.535     0.618              0.083 -0.098  0.180      0.560      0.716
+37       indep  leaf_arrangement      359     0.783     0.778             -0.005 -0.108  0.127      0.774      0.864
+38       indep   leaf_attachment      266     0.900     0.892             -0.009 -0.045  0.026      0.898      0.898
+39       indep         leaf_base      548     0.675     0.707              0.032 -0.161  0.085      0.480      0.584
+40       indep   leaf_complexity     1156     0.903     0.923              0.020 -0.054  0.090      0.919      0.958
+41       indep         leaf_hair     1203     0.866     0.851             -0.015 -0.038  0.008      0.872      0.869
+42       indep       leaf_margin      727     0.831     0.880              0.049  0.030  0.073      0.784      0.846
+43       indep  leaf_persistence      163     0.898     0.882             -0.016 -0.095  0.052      0.896      0.908
+44       indep        leaf_shape      350     0.637     0.654              0.017 -0.024  0.073      0.734      0.751
+45       indep      leaf_texture      341     0.745     0.801              0.057 -0.018  0.135      0.692      0.780
+46       indep         life_span     1265     0.820     0.830              0.010 -0.053  0.051      0.791      0.851
+47       indep           posture      771     0.806     0.805             -0.001 -0.047  0.047      0.799      0.820
+48       indep            spines      268     0.796     0.592             -0.204 -0.379 -0.080      0.776      0.634
+49       indep         stem_hair      602     0.888     0.859             -0.029 -0.062  0.001      0.877      0.869
+50       indep        stem_shape      146     0.769     0.772              0.003 -0.058  0.077      0.760      0.753
+51       indep         substrate       40     0.962     0.942             -0.019 -0.068  0.000      0.950      0.925
+52       indep              MEAN     6068     0.766     0.744             -0.021 -0.038 -0.006      0.773      0.782
+53   austraits             habit     3715     0.943     0.920             -0.023 -0.036 -0.012      0.941      0.940
+54   austraits  leaf_arrangement     2170     0.818     0.842              0.024 -0.002  0.046      0.833      0.886
+55   austraits   leaf_complexity     2642     0.874     0.911              0.037  0.023  0.054      0.868      0.884
+56   austraits         life_span     3793     0.897     0.901              0.004 -0.011  0.020      0.878      0.894
+57   austraits            spines      612     0.803     0.614             -0.189 -0.274 -0.131      0.843      0.639
+58   austraits              MEAN     3813     0.867     0.838             -0.029 -0.047 -0.016      0.885      0.892
+59        gift     flower_colour      938     0.561     0.365             -0.196 -0.230 -0.141      0.616      0.399
+60        gift      fruit_colour      555     0.297     0.183             -0.114 -0.173 -0.052      0.312      0.288
+61        gift        fruit_type     2832     0.605     0.634              0.029 -0.044  0.077      0.557      0.559
+62        gift             habit    19548     0.708     0.714              0.006 -0.000  0.011      0.722      0.737
+63        gift  leaf_persistence     4937     0.700     0.701              0.001 -0.011  0.013      0.707      0.708
+64        gift         life_span    15718     0.705     0.675             -0.030 -0.065 -0.003      0.854      0.881
+65        gift            spines      938     0.755     0.705             -0.049 -0.087 -0.020      0.806      0.696
+66        gift         substrate    12037     0.862     0.746             -0.116 -0.132 -0.098      0.876      0.684
+67        gift              MEAN    31615     0.649     0.590             -0.059 -0.071 -0.045      0.777      0.744
+68         try        fruit_type       83     0.424     0.516              0.092 -0.042  0.214      0.361      0.398
+69         try             habit    17322     0.829     0.845              0.016  0.010  0.021      0.852      0.866
+70         try  leaf_persistence     5891     0.780     0.780             -0.000 -0.009  0.010      0.783      0.781
+71         try         life_span     3842     0.788     0.783             -0.005 -0.068  0.030      0.816      0.869
+72         try              MEAN    17942     0.705     0.731              0.026 -0.016  0.059      0.830      0.846
+73  westafrica     flower_colour      233     0.617     0.454             -0.163 -0.247 -0.076      0.682      0.558
+74  westafrica   flower_position      234     0.802     0.760             -0.042 -0.107  0.019      0.829      0.791
+75  westafrica        fruit_type      214     0.603     0.495             -0.108 -0.186 -0.038      0.565      0.500
+76  westafrica             habit      242     0.834     0.894              0.059 -0.016  0.137      0.872      0.905
+77  westafrica     inflorescence      189     0.446     0.412             -0.034 -0.099  0.044      0.455      0.429
+78  westafrica         leaf_apex      234     0.579     0.700              0.121  0.042  0.200      0.581      0.791
+79  westafrica  leaf_arrangement      234     0.814     0.880              0.066  0.017  0.124      0.803      0.923
+80  westafrica   leaf_attachment      149     0.826     0.727             -0.099 -0.243  0.016      0.960      0.960
+81  westafrica         leaf_base      234     0.687     0.698              0.011 -0.055  0.081      0.650      0.701
+82  westafrica   leaf_complexity      234     0.972     0.978              0.006 -0.007  0.023      0.974      0.979
+83  westafrica       leaf_margin      232     0.822     0.881              0.059 -0.003  0.136      0.797      0.922
+84  westafrica        leaf_shape      228     0.737     0.700             -0.037 -0.123  0.095      0.579      0.583
+85  westafrica            spines      234     0.886     0.715             -0.171 -0.252 -0.087      0.893      0.872
+86  westafrica              MEAN      242     0.740     0.715             -0.025 -0.043 -0.003      0.731      0.773
+           set      variable                 level   pairs  species  photo_acc  sheet_acc  sheet_minus_photo     lo     hi
+0        flora          kind                colour   27868    24904      0.572      0.380             -0.192 -0.199 -0.186
+1        flora          kind                flower   32364    25510      0.619      0.629              0.010  0.005  0.015
+2        flora          kind                 fruit   32729    26001      0.551      0.570              0.019  0.012  0.024
+3        flora          kind                  leaf  116311    48643      0.649      0.687              0.039  0.036  0.041
+4        flora          kind                 plant   64301    38948      0.804      0.826              0.022  0.019  0.025
+5        flora          kind                  stem   21157    17975      0.752      0.731             -0.021 -0.027 -0.015
+6        flora        growth           annual herb   30188     5025      0.699      0.709              0.010  0.004  0.015
+7        flora        growth               aquatic    1296      256      0.650      0.652              0.002 -0.020  0.027
+8        flora        growth               climber   19663     3318      0.659      0.666              0.008  0.001  0.014
+9        flora        growth              epiphyte   14494     3790      0.604      0.613              0.008  0.001  0.016
+10       flora        growth              geophyte   25877     6422      0.670      0.671              0.002 -0.004  0.008
+11       flora        growth                 other    1244      350      0.609      0.621              0.012 -0.018  0.038
+12       flora        growth        perennial herb   52353     9708      0.692      0.705              0.013  0.009  0.017
+13       flora        growth                 shrub   58913    10626      0.669      0.659             -0.010 -0.014 -0.006
+14       flora        growth             succulent    6041     1559      0.656      0.594             -0.062 -0.077 -0.047
+15       flora        growth                  tree   50855     9700      0.644      0.654              0.010  0.005  0.013
+16       flora         clade                dicots  241845    42850      0.670      0.675              0.004  0.002  0.007
+17       flora         clade  ferns and lycophytes    5764     2040      0.643      0.652              0.009 -0.001  0.021
+18       flora         clade           gymnosperms    1224      400      0.633      0.699              0.065  0.044  0.088
+19       flora         clade              monocots   45326    12044      0.663      0.660             -0.003 -0.007  0.002
+20       flora          trop          not tropical  158415    30639      0.683      0.681             -0.002 -0.004  0.000
+21       flora          trop              tropical  117791    23136      0.645      0.657              0.011  0.009  0.014
+22       flora     continent                AFRICA   68438    13250      0.691      0.681             -0.010 -0.013 -0.006
+23       flora     continent        ASIA-TEMPERATE   44647     8024      0.672      0.682              0.010  0.006  0.014
+24       flora     continent         ASIA-TROPICAL   31691     5736      0.641      0.661              0.020  0.015  0.025
+25       flora     continent           AUSTRALASIA    2228      450      0.656      0.635             -0.022 -0.041 -0.003
+26       flora     continent                EUROPE   10262     2134      0.702      0.719              0.017  0.008  0.025
+27       flora     continent      NORTHERN AMERICA   67457    12364      0.692      0.695              0.003 -0.000  0.007
+28       flora     continent               PACIFIC     675      150      0.644      0.612             -0.033 -0.073  0.007
+29       flora     continent      SOUTHERN AMERICA   68614    15194      0.630      0.635              0.005  0.002  0.008
+30       flora    size_class                 large   92174    32759      0.655      0.655             -0.000 -0.003  0.003
+31       flora    size_class                middle   98573    34893      0.674      0.678              0.004  0.001  0.007
+32       flora    size_class                 small  103983    32095      0.676      0.683              0.007  0.004  0.010
+33       flora  organ_x_size         flower, large   16760    11709      0.617      0.502             -0.115 -0.122 -0.106
+34       flora  organ_x_size        flower, middle   17401    11706      0.626      0.538             -0.088 -0.095 -0.081
+35       flora  organ_x_size         flower, small   17731    11720      0.635      0.574             -0.061 -0.069 -0.053
+36       flora  organ_x_size          fruit, large   13387     9453      0.501      0.501             -0.001 -0.010  0.009
+37       flora  organ_x_size         fruit, middle   13956     9616      0.508      0.491             -0.017 -0.026 -0.008
+38       flora  organ_x_size          fruit, small   13726     9262      0.562      0.590              0.027  0.019  0.034
+39       flora  organ_x_size           leaf, large   38984    16900      0.645      0.698              0.053  0.049  0.057
+40       flora  organ_x_size          leaf, middle   36844    14752      0.662      0.703              0.041  0.037  0.046
+41       flora  organ_x_size           leaf, small   40483    16991      0.640      0.663              0.023  0.018  0.027
+42       flora  organ_x_size          plant, large   16564    12408      0.818      0.816             -0.002 -0.008  0.003
+43       flora  organ_x_size         plant, middle   23149    13036      0.799      0.831              0.032  0.026  0.037
+44       flora  organ_x_size          plant, small   24588    13504      0.799      0.829              0.030  0.025  0.035
+45       flora  organ_x_size           stem, large    6479     5406      0.716      0.696             -0.020 -0.031 -0.008
+46       flora  organ_x_size          stem, middle    7223     5999      0.769      0.759             -0.010 -0.020 -0.001
+47       flora  organ_x_size           stem, small    7455     6570      0.768      0.735             -0.032 -0.043 -0.022
+48       flora  photos_class       1-9 photographs   61103    12107      0.605      0.653              0.048  0.044  0.052
+49       flora  photos_class                 10-99   98144    20030      0.665      0.659             -0.007 -0.009 -0.004
+50       flora  photos_class                  100+  135483    25297      0.700      0.691             -0.009 -0.011 -0.007
+51       flora  sheets_class            1-4 sheets   22582     5337      0.634      0.600             -0.033 -0.040 -0.026
+52       flora  sheets_class                   15+  218716    40914      0.678      0.685              0.007  0.005  0.009
+53       flora  sheets_class                  5-14   53432    11183      0.644      0.650              0.006  0.002  0.010
+54        gift          kind                colour    1493     1333      0.503      0.358             -0.145 -0.178 -0.121
+55        gift          kind                 fruit    2832     2832      0.557      0.559              0.002 -0.014  0.020
+56        gift          kind                  leaf    4937     4937      0.707      0.708              0.002 -0.012  0.015
+57        gift          kind                 plant   47303    27307      0.805      0.771             -0.034 -0.037 -0.030
+58        gift          kind                  stem     938      938      0.806      0.696             -0.110 -0.139 -0.079
+59        gift        growth           annual herb    4699     2453      0.748      0.747             -0.001 -0.012  0.012
+60        gift        growth               climber    3283     1914      0.582      0.532             -0.050 -0.066 -0.034
+61        gift        growth              epiphyte    3508     2475      0.752      0.802              0.050  0.037  0.061
+62        gift        growth              geophyte    4575     3231      0.820      0.856              0.036  0.026  0.046
+63        gift        growth                 other     311      180      0.820      0.765             -0.055 -0.099 -0.011
+64        gift        growth        perennial herb    6529     3831      0.807      0.814              0.007 -0.003  0.017
+65        gift        growth                 shrub   12970     6347      0.802      0.746             -0.056 -0.063 -0.048
+66        gift        growth             succulent    2298     1122      0.856      0.658             -0.198 -0.218 -0.178
+67        gift        growth                  tree   11167     6461      0.724      0.665             -0.059 -0.068 -0.051
+68        gift         clade                dicots   47068    24273      0.779      0.732             -0.047 -0.050 -0.043
+69        gift         clade  ferns and lycophytes    1556      883      0.797      0.830              0.033  0.014  0.050
+70        gift         clade              monocots    8622     6265      0.759      0.789              0.030  0.022  0.039
+71        gift          trop          not tropical   30063    15782      0.811      0.768             -0.043 -0.047 -0.038
+72        gift          trop              tropical   23154    14006      0.720      0.701             -0.019 -0.026 -0.014
+73        gift     continent                AFRICA   22927    11373      0.848      0.787             -0.061 -0.066 -0.056
+74        gift     continent        ASIA-TEMPERATE    5492     3520      0.811      0.805             -0.007 -0.016  0.005
+75        gift     continent         ASIA-TROPICAL    5894     3458      0.771      0.741             -0.029 -0.038 -0.019
+76        gift     continent           AUSTRALASIA     705      348      0.803      0.716             -0.087 -0.125 -0.047
+77        gift     continent                EUROPE    4163     1981      0.652      0.656              0.004 -0.007  0.018
+78        gift     continent      NORTHERN AMERICA    1938     1362      0.623      0.579             -0.044 -0.066 -0.025
+79        gift     continent      SOUTHERN AMERICA   16086     9417      0.715      0.705             -0.010 -0.017 -0.004
+80        gift    size_class                 large   20921    12507      0.687      0.633             -0.054 -0.060 -0.048
+81        gift    size_class                middle   17743    10566      0.813      0.800             -0.013 -0.019 -0.007
+82        gift    size_class                 small   18839    10794      0.842      0.813             -0.029 -0.035 -0.023
+83        gift  organ_x_size         flower, large     354      354      0.605      0.379             -0.226 -0.288 -0.165
+84        gift  organ_x_size         flower, small     316      316      0.579      0.402             -0.177 -0.230 -0.123
+85        gift  organ_x_size          fruit, large    1102     1051      0.467      0.444             -0.024 -0.048  0.000
+86        gift  organ_x_size         fruit, middle    1060     1004      0.548      0.550              0.002 -0.030  0.028
+87        gift  organ_x_size          fruit, small    1225     1166      0.534      0.549              0.015 -0.012  0.040
+88        gift  organ_x_size           leaf, large    2360     2360      0.744      0.746              0.001 -0.018  0.019
+89        gift  organ_x_size          leaf, middle    1509     1509      0.706      0.713              0.007 -0.015  0.028
+90        gift  organ_x_size           leaf, small    1068     1068      0.624      0.618             -0.006 -0.036  0.022
+91        gift  organ_x_size          plant, large   16369    10012      0.690      0.630             -0.060 -0.067 -0.053
+92        gift  organ_x_size         plant, middle   14786     8256      0.845      0.837             -0.009 -0.016 -0.003
+93        gift  organ_x_size          plant, small   16148     9039      0.885      0.855             -0.030 -0.036 -0.024
+94        gift  organ_x_size           stem, large     736      736      0.814      0.755             -0.058 -0.092 -0.026
+95        gift  photos_class       1-9 photographs   11322     6527      0.762      0.762              0.000 -0.008  0.009
+96        gift  photos_class                 10-99   21035    11618      0.806      0.767             -0.039 -0.045 -0.034
+97        gift  photos_class                  100+   25146    13470      0.759      0.716             -0.043 -0.048 -0.038
+98        gift  sheets_class            1-4 sheets    7112     3463      0.874      0.777             -0.097 -0.107 -0.086
+99        gift  sheets_class                   15+   37142    21277      0.740      0.717             -0.023 -0.027 -0.019
+100       gift  sheets_class                  5-14   13249     6875      0.826      0.800             -0.027 -0.034 -0.018
+101  austraits          kind                  leaf    4812     2923      0.852      0.885              0.032  0.022  0.042
+102  austraits          kind                 plant    7508     3809      0.909      0.917              0.008  0.000  0.015
+103  austraits          kind                  stem     612      612      0.843      0.639             -0.204 -0.244 -0.165
+104  austraits        growth           annual herb    3496      958      0.897      0.880             -0.017 -0.027 -0.006
+105  austraits        growth               climber     800      240      0.926      0.930              0.004 -0.018  0.024
+106  austraits        growth              geophyte    1202      408      0.849      0.889              0.039  0.017  0.062
+107  austraits        growth        perennial herb    1468      445      0.854      0.865              0.011 -0.007  0.033
+108  austraits        growth                 shrub    2305      676      0.861      0.877              0.016  0.002  0.030
+109  austraits        growth                  tree    2566      729      0.929      0.943              0.013  0.003  0.023
+110  austraits         clade                dicots    9740     2750      0.891      0.897              0.005 -0.001  0.012
+111  austraits         clade  ferns and lycophytes     312      123      0.849      0.865              0.016 -0.032  0.062
+112  austraits         clade              monocots    2771      899      0.869      0.878              0.010 -0.004  0.023
+113  austraits          trop          not tropical    7318     2045      0.883      0.883             -0.000 -0.008  0.007
+114  austraits          trop              tropical    5370     1690      0.887      0.903              0.016  0.008  0.026
+115  austraits     continent                AFRICA    2441      743      0.870      0.882              0.012 -0.005  0.029
+116  austraits     continent        ASIA-TEMPERATE    1005      282      0.880      0.895              0.015 -0.006  0.036
+117  austraits     continent         ASIA-TROPICAL    2637      850      0.907      0.911              0.005 -0.007  0.020
+118  austraits     continent           AUSTRALASIA    1734      423      0.913      0.911             -0.002 -0.018  0.011
+119  austraits     continent                EUROPE    2189      616      0.877      0.876             -0.000 -0.014  0.014
+120  austraits     continent      NORTHERN AMERICA    1123      338      0.861      0.874              0.012 -0.007  0.029
+121  austraits     continent      SOUTHERN AMERICA    1693      527      0.872      0.884              0.012 -0.005  0.026
+122  austraits    size_class                 large    4575     1950      0.897      0.913              0.015  0.007  0.025
+123  austraits    size_class                middle    4786     2094      0.882      0.897              0.015  0.006  0.024
+124  austraits    size_class                 small    3571     1341      0.872      0.857             -0.015 -0.026 -0.004
+125  austraits  organ_x_size           leaf, large    1446      979      0.840      0.897              0.057  0.038  0.079
+126  austraits  organ_x_size          leaf, middle    1763     1027      0.892      0.922              0.031  0.017  0.042
+127  austraits  organ_x_size           leaf, small    1603      917      0.820      0.832              0.012 -0.005  0.030
+128  austraits  organ_x_size          plant, large    2911     1470      0.924      0.923             -0.001 -0.012  0.010
+129  austraits  organ_x_size         plant, middle    2853     1452      0.883      0.907              0.024  0.014  0.036
+130  austraits  organ_x_size          plant, small    1744      887      0.927      0.921             -0.006 -0.019  0.006
+131  austraits  photos_class                 10-99    1192      402      0.891      0.890             -0.001 -0.021  0.019
+132  austraits  photos_class                  100+   11468     3315      0.885      0.891              0.007  0.001  0.013
+133  austraits  sheets_class                   15+   12522     3671      0.886      0.892              0.007  0.001  0.012
+134  austraits  sheets_class                  5-14     339      118      0.850      0.867              0.018 -0.026  0.056
+                            term  odds_ratio_sheet_wins     lo     hi      p                                                                                                                 note
+0                          const                  1.400  1.287  1.522  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+1   organ size (z, within organ)                  0.994  0.965  1.024  0.697  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+2              log10 photographs                  0.818  0.797  0.839  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+3                   log10 sheets                  1.201  1.172  1.230  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+4                   colour trait                  0.231  0.208  0.255  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+5      flower trait (not colour)                  0.809  0.725  0.902  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+6       fruit trait (not colour)                  0.858  0.757  0.974  0.018  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+7                     leaf trait                  1.106  1.017  1.203  0.019  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+8                     stem trait                  0.590  0.524  0.666  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+9                  tree or shrub                  0.896  0.847  0.949  0.000  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+10                      tropical                  1.014  0.957  1.075  0.628  62160 discordant pairs, 36590 species; sheet right in 0.509; baseline = whole-plant traits; continuous terms per SD
+          set            trait  species  photo_spearman  sheet_spearman   diff     lo     hi  photo_err  sheet_err  mean_of_both_spearman  median_log10_m
+0       flora  flower_diameter     5668           0.791           0.763 -0.028 -0.039 -0.017      0.178      0.199                  0.805          -1.921
+1       flora     fruit_length    23591           0.842           0.841 -0.001 -0.004  0.002      0.185      0.188                  0.855          -2.046
+2       flora      fruit_width    19185           0.819           0.818 -0.001 -0.004  0.003      0.152      0.153                  0.830          -2.199
+3       flora           height    37619           0.905           0.899 -0.007 -0.009 -0.005      0.147      0.154                  0.912          -0.046
+4       flora      leaf_length    40709           0.867           0.889  0.022  0.020  0.024      0.136      0.120                  0.889          -1.199
+5       flora       leaf_width    35956           0.905           0.924  0.020  0.018  0.021      0.140      0.118                  0.924          -1.721
+6       flora   leaflet_length     6100           0.901           0.925  0.024  0.021  0.027      0.130      0.108                  0.922          -1.594
+7       flora    leaflet_width     5070           0.892           0.917  0.025  0.021  0.030      0.139      0.120                  0.916          -1.850
+8       flora        n_carpels     1159           0.491           0.513  0.023 -0.013  0.055      0.200      0.198                  0.529           0.653
+9       flora        n_flowers    15967           0.606           0.594 -0.012 -0.019 -0.004      0.236      0.243                  0.630           0.813
+10      flora       n_leaflets     3516           0.844           0.876  0.032  0.023  0.040      0.118      0.106                  0.879           0.827
+11      flora         n_petals     5497           0.417           0.396 -0.021 -0.041 -0.001      0.067      0.072                  0.438           0.699
+12      flora    n_ray_flowers     1546           0.777           0.741 -0.036 -0.058 -0.015      0.114      0.126                  0.783           1.060
+13      flora          n_seeds     4867           0.484           0.506  0.022  0.005  0.040      0.266      0.274                  0.521           0.511
+14      flora         n_sepals     4559           0.285           0.220 -0.065 -0.092 -0.040      0.048      0.053                  0.265           0.699
+15      flora        n_stamens     8546           0.571           0.547 -0.025 -0.035 -0.014      0.170      0.181                  0.583           0.778
+16      flora         n_styles     3395           0.343           0.301 -0.042 -0.070 -0.017      0.094      0.096                  0.344           0.477
+17      flora          n_veins     1827           0.693           0.768  0.076  0.054  0.094      0.104      0.090                  0.761           0.903
+18      flora     petal_length    17306           0.796           0.780 -0.016 -0.021 -0.011      0.166      0.171                  0.814          -2.159
+19      flora      seed_length    13375           0.844           0.844  0.001 -0.002  0.004      0.150      0.155                  0.855          -2.562
+20  austraits     fruit_length     2350           0.868           0.862 -0.006 -0.012  0.000      0.205      0.211                  0.873          -2.113
+21  austraits      fruit_width     1557           0.877           0.877 -0.000 -0.006  0.006      0.162      0.163                  0.884          -2.199
+22  austraits           height     2718           0.915           0.905 -0.010 -0.015 -0.006      0.171      0.192                  0.917           0.146
+23  austraits      leaf_length     2942           0.825           0.858  0.033  0.026  0.040      0.145      0.126                  0.850          -1.224
+24  austraits       leaf_width     2822           0.891           0.901  0.011  0.006  0.015      0.133      0.125                  0.902          -1.887
+25  austraits      seed_length     1437           0.752           0.753  0.000 -0.011  0.010      0.153      0.164                  0.759          -2.538
+26       gift     fruit_length     1211           0.819           0.804 -0.015 -0.031 -0.002      0.180      0.184                  0.827          -1.959
+27       gift      fruit_width      984           0.773           0.769 -0.004 -0.022  0.014      0.152      0.147                  0.788          -2.000
+28       gift           height    19301           0.917           0.897 -0.020 -0.023 -0.018      0.158      0.175                  0.918           0.000
+29       gift      leaf_length     2726           0.784           0.792  0.008  0.002  0.014      0.299      0.319                  0.793          -0.959
+30       gift       leaf_width     2249           0.861           0.867  0.007  0.001  0.012      0.259      0.257                  0.870          -1.699
+31        try     fruit_length      563           0.868           0.830 -0.038 -0.064 -0.015      0.167      0.192                  0.873          -1.742
+32        try      fruit_width      334           0.445           0.359 -0.086 -0.127 -0.038      0.211      0.280                  0.421          -2.591
+33        try           height    10381           0.918           0.903 -0.015 -0.017 -0.013      0.228      0.246                  0.917           0.176
+34        try      leaf_length     5480           0.710           0.738  0.028  0.023  0.035      0.168      0.159                  0.734          -1.187
+35        try       leaf_width     5238           0.869           0.882  0.014  0.009  0.018      0.167      0.162                  0.884          -1.745
+36        try      seed_length      811           0.801           0.791 -0.010 -0.024  0.003      0.173      0.176                  0.802          -2.222
+                                                                      0      1          2      3      4           5
+set                                                               flora  indep  austraits   gift    try  westafrica
+pairs                                                            385057  15674      12924  57435  27090        3111
+species                                                           58218   6057       3811  31571  17912         241
+agree                                                             0.704  0.786       0.86  0.793  0.861       0.738
+photo_acc                                                         0.702  0.773      0.885  0.777   0.83       0.731
+sheet_acc                                                         0.702  0.782      0.892  0.743  0.846       0.773
+right_if_agree                                                    0.799  0.877      0.939   0.84  0.884       0.845
+photo_right_if_differ                                             0.471  0.392      0.554  0.532  0.497       0.409
+sheet_right_if_differ                                              0.47  0.433      0.602  0.371  0.613       0.569
+auc_agree_only                                                    0.664  0.733      0.727  0.646  0.665       0.714
+auc_conf_only                                                     0.735  0.826      0.805  0.761  0.748       0.779
+auc_conf (trait effects, other half of genera)                    0.742   0.83      0.805   0.78  0.746       0.779
+auc_conf+agree (trait effects, other half of genera)              0.769  0.867      0.845   0.79  0.773       0.822
+auc_conf+agree+sheet conf (trait effects, other half of genera)   0.781  0.882      0.865  0.798  0.797       0.837
+               trait    pairs  agree  right_if_agree  photo_right_if_differ  sheet_right_if_differ
+0          branching   8309.0  0.816           0.812                  0.482                  0.654
+1      corolla_shape   6601.0  0.499           0.547                  0.319                  0.318
+2      flower_colour  33329.0  0.414           0.761                  0.646                  0.251
+3    flower_position  11200.0  0.827           0.891                  0.548                  0.659
+4       fruit_colour  11658.0  0.431           0.601                  0.378                  0.257
+5        fruit_shape  22532.0  0.610           0.644                  0.364                  0.461
+6         fruit_type  15610.0  0.641           0.791                  0.342                  0.325
+7              habit  29799.0  0.845           0.945                  0.605                  0.620
+8      inflorescence  18947.0  0.663           0.726                  0.376                  0.386
+9          leaf_apex  21230.0  0.658           0.721                  0.350                  0.639
+10  leaf_arrangement   6752.0  0.756           0.851                  0.257                  0.676
+11   leaf_attachment   7152.0  0.846           0.847                  0.504                  0.659
+12         leaf_base  18964.0  0.634           0.617                  0.332                  0.522
+13   leaf_complexity  11162.0  0.903           0.925                  0.298                  0.735
+14         leaf_hair  26671.0  0.808           0.874                  0.689                  0.628
+15       leaf_margin  16266.0  0.761           0.821                  0.389                  0.631
+16  leaf_persistence   3233.0  0.811           0.857                  0.466                  0.584
+17     leaf_position   3294.0  0.842           0.905                  0.491                  0.717
+18        leaf_shape  33819.0  0.707           0.748                  0.496                  0.567
+19      leaf_texture  15363.0  0.711           0.657                  0.444                  0.446
+20         life_span  16653.0  0.810           0.902                  0.378                  0.662
+21           posture  20681.0  0.768           0.837                  0.492                  0.589
+22            spines   3288.0  0.783           0.801                  0.669                  0.331
+23         stem_hair  15202.0  0.815           0.864                  0.640                  0.582
+24        stem_shape   5555.0  0.745           0.728                  0.486                  0.459
+25         substrate   2512.0  0.878           0.941                  0.795                  0.417

@@ -1,0 +1,5 @@
+data/area-coverage.tsv: 368 rows, 1104 numbers, 148 moved, 0 by more than 2%
+results/sanity.tsv: 72 rows, 288 numbers, 36 moved, 0 by more than 2%
+results/where.tsv: shape (709, 17) -> (8, 17)
+results/where.tsv: paired 8 of 709/8 rows by text columns
+results/where.tsv: 8 rows, 96 numbers, 78 moved, 18 by more than 2%

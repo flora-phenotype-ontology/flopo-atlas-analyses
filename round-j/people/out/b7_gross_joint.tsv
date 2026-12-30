@@ -1,0 +1,5 @@
+model	term	n	clades	b	z
+self	self	75	5	0.6772	2.631
+pet2	pet2	75	5	-0.526	-2.778
+self+pet2	self	75	5	0.4577	1.046
+self+pet2	pet2	75	5	-0.262	-0.7745

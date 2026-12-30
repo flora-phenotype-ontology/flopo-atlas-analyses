@@ -1,0 +1,302 @@
+/mnt/data1/leechuck/paper-f/community/scripts/clib.py:21: RuntimeWarning: Mean of empty slice
+  G = np.load(SENS + 'cru2_tmp.npy'); clim = np.nanmean(G[12:372].reshape(30, 12, 90, 180), 0); i = (g.cy.values.astype(int) + 45).clip(0, 89); j = (g.cx.values.astype(int) + 90).clip(0, 179)
+cells 611 days 6940
+      units  F30_mean        T14     expo1
+reg                                       
+N    264261  1.200415  10.247133  0.230484
+S     23951  0.538180   9.120110  0.119160
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) units 60908 species 1842
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) q10 est -3.103 (-3.570, -2.635) n 60908 sp 1842 mean -23.84
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F30_act est 0.226 (0.074, 0.378) n 60908 sp 1842 mean 4.67
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F30_mean est -0.493 (-0.629, -0.358) n 60908 sp 1842 mean 4.87
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F30_pred est 0.174 (0.026, 0.323) n 60908 sp 1842 mean 4.77
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F30_cost est 0.720 (0.636, 0.804) n 60908 sp 1842 mean -0.20
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F30_costp est 0.668 (0.622, 0.713) n 60908 sp 1842 mean -0.10
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) H30_act est 0.134 (0.048, 0.219) n 60908 sp 1842 mean 2.02
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) H30_mean est -0.277 (-0.353, -0.202) n 60908 sp 1842 mean 2.10
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) H30_pred est 0.082 (-0.002, 0.167) n 60908 sp 1842 mean 2.04
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) H30_cost est 0.411 (0.354, 0.467) n 60908 sp 1842 mean -0.08
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) H30_costp est 0.360 (0.326, 0.393) n 60908 sp 1842 mean -0.06
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F14_act est 0.031 (-0.060, 0.122) n 60908 sp 1842 mean 2.76
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F14_mean est -0.380 (-0.461, -0.299) n 60908 sp 1842 mean 2.96
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F14_pred est 0.002 (-0.088, 0.092) n 60908 sp 1842 mean 2.89
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F14_cost est 0.411 (0.350, 0.472) n 60908 sp 1842 mean -0.20
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) F14_costp est 0.382 (0.342, 0.423) n 60908 sp 1842 mean -0.07
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) T14_act est 0.004 (-0.103, 0.110) n 60908 sp 1842 mean 4.06
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) T14_mean est 0.505 (0.421, 0.588) n 60908 sp 1842 mean 3.77
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) T14_pred est 0.030 (-0.073, 0.133) n 60908 sp 1842 mean 3.84
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) T14_cost est -0.501 (-0.573, -0.429) n 60908 sp 1842 mean 0.29
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) T14_costp est -0.474 (-0.524, -0.425) n 60908 sp 1842 mean 0.07
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) cru_act est 0.086 (-0.002, 0.174) n 60908 sp 1842 mean 3.41
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) cru_mean est 0.599 (0.524, 0.674) n 60908 sp 1842 mean 3.16
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) cru_pred est 0.135 (0.042, 0.228) n 60908 sp 1842 mean 3.21
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) cru_cost est -0.513 (-0.557, -0.469) n 60908 sp 1842 mean 0.25
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) cru_costp est -0.464 (-0.495, -0.432) n 60908 sp 1842 mean 0.04
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) lastfrost est -0.521 (-1.409, 0.368) n 60206 sp 1842 mean 106.68
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) margin est -2.585 (-3.606, -1.564) n 60206 sp 1842 mean -15.46
+N frost-exposed (>= 1 frost day in the 30 d after mean onset) margin_mean est 0.521 (-0.368, 1.409) n 60206 sp 1842 mean -15.33
+N frost-exposed >= 3 units 33993 species 1054
+N frost-exposed >= 3 q10 est -3.359 (-3.782, -2.937) n 33993 sp 1054 mean -24.67
+N frost-exposed >= 3 F30_act est 0.313 (0.095, 0.531) n 33993 sp 1054 mean 6.84
+N frost-exposed >= 3 F30_mean est -0.637 (-0.831, -0.442) n 33993 sp 1054 mean 7.25
+N frost-exposed >= 3 F30_pred est 0.174 (-0.046, 0.395) n 33993 sp 1054 mean 7.12
+N frost-exposed >= 3 F30_cost est 0.949 (0.838, 1.061) n 33993 sp 1054 mean -0.41
+N frost-exposed >= 3 F30_costp est 0.811 (0.754, 0.868) n 33993 sp 1054 mean -0.13
+N frost-exposed >= 3 H30_act est 0.198 (0.065, 0.331) n 33993 sp 1054 mean 3.21
+N frost-exposed >= 3 H30_mean est -0.418 (-0.542, -0.294) n 33993 sp 1054 mean 3.41
+N frost-exposed >= 3 H30_pred est 0.087 (-0.049, 0.223) n 33993 sp 1054 mean 3.31
+N frost-exposed >= 3 H30_cost est 0.615 (0.537, 0.693) n 33993 sp 1054 mean -0.20
+N frost-exposed >= 3 H30_costp est 0.505 (0.462, 0.548) n 33993 sp 1054 mean -0.09
+N frost-exposed >= 3 F14_act est 0.041 (-0.086, 0.167) n 33993 sp 1054 mean 3.91
+N frost-exposed >= 3 F14_mean est -0.480 (-0.597, -0.363) n 33993 sp 1054 mean 4.25
+N frost-exposed >= 3 F14_pred est -0.049 (-0.181, 0.083) n 33993 sp 1054 mean 4.16
+N frost-exposed >= 3 F14_cost est 0.521 (0.452, 0.589) n 33993 sp 1054 mean -0.34
+N frost-exposed >= 3 F14_costp est 0.431 (0.389, 0.474) n 33993 sp 1054 mean -0.09
+N frost-exposed >= 3 T14_act est -0.020 (-0.137, 0.096) n 33993 sp 1054 mean 2.81
+N frost-exposed >= 3 T14_mean est 0.511 (0.407, 0.616) n 33993 sp 1054 mean 2.45
+N frost-exposed >= 3 T14_pred est 0.055 (-0.070, 0.180) n 33993 sp 1054 mean 2.52
+N frost-exposed >= 3 T14_cost est -0.532 (-0.598, -0.465) n 33993 sp 1054 mean 0.36
+N frost-exposed >= 3 T14_costp est -0.457 (-0.500, -0.414) n 33993 sp 1054 mean 0.07
+N frost-exposed >= 3 cru_act est 0.057 (-0.036, 0.149) n 33993 sp 1054 mean 2.13
+N frost-exposed >= 3 cru_mean est 0.586 (0.505, 0.666) n 33993 sp 1054 mean 1.83
+N frost-exposed >= 3 cru_pred est 0.133 (0.031, 0.235) n 33993 sp 1054 mean 1.87
+N frost-exposed >= 3 cru_cost est -0.529 (-0.577, -0.481) n 33993 sp 1054 mean 0.30
+N frost-exposed >= 3 cru_costp est -0.453 (-0.487, -0.418) n 33993 sp 1054 mean 0.05
+N frost-exposed >= 3 lastfrost est 0.431 (-0.403, 1.265) n 33916 sp 1054 mean 110.12
+N frost-exposed >= 3 margin est -3.798 (-4.729, -2.867) n 33916 sp 1054 mean -27.55
+N frost-exposed >= 3 margin_mean est -0.431 (-1.265, 0.403) n 33916 sp 1054 mean -27.52
+N all units 264261 species 5484
+N all q10 est -3.361 (-3.645, -3.077) n 264261 sp 5484 mean -25.74
+N all F30_act est 0.080 (0.025, 0.136) n 263924 sp 5474 mean 1.18
+N all F30_mean est -0.201 (-0.248, -0.154) n 263924 sp 5474 mean 1.20
+N all F30_pred est 0.067 (0.015, 0.118) n 263924 sp 5474 mean 1.18
+N all F30_cost est 0.282 (0.245, 0.318) n 263924 sp 5474 mean -0.02
+N all F30_costp est 0.268 (0.246, 0.290) n 263924 sp 5474 mean -0.02
+N all H30_act est 0.040 (0.009, 0.070) n 263924 sp 5474 mean 0.49
+N all H30_mean est -0.105 (-0.130, -0.080) n 263924 sp 5474 mean 0.50
+N all H30_pred est 0.026 (-0.003, 0.055) n 263924 sp 5474 mean 0.48
+N all H30_cost est 0.144 (0.122, 0.167) n 263924 sp 5474 mean -0.01
+N all H30_costp est 0.131 (0.116, 0.145) n 263924 sp 5474 mean -0.01
+N all F14_act est 0.017 (-0.015, 0.048) n 263924 sp 5474 mean 0.71
+N all F14_mean est -0.157 (-0.185, -0.129) n 263924 sp 5474 mean 0.74
+N all F14_pred est 0.009 (-0.021, 0.040) n 263924 sp 5474 mean 0.73
+N all F14_cost est 0.174 (0.153, 0.196) n 263924 sp 5474 mean -0.03
+N all F14_costp est 0.167 (0.152, 0.181) n 263924 sp 5474 mean -0.02
+N all T14_act est 0.068 (0.014, 0.122) n 263924 sp 5474 mean 10.28
+N all T14_mean est 0.540 (0.500, 0.581) n 263924 sp 5474 mean 10.25
+N all T14_pred est 0.139 (0.094, 0.183) n 263924 sp 5474 mean 10.28
+N all T14_cost est -0.472 (-0.508, -0.437) n 263924 sp 5474 mean 0.03
+N all T14_costp est -0.402 (-0.421, -0.382) n 263924 sp 5474 mean 0.03
+N all cru_act est 0.131 (0.086, 0.177) n 264261 sp 5484 mean 9.57
+N all cru_mean est 0.598 (0.563, 0.634) n 264261 sp 5484 mean 9.53
+N all cru_pred est 0.194 (0.152, 0.236) n 264261 sp 5484 mean 9.56
+N all cru_cost est -0.467 (-0.496, -0.439) n 264261 sp 5484 mean 0.05
+N all cru_costp est -0.405 (-0.420, -0.389) n 264261 sp 5484 mean 0.03
+N all lastfrost est -2.742 (-3.639, -1.845) n 253910 sp 5447 mean 104.86
+N all margin est -0.581 (-1.501, 0.338) n 253910 sp 5447 mean 38.05
+N all margin_mean est 2.742 (1.845, 3.639) n 253910 sp 5447 mean 38.15
+N onset before day 120 units 90207 species 2614
+N onset before day 120 q10 est -3.192 (-3.648, -2.735) n 90207 sp 2614 mean -24.91
+N onset before day 120 F30_act est 0.137 (0.030, 0.244) n 90115 sp 2611 mean 3.00
+N onset before day 120 F30_mean est -0.364 (-0.457, -0.271) n 90115 sp 2611 mean 3.11
+N onset before day 120 F30_pred est 0.111 (0.007, 0.215) n 90115 sp 2611 mean 3.05
+N onset before day 120 F30_cost est 0.501 (0.427, 0.575) n 90115 sp 2611 mean -0.11
+N onset before day 120 F30_costp est 0.475 (0.423, 0.527) n 90115 sp 2611 mean -0.06
+N onset before day 120 H30_act est 0.078 (0.018, 0.139) n 90115 sp 2611 mean 1.29
+N onset before day 120 H30_mean est -0.198 (-0.249, -0.147) n 90115 sp 2611 mean 1.34
+N onset before day 120 H30_pred est 0.047 (-0.011, 0.106) n 90115 sp 2611 mean 1.31
+N onset before day 120 H30_cost est 0.276 (0.230, 0.323) n 90115 sp 2611 mean -0.05
+N onset before day 120 H30_costp est 0.245 (0.213, 0.277) n 90115 sp 2611 mean -0.04
+N onset before day 120 F14_act est 0.013 (-0.048, 0.074) n 90115 sp 2611 mean 1.76
+N onset before day 120 F14_mean est -0.280 (-0.337, -0.223) n 90115 sp 2611 mean 1.88
+N onset before day 120 F14_pred est 0.002 (-0.057, 0.062) n 90115 sp 2611 mean 1.83
+N onset before day 120 F14_cost est 0.293 (0.247, 0.339) n 90115 sp 2611 mean -0.12
+N onset before day 120 F14_costp est 0.283 (0.250, 0.316) n 90115 sp 2611 mean -0.04
+N onset before day 120 T14_act est 0.041 (-0.050, 0.131) n 90115 sp 2611 mean 6.07
+N onset before day 120 T14_mean est 0.519 (0.445, 0.593) n 90115 sp 2611 mean 5.83
+N onset before day 120 T14_pred est 0.055 (-0.027, 0.138) n 90115 sp 2611 mean 5.88
+N onset before day 120 T14_cost est -0.478 (-0.541, -0.415) n 90115 sp 2611 mean 0.25
+N onset before day 120 T14_costp est -0.464 (-0.503, -0.425) n 90115 sp 2611 mean 0.05
+N onset before day 120 cru_act est 0.160 (0.081, 0.239) n 90207 sp 2614 mean 5.52
+N onset before day 120 cru_mean est 0.630 (0.566, 0.694) n 90207 sp 2614 mean 5.30
+N onset before day 120 cru_pred est 0.201 (0.122, 0.280) n 90207 sp 2614 mean 5.35
+N onset before day 120 cru_cost est -0.470 (-0.512, -0.428) n 90207 sp 2614 mean 0.22
+N onset before day 120 cru_costp est -0.429 (-0.458, -0.401) n 90207 sp 2614 mean 0.05
+N onset before day 120 lastfrost est -2.087 (-3.259, -0.916) n 82404 sp 2583 mean 89.05
+N onset before day 120 margin est -1.092 (-2.284, 0.099) n 82404 sp 2583 mean -0.66
+N onset before day 120 margin_mean est 2.087 (0.916, 3.259) n 82404 sp 2583 mean -0.41
+NAm frost-exposed units 39115 species 1405
+NAm frost-exposed q10 est -3.015 (-3.685, -2.345) n 39115 sp 1405 mean -23.00
+NAm frost-exposed F30_act est 0.428 (0.259, 0.598) n 39115 sp 1405 mean 4.53
+NAm frost-exposed F30_mean est -0.369 (-0.507, -0.231) n 39115 sp 1405 mean 4.69
+NAm frost-exposed F30_pred est 0.336 (0.182, 0.490) n 39115 sp 1405 mean 4.60
+NAm frost-exposed F30_cost est 0.797 (0.682, 0.913) n 39115 sp 1405 mean -0.16
+NAm frost-exposed F30_costp est 0.705 (0.651, 0.759) n 39115 sp 1405 mean -0.09
+NAm frost-exposed H30_act est 0.230 (0.132, 0.329) n 39115 sp 1405 mean 2.00
+NAm frost-exposed H30_mean est -0.238 (-0.325, -0.151) n 39115 sp 1405 mean 2.06
+NAm frost-exposed H30_pred est 0.163 (0.066, 0.260) n 39115 sp 1405 mean 2.00
+NAm frost-exposed H30_cost est 0.468 (0.392, 0.545) n 39115 sp 1405 mean -0.05
+NAm frost-exposed H30_costp est 0.401 (0.359, 0.444) n 39115 sp 1405 mean -0.05
+NAm frost-exposed F14_act est 0.161 (0.063, 0.259) n 39115 sp 1405 mean 2.73
+NAm frost-exposed F14_mean est -0.327 (-0.418, -0.237) n 39115 sp 1405 mean 2.91
+NAm frost-exposed F14_pred est 0.091 (-0.004, 0.185) n 39115 sp 1405 mean 2.86
+NAm frost-exposed F14_cost est 0.488 (0.415, 0.561) n 39115 sp 1405 mean -0.18
+NAm frost-exposed F14_costp est 0.418 (0.378, 0.458) n 39115 sp 1405 mean -0.05
+NAm frost-exposed T14_act est -0.123 (-0.247, 0.001) n 39115 sp 1405 mean 4.28
+NAm frost-exposed T14_mean est 0.472 (0.366, 0.577) n 39115 sp 1405 mean 3.98
+NAm frost-exposed T14_pred est -0.051 (-0.160, 0.059) n 39115 sp 1405 mean 4.03
+NAm frost-exposed T14_cost est -0.595 (-0.682, -0.507) n 39115 sp 1405 mean 0.30
+NAm frost-exposed T14_costp est -0.522 (-0.571, -0.473) n 39115 sp 1405 mean 0.05
+NAm frost-exposed cru_act est -0.024 (-0.128, 0.079) n 39115 sp 1405 mean 3.57
+NAm frost-exposed cru_mean est 0.545 (0.454, 0.635) n 39115 sp 1405 mean 3.30
+NAm frost-exposed cru_pred est 0.050 (-0.050, 0.151) n 39115 sp 1405 mean 3.35
+NAm frost-exposed cru_cost est -0.569 (-0.631, -0.506) n 39115 sp 1405 mean 0.27
+NAm frost-exposed cru_costp est -0.494 (-0.531, -0.457) n 39115 sp 1405 mean 0.05
+NAm frost-exposed lastfrost est -0.297 (-1.407, 0.812) n 38572 sp 1405 mean 106.28
+NAm frost-exposed margin est -2.694 (-4.019, -1.368) n 38572 sp 1405 mean -13.06
+NAm frost-exposed margin_mean est 0.297 (-0.812, 1.407) n 38572 sp 1405 mean -12.87
+Eur frost-exposed units 20592 species 499
+Eur frost-exposed q10 est -3.416 (-3.878, -2.954) n 20592 sp 499 mean -25.83
+Eur frost-exposed F30_act est 0.013 (-0.241, 0.267) n 20592 sp 499 mean 4.92
+Eur frost-exposed F30_mean est -0.571 (-0.851, -0.290) n 20592 sp 499 mean 5.20
+Eur frost-exposed F30_pred est 0.027 (-0.245, 0.299) n 20592 sp 499 mean 5.08
+Eur frost-exposed F30_cost est 0.583 (0.478, 0.689) n 20592 sp 499 mean -0.28
+Eur frost-exposed F30_costp est 0.598 (0.530, 0.666) n 20592 sp 499 mean -0.12
+Eur frost-exposed H30_act est 0.025 (-0.118, 0.168) n 20592 sp 499 mean 2.04
+Eur frost-exposed H30_mean est -0.285 (-0.425, -0.145) n 20592 sp 499 mean 2.17
+Eur frost-exposed H30_pred est -0.001 (-0.139, 0.138) n 20592 sp 499 mean 2.11
+Eur frost-exposed H30_cost est 0.310 (0.241, 0.378) n 20592 sp 499 mean -0.13
+Eur frost-exposed H30_costp est 0.284 (0.241, 0.328) n 20592 sp 499 mean -0.06
+Eur frost-exposed F14_act est -0.125 (-0.271, 0.021) n 20592 sp 499 mean 2.77
+Eur frost-exposed F14_mean est -0.392 (-0.554, -0.230) n 20592 sp 499 mean 3.02
+Eur frost-exposed F14_pred est -0.085 (-0.244, 0.075) n 20592 sp 499 mean 2.92
+Eur frost-exposed F14_cost est 0.267 (0.170, 0.364) n 20592 sp 499 mean -0.25
+Eur frost-exposed F14_costp est 0.307 (0.235, 0.380) n 20592 sp 499 mean -0.10
+Eur frost-exposed T14_act est 0.142 (-0.005, 0.289) n 20592 sp 499 mean 3.66
+Eur frost-exposed T14_mean est 0.473 (0.339, 0.606) n 20592 sp 499 mean 3.38
+Eur frost-exposed T14_pred est 0.094 (-0.085, 0.273) n 20592 sp 499 mean 3.48
+Eur frost-exposed T14_cost est -0.331 (-0.435, -0.227) n 20592 sp 499 mean 0.28
+Eur frost-exposed T14_costp est -0.379 (-0.468, -0.290) n 20592 sp 499 mean 0.10
+Eur frost-exposed cru_act est 0.248 (0.126, 0.370) n 20592 sp 499 mean 3.14
+Eur frost-exposed cru_mean est 0.662 (0.539, 0.786) n 20592 sp 499 mean 2.93
+Eur frost-exposed cru_pred est 0.261 (0.098, 0.424) n 20592 sp 499 mean 2.97
+Eur frost-exposed cru_cost est -0.414 (-0.453, -0.376) n 20592 sp 499 mean 0.21
+Eur frost-exposed cru_costp est -0.401 (-0.448, -0.354) n 20592 sp 499 mean 0.04
+Eur frost-exposed lastfrost est -0.212 (-1.565, 1.140) n 20433 sp 499 mean 106.01
+Eur frost-exposed margin est -3.176 (-4.588, -1.764) n 20433 sp 499 mean -20.04
+Eur frost-exposed margin_mean est 0.212 (-1.140, 1.565) n 20433 sp 499 mean -20.04
+S frost-exposed units 2854 species 378
+S frost-exposed q10 est -0.797 (-6.142, 4.548) n 2854 sp 378 mean -44.31
+S frost-exposed F30_act est -0.466 (-0.781, -0.151) n 2854 sp 378 mean 3.42
+S frost-exposed F30_mean est -0.646 (-0.971, -0.321) n 2854 sp 378 mean 3.63
+S frost-exposed F30_pred est -0.549 (-0.884, -0.215) n 2854 sp 378 mean 3.61
+S frost-exposed F30_cost est 0.180 (0.025, 0.335) n 2854 sp 378 mean -0.21
+S frost-exposed F30_costp est 0.097 (0.041, 0.153) n 2854 sp 378 mean -0.03
+S frost-exposed H30_act est -0.377 (-0.719, -0.036) n 2854 sp 378 mean 1.57
+S frost-exposed H30_mean est -0.495 (-0.850, -0.139) n 2854 sp 378 mean 1.61
+S frost-exposed H30_pred est -0.441 (-0.805, -0.077) n 2854 sp 378 mean 1.60
+S frost-exposed H30_cost est 0.117 (0.012, 0.222) n 2854 sp 378 mean -0.04
+S frost-exposed H30_costp est 0.054 (0.014, 0.093) n 2854 sp 378 mean -0.01
+S frost-exposed F14_act est -0.268 (-0.447, -0.090) n 2854 sp 378 mean 1.76
+S frost-exposed F14_mean est -0.469 (-0.634, -0.304) n 2854 sp 378 mean 1.88
+S frost-exposed F14_pred est -0.421 (-0.584, -0.257) n 2854 sp 378 mean 1.87
+S frost-exposed F14_cost est 0.200 (0.102, 0.299) n 2854 sp 378 mean -0.12
+S frost-exposed F14_costp est 0.048 (0.012, 0.084) n 2854 sp 378 mean -0.01
+S frost-exposed T14_act est 0.600 (0.264, 0.937) n 2854 sp 378 mean 4.77
+S frost-exposed T14_mean est 0.882 (0.618, 1.147) n 2854 sp 378 mean 4.46
+S frost-exposed T14_pred est 0.851 (0.569, 1.133) n 2854 sp 378 mean 4.47
+S frost-exposed T14_cost est -0.282 (-0.450, -0.114) n 2854 sp 378 mean 0.31
+S frost-exposed T14_costp est -0.032 (-0.089, 0.026) n 2854 sp 378 mean 0.01
+S frost-exposed cru_act est 0.510 (0.225, 0.794) n 2854 sp 378 mean 5.21
+S frost-exposed cru_mean est 0.697 (0.515, 0.880) n 2854 sp 378 mean 4.88
+S frost-exposed cru_pred est 0.655 (0.479, 0.831) n 2854 sp 378 mean 4.89
+S frost-exposed cru_cost est -0.187 (-0.361, -0.014) n 2854 sp 378 mean 0.33
+S frost-exposed cru_costp est -0.042 (-0.080, -0.004) n 2854 sp 378 mean 0.01
+S all units 23951 species 2162
+S all q10 est -4.010 (-6.115, -1.905) n 23951 sp 2162 mean -36.36
+S all F30_act est -0.083 (-0.134, -0.032) n 23753 sp 2156 mean 0.53
+S all F30_mean est -0.117 (-0.173, -0.062) n 23753 sp 2156 mean 0.54
+S all F30_pred est -0.099 (-0.153, -0.045) n 23752 sp 2156 mean 0.53
+S all F30_cost est 0.034 (0.008, 0.060) n 23736 sp 2156 mean -0.01
+S all F30_costp est 0.018 (0.009, 0.027) n 23750 sp 2156 mean -0.00
+S all H30_act est -0.060 (-0.109, -0.011) n 23753 sp 2156 mean 0.20
+S all H30_mean est -0.072 (-0.127, -0.016) n 23753 sp 2156 mean 0.20
+S all H30_pred est -0.065 (-0.119, -0.011) n 23752 sp 2156 mean 0.20
+S all H30_cost est 0.011 (-0.006, 0.029) n 23736 sp 2156 mean -0.00
+S all H30_costp est 0.007 (-0.000, 0.014) n 23750 sp 2156 mean -0.00
+S all F14_act est -0.043 (-0.073, -0.014) n 23780 sp 2156 mean 0.28
+S all F14_mean est -0.084 (-0.114, -0.053) n 23777 sp 2156 mean 0.29
+S all F14_pred est -0.074 (-0.104, -0.044) n 23777 sp 2156 mean 0.29
+S all F14_cost est 0.040 (0.025, 0.055) n 23774 sp 2156 mean -0.01
+S all F14_costp est 0.010 (0.005, 0.014) n 23777 sp 2156 mean -0.00
+S all T14_act est 0.479 (0.348, 0.610) n 23780 sp 2156 mean 9.21
+S all T14_mean est 0.823 (0.723, 0.922) n 23777 sp 2156 mean 9.12
+S all T14_pred est 0.703 (0.606, 0.800) n 23777 sp 2156 mean 9.13
+S all T14_cost est -0.344 (-0.452, -0.235) n 23774 sp 2156 mean 0.09
+S all T14_costp est -0.120 (-0.144, -0.096) n 23777 sp 2156 mean 0.01
+S all cru_act est 0.509 (0.370, 0.649) n 23949 sp 2162 mean 8.96
+S all cru_mean est 0.786 (0.699, 0.872) n 23948 sp 2162 mean 8.86
+S all cru_pred est 0.687 (0.598, 0.775) n 23949 sp 2162 mean 8.86
+S all cru_cost est -0.277 (-0.368, -0.185) n 23947 sp 2162 mean 0.10
+S all cru_costp est -0.099 (-0.121, -0.077) n 23948 sp 2162 mean 0.01
+N frost-exposed 2008-2019 units 9510 species 1355
+N frost-exposed 2008-2019 q10 est -2.841 (-3.346, -2.336) n 9510 sp 1355 mean -20.99
+N frost-exposed 2008-2019 F30_act est 0.245 (0.083, 0.407) n 9510 sp 1355 mean 3.66
+N frost-exposed 2008-2019 F30_mean est -0.437 (-0.655, -0.219) n 9510 sp 1355 mean 4.65
+N frost-exposed 2008-2019 F30_pred est 0.235 (0.049, 0.420) n 9510 sp 1355 mean 4.25
+N frost-exposed 2008-2019 F30_cost est 0.682 (0.534, 0.829) n 9510 sp 1355 mean -0.99
+N frost-exposed 2008-2019 F30_costp est 0.671 (0.595, 0.748) n 9510 sp 1355 mean -0.40
+N frost-exposed 2008-2019 H30_act est 0.131 (0.032, 0.231) n 9510 sp 1355 mean 1.56
+N frost-exposed 2008-2019 H30_mean est -0.248 (-0.366, -0.129) n 9510 sp 1355 mean 2.06
+N frost-exposed 2008-2019 H30_pred est 0.111 (0.005, 0.217) n 9510 sp 1355 mean 1.83
+N frost-exposed 2008-2019 H30_cost est 0.379 (0.288, 0.470) n 9510 sp 1355 mean -0.49
+N frost-exposed 2008-2019 H30_costp est 0.359 (0.305, 0.412) n 9510 sp 1355 mean -0.23
+N frost-exposed 2008-2019 F14_act est 0.085 (-0.013, 0.183) n 9510 sp 1355 mean 2.21
+N frost-exposed 2008-2019 F14_mean est -0.424 (-0.577, -0.271) n 9510 sp 1355 mean 2.89
+N frost-exposed 2008-2019 F14_pred est 0.032 (-0.095, 0.159) n 9510 sp 1355 mean 2.63
+N frost-exposed 2008-2019 F14_cost est 0.509 (0.410, 0.608) n 9510 sp 1355 mean -0.69
+N frost-exposed 2008-2019 F14_costp est 0.456 (0.401, 0.510) n 9510 sp 1355 mean -0.26
+N frost-exposed 2008-2019 T14_act est -0.192 (-0.318, -0.065) n 9510 sp 1355 mean 4.77
+N frost-exposed 2008-2019 T14_mean est 0.398 (0.249, 0.548) n 9510 sp 1355 mean 3.89
+N frost-exposed 2008-2019 T14_pred est -0.168 (-0.310, -0.025) n 9510 sp 1355 mean 4.18
+N frost-exposed 2008-2019 T14_cost est -0.590 (-0.707, -0.473) n 9510 sp 1355 mean 0.89
+N frost-exposed 2008-2019 T14_costp est -0.566 (-0.638, -0.494) n 9510 sp 1355 mean 0.29
+N frost-exposed 2008-2019 cru_act est -0.021 (-0.118, 0.076) n 9510 sp 1355 mean 4.12
+N frost-exposed 2008-2019 cru_mean est 0.562 (0.442, 0.682) n 9510 sp 1355 mean 3.30
+N frost-exposed 2008-2019 cru_pred est -0.027 (-0.150, 0.096) n 9510 sp 1355 mean 3.56
+N frost-exposed 2008-2019 cru_cost est -0.583 (-0.671, -0.494) n 9510 sp 1355 mean 0.82
+N frost-exposed 2008-2019 cru_costp est -0.589 (-0.655, -0.522) n 9510 sp 1355 mean 0.26
+N frost-exposed 2008-2019 lastfrost est -1.031 (-2.359, 0.296) n 9337 sp 1341 mean 100.15
+N frost-exposed 2008-2019 margin est -1.856 (-3.244, -0.469) n 9337 sp 1341 mean -7.56
+N frost-exposed 2008-2019 margin_mean est 1.031 (-0.296, 2.359) n 9337 sp 1341 mean -11.92
+N frost-exposed 2020-2025 units 51398 species 1842
+N frost-exposed 2020-2025 q10 est -3.275 (-3.778, -2.772) n 51398 sp 1842 mean -24.37
+N frost-exposed 2020-2025 F30_act est 0.196 (0.023, 0.370) n 51398 sp 1842 mean 4.86
+N frost-exposed 2020-2025 F30_mean est -0.501 (-0.652, -0.350) n 51398 sp 1842 mean 4.91
+N frost-exposed 2020-2025 F30_pred est 0.153 (-0.013, 0.319) n 51398 sp 1842 mean 4.86
+N frost-exposed 2020-2025 F30_cost est 0.697 (0.606, 0.789) n 51398 sp 1842 mean -0.05
+N frost-exposed 2020-2025 F30_costp est 0.654 (0.605, 0.703) n 51398 sp 1842 mean -0.04
+N frost-exposed 2020-2025 H30_act est 0.122 (0.022, 0.223) n 51398 sp 1842 mean 2.11
+N frost-exposed 2020-2025 H30_mean est -0.277 (-0.361, -0.193) n 51398 sp 1842 mean 2.11
+N frost-exposed 2020-2025 H30_pred est 0.074 (-0.022, 0.170) n 51398 sp 1842 mean 2.08
+N frost-exposed 2020-2025 H30_cost est 0.399 (0.337, 0.462) n 51398 sp 1842 mean -0.00
+N frost-exposed 2020-2025 H30_costp est 0.351 (0.314, 0.388) n 51398 sp 1842 mean -0.03
+N frost-exposed 2020-2025 F14_act est 0.008 (-0.095, 0.111) n 51398 sp 1842 mean 2.86
+N frost-exposed 2020-2025 F14_mean est -0.368 (-0.459, -0.277) n 51398 sp 1842 mean 2.97
+N frost-exposed 2020-2025 F14_pred est -0.008 (-0.109, 0.093) n 51398 sp 1842 mean 2.94
+N frost-exposed 2020-2025 F14_cost est 0.376 (0.311, 0.442) n 51398 sp 1842 mean -0.11
+N frost-exposed 2020-2025 F14_costp est 0.360 (0.316, 0.404) n 51398 sp 1842 mean -0.04
+N frost-exposed 2020-2025 T14_act est 0.032 (-0.086, 0.149) n 51398 sp 1842 mean 3.93
+N frost-exposed 2020-2025 T14_mean est 0.506 (0.410, 0.601) n 51398 sp 1842 mean 3.75
+N frost-exposed 2020-2025 T14_pred est 0.050 (-0.066, 0.166) n 51398 sp 1842 mean 3.78
+N frost-exposed 2020-2025 T14_cost est -0.474 (-0.550, -0.398) n 51398 sp 1842 mean 0.18
+N frost-exposed 2020-2025 T14_costp est -0.456 (-0.511, -0.401) n 51398 sp 1842 mean 0.02
+N frost-exposed 2020-2025 cru_act est 0.094 (-0.003, 0.192) n 51398 sp 1842 mean 3.28
+N frost-exposed 2020-2025 cru_mean est 0.581 (0.497, 0.664) n 51398 sp 1842 mean 3.14
+N frost-exposed 2020-2025 cru_pred est 0.137 (0.033, 0.241) n 51398 sp 1842 mean 3.14
+N frost-exposed 2020-2025 cru_cost est -0.486 (-0.530, -0.443) n 51398 sp 1842 mean 0.14
+N frost-exposed 2020-2025 cru_costp est -0.444 (-0.477, -0.411) n 51398 sp 1842 mean 0.01
+N frost-exposed 2020-2025 lastfrost est -0.476 (-1.473, 0.520) n 50869 sp 1842 mean 107.88
+N frost-exposed 2020-2025 margin est -2.825 (-3.993, -1.656) n 50869 sp 1842 mean -16.91
+N frost-exposed 2020-2025 margin_mean est 0.476 (-0.520, 1.473) n 50869 sp 1842 mean -15.96
+placebo cost [-0.0022 -0.023   0.019 ]

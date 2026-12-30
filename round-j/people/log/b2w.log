@@ -1,0 +1,92 @@
+petal_length value equals mean of log low, high: 0.28  equals log of arithmetic mid: 0.137  span 0: 0.086
+flower_diameter value equals mean of log low, high: 0.089  equals log of arithmetic mid: 0.044  span 0: 0.032
+seed_length value equals mean of log low, high: 0.202  equals log of arithmetic mid: 0.126  span 0: 0.09
+leaf_length value equals mean of log low, high: 0.662  equals log of arithmetic mid: 0.085  span 0: 0.069
+fruit_length value equals mean of log low, high: 0.358  equals log of arithmetic mid: 0.159  span 0: 0.102
+n_flowers value equals mean of log low, high: 0.06  equals log of arithmetic mid: 0.256  span 0: 0.054
+                                                test            trait      n  genera      b     se       z
+0                    species value (as in the table)     petal_length  28687    2317 -0.066  0.015  -4.347
+1                geometric midpoint of printed range     petal_length  28687    2317 -0.066  0.015  -4.353
+2               arithmetic midpoint of printed range     petal_length  28687    2317 -0.053  0.014  -3.731
+3                                        printed low     petal_length  28687    2317 -0.120  0.018  -6.754
+4                                       printed high     petal_length  28687    2317 -0.004  0.012  -0.363
+5      species with a single printed value (no span)     petal_length   8006    1035 -0.042  0.021  -2.038
+6                        species with a printed span     petal_length  19840    1849 -0.091  0.016  -5.575
+7                  geometric midpoint, span in model     petal_length  28687    2317 -0.062  0.014  -4.335
+8                        printed high, span in model     petal_length  28687    2317 -0.062  0.014  -4.335
+9                          low and high jointly: low     petal_length  28687    2317 -0.630  0.046 -13.718
+10                        low and high jointly: high     petal_length  28687    2317  0.570  0.044  12.846
+11   y = printed low (doublings); x = log2 countries     petal_length  28687    2317 -0.050  0.007  -7.443
+12  y = printed high (doublings); x = log2 countries     petal_length  28687    2317 -0.002  0.005  -0.364
+13                    annuals (floras): printed high     petal_length   2005     270 -0.086  0.045  -1.901
+14             annuals (floras): arithmetic midpoint     petal_length   2005     270 -0.153  0.042  -3.624
+15                         WCVP annual: printed high     petal_length   2314     283 -0.144  0.039  -3.656
+16                          WCVP annual: printed low     petal_length   2314     283 -0.287  0.036  -7.923
+17                 WCVP annual: single printed value     petal_length    326      66 -0.329  0.130  -2.524
+18                     WCVP not annual: printed high     petal_length  26193    2178  0.021  0.011   1.888
+19                    WCVP not annual: species value     petal_length  26193    2178 -0.037  0.012  -3.025
+20                   species value (as in the table)  flower_diameter   8586     850 -0.030  0.022  -1.336
+21               geometric midpoint of printed range  flower_diameter   8586     850 -0.030  0.022  -1.335
+22              arithmetic midpoint of printed range  flower_diameter   8586     850 -0.020  0.022  -0.923
+23                                       printed low  flower_diameter   8586     850 -0.072  0.023  -3.146
+24                                      printed high  flower_diameter   8586     850  0.015  0.021   0.737
+25     species with a single printed value (no span)  flower_diameter   2773     476 -0.032  0.030  -1.061
+26                       species with a printed span  flower_diameter   5436     537 -0.057  0.037  -1.544
+27                 geometric midpoint, span in model  flower_diameter   8586     850 -0.032  0.024  -1.307
+28                       printed high, span in model  flower_diameter   8586     850 -0.032  0.024  -1.307
+29                         low and high jointly: low  flower_diameter   8586     850 -0.497  0.042 -11.716
+30                        low and high jointly: high  flower_diameter   8586     850  0.465  0.042  10.966
+31   y = printed low (doublings); x = log2 countries  flower_diameter   8586     850 -0.031  0.010  -3.102
+32  y = printed high (doublings); x = log2 countries  flower_diameter   8586     850  0.007  0.009   0.741
+33                   species value (as in the table)      seed_length  19975    1852 -0.071  0.024  -3.000
+34               geometric midpoint of printed range      seed_length  19975    1852 -0.071  0.024  -2.996
+35              arithmetic midpoint of printed range      seed_length  19975    1852 -0.064  0.023  -2.765
+36                                       printed low      seed_length  19975    1852 -0.119  0.025  -4.712
+37                                      printed high      seed_length  19975    1852 -0.015  0.021  -0.726
+38     species with a single printed value (no span)      seed_length   8354    1055 -0.046  0.023  -1.960
+39                       species with a printed span      seed_length  10843    1223 -0.127  0.036  -3.496
+40                 geometric midpoint, span in model      seed_length  19975    1852 -0.070  0.025  -2.829
+41                       printed high, span in model      seed_length  19975    1852 -0.070  0.025  -2.829
+42                         low and high jointly: low      seed_length  19975    1852 -0.560  0.056  -9.989
+43                        low and high jointly: high      seed_length  19975    1852  0.490  0.048  10.189
+44   y = printed low (doublings); x = log2 countries      seed_length  19975    1852 -0.029  0.005  -5.452
+45  y = printed high (doublings); x = log2 countries      seed_length  19975    1852 -0.004  0.005  -0.740
+46                   species value (as in the table)      leaf_length  69679    4478  0.086  0.009   9.512
+47               geometric midpoint of printed range      leaf_length  69679    4478  0.086  0.009   9.527
+48              arithmetic midpoint of printed range      leaf_length  69679    4478  0.114  0.009  11.999
+49                                       printed low      leaf_length  69679    4478  0.023  0.008   2.880
+50                                      printed high      leaf_length  69679    4478  0.146  0.010  15.011
+51     species with a single printed value (no span)      leaf_length   6285     887  0.117  0.015   7.959
+52                       species with a printed span      leaf_length  62431    4173  0.088  0.009   9.635
+53                 geometric midpoint, span in model      leaf_length  69679    4478  0.122  0.010  12.493
+54                       printed high, span in model      leaf_length  69679    4478  0.122  0.010  12.493
+55                         low and high jointly: low      leaf_length  69679    4478 -0.249  0.018 -13.779
+56                        low and high jointly: high      leaf_length  69679    4478  0.371  0.018  21.016
+57   y = printed low (doublings); x = log2 countries      leaf_length  69679    4478  0.020  0.007   2.907
+58  y = printed high (doublings); x = log2 countries      leaf_length  69679    4478  0.103  0.006  16.973
+59                   species value (as in the table)     fruit_length  36228    3071  0.002  0.013   0.170
+60               geometric midpoint of printed range     fruit_length  36228    3071  0.002  0.013   0.174
+61              arithmetic midpoint of printed range     fruit_length  36228    3071  0.013  0.013   0.967
+62                                       printed low     fruit_length  36228    3071 -0.051  0.012  -4.268
+63                                      printed high     fruit_length  36228    3071  0.055  0.014   3.976
+64     species with a single printed value (no span)     fruit_length   9524    1336  0.030  0.021   1.422
+65                       species with a printed span     fruit_length  25637    2450 -0.013  0.016  -0.778
+66                 geometric midpoint, span in model     fruit_length  36228    3071  0.003  0.013   0.193
+67                       printed high, span in model     fruit_length  36228    3071  0.003  0.013   0.193
+68                         low and high jointly: low     fruit_length  36228    3071 -0.527  0.027 -19.763
+69                        low and high jointly: high     fruit_length  36228    3071  0.531  0.029  18.604
+70   y = printed low (doublings); x = log2 countries     fruit_length  36228    3071 -0.021  0.005  -4.104
+71  y = printed high (doublings); x = log2 countries     fruit_length  36228    3071  0.023  0.005   4.190
+72                   species value (as in the table)        n_flowers  26942    2156  0.088  0.012   7.388
+73               geometric midpoint of printed range        n_flowers  26942    2156  0.072  0.012   6.078
+74              arithmetic midpoint of printed range        n_flowers  26942    2156  0.087  0.012   7.336
+75                                       printed low        n_flowers  26942    2156  0.026  0.011   2.412
+76                                      printed high        n_flowers  26942    2156  0.101  0.011   9.141
+77     species with a single printed value (no span)        n_flowers   4885     758  0.041  0.016   2.597
+78                       species with a printed span        n_flowers  21397    1819  0.103  0.016   6.560
+79                 geometric midpoint, span in model        n_flowers  26942    2156  0.071  0.012   6.048
+80                       printed high, span in model        n_flowers  26942    2156  0.071  0.012   6.048
+81                         low and high jointly: low        n_flowers  26942    2156 -0.128  0.017  -7.717
+82                        low and high jointly: high        n_flowers  26942    2156  0.199  0.016  12.290
+83   y = printed low (doublings); x = log2 countries        n_flowers  26942    2156  0.024  0.010   2.418
+84  y = printed high (doublings); x = log2 countries        n_flowers  26942    2156  0.094  0.010   9.241

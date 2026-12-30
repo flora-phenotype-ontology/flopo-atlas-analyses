@@ -1,0 +1,209 @@
+test	term	est	lo	hi	n	species	clusters	outcome
+N own windows, species x cell effects	anomT	-3.1329	-3.4186	-2.8472	260675	5442	846	on
+N own windows, species x cell effects	AxE	-0.0247	-0.2523	0.2028	260675	5442	846	on
+N own windows, species x cell effects	A9	-0.0971	-0.4404	0.2461	260675	5442	846	on
+N own windows, species x cell effects	A9xE	-0.2192	-0.4100	-0.0285	260675	5442	846	on
+N own windows + cell-year effects	anomT	-2.1527	-2.4360	-1.8694	260675	5442	846	on
+N own windows + cell-year effects	AxE	0.0092	-0.2608	0.2792	260675	5442	846	on
+N own windows + cell-year effects	A9	0.0317	-0.2065	0.2698	260675	5442	846	on
+N own windows + cell-year effects	A9xE	-0.4828	-0.6477	-0.3180	260675	5442	846	on
+N own onset window only, species x cell effects	anomT	-3.1671	-3.4715	-2.8626	260675	5442	846	on
+N own onset window only, species x cell effects	AxE	-0.1245	-0.3815	0.1326	260675	5442	846	on
+N own windows + cell-year effects + community T x earliness	AxE	0.3536	0.1632	0.5441	260675	5442	846	on
+N own windows + cell-year effects + community T x earliness	A9xE	-0.0583	-0.1971	0.0806	260675	5442	846	on
+N own windows + cell-year effects + community T x earliness	TcxE	-1.3456	-1.6817	-1.0095	260675	5442	846	on
+N own windows, species x cell effects	anomT	-1.1521	-1.5050	-0.7992	260675	5442	846	en
+N own windows, species x cell effects	AxE	-0.4687	-0.6390	-0.2984	260675	5442	846	en
+N own windows, species x cell effects	A9	-2.0583	-2.4053	-1.7113	260675	5442	846	en
+N own windows, species x cell effects	A9xE	0.7684	0.5993	0.9376	260675	5442	846	en
+N own windows + cell-year effects	anomT	-0.5212	-0.7495	-0.2929	260675	5442	846	en
+N own windows + cell-year effects	AxE	-0.1424	-0.3174	0.0326	260675	5442	846	en
+N own windows + cell-year effects	A9	-1.3023	-1.7179	-0.8866	260675	5442	846	en
+N own windows + cell-year effects	A9xE	0.5789	0.3936	0.7642	260675	5442	846	en
+N own onset window only, species x cell effects	anomT	-1.9568	-2.3289	-1.5847	260675	5442	846	en
+N own onset window only, species x cell effects	AxE	-0.0020	-0.1431	0.1391	260675	5442	846	en
+N own windows + cell-year effects + community T x earliness	AxE	0.0076	-0.1526	0.1677	260675	5442	846	en
+N own windows + cell-year effects + community T x earliness	A9xE	0.7637	0.5593	0.9681	260675	5442	846	en
+N own windows + cell-year effects + community T x earliness	TcxE	-0.5859	-0.8423	-0.3294	260675	5442	846	en
+N own windows, species x cell effects	anomT	1.9808	1.6054	2.3562	260675	5442	846	dur
+N own windows, species x cell effects	AxE	-0.4439	-0.6638	-0.2241	260675	5442	846	dur
+N own windows, species x cell effects	A9	-1.9611	-2.4218	-1.5005	260675	5442	846	dur
+N own windows, species x cell effects	A9xE	0.9877	0.7600	1.2153	260675	5442	846	dur
+N own windows + cell-year effects	anomT	1.6315	1.3085	1.9545	260675	5442	846	dur
+N own windows + cell-year effects	AxE	-0.1516	-0.4113	0.1082	260675	5442	846	dur
+N own windows + cell-year effects	A9	-1.3340	-1.7704	-0.8975	260675	5442	846	dur
+N own windows + cell-year effects	A9xE	1.0617	0.8502	1.2732	260675	5442	846	dur
+N own onset window only, species x cell effects	anomT	1.2102	0.8132	1.6073	260675	5442	846	dur
+N own onset window only, species x cell effects	AxE	0.1224	-0.1120	0.3569	260675	5442	846	dur
+N own windows + cell-year effects + community T x earliness	AxE	-0.3460	-0.5565	-0.1356	260675	5442	846	dur
+N own windows + cell-year effects + community T x earliness	A9xE	0.8220	0.5958	1.0481	260675	5442	846	dur
+N own windows + cell-year effects + community T x earliness	TcxE	0.7598	0.4082	1.1113	260675	5442	846	dur
+N own windows, species x cell effects	anomT	1.8861	1.5458	2.2265	260675	5442	846	dur10
+N own windows, species x cell effects	AxE	-0.3465	-0.5672	-0.1258	260675	5442	846	dur10
+N own windows, species x cell effects	A9	-1.8136	-2.2431	-1.3842	260675	5442	846	dur10
+N own windows, species x cell effects	A9xE	0.8103	0.5965	1.0242	260675	5442	846	dur10
+N own windows + cell-year effects	anomT	1.5345	1.2097	1.8593	260675	5442	846	dur10
+N own windows + cell-year effects	AxE	-0.1061	-0.3752	0.1631	260675	5442	846	dur10
+N own windows + cell-year effects	A9	-1.2873	-1.6818	-0.8928	260675	5442	846	dur10
+N own windows + cell-year effects	A9xE	0.8665	0.6533	1.0798	260675	5442	846	dur10
+N own onset window only, species x cell effects	anomT	1.1751	0.8148	1.5353	260675	5442	846	dur10
+N own onset window only, species x cell effects	AxE	0.1282	-0.1027	0.3590	260675	5442	846	dur10
+N own windows + cell-year effects + community T x earliness	AxE	-0.3190	-0.5377	-0.1003	260675	5442	846	dur10
+N own windows + cell-year effects + community T x earliness	A9xE	0.6040	0.3726	0.8355	260675	5442	846	dur10
+N own windows + cell-year effects + community T x earliness	TcxE	0.8320	0.4981	1.1658	260675	5442	846	dur10
+NAm own windows, species x cell effects	anomT	-3.2217	-3.6362	-2.8073	163535	3953	418	on
+NAm own windows, species x cell effects	AxE	0.0068	-0.2899	0.3036	163535	3953	418	on
+NAm own windows, species x cell effects	A9	0.1161	-0.4442	0.6764	163535	3953	418	on
+NAm own windows, species x cell effects	A9xE	-0.3492	-0.6003	-0.0981	163535	3953	418	on
+NAm own windows + cell-year effects	anomT	-2.0940	-2.5410	-1.6471	163535	3953	418	on
+NAm own windows + cell-year effects	AxE	0.0681	-0.2982	0.4345	163535	3953	418	on
+NAm own windows + cell-year effects	A9	0.2543	-0.0653	0.5740	163535	3953	418	on
+NAm own windows + cell-year effects	A9xE	-0.5956	-0.8136	-0.3776	163535	3953	418	on
+NAm own onset window only, species x cell effects	anomT	-3.1699	-3.6087	-2.7310	163535	3953	418	on
+NAm own onset window only, species x cell effects	AxE	-0.1635	-0.5038	0.1769	163535	3953	418	on
+NAm own windows + cell-year effects + community T x earliness	AxE	0.4420	0.1923	0.6918	163535	3953	418	on
+NAm own windows + cell-year effects + community T x earliness	A9xE	-0.1050	-0.2813	0.0714	163535	3953	418	on
+NAm own windows + cell-year effects + community T x earliness	TcxE	-1.6085	-2.0688	-1.1481	163535	3953	418	on
+NAm own windows, species x cell effects	anomT	-1.7937	-2.1994	-1.3879	163535	3953	418	en
+NAm own windows, species x cell effects	AxE	-0.5930	-0.8120	-0.3741	163535	3953	418	en
+NAm own windows, species x cell effects	A9	-1.7015	-2.1488	-1.2541	163535	3953	418	en
+NAm own windows, species x cell effects	A9xE	0.7637	0.5425	0.9849	163535	3953	418	en
+NAm own windows + cell-year effects	anomT	-0.6739	-0.9635	-0.3843	163535	3953	418	en
+NAm own windows + cell-year effects	AxE	-0.0086	-0.2274	0.2103	163535	3953	418	en
+NAm own windows + cell-year effects	A9	-0.7321	-1.2484	-0.2158	163535	3953	418	en
+NAm own windows + cell-year effects	A9xE	0.5018	0.2569	0.7466	163535	3953	418	en
+NAm own onset window only, species x cell effects	anomT	-2.4364	-2.9015	-1.9712	163535	3953	418	en
+NAm own onset window only, species x cell effects	AxE	-0.1291	-0.3259	0.0677	163535	3953	418	en
+NAm own windows + cell-year effects + community T x earliness	AxE	0.1125	-0.0925	0.3175	163535	3953	418	en
+NAm own windows + cell-year effects + community T x earliness	A9xE	0.6607	0.4059	0.9154	163535	3953	418	en
+NAm own windows + cell-year effects + community T x earliness	TcxE	-0.5209	-0.8652	-0.1767	163535	3953	418	en
+NAm own windows, species x cell effects	anomT	1.4281	0.9529	1.9032	163535	3953	418	dur
+NAm own windows, species x cell effects	AxE	-0.5998	-0.8720	-0.3277	163535	3953	418	dur
+NAm own windows, species x cell effects	A9	-1.8176	-2.5336	-1.1016	163535	3953	418	dur
+NAm own windows, species x cell effects	A9xE	1.1129	0.8200	1.4057	163535	3953	418	dur
+NAm own windows + cell-year effects	anomT	1.4201	0.9857	1.8546	163535	3953	418	dur
+NAm own windows + cell-year effects	AxE	-0.0767	-0.4234	0.2700	163535	3953	418	dur
+NAm own windows + cell-year effects	A9	-0.9865	-1.5508	-0.4222	163535	3953	418	dur
+NAm own windows + cell-year effects	A9xE	1.0974	0.8220	1.3727	163535	3953	418	dur
+NAm own onset window only, species x cell effects	anomT	0.7335	0.2059	1.2611	163535	3953	418	dur
+NAm own onset window only, species x cell effects	AxE	0.0344	-0.2424	0.3112	163535	3953	418	dur
+NAm own windows + cell-year effects + community T x earliness	AxE	-0.3295	-0.6034	-0.0556	163535	3953	418	dur
+NAm own windows + cell-year effects + community T x earliness	A9xE	0.7656	0.4811	1.0501	163535	3953	418	dur
+NAm own windows + cell-year effects + community T x earliness	TcxE	1.0875	0.6332	1.5418	163535	3953	418	dur
+NAm own windows, species x cell effects	anomT	1.3789	0.9456	1.8122	163535	3953	418	dur10
+NAm own windows, species x cell effects	AxE	-0.4810	-0.7536	-0.2083	163535	3953	418	dur10
+NAm own windows, species x cell effects	A9	-1.6731	-2.3499	-0.9963	163535	3953	418	dur10
+NAm own windows, species x cell effects	A9xE	0.8513	0.5733	1.1293	163535	3953	418	dur10
+NAm own windows + cell-year effects	anomT	1.2648	0.8084	1.7212	163535	3953	418	dur10
+NAm own windows + cell-year effects	AxE	-0.0530	-0.4120	0.3059	163535	3953	418	dur10
+NAm own windows + cell-year effects	A9	-0.9972	-1.5105	-0.4838	163535	3953	418	dur10
+NAm own windows + cell-year effects	A9xE	0.8394	0.5666	1.1123	163535	3953	418	dur10
+NAm own onset window only, species x cell effects	anomT	0.7442	0.2724	1.2160	163535	3953	418	dur10
+NAm own onset window only, species x cell effects	AxE	0.0221	-0.2500	0.2941	163535	3953	418	dur10
+NAm own windows + cell-year effects + community T x earliness	AxE	-0.3067	-0.5886	-0.0248	163535	3953	418	dur10
+NAm own windows + cell-year effects + community T x earliness	A9xE	0.5066	0.2143	0.7989	163535	3953	418	dur10
+NAm own windows + cell-year effects + community T x earliness	TcxE	1.0912	0.6593	1.5231	163535	3953	418	dur10
+Eur own windows, species x cell effects	anomT	-2.9141	-3.2333	-2.5948	91327	1753	348	on
+Eur own windows, species x cell effects	AxE	0.0717	-0.1683	0.3116	91327	1753	348	on
+Eur own windows, species x cell effects	A9	-0.2452	-0.5477	0.0574	91327	1753	348	on
+Eur own windows, species x cell effects	A9xE	-0.0541	-0.2449	0.1367	91327	1753	348	on
+Eur own windows + cell-year effects	anomT	-2.4617	-2.8166	-2.1069	91327	1753	348	on
+Eur own windows + cell-year effects	AxE	-0.0443	-0.3092	0.2207	91327	1753	348	on
+Eur own windows + cell-year effects	A9	-0.2602	-0.6143	0.0939	91327	1753	348	on
+Eur own windows + cell-year effects	A9xE	-0.2524	-0.4370	-0.0679	91327	1753	348	on
+Eur own onset window only, species x cell effects	anomT	-3.0104	-3.3279	-2.6929	91327	1753	348	on
+Eur own onset window only, species x cell effects	AxE	0.0519	-0.1661	0.2699	91327	1753	348	on
+Eur own windows + cell-year effects + community T x earliness	AxE	0.1569	-0.1042	0.4180	91327	1753	348	on
+Eur own windows + cell-year effects + community T x earliness	A9xE	0.0413	-0.1486	0.2311	91327	1753	348	on
+Eur own windows + cell-year effects + community T x earliness	TcxE	-0.9433	-1.2896	-0.5969	91327	1753	348	on
+Eur own windows, species x cell effects	anomT	-0.0968	-0.6714	0.4778	91327	1753	348	en
+Eur own windows, species x cell effects	AxE	-0.3682	-0.6594	-0.0770	91327	1753	348	en
+Eur own windows, species x cell effects	A9	-2.7412	-3.2636	-2.2189	91327	1753	348	en
+Eur own windows, species x cell effects	A9xE	0.6189	0.3436	0.8942	91327	1753	348	en
+Eur own windows + cell-year effects	anomT	-0.2909	-0.6644	0.0826	91327	1753	348	en
+Eur own windows + cell-year effects	AxE	-0.4499	-0.7228	-0.1769	91327	1753	348	en
+Eur own windows + cell-year effects	A9	-2.3895	-3.0056	-1.7735	91327	1753	348	en
+Eur own windows + cell-year effects	A9xE	0.7169	0.4285	1.0054	91327	1753	348	en
+Eur own onset window only, species x cell effects	anomT	-1.1524	-1.7009	-0.6039	91327	1753	348	en
+Eur own onset window only, species x cell effects	AxE	-0.0205	-0.2374	0.1963	91327	1753	348	en
+Eur own windows + cell-year effects + community T x earliness	AxE	-0.2777	-0.5165	-0.0390	91327	1753	348	en
+Eur own windows + cell-year effects + community T x earliness	A9xE	0.9683	0.6280	1.3086	91327	1753	348	en
+Eur own windows + cell-year effects + community T x earliness	TcxE	-0.8073	-1.2533	-0.3612	91327	1753	348	en
+Eur own windows, species x cell effects	anomT	2.8173	2.2585	3.3760	91327	1753	348	dur
+Eur own windows, species x cell effects	AxE	-0.4399	-0.7374	-0.1424	91327	1753	348	dur
+Eur own windows, species x cell effects	A9	-2.4961	-3.0016	-1.9905	91327	1753	348	dur
+Eur own windows, species x cell effects	A9xE	0.6730	0.3778	0.9682	91327	1753	348	dur
+Eur own windows + cell-year effects	anomT	2.1708	1.6748	2.6668	91327	1753	348	dur
+Eur own windows + cell-year effects	AxE	-0.4056	-0.6867	-0.1245	91327	1753	348	dur
+Eur own windows + cell-year effects	A9	-2.1294	-2.7770	-1.4817	91327	1753	348	dur
+Eur own windows + cell-year effects	A9xE	0.9693	0.6978	1.2409	91327	1753	348	dur
+Eur own onset window only, species x cell effects	anomT	1.8580	1.3447	2.3713	91327	1753	348	dur
+Eur own onset window only, species x cell effects	AxE	-0.0724	-0.3254	0.1805	91327	1753	348	dur
+Eur own windows + cell-year effects + community T x earliness	AxE	-0.4346	-0.7049	-0.1643	91327	1753	348	dur
+Eur own windows + cell-year effects + community T x earliness	A9xE	0.9270	0.6252	1.2288	91327	1753	348	dur
+Eur own windows + cell-year effects + community T x earliness	TcxE	0.1360	-0.2834	0.5554	91327	1753	348	dur
+Eur own windows, species x cell effects	anomT	2.7079	2.1993	3.2165	91327	1753	348	dur10
+Eur own windows, species x cell effects	AxE	-0.3137	-0.6159	-0.0115	91327	1753	348	dur10
+Eur own windows, species x cell effects	A9	-2.1989	-2.6652	-1.7325	91327	1753	348	dur10
+Eur own windows, species x cell effects	A9xE	0.6331	0.3414	0.9247	91327	1753	348	dur10
+Eur own windows + cell-year effects	anomT	2.0399	1.5785	2.5014	91327	1753	348	dur10
+Eur own windows + cell-year effects	AxE	-0.3546	-0.6539	-0.0553	91327	1753	348	dur10
+Eur own windows + cell-year effects	A9	-1.8882	-2.4920	-1.2844	91327	1753	348	dur10
+Eur own windows + cell-year effects	A9xE	0.9079	0.5905	1.2254	91327	1753	348	dur10
+Eur own onset window only, species x cell effects	anomT	1.8636	1.3995	2.3276	91327	1753	348	dur10
+Eur own onset window only, species x cell effects	AxE	0.0287	-0.2399	0.2973	91327	1753	348	dur10
+Eur own windows + cell-year effects + community T x earliness	AxE	-0.4129	-0.7177	-0.1082	91327	1753	348	dur10
+Eur own windows + cell-year effects + community T x earliness	A9xE	0.8228	0.5048	1.1408	91327	1753	348	dur10
+Eur own windows + cell-year effects + community T x earliness	TcxE	0.2734	-0.1150	0.6618	91327	1753	348	dur10
+S own windows, species x cell effects	anomT	-2.1874	-4.2367	-0.1380	22435	2119	177	on
+S own windows, species x cell effects	AxE	-0.8683	-1.7349	-0.0017	22435	2119	177	on
+S own windows, species x cell effects	A9	-3.4973	-5.3373	-1.6572	22435	2119	177	on
+S own windows, species x cell effects	A9xE	0.8899	0.1735	1.6063	22435	2119	177	on
+S own windows + cell-year effects	anomT	-2.3167	-4.5698	-0.0635	22435	2119	177	on
+S own windows + cell-year effects	AxE	-0.6898	-1.4453	0.0657	22435	2119	177	on
+S own windows + cell-year effects	A9	-2.6212	-4.5839	-0.6585	22435	2119	177	on
+S own windows + cell-year effects	A9xE	0.4192	-0.1273	0.9656	22435	2119	177	on
+S own onset window only, species x cell effects	anomT	-3.9001	-6.3043	-1.4959	22435	2119	177	on
+S own onset window only, species x cell effects	AxE	-0.5423	-1.3619	0.2773	22435	2119	177	on
+S own windows + cell-year effects + community T x earliness	AxE	-0.8702	-1.6824	-0.0580	22435	2119	177	on
+S own windows + cell-year effects + community T x earliness	A9xE	0.0449	-0.3319	0.4218	22435	2119	177	on
+S own windows + cell-year effects + community T x earliness	TcxE	1.2174	-0.1117	2.5466	22435	2119	177	on
+S own windows, species x cell effects	anomT	-1.6992	-3.0173	-0.3810	22435	2119	177	en
+S own windows, species x cell effects	AxE	0.2484	-0.2746	0.7713	22435	2119	177	en
+S own windows, species x cell effects	A9	-5.4299	-7.1195	-3.7403	22435	2119	177	en
+S own windows, species x cell effects	A9xE	0.4153	-0.0232	0.8538	22435	2119	177	en
+S own windows + cell-year effects	anomT	-1.6495	-2.8242	-0.4749	22435	2119	177	en
+S own windows + cell-year effects	AxE	0.7292	0.3068	1.1517	22435	2119	177	en
+S own windows + cell-year effects	A9	-3.0696	-5.2773	-0.8620	22435	2119	177	en
+S own windows + cell-year effects	A9xE	-0.0360	-0.5117	0.4397	22435	2119	177	en
+S own onset window only, species x cell effects	anomT	-4.6168	-6.0500	-3.1835	22435	2119	177	en
+S own onset window only, species x cell effects	AxE	0.3182	-0.1124	0.7488	22435	2119	177	en
+S own windows + cell-year effects + community T x earliness	AxE	0.7053	0.3261	1.0846	22435	2119	177	en
+S own windows + cell-year effects + community T x earliness	A9xE	-0.0856	-0.5441	0.3729	22435	2119	177	en
+S own windows + cell-year effects + community T x earliness	TcxE	0.1613	-1.1630	1.4855	22435	2119	177	en
+S own windows, species x cell effects	anomT	0.4882	-2.0584	3.0348	22435	2119	177	dur
+S own windows, species x cell effects	AxE	1.1167	0.0804	2.1530	22435	2119	177	dur
+S own windows, species x cell effects	A9	-1.9327	-3.8905	0.0252	22435	2119	177	dur
+S own windows, species x cell effects	A9xE	-0.4746	-1.1554	0.2062	22435	2119	177	dur
+S own windows + cell-year effects	anomT	0.6672	-1.7415	3.0759	22435	2119	177	dur
+S own windows + cell-year effects	AxE	1.4190	0.4921	2.3460	22435	2119	177	dur
+S own windows + cell-year effects	A9	-0.4485	-2.6050	1.7080	22435	2119	177	dur
+S own windows + cell-year effects	A9xE	-0.4552	-1.2457	0.3353	22435	2119	177	dur
+S own onset window only, species x cell effects	anomT	-0.7167	-2.8229	1.3895	22435	2119	177	dur
+S own onset window only, species x cell effects	AxE	0.8605	-0.2531	1.9740	22435	2119	177	dur
+S own windows + cell-year effects + community T x earliness	AxE	1.5755	0.7208	2.4302	22435	2119	177	dur
+S own windows + cell-year effects + community T x earliness	A9xE	-0.1305	-0.7072	0.4462	22435	2119	177	dur
+S own windows + cell-year effects + community T x earliness	TcxE	-1.0562	-3.2015	1.0891	22435	2119	177	dur
+S own windows, species x cell effects	anomT	-0.0176	-2.6582	2.6230	22435	2119	177	dur10
+S own windows, species x cell effects	AxE	1.1234	0.0811	2.1656	22435	2119	177	dur10
+S own windows, species x cell effects	A9	-1.6268	-3.5133	0.2597	22435	2119	177	dur10
+S own windows, species x cell effects	A9xE	-0.4604	-1.2945	0.3736	22435	2119	177	dur10
+S own windows + cell-year effects	anomT	-0.0818	-2.4916	2.3281	22435	2119	177	dur10
+S own windows + cell-year effects	AxE	1.3836	0.4825	2.2846	22435	2119	177	dur10
+S own windows + cell-year effects	A9	-0.0093	-1.9197	1.9011	22435	2119	177	dur10
+S own windows + cell-year effects	A9xE	-0.5145	-1.2276	0.1987	22435	2119	177	dur10
+S own onset window only, species x cell effects	anomT	-1.0481	-3.2226	1.1264	22435	2119	177	dur10
+S own onset window only, species x cell effects	AxE	0.8802	-0.1213	1.8816	22435	2119	177	dur10
+S own windows + cell-year effects + community T x earliness	AxE	1.3725	0.5212	2.2238	22435	2119	177	dur10
+S own windows + cell-year effects + community T x earliness	A9xE	-0.5375	-1.2373	0.1623	22435	2119	177	dur10
+S own windows + cell-year effects + community T x earliness	TcxE	0.0749	-1.8096	1.9594	22435	2119	177	dur10

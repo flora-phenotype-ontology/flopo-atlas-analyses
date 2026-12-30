@@ -1,0 +1,18 @@
+all 4 14778
+all 6 6046
+all 8 2448
+foc 4 4316
+foc 6 2043
+wfo 4 4289
+fna 4 1786
+/mnt/data2/leechuck/paper-g/f/morphospace/05_saturation.py:35: RuntimeWarning: invalid value encountered in scalar divide
+  null_family_source=a.mean(), ratio=obs[c][0] / a.mean(), ratio_lo=obs[c][0] / np.percentile(a, 97.5), ratio_hi=obs[c][0] / max(np.percentile(a, 2.5), 1e-9), p_more=float((a >= obs[c][0]).mean()), p_fewer=float((a <= obs[c][0]).mean()),
+afr 4 3327
+/mnt/data2/leechuck/paper-g/f/morphospace/05_saturation.py:35: RuntimeWarning: invalid value encountered in scalar divide
+  null_family_source=a.mean(), ratio=obs[c][0] / a.mean(), ratio_lo=obs[c][0] / np.percentile(a, 97.5), ratio_hi=obs[c][0] / max(np.percentile(a, 2.5), 1e-9), p_more=float((a >= obs[c][0]).mean()), p_fewer=float((a <= obs[c][0]).mean()),
+/mnt/data2/leechuck/paper-g/f/morphospace/05_saturation.py:36: RuntimeWarning: invalid value encountered in scalar divide
+  null_all=g.mean(), ratio_all=obs[c][0] / g.mean(), ratio_all_lo=obs[c][0] / np.percentile(g, 97.5), ratio_all_hi=obs[c][0] / max(np.percentile(g, 2.5), 1e-9)))
+afr 6 1694
+one_source 4 8611
+one_source 6 2770
+one_state 4 2096

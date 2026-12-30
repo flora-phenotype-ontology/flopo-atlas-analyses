@@ -1,0 +1,16 @@
+share onsets 8687 292 plants
+units 5561 plants 99
+plant
+Larrea tridentata       0.179
+Fouquieria splendens    0.078
+Encelia farinosa        0.065
+Asclepias syriaca       0.042
+Rosa multiflora         0.033
+Erigeron canadensis     0.029
+top3 share 0.322
+                                      set  birds  plants  pairs  units  interval  interval_lo  interval_hi  bird  bird_lo  bird_hi  plant  plant_lo  plant_hi
+0                                     all   52.0      96  839.0   5417     -1.89        -5.63         1.85 -0.10    -0.42     0.23   1.79     -2.06      5.65
+1  without the three most frequent plants   41.0      93  585.0   3685      2.41         0.87         3.95 -0.36    -0.63    -0.09  -2.78     -4.26     -1.29
+2      without the three, 10th percentile   41.0      93  585.0   3685      3.31         1.48         5.14 -0.36    -0.63    -0.09  -3.67     -5.42     -1.93
+3      plant, cell and year once: p_share    NaN      99    NaN   2966       NaN          NaN          NaN   NaN      NaN      NaN  -2.27     -3.74     -0.80
+4        plant, cell and year once: p_q10    NaN      99    NaN   2966       NaN          NaN          NaN   NaN      NaN      NaN  -3.70     -4.77     -2.63

@@ -1,0 +1,10 @@
+test	term	est	lo	hi	n	species	clusters	outcome	groups
+N no lineage control	A9xE	0.7636	0.5953	0.9318	262977	5452	1150.0000	en	
+N family-specific slopes of both windows absorbed	A9xE	0.6613	0.4707	0.8520	262977	5452		en	154.0000
+N genus-specific slopes of both windows absorbed	A9xE	0.3187	0.0572	0.5802	262977	5452		en	1433.0000
+N no lineage control	A9xE	0.9830	0.7563	1.2097	262977	5452	1150.0000	dur	
+N family-specific slopes of both windows absorbed	A9xE	0.9829	0.7095	1.2563	262977	5452		dur	154.0000
+N genus-specific slopes of both windows absorbed	A9xE	0.7489	0.4304	1.0675	262977	5452		dur	1433.0000
+N no lineage control	A9xE	-0.2194	-0.4099	-0.0289	262977	5452	1150.0000	on	
+N family-specific slopes of both windows absorbed	A9xE	-0.3216	-0.5442	-0.0990	262977	5452		on	154.0000
+N genus-specific slopes of both windows absorbed	A9xE	-0.4302	-0.6640	-0.1964	262977	5452		on	1433.0000

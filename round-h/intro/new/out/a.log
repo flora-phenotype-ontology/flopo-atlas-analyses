@@ -1,0 +1,50 @@
+introduced species 13058 with form index 8386
+              n_int         n_nat         T_int         T_nat
+count  13058.000000  13058.000000  13058.000000  13058.000000
+mean      10.291163     17.558661     14.773740     16.004889
+std       20.511438     20.255887      7.131190      6.500640
+min        1.000000      1.000000    -18.865000    -11.002000
+25%        1.000000      4.000000      8.636000     10.695633
+50%        2.000000     10.000000     13.981000     16.443857
+75%        8.000000     25.000000     21.804833     22.161462
+max      230.000000    231.000000     28.405000     27.527000
+sources
+wfo                     72165
+eflora-foc              28390
+eflora-fna              10208
+kew-african              9000
+nybg-naf                 7365
+fdac                     5391
+eflora-fop               3152
+flora-zimbabwe           3122
+flora-malesiana          2531
+flora-gabon              2468
+powo-neotropical         1821
+eflora-other             1767
+illinois-wildflowers     1212
+collenette               1038
+flora-guianas             920
+feis-plants               802
+powo-fz                   762
+usda-plants               637
+africa-tree-db            623
+powo-ftea                 615
+smithsonian-botany        535
+plazi                     487
+plants-tibet              427
+powo-ildis                388
+powo-fwta                 334
+ncvc                      293
+phytokeys                 265
+powo-fsom                 229
+powo-kew                  226
+eflora-mfoc               173
+powo-cayman               168
+korup-flora               129
+silvics-na                 99
+powo-cate                  95
+powo-fiq                   80
+powo-grassbase             72
+eflora-fom                 26
+powo-tong                   7
+eflora-andes                1

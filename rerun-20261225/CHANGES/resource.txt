@@ -1,0 +1,28 @@
+composition_height.tsv: 18 rows, 144 numbers, 0 moved, 0 by more than 5%
+coverage.tsv: 5 rows, 5 numbers, 0 moved, 0 by more than 5%
+cross_cat.tsv: paired 30 of 32/32 rows by text columns
+cross_cat.tsv: 30 rows, 240 numbers, 56 moved, 6 by more than 5%
+cross_num.tsv: 28 rows, 336 numbers, 0 moved, 0 by more than 5%
+dis_by_mark_ref.tsv: 11 rows, 55 numbers, 15 moved, 0 by more than 5%
+dis_by_status.tsv: 2 rows, 10 numbers, 6 moved, 0 by more than 5%
+family.tsv: 26 rows, 338 numbers, 156 moved, 10 by more than 5%
+gaps.tsv: 18 rows, 234 numbers, 0 moved, 0 by more than 5%
+layers.tsv: 5 rows, 65 numbers, 0 moved, 0 by more than 5%
+multiple.tsv: 5 rows, 35 numbers, 7 moved, 0 by more than 5%
+omissions.tsv: 9 rows, 36 numbers, 0 moved, 0 by more than 5%
+pair-test.tsv: 243 rows, 1215 numbers, 890 moved, 3 by more than 5%
+pattern_diffs.tsv: 15 rows, 105 numbers, 0 moved, 0 by more than 5%
+patterns.tsv: 28 rows, 168 numbers, 0 moved, 0 by more than 5%
+predicted-layer-calibration.tsv: 150 rows, 1050 numbers, 283 moved, 71 by more than 5%
+   zero: austraits | NORTHERN AMERICA gap [-0.0556, -0.0026] -> [-0.0521, 0.0028]
+   zero: westafrica | expected accuracy 0.9-1.0 gap [-0.0003, 0.0423] -> [0.0034, 0.0405]
+queries.tsv: 4 rows, 24 numbers, 13 moved, 5 by more than 5%
+single.tsv: 7 rows, 57 numbers, 13 moved, 0 by more than 5%
+size-slopes.tsv: 76 rows, 1672 numbers, 1020 moved, 63 by more than 5%
+   zero: photo | try | fruit_width pred_on_ref_within_genus [0.0052, 0.287] -> [-0.0008, 0.27]
+   zero: sheet | try | fruit_width pred_on_ref_within_genus [-0.012, 0.238] -> [0.0131, 0.241]
+sources.tsv: 4 rows, 52 numbers, 0 moved, 0 by more than 5%
+weight_sensitivity.tsv: 18 rows, 144 numbers, 0 moved, 0 by more than 5%
+weights.tsv: 8 rows, 72 numbers, 0 moved, 0 by more than 5%
+whole_plant.tsv: 41 rows, 205 numbers, 0 moved, 0 by more than 5%
+within.tsv: 1 rows, 3 numbers, 0 moved, 0 by more than 5%

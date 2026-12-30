@@ -1,0 +1,41 @@
+rows_set	model	spec	term	est	z_block	z_species
+all	A	form alone	form	-0.00040279	-0.92607	-0.70349
+all	A	range alone	range	0.0048307	6.1527	7.1891
+all	A	both	form	-0.00093878	-2.1376	-1.6478
+all	A	both	range	0.0050214	6.3259	7.4127
+all	A	form, following year	form	-0.00082706	-1.7758	-1.4858
+all	B	form alone	form	-0.00092945	-1.5611	-1.6578
+all	B	range alone	range	0.0033824	3.3858	4.2321
+all	B	both	form	-0.0014319	-2.4134	-2.5139
+all	B	both	range	0.0037295	3.7153	4.6662
+all	B	form, following year	form	-0.00061064	-1.0163	-1.0482
+NAm	A	form alone	form	-0.00054073	-1.0403	-0.8199
+NAm	A	range alone	range	0.0015079	1.5351	1.772
+NAm	A	both	form	-0.00073442	-1.3914	-1.1054
+NAm	A	both	range	0.0016804	1.6858	1.956
+NAm	A	form, following year	form	-0.0011777	-2.2641	-1.8182
+NAm	B	form alone	form	-8.6162e-05	-0.10675	-0.11354
+NAm	B	range alone	range	0.0033244	2.4047	2.7273
+NAm	B	both	form	-0.00064725	-0.81626	-0.8306
+NAm	B	both	range	0.003514	2.5501	2.7993
+NAm	B	form, following year	form	-0.00092412	-1.1471	-1.0442
+Eur	A	form alone	form	-0.0015922	-1.8877	-1.5852
+Eur	A	range alone	range	0.0096092	6.6534	7.7487
+Eur	A	both	form	-0.0024866	-2.8233	-2.415
+Eur	A	both	range	0.010047	6.6655	7.9642
+Eur	A	form, following year	form	-0.0018294	-1.7348	-1.8246
+Eur	B	form alone	form	0.00090867	0.74873	0.82538
+Eur	B	range alone	range	0.0040035	1.6321	2.2029
+Eur	B	both	form	0.00056919	0.45041	0.51787
+Eur	B	both	range	0.0038913	1.5458	2.1338
+Eur	B	form, following year	form	-0.0014852	-1.2898	-1.2524
+rest	A	form alone	form	0.0051573	2.5205	3.6177
+rest	A	range alone	range	0.011762	5.3349	7.8639
+rest	A	both	form	0.0041143	2.1788	2.9692
+rest	A	both	range	0.011349	5.2851	7.5337
+rest	A	form, following year	form	0.006241	3.1043	3.9759
+rest	B	form alone	form	3.5816e-06	0.0016522	0.0013526
+rest	B	range alone	range	0.0087744	3.4491	3.1728
+rest	B	both	form	-0.0017676	-0.79519	-0.66281
+rest	B	both	range	0.0091417	3.4718	3.2456
+rest	B	form, following year	form	0.00081721	0.33186	0.29898

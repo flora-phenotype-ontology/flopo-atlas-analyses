@@ -1,0 +1,44 @@
+10.1073/pnas.1115559108 | Climate-associated phenological advances in bee pollinators and bee-pollinated plants | Proceedings of the National Academy of Sciences | [2011, 12, 5] | Bartomeus, Ascher, Wagner, Danforth
+10.1111/ecog.07138/v1/review2 | Review for "Climatic conditions and landscape diversity predict plant–bee interactions and pollen deposition in bee‐pollinated plants" |  | [2023, 11, 18] | 
+10.1073/pnas.1714511115 | Global shifts in the phenological synchrony of species interactions over recent decades | Proceedings of the National Academy of Sciences | [2018, 4, 16] | Kharouba, Ehrlén, Gelman, Bolmgren
+10.1002/ece3.9131 | Eastern monarch larval performance may not be affected by shifts in phenological synchrony with milkweed | Ecology and Evolution | [2022, 8] | Gilmour, Kharouba
+10.32942/x24590 | Phenological sensitivity of climate across taxa and local habitats in a high-Arctic arthropod community |  | [2023, 4, 15] | Gerlich, Holmstrup, Schmidt, Høye
+10.1038/nature18608 | Phenological sensitivity to climate across taxa and trophic levels | Nature | [2016, 6, 29] | Thackeray, Henrys, Hemming, Bell
+10.3410/f.737160829.793571042 | Faculty Opinions recommendation of Phenological shifts alter the seasonal structure of pollinator assemblages in Europe. | Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature | [2020, 2, 14] | Clarke
+10.1038/s41559-019-1062-4 | Phenological shifts alter the seasonal structure of pollinator assemblages in Europe | Nature Ecology &amp; Evolution | [2019, 12, 23] | Duchenne, Thébault, Michez, Elias
+10.1146/annurev-ecolsys-110617-062535 | Climate Change and Phenological Mismatch in Trophic Interactions Among Plants, Insects, and Vertebrates | Annual Review of Ecology, Evolution, and Systematics | [2018, 11, 2] | Renner, Zohner
+10.1111/ele.14185/v1/review1 | Review for "Lack of evidence for the match‐mismatch hypothesis across terrestrial trophic interactions" |  | [2022, 7, 30] | 
+10.1111/ele.13889/v1/review1 | Review for "Climate drivers of adult insect activity are conditioned by life history traits" |  | [2021, 4, 20] | 
+10.1111/ele.13889/v1/review2 | Review for "Climate drivers of adult insect activity are conditioned by life history traits" |  | [2021, 4, 30] | 
+10.1111/1365-2656.13778 | Ecological traits explain long‐term phenological trends in solitary bees | Journal of Animal Ecology | [2022, 8, 2] | Dorian, McCarthy, Crone
+10.1002/ecs2.4973 | Bringing population ecology back to wild bees | Ecosphere | [2024, 9] | Dorian, McCarthy, Crone
+10.1890/10-1885.1 | An examination of synchrony between insect emergence and flowering in Rocky Mountain meadows | Ecological Monographs | [2011, 8] | Forrest, Thomson
+10.1890/09-0099.1 | Flowering phenology in subalpine meadows: Does climate variation influence community co‐flowering patterns? | Ecology | [2010, 2] | Forrest, Inouye, Thomson
+10.1890/12-2003.1 | Early onset of spring increases the phenological mismatch between plants and pollinators | Ecology | [2013, 10] | Kudo, Ida
+10.1007/s11284-013-1108-z | Vulnerability of phenological synchrony between plants and pollinators in an alpine ecosystem | Ecological Research | [2013, 12, 12] | Kudo
+10.1146/annurev-ecolsys-011921-032939 | Demographic Consequences of Phenological Shifts in Response to Climate Change | Annual Review of Ecology, Evolution, and Systematics | [2021, 11, 2] | Iler, CaraDonna, Forrest, Post
+10.1101/2025.10.29.685396 | Meta-analyses reveal no clear demographic consequences of phenological change across taxa |  | [2025, 10, 31] | Godtfredsen, CaraDonna, Foxx, Bain
+10.1038/s41558-018-0067-3 | A global synthesis of animal phenological responses to climate change | Nature Climate Change | [2018, 2, 5] | Cohen, Lajeunesse, Rohr
+10.1101/164806 | A global synthesis of phenological responses to climate change |  | [2017, 7, 18] | Cohen, Lajeunesse, Rohr
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/leechuck/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/leechuck/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+10.1111/ecog.02623 | Phenological shifts in hoverflies (Diptera: Syrphidae): linking measurement and mechanism | Ecography | [2016, 9, 9] | Hassall, Owen, Gilbert
+10.2307/3565422 | On the Abundance of Hoverflies (Syrphidae) | Oikos | [1989, 6] | Owen, Gilbert
+10.1111/ele.13583/v1/review3 | Review for "Bee phenology is predicted by climatic variation and functional traits" |  | [2020, 4, 30] | 
+10.1111/ele.13583/v2/review1 | Review for "Bee phenology is predicted by climatic variation and functional traits" |  | [2020, 6, 15] | 
+10.1002/ecy.3658 | A specialist bee and its host plants experience phenological shifts at different rates in response to climate change | Ecology | [2022, 3, 30] | Weaver, Mallinger
+10.1016/j.ecochg.2021.100031 | Bee species exhibit different phenological trajectories in communities of annual flowering plants in the genus Clarkia | Climate Change Ecology | [2021, 12] | Anderson, James, Magno, Geber
+10.1098/rspb.2021.2142 | Climate warming changes synchrony of plants and pollinators | Proceedings of the Royal Society B: Biological Sciences | [2022, 3, 30] | Freimuth, Bossdorf, Scheepens, Willems
+10.1101/2021.01.10.425984 | Climate warming changes synchrony of plants and pollinators |  | [2021, 1, 11] | Freimuth, Bossdorf, Scheepens, Willems

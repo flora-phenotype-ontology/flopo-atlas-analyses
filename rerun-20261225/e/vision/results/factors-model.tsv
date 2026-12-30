@@ -1,0 +1,10 @@
+factor	term	odds_ratio_per_sd	lo	hi	sd	lr_drop	share_of_explained_drop	share_alone	auc_drop
+photographs (log10)	lphot	1.1576	1.1425	1.1729	1.1079	1139.9733	0.0537	0.0693	0.0027
+organ in view (share of photographs; flower and fruit traits)	inview_ff	1.1461	1.1252	1.1674	0.3447	762.4301	0.0359	0.0271	0.0017
+label noise (sources, reliability)	multi_source	1.0444	1.0230	1.0662	0.3835	440.3941	0.0208	0.0487	0.0010
+label noise (sources, reliability)	rel	1.0907	1.0563	1.1262	0.0884	440.3941	0.0208	0.0487	0.0010
+label noise (sources, reliability)	wfo_only	1.0477	1.0202	1.0759	0.4835	440.3941	0.0208	0.0487	0.0010
+rarity of the class (log10 frequency)	lfreq	0.6772	0.6550	0.7001	0.3312	4438.1503	0.2091	0.0009	0.0095
+organ size (log10, within organ)	organ_size_z	0.9886	0.9724	1.0050	1.0000	7.0834	0.0003	0.0001	0.0000
+trait varies within the genus	genus_var	0.7708	0.7537	0.7882	0.1960	3127.9455	0.1474	0.2965	0.0073
+value is the usual one of the family (share among other genera)	fam_share_own	1.8343	1.7539	1.9185	0.2944	11839.6021	0.5579	0.5429	0.0282

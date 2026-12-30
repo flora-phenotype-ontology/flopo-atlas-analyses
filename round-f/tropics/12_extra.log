@@ -1,0 +1,22 @@
+                                                                    test                         subset       term     est      lo      hi       p      units  species  clusters  blocks
+0                                                  H3 rain + temperature        wet > 2000 mm, Americas         lP  0.0338  0.0084  0.0592  0.0091     2476.0    277.0      81.0    11.0
+1                          H3 rain + temperature, no region-year effects        wet > 2000 mm, Americas         lP  0.0092 -0.0167  0.0351  0.4858     2476.0    277.0      81.0    11.0
+2                                         H3 rain of the preceding month        wet > 2000 mm, Americas        lP1  0.0258  0.0119  0.0398  0.0003     2476.0    277.0      81.0    11.0
+3                                                  H3 rain + temperature  wet > 2000 mm, Asia-Australia         lP  0.0404 -0.0018  0.0825  0.0604      615.0     73.0      67.0    10.0
+4                          H3 rain + temperature, no region-year effects  wet > 2000 mm, Asia-Australia         lP  0.0417 -0.0003  0.0837  0.0515      615.0     73.0      67.0    10.0
+5                                         H3 rain of the preceding month  wet > 2000 mm, Asia-Australia        lP1  0.0144 -0.0103  0.0391  0.2531      615.0     73.0      67.0    10.0
+6                                                  H3 rain + temperature       wet > 2000 mm, 2008-2022         lP  0.0061 -0.0384  0.0506  0.7873      856.0    190.0      82.0    17.0
+7                          H3 rain + temperature, no region-year effects       wet > 2000 mm, 2008-2022         lP  0.0434  0.0033  0.0834  0.0337      856.0    190.0      82.0    17.0
+8                                         H3 rain of the preceding month       wet > 2000 mm, 2008-2022        lP1  0.0131 -0.0118  0.0380  0.3017      856.0    190.0      82.0    17.0
+9                                                  H3 rain + temperature       wet > 2000 mm, 2023-2025         lP  0.0336  0.0096  0.0576  0.0061     1731.0    298.0      58.0    21.0
+10                         H3 rain + temperature, no region-year effects       wet > 2000 mm, 2023-2025         lP  0.0056 -0.0158  0.0271  0.6064     1731.0    298.0      58.0    21.0
+11                                        H3 rain of the preceding month       wet > 2000 mm, 2023-2025        lP1  0.0136  0.0007  0.0265  0.0384     1731.0    298.0      58.0    21.0
+12                                                 H3 rain + temperature      wet > 2000 mm, |lat| < 10         lP  0.0342  0.0113  0.0571  0.0034     2419.0    271.0      94.0    14.0
+13                         H3 rain + temperature, no region-year effects      wet > 2000 mm, |lat| < 10         lP  0.0219 -0.0025  0.0464  0.0783     2419.0    271.0      94.0    14.0
+14                                        H3 rain of the preceding month      wet > 2000 mm, |lat| < 10        lP1  0.0276  0.0134  0.0418  0.0001     2419.0    271.0      94.0    14.0
+15                                                 H3 rain + temperature     wet > 2000 mm, |lat| >= 10         lP  0.0283 -0.0128  0.0695  0.1766      675.0     92.0      62.0     9.0
+16                         H3 rain + temperature, no region-year effects     wet > 2000 mm, |lat| >= 10         lP  0.0030 -0.0249  0.0308  0.8358      675.0     92.0      62.0     9.0
+17                                        H3 rain of the preceding month     wet > 2000 mm, |lat| >= 10        lP1  0.0185  0.0003  0.0368  0.0467      675.0     92.0      62.0     9.0
+18  H5 hemisphere difference (south 30-60 minus north 30-65), days per C                                       TxS -3.1258 -3.4489 -2.8027  0.0000  1287287.0  13340.0    2047.0   188.0
+19  H5 hemisphere difference (south 30-60 minus north 30-65), days per C                                 TxSxsouth -1.8738 -3.2932 -0.4543  0.0097  1287287.0  13340.0    2047.0   188.0
+20       H5 tropics, leave one 6-degree block out: range of the estimate                      51 blocks        TxS -0.4954 -1.5083 -0.1760     NaN        NaN      NaN       NaN     NaN

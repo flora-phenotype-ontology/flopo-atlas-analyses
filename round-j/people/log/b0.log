@@ -1,0 +1,39 @@
+              km2        lat
+IND  2.672452e+06  22.099359
+KAZ  2.715523e+06  48.858294
+YAK  3.045921e+06  66.341619
+BZN  3.842875e+06  -3.770702
+ANT  1.228424e+07 -72.371268 146.49523043111998
+annual        7078
+biennial      1075
+perennial    20282
+dtype: int64
+                                         0       1
+0               species in the trait table  110474
+1                      WCUP entries parsed   38978
+2         WCUP matched to accepted species   38482
+3                             WCFP species   26622
+4                             WCFP matched   26150
+5                             Duke records   82873
+6                               Duke names   13010
+7                       Duke names matched   10103
+8   species with native range and latitude  106111
+9             of these with a recorded use   23016
+10                                medicine   17486
+11                                    Duke    6537
+12             food 2026 new (not in WCUP)    4333
+13                   island endemics (all)    5160
+14                   small-island endemics    1052
+               count        mean         std     min        25%         50%         75%           max
+nat         106111.0        6.35       10.77    1.00       1.00        3.00        7.00  2.310000e+02
+area_km2    106111.0  3755357.74  5612393.98  138.01  882524.23  1702261.48  4385338.73  1.065892e+08
+lat_span    106111.0       11.54       14.74    0.00       0.00        7.70       16.54  1.280000e+02
+n_photo     106111.0     3621.82    42020.82    0.00       0.00        4.00       66.00  2.188377e+06
+n_spec      106111.0      754.71     2398.88    0.00      27.00      116.00      474.00  1.425970e+05
+n_wiki      106111.0        6.19        7.10    0.00       4.00        5.00        7.00  2.490000e+02
+seq         106111.0        0.32        0.47    0.00       0.00        0.00        1.00  1.000000e+00
+use         106111.0        0.22        0.41    0.00       0.00        0.00        0.00  1.000000e+00
+duke        106111.0        0.06        0.24    0.00       0.00        0.00        0.00  1.000000e+00
+food26      106111.0        0.14        0.35    0.00       0.00        0.00        0.00  1.000000e+00
+food26_new  106111.0        0.04        0.20    0.00       0.00        0.00        0.00  1.000000e+00
+annual       25405.0        0.24        0.41    0.00       0.00        0.00        0.50  1.000000e+00

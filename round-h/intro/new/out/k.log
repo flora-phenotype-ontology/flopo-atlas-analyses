@@ -1,0 +1,14 @@
+vascular plant records 55194 locations 178
+unmatched locations 66 records 2424 {'Bermuda': 323, 'Tristan da Cunha': 194, 'Lord Howe Islands': 169, 'Kermadec Islands': 149, 'Liechtenstein': 142, 'Singapore': 122, 'Crozet Islands': 106, 'Slovenia': 102, 'Svalbard and Jan Mayen': 100, 'Macao': 88, 'Socotra Island': 88, 'Papua New Guinea': 87, 'Malta': 79, 'Turkey': 77, 'Antarctica': 56}
+records used 35061 species 5748 locations 111
+records 24675 locations 60
+fti late only T x late -0.0607 [-0.1061, -0.0337]
+fti + origin continent T x late -0.0627 [-0.0979, -0.0418]
+fti + life form T x late -0.0661 [-0.0982, -0.0437]
+fti + countries of introduction T x late -0.0578 [-0.0915, -0.0386]
+fti + home temperature T x late -0.0448 [-0.0718, -0.0239]
+w late only T x late -0.0294 [-0.0603, -0.0103]
+w + origin continent T x late -0.0344 [-0.0632, -0.0157]
+w + life form T x late -0.041 [-0.0729, -0.0231]
+w + countries of introduction T x late -0.0298 [-0.0562, -0.0106]
+w + home temperature T x late -0.0214 [-0.0446, -0.0061]

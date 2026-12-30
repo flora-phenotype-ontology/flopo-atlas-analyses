@@ -1,0 +1,143 @@
+== H0 noise ceiling
+               traits    r_S  r_S_median
+organ                                   
+leaf               75  0.352       0.284
+stem               19  0.361       0.336
+whole plant        18  0.531       0.538
+inflorescence      33  0.444       0.406
+flower              9  0.425       0.531
+calyx              20  0.378       0.334
+corolla            25  0.404       0.337
+androecium          3  0.852       0.872
+gynoecium          10  0.534       0.417
+fruit              31  0.434       0.390
+seed               13  0.502       0.546
+           traits    r_S  r_S_median
+qt                                  
+colour         29  0.345       0.283
+habit          10  0.502       0.558
+other          12  0.653       0.622
+position       17  0.468       0.481
+shape         105  0.316       0.287
+size           31  0.791       0.804
+structure       8  0.420       0.412
+surface        44  0.339       0.327
+r_S reproductive 0.444 vegetative 0.382 ; Spearman uncorrected r_G against corrected r_G/r_S 0.776 ; r_F against r_F/r_S 0.886
+noise ceiling r_S | reproductive minus vegetative, raw: +0.062; families +0.039 to +0.097; traits +0.009 to +0.109; both +0.001 to +0.134; n traits 256
+noise ceiling r_S | reproductive minus vegetative, equal quality type: +0.058; families +0.034 to +0.093; traits +0.020 to +0.096; both +0.002 to +0.116; n traits 256
+== H1 lineage signal by organ
+               mean sG  mean sF  mean r_G  mean r_F  mean r_S  traits  pooled r_G/r_S  pooled r_F/r_S  median r_G/r_S  median r_F/r_S
+leaf             0.494    0.181     0.185     0.070     0.352      75           0.526           0.198           0.486           0.175
+stem             0.386    0.157     0.143     0.057     0.361      19           0.398           0.157           0.416           0.122
+whole plant      0.583    0.284     0.324     0.154     0.531      18           0.610           0.291           0.575           0.299
+inflorescence    0.525    0.182     0.250     0.090     0.444      33           0.564           0.203           0.518           0.168
+flower           0.659    0.227     0.276     0.104     0.425       9           0.650           0.245           0.693           0.222
+calyx            0.512    0.191     0.207     0.078     0.378      20           0.547           0.206           0.531           0.162
+corolla          0.488    0.152     0.217     0.069     0.404      25           0.537           0.171           0.462           0.143
+androecium       0.807    0.411     0.683     0.345     0.852       3           0.802           0.405           0.748           0.340
+gynoecium        0.391    0.164     0.254     0.113     0.534      10           0.476           0.211           0.397           0.106
+fruit            0.594    0.237     0.277     0.121     0.434      31           0.638           0.279           0.557           0.203
+seed             0.505    0.230     0.291     0.138     0.502      13           0.579           0.275           0.556           0.190
+vegetative       0.490    0.194     0.200     0.081     0.382     112           0.524           0.212           0.484           0.177
+reproductive     0.535    0.200     0.259     0.103     0.444     144           0.582           0.233           0.519           0.181
+signal between genera r_G/r_S | reproductive minus vegetative, raw: +0.044; families -0.027 to +0.073; traits +0.001 to +0.087; both -0.052 to +0.099; n traits 256
+signal between genera r_G/r_S | reproductive minus vegetative, equal quality type: +0.033; families -0.056 to +0.058; traits -0.006 to +0.069; both -0.084 to +0.086; n traits 256
+signal between families r_F/r_S | reproductive minus vegetative, raw: +0.007; families -0.048 to +0.039; traits -0.024 to +0.040; both -0.068 to +0.054; n traits 256
+signal between families r_F/r_S | reproductive minus vegetative, equal quality type: +0.004; families -0.053 to +0.035; traits -0.026 to +0.032; both -0.067 to +0.046; n traits 256
+uncorrected r_G | reproductive minus vegetative, raw: +0.058; families +0.042 to +0.077; traits +0.013 to +0.103; both +0.012 to +0.112; n traits 256
+uncorrected r_G | reproductive minus vegetative, equal quality type: +0.047; families +0.030 to +0.066; traits +0.016 to +0.074; both +0.009 to +0.082; n traits 256
+uncorrected r_F | reproductive minus vegetative, raw: +0.022; families +0.004 to +0.036; traits -0.002 to +0.046; both -0.011 to +0.050; n traits 256
+uncorrected r_F | reproductive minus vegetative, equal quality type: +0.018; families -0.002 to +0.032; traits -0.000 to +0.037; both -0.014 to +0.044; n traits 256
+r_G/r_S | pooled ratio, reproductive minus vegetative: raw +0.053; at equal quality type +0.026 (-0.040 to +0.078; families and traits resampled); traits 506; by type: colour 0.48 vs 0.36 (n 43/10); position 0.65 vs 0.58 (n 12/29); shape 0.52 vs 0.50 (n 114/99); size 0.73 vs 0.66 (n 23/13); structure 0.55 vs 0.57 (n 5/8); surface 0.43 vs 0.44 (n 48/69)
+r_F/r_S | pooled ratio, reproductive minus vegetative: raw +0.019; at equal quality type -0.011 (-0.076 to +0.035; families and traits resampled); traits 506; by type: colour 0.14 vs 0.12 (n 43/10); position 0.24 vs 0.29 (n 12/29); shape 0.17 vs 0.18 (n 114/99); size 0.31 vs 0.28 (n 23/13); structure 0.22 vs 0.25 (n 5/8); surface 0.15 vs 0.18 (n 48/69)
+r_F/r_G | pooled ratio, reproductive minus vegetative: raw -0.005; at equal quality type -0.041 (-0.165 to +0.049; families and traits resampled); traits 506; by type: colour 0.30 vs 0.34 (n 43/10); position 0.37 vs 0.50 (n 12/29); shape 0.33 vs 0.36 (n 114/99); size 0.42 vs 0.42 (n 23/13); structure 0.39 vs 0.44 (n 5/8); surface 0.35 vs 0.40 (n 48/69)
+               traits  pooled r_G/r_S  pooled r_F/r_S  pooled r_F/r_G  mean r_S
+organ                                                                          
+androecium          3           0.802           0.405           0.505     0.852
+calyx              36           0.549           0.203           0.370     0.289
+corolla            53           0.525           0.161           0.306     0.298
+flower             13           0.627           0.228           0.363     0.359
+fruit              52           0.651           0.305           0.468     0.387
+gynoecium          15           0.499           0.195           0.391     0.454
+inflorescence      66           0.573           0.203           0.354     0.358
+leaf              169           0.521           0.198           0.380     0.267
+seed               24           0.567           0.265           0.467     0.392
+stem               45           0.455           0.164           0.359     0.256
+whole plant        30           0.625           0.305           0.488     0.411
+traits with r_S >= 0.3: 159
+r_G/r_S, traits with r_S>=0.3 | reproductive minus vegetative, raw: +0.057; families +0.019 to +0.085; traits +0.003 to +0.109; both -0.016 to +0.132; n traits 159
+r_G/r_S, traits with r_S>=0.3 | reproductive minus vegetative, equal quality type: +0.051; families +0.010 to +0.079; traits +0.007 to +0.101; both -0.025 to +0.113; n traits 159
+r_F/r_S, traits with r_S>=0.3 | reproductive minus vegetative, raw: +0.014; families -0.040 to +0.049; traits -0.032 to +0.061; both -0.063 to +0.068; n traits 159
+r_F/r_S, traits with r_S>=0.3 | reproductive minus vegetative, equal quality type: +0.020; families -0.040 to +0.057; traits -0.025 to +0.062; both -0.066 to +0.081; n traits 159
+r_G/r_S by organ and quality type
+qt             colour  habit  other  position  shape  size  structure  surface
+organ                                                                         
+leaf             0.28   0.42   0.52      0.62   0.49  0.69       0.49     0.41
+stem             0.23    NaN    NaN      0.34   0.49  0.52        NaN     0.34
+whole plant       NaN   0.58    NaN      0.65   0.44  0.78        NaN     0.56
+inflorescence     NaN    NaN   0.75      0.58   0.45  0.65        NaN     0.34
+flower           0.63    NaN   0.56      0.81    NaN   NaN        NaN      NaN
+calyx             NaN    NaN    NaN       NaN   0.52  0.73        NaN     0.32
+corolla          0.46    NaN    NaN       NaN   0.45  0.74        NaN     0.41
+androecium        NaN    NaN   1.00       NaN    NaN  0.71        NaN      NaN
+gynoecium         NaN    NaN    NaN       NaN   0.35  0.78        NaN     0.21
+fruit            0.48    NaN   0.84       NaN   0.59  0.77       0.55     0.53
+seed             0.34    NaN   0.61       NaN   0.49  0.78        NaN     0.62
+r_F/r_S
+qt             colour  habit  other  position  shape  size  structure  surface
+organ                                                                         
+leaf            -0.02   0.07   0.18      0.28   0.18  0.28       0.17     0.15
+stem             0.14    NaN    NaN      0.07   0.25  0.28        NaN     0.12
+whole plant       NaN   0.27    NaN      0.37   0.13  0.46        NaN     0.29
+inflorescence     NaN    NaN   0.37      0.17   0.13  0.27        NaN     0.10
+flower           0.18    NaN   0.26      0.37    NaN   NaN        NaN      NaN
+calyx             NaN    NaN    NaN       NaN   0.19  0.31        NaN     0.11
+corolla          0.14    NaN    NaN       NaN   0.15  0.27        NaN     0.02
+androecium        NaN    NaN   0.60       NaN    NaN  0.31        NaN      NaN
+gynoecium         NaN    NaN    NaN       NaN   0.13  0.41        NaN     0.06
+fruit            0.15    NaN   0.43       NaN   0.20  0.45       0.24     0.18
+seed             0.14    NaN   0.16       NaN   0.20  0.44        NaN     0.39
+  quality_type measure  reproductive  vegetative   diff     lo     hi  n_repro  n_veg
+0     position      sG         0.642       0.548  0.093 -0.074  0.243        7     10
+1     position      sF         0.228       0.256 -0.028 -0.169  0.112        7     10
+2        shape      sG         0.485       0.486 -0.000 -0.050  0.050       58     47
+3        shape      sF         0.165       0.181 -0.016 -0.054  0.020       58     47
+4         size      sG         0.727       0.665  0.062 -0.013  0.139       20     11
+5         size      sF         0.339       0.298  0.041 -0.028  0.112       20     11
+6      surface      sG         0.370       0.397 -0.027 -0.128  0.071       17     27
+7      surface      sF         0.114       0.148 -0.034 -0.095  0.030       17     27
+same sign in 2 of 4 types (genus); 1 of 4 (family)
+== H2 organ against quality type
+  measure  R2_organ_alone  R2_type_alone  R2_both  organ_after_type  type_after_organ  organ_after_type_chance95  type_after_organ_chance95  df_organ  df_type
+0      sG           0.150          0.319    0.420             0.101             0.270                      0.054                      0.048        10        7
+1      sF           0.110          0.267    0.341             0.075             0.232                      0.056                      0.052        10        7
+2     r_S           0.126          0.563    0.615             0.052             0.489                      0.033                      0.046        10        7
+              sG     sF    r_S  traits  pooled r_G/r_S  pooled r_F/r_S
+qt                                                                    
+surface    0.387  0.135  0.339      44           0.398           0.143
+colour     0.468  0.144  0.345      29           0.475           0.145
+shape      0.485  0.172  0.316     105           0.489           0.164
+structure  0.526  0.209  0.420       8           0.549           0.215
+habit      0.552  0.233  0.502      10           0.564           0.238
+position   0.587  0.244  0.468      17           0.608           0.275
+size       0.705  0.324  0.791      31           0.712           0.330
+other      0.730  0.345  0.653      12           0.744           0.351
+== H6 depth
+pooled r_F/r_G: vegetative 0.404 reproductive 0.4
+share of the between-genus signal that lies between families r_F/r_G (traits with r_G>=0.05) | reproductive minus vegetative, raw: -0.012; families -0.305 to +0.292; traits -0.054 to +0.033; both -0.211 to +0.288; n traits 243
+share of the between-genus signal that lies between families r_F/r_G (traits with r_G>=0.05) | reproductive minus vegetative, equal quality type: -0.008; families -0.462 to +0.249; traits -0.059 to +0.046; both -0.286 to +0.330; n traits 243
+between orders r_O/r_S | reproductive minus vegetative, raw: -0.046; families -; traits -0.071 to -0.020; both -; n traits 256
+between orders r_O/r_S | reproductive minus vegetative, equal quality type: -0.047; families -; traits -0.076 to -0.025; both -; n traits 256
+               traits  pooled r_F/r_G  pooled r_O/r_G  pooled r_O/r_S
+organ                                                                
+leaf             75.0           0.376           0.217           0.114
+stem             19.0           0.395           0.135           0.053
+whole plant      18.0           0.476           0.319           0.195
+inflorescence    33.0           0.360           0.137           0.077
+flower            9.0           0.377           0.070           0.046
+calyx            20.0           0.376           0.118           0.064
+corolla          25.0           0.319           0.061           0.033
+androecium        3.0           0.505           0.076           0.061
+gynoecium        10.0           0.444           0.197           0.094
+fruit            31.0           0.437           0.094           0.060
+seed             13.0           0.474           0.115           0.067

@@ -1,0 +1,197 @@
+tercile knots -0.2927083671092987 0.3199072471923299
+                                                                                                                                   test   term     est      lo     hi  species    units
+                                                                                                                 N 30-65 | linear slope      d  -3.359  -3.450 -3.267   5512.0 264711.0
+                                                                                                       N 30-65 | quadratic: linear term      d  -3.359  -3.450 -3.267   5512.0 264711.0
+                                                N 30-65 | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -0.042  -0.096  0.013   5512.0 264711.0
+                                                                                  N 30-65 | quadratic: slope at -1 C from the unit mean  slope  -3.275  -3.425 -3.126   5512.0 264711.0
+                                                                                  N 30-65 | quadratic: slope at +1 C from the unit mean  slope  -3.442  -3.576 -3.308   5512.0 264711.0
+                                                                                    N 30-65 | hinge: slope in cooler-than-average years      d  -3.375  -3.527 -3.224   5512.0 264711.0
+                                                                          N 30-65 | hinge: change of slope in warmer-than-average years  d_pos   0.033  -0.193  0.260   5512.0 264711.0
+                                                                          N 30-65 | three segments: slope in the coolest third of years  slope  -3.251  -3.439 -3.063   5512.0 264711.0
+                                                                                    N 30-65 | three segments: slope in the middle third  slope  -3.708  -4.032 -3.384   5512.0 264711.0
+                                                                                   N 30-65 | three segments: slope in the warmest third  slope  -3.204  -3.392 -3.015   5512.0 264711.0
+                                                                                  N 30-65 | three segments: warmest minus coolest third   diff   0.047  -0.203  0.297   5512.0 264711.0
+                                                                                                N 30-65 | + effort onset | linear slope      d  -3.337  -3.429 -3.244   5512.0 264711.0
+                                                                                      N 30-65 | + effort onset | quadratic: linear term      d  -3.337  -3.429 -3.244   5512.0 264711.0
+                               N 30-65 | + effort onset | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq   0.007  -0.050  0.064   5512.0 264711.0
+                                                                 N 30-65 | + effort onset | quadratic: slope at -1 C from the unit mean  slope  -3.350  -3.503 -3.198   5512.0 264711.0
+                                                                 N 30-65 | + effort onset | quadratic: slope at +1 C from the unit mean  slope  -3.323  -3.464 -3.182   5512.0 264711.0
+                                                                   N 30-65 | + effort onset | hinge: slope in cooler-than-average years      d  -3.471  -3.625 -3.318   5512.0 264711.0
+                                                         N 30-65 | + effort onset | hinge: change of slope in warmer-than-average years  d_pos   0.270   0.035  0.505   5512.0 264711.0
+                                                         N 30-65 | + effort onset | three segments: slope in the coolest third of years  slope  -3.338  -3.528 -3.149   5512.0 264711.0
+                                                                   N 30-65 | + effort onset | three segments: slope in the middle third  slope  -3.743  -4.067 -3.419   5512.0 264711.0
+                                                                  N 30-65 | + effort onset | three segments: slope in the warmest third  slope  -3.024  -3.220 -2.828   5512.0 264711.0
+                                                                 N 30-65 | + effort onset | three segments: warmest minus coolest third   diff   0.314   0.053  0.575   5512.0 264711.0
+                                                                                                 N 30-65 | equal numbers | linear slope      d  -3.257  -3.354 -3.160   5512.0 264711.0
+                                                                                       N 30-65 | equal numbers | quadratic: linear term      d  -3.257  -3.354 -3.160   5512.0 264711.0
+                                N 30-65 | equal numbers | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -0.013  -0.073  0.046   5512.0 264711.0
+                                                                  N 30-65 | equal numbers | quadratic: slope at -1 C from the unit mean  slope  -3.230  -3.385 -3.076   5512.0 264711.0
+                                                                  N 30-65 | equal numbers | quadratic: slope at +1 C from the unit mean  slope  -3.284  -3.436 -3.132   5512.0 264711.0
+                                                                    N 30-65 | equal numbers | hinge: slope in cooler-than-average years      d  -3.309  -3.469 -3.150   5512.0 264711.0
+                                                          N 30-65 | equal numbers | hinge: change of slope in warmer-than-average years  d_pos   0.104  -0.149  0.358   5512.0 264711.0
+                                                          N 30-65 | equal numbers | three segments: slope in the coolest third of years  slope  -3.241  -3.441 -3.041   5512.0 264711.0
+                                                                    N 30-65 | equal numbers | three segments: slope in the middle third  slope  -3.459  -3.822 -3.096   5512.0 264711.0
+                                                                   N 30-65 | equal numbers | three segments: slope in the warmest third  slope  -3.120  -3.344 -2.897   5512.0 264711.0
+                                                                  N 30-65 | equal numbers | three segments: warmest minus coolest third   diff   0.120  -0.162  0.402   5512.0 264711.0
+                                                                                   N 30-65 | share-based onset | quadratic: linear term      d  -3.100  -3.337 -2.863   3175.0  56411.0
+                            N 30-65 | share-based onset | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -0.088  -0.242  0.066   3175.0  56411.0
+                                                              N 30-65 | share-based onset | quadratic: slope at -1 C from the unit mean  slope  -2.924  -3.332 -2.516   3175.0  56411.0
+                                                              N 30-65 | share-based onset | quadratic: slope at +1 C from the unit mean  slope  -3.276  -3.644 -2.907   3175.0  56411.0
+                                                              N 30-65 | share-based onset | three segments: warmest minus coolest third   diff  -0.145  -0.863  0.573   3175.0  56411.0
+                                                                 N 30-65 | units with above-median spread of temperature | linear slope      d  -3.316  -3.415 -3.216   3647.0 132420.0
+                                                       N 30-65 | units with above-median spread of temperature | quadratic: linear term      d  -3.312  -3.411 -3.212   3647.0 132420.0
+N 30-65 | units with above-median spread of temperature | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -0.081  -0.137 -0.026   3647.0 132420.0
+                                  N 30-65 | units with above-median spread of temperature | quadratic: slope at -1 C from the unit mean  slope  -3.149  -3.306 -2.992   3647.0 132420.0
+                                  N 30-65 | units with above-median spread of temperature | quadratic: slope at +1 C from the unit mean  slope  -3.474  -3.615 -3.333   3647.0 132420.0
+                                    N 30-65 | units with above-median spread of temperature | hinge: slope in cooler-than-average years      d  -3.195  -3.366 -3.024   3647.0 132420.0
+                          N 30-65 | units with above-median spread of temperature | hinge: change of slope in warmer-than-average years  d_pos  -0.237  -0.496  0.023   3647.0 132420.0
+                          N 30-65 | units with above-median spread of temperature | three segments: slope in the coolest third of years  slope  -2.871  -3.072 -2.669   3647.0 132420.0
+                                    N 30-65 | units with above-median spread of temperature | three segments: slope in the middle third  slope  -4.411  -4.812 -4.011   3647.0 132420.0
+                                   N 30-65 | units with above-median spread of temperature | three segments: slope in the warmest third  slope  -3.086  -3.296 -2.876   3647.0 132420.0
+                                  N 30-65 | units with above-median spread of temperature | three segments: warmest minus coolest third   diff  -0.216  -0.491  0.060   3647.0 132420.0
+                                                   N 30-65 | placebo curvature, climate shuffled among years (20 draws; mean, min, max)   d_sq   0.001  -0.049  0.041   5512.0 264711.0
+                                                                                   N 30-65 | curvature on the anomaly against 1991-2020   a_sq   0.049   0.004  0.095   5512.0 264711.0
+                                                                              N 30-65 | 2008-2017 slope (one model, unit fixed effects)  anomT  -3.391  -3.762 -3.021   5512.0 264711.0
+                                                                                                 N 30-65 | change of slope in 2018-2025 T_late   0.119  -0.243  0.481   5512.0 264711.0
+                                              N 30-65 | 2008-2017, units with 3 or more years in both periods, fixed effects per period  anomT  -2.621  -3.199 -2.043    555.0   3402.0
+                               N 30-65 | 2008-2017, units with 3 or more years in both periods, fixed effects per period + effort onset  anomT  -2.361  -2.915 -1.807    555.0   3402.0
+                                N 30-65 | 2008-2017, units with 3 or more years in both periods, fixed effects per period equal numbers  anomT  -2.516  -3.160 -1.872    555.0   3402.0
+                                              N 30-65 | 2018-2025, units with 3 or more years in both periods, fixed effects per period  anomT  -2.676  -3.094 -2.257    555.0   7387.0
+                               N 30-65 | 2018-2025, units with 3 or more years in both periods, fixed effects per period + effort onset  anomT  -2.696  -3.114 -2.278    555.0   7387.0
+                                N 30-65 | 2018-2025, units with 3 or more years in both periods, fixed effects per period equal numbers  anomT  -2.217  -2.814 -1.619    555.0   7387.0
+                                                              N 30-65 | change of slope 2018-2025, fixed effects per period, same units T_late  -0.100  -0.722  0.523    555.0  10789.0
+                                                           N 30-65 | change of slope 2018-2025, fixed effects per period, equal numbers T_late   0.505  -0.343  1.353    555.0  10789.0
+                                                                                    N 30-65 | 2008-2015 only (3 or more years per unit)  anomT  -3.246  -4.251 -2.241    131.0    579.0
+                                                                                    N 30-65 | 2016-2019 only (3 or more years per unit)  anomT  -2.929  -3.316 -2.542   1748.0  16446.0
+                                                                                    N 30-65 | 2020-2022 only (3 or more years per unit)  anomT  -3.148  -3.322 -2.974   4255.0  86832.0
+                                                                                    N 30-65 | 2023-2025 only (3 or more years per unit)  anomT  -3.555  -3.685 -3.426   5187.0 110535.0
+                                                                                                                 S 23-60 | linear slope      d  -3.797  -4.459 -3.135   2257.0  25178.0
+                                                                                                       S 23-60 | quadratic: linear term      d  -3.754  -4.419 -3.088   2257.0  25178.0
+                                                S 23-60 | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -1.611  -2.575 -0.646   2257.0  25178.0
+                                                                                  S 23-60 | quadratic: slope at -1 C from the unit mean  slope  -0.533  -2.647  1.582   2257.0  25178.0
+                                                                                  S 23-60 | quadratic: slope at +1 C from the unit mean  slope  -6.975  -8.939 -5.010   2257.0  25178.0
+                                                                                    S 23-60 | hinge: slope in cooler-than-average years      d  -1.666  -3.074 -0.257   2257.0  25178.0
+                                                                          S 23-60 | hinge: change of slope in warmer-than-average years  d_pos  -4.134  -6.448 -1.820   2257.0  25178.0
+                                                                          S 23-60 | three segments: slope in the coolest third of years  slope   1.296  -0.775  3.366   2257.0  25178.0
+                                                                                    S 23-60 | three segments: slope in the middle third  slope  -5.951  -7.641 -4.261   2257.0  25178.0
+                                                                                   S 23-60 | three segments: slope in the warmest third  slope  -5.067  -7.114 -3.019   2257.0  25178.0
+                                                                                  S 23-60 | three segments: warmest minus coolest third   diff  -6.363  -9.248 -3.477   2257.0  25178.0
+                                                                                                S 23-60 | + effort onset | linear slope      d  -3.659  -4.315 -3.003   2257.0  25178.0
+                                                                                      S 23-60 | + effort onset | quadratic: linear term      d  -3.617  -4.277 -2.957   2257.0  25178.0
+                               S 23-60 | + effort onset | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -1.566  -2.522 -0.609   2257.0  25178.0
+                                                                 S 23-60 | + effort onset | quadratic: slope at -1 C from the unit mean  slope  -0.486  -2.586  1.614   2257.0  25178.0
+                                                                 S 23-60 | + effort onset | quadratic: slope at +1 C from the unit mean  slope  -6.748  -8.694 -4.803   2257.0  25178.0
+                                                                   S 23-60 | + effort onset | hinge: slope in cooler-than-average years      d  -1.423  -2.826 -0.020   2257.0  25178.0
+                                                         S 23-60 | + effort onset | hinge: change of slope in warmer-than-average years  d_pos  -4.337  -6.633 -2.040   2257.0  25178.0
+                                                         S 23-60 | + effort onset | three segments: slope in the coolest third of years  slope   1.052  -1.002  3.107   2257.0  25178.0
+                                                                   S 23-60 | + effort onset | three segments: slope in the middle third  slope  -5.454  -7.143 -3.764   2257.0  25178.0
+                                                                  S 23-60 | + effort onset | three segments: slope in the warmest third  slope  -5.164  -7.191 -3.136   2257.0  25178.0
+                                                                 S 23-60 | + effort onset | three segments: warmest minus coolest third   diff  -6.216  -9.072 -3.360   2257.0  25178.0
+                                                                                                 S 23-60 | equal numbers | linear slope      d  -3.541  -4.284 -2.799   2257.0  25178.0
+                                                                                       S 23-60 | equal numbers | quadratic: linear term      d  -3.510  -4.255 -2.765   2257.0  25178.0
+                                S 23-60 | equal numbers | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -1.169  -2.191 -0.148   2257.0  25178.0
+                                                                  S 23-60 | equal numbers | quadratic: slope at -1 C from the unit mean  slope  -1.171  -3.396  1.054   2257.0  25178.0
+                                                                  S 23-60 | equal numbers | quadratic: slope at +1 C from the unit mean  slope  -5.849  -7.971 -3.726   2257.0  25178.0
+                                                                    S 23-60 | equal numbers | hinge: slope in cooler-than-average years      d  -2.035  -3.551 -0.519   2257.0  25178.0
+                                                          S 23-60 | equal numbers | hinge: change of slope in warmer-than-average years  d_pos  -2.922  -5.415 -0.429   2257.0  25178.0
+                                                          S 23-60 | equal numbers | three segments: slope in the coolest third of years  slope   1.170  -1.103  3.442   2257.0  25178.0
+                                                                    S 23-60 | equal numbers | three segments: slope in the middle third  slope  -5.988  -7.872 -4.104   2257.0  25178.0
+                                                                   S 23-60 | equal numbers | three segments: slope in the warmest third  slope  -3.966  -6.266 -1.666   2257.0  25178.0
+                                                                  S 23-60 | equal numbers | three segments: warmest minus coolest third   diff  -5.136  -8.198 -2.074   2257.0  25178.0
+                                                                                   S 23-60 | share-based onset | quadratic: linear term      d  -6.112  -7.869 -4.354   1156.0   5489.0
+                            S 23-60 | share-based onset | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -3.137  -5.856 -0.417   1156.0   5489.0
+                                                              S 23-60 | share-based onset | quadratic: slope at -1 C from the unit mean  slope   0.162  -5.366  5.690   1156.0   5489.0
+                                                              S 23-60 | share-based onset | quadratic: slope at +1 C from the unit mean  slope -12.385 -18.283 -6.487   1156.0   5489.0
+                                                              S 23-60 | share-based onset | three segments: warmest minus coolest third   diff -10.958 -18.890 -3.025   1156.0   5489.0
+                                                                 S 23-60 | units with above-median spread of temperature | linear slope      d  -2.819  -3.576 -2.063   1464.0  12595.0
+                                                       S 23-60 | units with above-median spread of temperature | quadratic: linear term      d  -2.807  -3.566 -2.049   1464.0  12595.0
+S 23-60 | units with above-median spread of temperature | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq  -1.032  -2.032 -0.032   1464.0  12595.0
+                                  S 23-60 | units with above-median spread of temperature | quadratic: slope at -1 C from the unit mean  slope  -0.743  -2.946  1.459   1464.0  12595.0
+                                  S 23-60 | units with above-median spread of temperature | quadratic: slope at +1 C from the unit mean  slope  -4.871  -6.945 -2.797   1464.0  12595.0
+                                    S 23-60 | units with above-median spread of temperature | hinge: slope in cooler-than-average years      d  -1.154  -2.730  0.421   1464.0  12595.0
+                          S 23-60 | units with above-median spread of temperature | hinge: change of slope in warmer-than-average years  d_pos  -3.260  -5.864 -0.656   1464.0  12595.0
+                          S 23-60 | units with above-median spread of temperature | three segments: slope in the coolest third of years  slope   0.809  -1.494  3.113   1464.0  12595.0
+                                    S 23-60 | units with above-median spread of temperature | three segments: slope in the middle third  slope  -5.119  -7.529 -2.708   1464.0  12595.0
+                                   S 23-60 | units with above-median spread of temperature | three segments: slope in the warmest third  slope  -3.382  -5.717 -1.048   1464.0  12595.0
+                                  S 23-60 | units with above-median spread of temperature | three segments: warmest minus coolest third   diff  -4.192  -7.267 -1.116   1464.0  12595.0
+                                                   S 23-60 | placebo curvature, climate shuffled among years (20 draws; mean, min, max)   d_sq   0.118  -1.194  1.238   2257.0  25178.0
+                                                                                   S 23-60 | curvature on the anomaly against 1991-2020   a_sq  -1.363  -2.193 -0.532   2257.0  25178.0
+                                                                              S 23-60 | 2008-2017 slope (one model, unit fixed effects)  anomT  -0.890  -4.005  2.226   2257.0  25178.0
+                                                                                                 S 23-60 | change of slope in 2018-2025 T_late  -3.034  -6.174  0.106   2257.0  25178.0
+                                              S 23-60 | 2008-2017, units with 3 or more years in both periods, fixed effects per period  anomT  -4.739 -10.519  1.040     51.0    212.0
+                               S 23-60 | 2008-2017, units with 3 or more years in both periods, fixed effects per period + effort onset  anomT  -4.420  -9.977  1.138     51.0    212.0
+                                S 23-60 | 2008-2017, units with 3 or more years in both periods, fixed effects per period equal numbers  anomT  -5.024 -11.404  1.356     51.0    212.0
+                                              S 23-60 | 2018-2025, units with 3 or more years in both periods, fixed effects per period  anomT  -1.708  -4.511  1.096     51.0    435.0
+                               S 23-60 | 2018-2025, units with 3 or more years in both periods, fixed effects per period + effort onset  anomT  -1.125  -4.199  1.949     51.0    435.0
+                                S 23-60 | 2018-2025, units with 3 or more years in both periods, fixed effects per period equal numbers  anomT  -2.552  -7.291  2.187     51.0    435.0
+                                                              S 23-60 | change of slope 2018-2025, fixed effects per period, same units T_late  -2.577  -8.385  3.231     51.0    647.0
+                                                           S 23-60 | change of slope 2018-2025, fixed effects per period, equal numbers T_late  -6.001 -13.486  1.484     51.0    647.0
+                                                                                    S 23-60 | 2008-2015 only (3 or more years per unit)  anomT     NaN     NaN    NaN      NaN      NaN
+                                                                                    S 23-60 | 2016-2019 only (3 or more years per unit)  anomT  -1.623  -6.683  3.437    157.0    609.0
+                                                                                    S 23-60 | 2020-2022 only (3 or more years per unit)  anomT  -1.459  -2.798 -0.120   1560.0   7827.0
+                                                                                    S 23-60 | 2023-2025 only (3 or more years per unit)  anomT  -4.936  -6.066 -3.805   2085.0  10995.0
+                                                                                                                 N 23-30 | linear slope      d  -3.500  -4.056 -2.944   1111.0  12712.0
+                                                                                                       N 23-30 | quadratic: linear term      d  -3.530  -4.088 -2.972   1111.0  12712.0
+                                                N 23-30 | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq   0.756   0.165  1.347   1111.0  12712.0
+                                                                                  N 23-30 | quadratic: slope at -1 C from the unit mean  slope  -5.041  -6.381 -3.702   1111.0  12712.0
+                                                                                  N 23-30 | quadratic: slope at +1 C from the unit mean  slope  -2.018  -3.292 -0.744   1111.0  12712.0
+                                                                                    N 23-30 | hinge: slope in cooler-than-average years      d  -5.096  -6.315 -3.878   1111.0  12712.0
+                                                                          N 23-30 | hinge: change of slope in warmer-than-average years  d_pos   3.155   1.016  5.293   1111.0  12712.0
+                                                                          N 23-30 | three segments: slope in the coolest third of years  slope  -5.561  -7.228 -3.895   1111.0  12712.0
+                                                                                    N 23-30 | three segments: slope in the middle third  slope  -2.998  -5.203 -0.793   1111.0  12712.0
+                                                                                   N 23-30 | three segments: slope in the warmest third  slope  -1.876  -3.414 -0.338   1111.0  12712.0
+                                                                                  N 23-30 | three segments: warmest minus coolest third   diff   3.685   1.281  6.090   1111.0  12712.0
+                                                                                                N 23-30 | + effort onset | linear slope      d  -3.232  -3.793 -2.671   1111.0  12712.0
+                                                                                      N 23-30 | + effort onset | quadratic: linear term      d  -3.279  -3.846 -2.713   1111.0  12712.0
+                               N 23-30 | + effort onset | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq   1.546   0.930  2.163   1111.0  12712.0
+                                                                 N 23-30 | + effort onset | quadratic: slope at -1 C from the unit mean  slope  -6.372  -7.752 -4.993   1111.0  12712.0
+                                                                 N 23-30 | + effort onset | quadratic: slope at +1 C from the unit mean  slope  -0.187  -1.522  1.149   1111.0  12712.0
+                                                                   N 23-30 | + effort onset | hinge: slope in cooler-than-average years      d  -6.198  -7.425 -4.970   1111.0  12712.0
+                                                         N 23-30 | + effort onset | hinge: change of slope in warmer-than-average years  d_pos   5.888   3.706  8.071   1111.0  12712.0
+                                                         N 23-30 | + effort onset | three segments: slope in the coolest third of years  slope  -7.334  -9.035 -5.633   1111.0  12712.0
+                                                                   N 23-30 | + effort onset | three segments: slope in the middle third  slope  -1.596  -3.776  0.583   1111.0  12712.0
+                                                                  N 23-30 | + effort onset | three segments: slope in the warmest third  slope  -0.533  -2.118  1.053   1111.0  12712.0
+                                                                 N 23-30 | + effort onset | three segments: warmest minus coolest third   diff   6.801   4.320  9.282   1111.0  12712.0
+                                                                                                 N 23-30 | equal numbers | linear slope      d  -2.963  -3.593 -2.333   1111.0  12712.0
+                                                                                       N 23-30 | equal numbers | quadratic: linear term      d  -2.990  -3.621 -2.359   1111.0  12712.0
+                                N 23-30 | equal numbers | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq   0.689   0.051  1.327   1111.0  12712.0
+                                                                  N 23-30 | equal numbers | quadratic: slope at -1 C from the unit mean  slope  -4.368  -5.807 -2.930   1111.0  12712.0
+                                                                  N 23-30 | equal numbers | quadratic: slope at +1 C from the unit mean  slope  -1.612  -3.019 -0.205   1111.0  12712.0
+                                                                    N 23-30 | equal numbers | hinge: slope in cooler-than-average years      d  -4.338  -5.664 -3.011   1111.0  12712.0
+                                                          N 23-30 | equal numbers | hinge: change of slope in warmer-than-average years  d_pos   2.717   0.370  5.063   1111.0  12712.0
+                                                          N 23-30 | equal numbers | three segments: slope in the coolest third of years  slope  -5.531  -7.366 -3.697   1111.0  12712.0
+                                                                    N 23-30 | equal numbers | three segments: slope in the middle third  slope  -0.777  -3.386  1.832   1111.0  12712.0
+                                                                   N 23-30 | equal numbers | three segments: slope in the warmest third  slope  -2.354  -4.124 -0.584   1111.0  12712.0
+                                                                  N 23-30 | equal numbers | three segments: warmest minus coolest third   diff   3.177   0.542  5.812   1111.0  12712.0
+                                                                                   N 23-30 | share-based onset | quadratic: linear term      d  -4.094  -5.576 -2.611    640.0   3336.0
+                            N 23-30 | share-based onset | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq   1.599  -0.146  3.344    640.0   3336.0
+                                                              N 23-30 | share-based onset | quadratic: slope at -1 C from the unit mean  slope  -7.292 -11.285 -3.298    640.0   3336.0
+                                                              N 23-30 | share-based onset | quadratic: slope at +1 C from the unit mean  slope  -0.896  -4.474  2.682    640.0   3336.0
+                                                              N 23-30 | share-based onset | three segments: warmest minus coolest third   diff   5.752  -0.105 11.609    640.0   3336.0
+                                                                 N 23-30 | units with above-median spread of temperature | linear slope      d  -3.385  -3.992 -2.778    589.0   6429.0
+                                                       N 23-30 | units with above-median spread of temperature | quadratic: linear term      d  -3.428  -4.040 -2.817    589.0   6429.0
+N 23-30 | units with above-median spread of temperature | quadratic: curvature (days per C^2; positive = advance shrinks in warm years)   d_sq   0.813   0.198  1.427    589.0   6429.0
+                                  N 23-30 | units with above-median spread of temperature | quadratic: slope at -1 C from the unit mean  slope  -5.054  -6.485 -3.624    589.0   6429.0
+                                  N 23-30 | units with above-median spread of temperature | quadratic: slope at +1 C from the unit mean  slope  -1.803  -3.115 -0.490    589.0   6429.0
+                                    N 23-30 | units with above-median spread of temperature | hinge: slope in cooler-than-average years      d  -5.311  -6.706 -3.915    589.0   6429.0
+                          N 23-30 | units with above-median spread of temperature | hinge: change of slope in warmer-than-average years  d_pos   3.791   1.370  6.212    589.0   6429.0
+                          N 23-30 | units with above-median spread of temperature | three segments: slope in the coolest third of years  slope  -5.468  -7.436 -3.499    589.0   6429.0
+                                    N 23-30 | units with above-median spread of temperature | three segments: slope in the middle third  slope  -3.673  -6.988 -0.358    589.0   6429.0
+                                   N 23-30 | units with above-median spread of temperature | three segments: slope in the warmest third  slope  -1.113  -2.761  0.535    589.0   6429.0
+                                  N 23-30 | units with above-median spread of temperature | three segments: warmest minus coolest third   diff   4.355   1.741  6.969    589.0   6429.0
+                                                   N 23-30 | placebo curvature, climate shuffled among years (20 draws; mean, min, max)   d_sq  -0.096  -0.808  0.850   1111.0  12712.0
+                                                                                   N 23-30 | curvature on the anomaly against 1991-2020   a_sq   0.545   0.071  1.020   1111.0  12712.0
+                                                                              N 23-30 | 2008-2017 slope (one model, unit fixed effects)  anomT  -3.500  -5.578 -1.421   1111.0  12712.0
+                                                                                                 N 23-30 | change of slope in 2018-2025 T_late  -0.043  -2.195  2.110   1111.0  12712.0
+                                              N 23-30 | 2008-2017, units with 3 or more years in both periods, fixed effects per period  anomT     NaN     NaN    NaN      NaN      NaN
+                               N 23-30 | 2008-2017, units with 3 or more years in both periods, fixed effects per period + effort onset  anomT     NaN     NaN    NaN      NaN      NaN
+                                N 23-30 | 2008-2017, units with 3 or more years in both periods, fixed effects per period equal numbers  anomT     NaN     NaN    NaN      NaN      NaN
+                                              N 23-30 | 2018-2025, units with 3 or more years in both periods, fixed effects per period  anomT     NaN     NaN    NaN      NaN      NaN
+                               N 23-30 | 2018-2025, units with 3 or more years in both periods, fixed effects per period + effort onset  anomT     NaN     NaN    NaN      NaN      NaN
+                                N 23-30 | 2018-2025, units with 3 or more years in both periods, fixed effects per period equal numbers  anomT     NaN     NaN    NaN      NaN      NaN
+                                                              N 23-30 | change of slope 2018-2025, fixed effects per period, same units T_late     NaN     NaN    NaN      NaN      NaN
+                                                           N 23-30 | change of slope 2018-2025, fixed effects per period, equal numbers T_late     NaN     NaN    NaN      NaN      NaN
+                                                                                    N 23-30 | 2008-2015 only (3 or more years per unit)  anomT     NaN     NaN    NaN      NaN      NaN
+                                                                                    N 23-30 | 2016-2019 only (3 or more years per unit)  anomT  -4.341  -6.185 -2.497    148.0    566.0
+                                                                                    N 23-30 | 2020-2022 only (3 or more years per unit)  anomT  -3.601  -4.731 -2.471    799.0   4044.0
+                                                                                    N 23-30 | 2023-2025 only (3 or more years per unit)  anomT  -1.426  -2.765 -0.087   1049.0   5301.0

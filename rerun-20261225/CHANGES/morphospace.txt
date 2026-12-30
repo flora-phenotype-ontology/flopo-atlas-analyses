@@ -1,0 +1,110 @@
+out/aus_pairs.tsv: 120 rows, 480 numbers, 284 moved, 70 by more than 5%
+out/aus_summary.tsv: 6 rows, 36 numbers, 22 moved, 6 by more than 5%
+out/axes_calib.tsv: 11 rows, 77 numbers, 37 moved, 1 by more than 5%
+out/axes_loadings_afr.tsv: paired 85 of 85/85 rows by text columns
+out/axes_loadings_afr.tsv: 85 rows, 680 numbers, 679 moved, 578 by more than 5%
+out/axes_loadings_fna.tsv: shape (74, 9) -> (75, 9)
+out/axes_loadings_fna.tsv: paired 74 of 74/75 rows by text columns
+out/axes_loadings_fna.tsv: 74 rows, 592 numbers, 591 moved, 436 by more than 5%
+out/axes_loadings_foc.tsv: 86 rows, 688 numbers, 684 moved, 492 by more than 5%
+out/axes_loadings_main.tsv: paired 100 of 100/100 rows by text columns
+out/axes_loadings_main.tsv: 100 rows, 800 numbers, 799 moved, 589 by more than 5%
+out/axes_loadings_rep_only.tsv: 47 rows, 376 numbers, 371 moved, 219 by more than 5%
+out/axes_loadings_single_state.tsv: 94 rows, 752 numbers, 750 moved, 596 by more than 5%
+out/axes_loadings_veg_only.tsv: paired 53 of 53/53 rows by text columns
+out/axes_loadings_veg_only.tsv: 53 rows, 424 numbers, 424 moved, 372 by more than 5%
+out/axes_loadings_wfo_only.tsv: paired 92 of 92/92 rows by text columns
+out/axes_loadings_wfo_only.tsv: 92 rows, 736 numbers, 734 moved, 621 by more than 5%
+out/axes_loadings_with_biased.tsv: paired 108 of 108/108 rows by text columns
+out/axes_loadings_with_biased.tsv: 108 rows, 864 numbers, 860 moved, 680 by more than 5%
+out/axes_loadings_within_family.tsv: paired 100 of 100/100 rows by text columns
+out/axes_loadings_within_family.tsv: 100 rows, 800 numbers, 800 moved, 793 by more than 5%
+out/axes_size_in_cat.tsv: 28 rows, 56 numbers, 56 moved, 21 by more than 5%
+out/axes_sizes.tsv: 5 rows, 25 numbers, 5 moved, 0 by more than 5%
+out/axes_summary.tsv: 10 rows, 100 numbers, 63 moved, 1 by more than 5%
+out/axes_table.tsv: paired 1 of 80/80 rows by text columns
+out/axes_table.tsv: 1 rows, 31 numbers, 29 moved, 10 by more than 5%
+out/build_counts.tsv: 43 rows, 43 numbers, 33 moved, 1 by more than 5%
+out/calib_combos.tsv: 10 rows, 190 numbers, 140 moved, 1 by more than 5%
+out/calib_combos_matched.tsv: 17 rows, 289 numbers, 237 moved, 1 by more than 5%
+out/calib_reliability.tsv: 26 rows, 208 numbers, 0 moved, 0 by more than 5%
+out/calib_sizes.tsv: 20 rows, 100 numbers, 43 moved, 0 by more than 5%
+out/combos.tsv: 18 rows, 414 numbers, 371 moved, 29 by more than 5%
+out/combos_state_r.tsv: 18 rows, 414 numbers, 381 moved, 31 by more than 5%
+out/conv_index.tsv: 14 rows, 196 numbers, 141 moved, 65 by more than 5%
+out/conv_index_state_r.tsv: 14 rows, 196 numbers, 144 moved, 74 by more than 5%
+out/conv_states.tsv: shape (872, 9) -> (880, 9)
+out/conv_states.tsv: paired 872 of 872/880 rows by text columns
+out/conv_states.tsv: 872 rows, 4360 numbers, 2187 moved, 1028 by more than 5%
+   zero: all | wet tropical | temperate | posture:ascending  [-0.081, 0.0015] -> [-0.0784, -0.008]
+   zero: all | desert or dry shrubland | temperate | fruit_type:drupe  [0, 0.0172] -> [0.0007, 0.0164]
+   zero: all | desert or dry shrubland | temperate | posture:erect  [-0.0948, -0.0034] -> [-0.0886, 0.0151]
+   zero: all | desert or dry shrubland | temperate | stem_hair:hairy  [-0.0021, 0.152] -> [0.0039, 0.147]
+   zero: all | subalpine or subarctic | temperate | posture:prostrate  [-0.0052, 0.0653] -> [0.0006, 0.0669]
+   zero: all | wet tropical | subtropical | habit:climber  [-0.0174, 0.0553] -> [0.0006, 0.0827]
+   zero: all | wet tropical | subtropical | inflorescence:umbel  [-0.0664, -0.0021] -> [-0.0676, 0.0004]
+   zero: all | wet tropical | subtropical | leaf_shape:cordate  [-0.0274, -0.0006] -> [-0.026, 0.0001]
+   zero: all | wet tropical | subtropical | leaf_texture:fleshy  [-0.0228, -0.0007] -> [-0.0219, 0.0002]
+   zero: all | seasonally dry tropical | wet tropical | fruit_colour:orange  [-0.0288, 0.0014] -> [-0.0289, -0.0005]
+   zero: all | seasonally dry tropical | wet tropical | fruit_type:drupe  [-0.0652, -0.0015] -> [-0.0636, 0.001]
+   zero: all | seasonally dry tropical | wet tropical | habit:shrub  [-0.0112, 0.0877] -> [0.0064, 0.104]
+out/conv_states_state_r.tsv: shape (940, 9) -> (945, 9)
+out/conv_states_state_r.tsv: paired 937 of 940/945 rows by text columns
+out/conv_states_state_r.tsv: 937 rows, 4685 numbers, 3414 moved, 2737 by more than 5%
+   zero: all | wet tropical | temperate | branching:branched  [-0.0098, 0.171] -> [0.0034, 0.191]
+   zero: all | wet tropical | temperate | corolla_shape:rotate  [-0.145, 0.0005] -> [-0.153, -0.0091]
+   zero: all | wet tropical | temperate | flower_colour:pink  [-0.0548, 0.0002] -> [-0.0714, -0.0079]
+   zero: all | wet tropical | temperate | fruit_colour:orange  [0.0094, 0.0564] -> [-0.0017, 0.0436]
+   zero: all | wet tropical | temperate | fruit_shape:flattened  [-0.0013, 0.0165] -> [0.0023, 0.0202]
+   zero: all | wet tropical | temperate | leaf_shape:obovate  [0.0046, 0.044] -> [-0.0013, 0.0396]
+   zero: all | desert or dry shrubland | temperate | flower_colour:brown  [0.0001, 0.0164] -> [-0.0076, 0.0113]
+   zero: all | desert or dry shrubland | temperate | flower_colour:pink  [-0.0423, 0.0005] -> [-0.0675, -0.0012]
+   zero: all | desert or dry shrubland | temperate | fruit_shape:flattened  [-0.0306, -0.004] -> [-0.033, 0.0022]
+   zero: all | desert or dry shrubland | temperate | habit:climber  [-0.0171, 0.0102] -> [-0.0473, -0.0012]
+   zero: all | desert or dry shrubland | temperate | leaf_attachment:petiolate  [-0.011, 0.244] -> [0.0029, 0.242]
+   zero: all | desert or dry shrubland | temperate | leaf_attachment:sessile  [-0.235, 0.0143] -> [-0.241, -0.0016]
+out/conv_variance.tsv: 253 rows, 2277 numbers, 899 moved, 149 by more than 5%
+out/conv_variance_state_r.tsv: shape (269, 11) -> (268, 11)
+out/conv_variance_state_r.tsv: paired 268 of 269/268 rows by text columns
+out/conv_variance_state_r.tsv: 268 rows, 2412 numbers, 2153 moved, 638 by more than 5%
+out/forbidden.tsv: shape (54, 28) -> (59, 28)
+out/forbidden.tsv: paired 52 of 54/59 rows by text columns
+out/forbidden.tsv: 52 rows, 1068 numbers, 513 moved, 209 by more than 5%
+out/forbidden_cells_all.tsv: shape (7590, 28) -> (7610, 28)
+out/forbidden_cells_all.tsv: paired 7580 of 7590/7610 rows by text columns
+out/forbidden_cells_all.tsv: 7580 rows, 157185 numbers, 75501 moved, 13008 by more than 5%
+out/forbidden_summary.tsv: 8 rows, 80 numbers, 49 moved, 21 by more than 5%
+out/pack_distance_all.tsv: 86 rows, 538 numbers, 452 moved, 2 by more than 5%
+out/pack_family_matched.tsv: 3 rows, 24 numbers, 18 moved, 1 by more than 5%
+out/pack_ratio.tsv: 70 rows, 1160 numbers, 1120 moved, 101 by more than 5%
+out/pack_ratio_state_r.tsv: 70 rows, 1160 numbers, 1120 moved, 104 by more than 5%
+out/pack_within_lineage.tsv: 36 rows, 240 numbers, 233 moved, 0 by more than 5%
+out/pack_zone.tsv: shape (152, 13) -> (153, 13)
+out/pack_zone.tsv: paired 152 of 152/153 rows by text columns
+out/pack_zone.tsv: 152 rows, 1520 numbers, 1338 moved, 150 by more than 5%
+out/pack_zone_state_r.tsv: shape (152, 13) -> (153, 13)
+out/pack_zone_state_r.tsv: paired 152 of 152/153 rows by text columns
+out/pack_zone_state_r.tsv: 152 rows, 1520 numbers, 1377 moved, 158 by more than 5%
+out/pairs_V.tsv: 1127 rows, 12397 numbers, 9470 moved, 4287 by more than 5%
+out/pairs_V_corrected.tsv: 228 rows, 3420 numbers, 2559 moved, 1027 by more than 5%
+out/pairs_cells.tsv: shape (42117, 12) -> (42145, 12)
+out/pairs_cells.tsv: paired 42081 of 42117/42145 rows by text columns
+out/pairs_cells.tsv: 42081 rows, 210405 numbers, 101013 moved, 19022 by more than 5%
+out/pairs_summary.tsv: 15 rows, 270 numbers, 214 moved, 34 by more than 5%
+out/sat_curve.tsv: 84 rows, 504 numbers, 269 moved, 50 by more than 5%
+out/sat_curve_state_r.tsv: 84 rows, 504 numbers, 267 moved, 38 by more than 5%
+out/sat_distinct.tsv: 48 rows, 288 numbers, 236 moved, 115 by more than 5%
+   zero: foc | mean distance to 10 nearest forms (traits differing) | one WCVP area against more  [-0.0003, 0.042] -> [0.0047, 0.0465]
+   zero: fna | mean distance to 10 nearest forms (traits differing) | one WCVP area against more  [0.0155, 0.109] -> [-0, 0.109]
+   zero: one_state | mean distance to 10 nearest forms (traits differing) | one WCVP area against more  [-0.0097, 0.0534] -> [0.0039, 0.0678]
+out/sat_distinct_state_r.tsv: 48 rows, 288 numbers, 237 moved, 147 by more than 5%
+   zero: all | mean distance to 10 nearest forms (traits differing) | per century of description year  [-0.0081, 0.0001] -> [-0.0076, -0.0001]
+   zero: foc | share with a form no other species has | per century of description year  [-0.0106, 0.002] -> [-0.0126, -0.0005]
+   zero: fna | share with a form no other species has | per century of description year  [-0.0273, 0.0138] -> [-0.0427, -0.0007]
+   zero: afr | share with a form no other species has | per century of description year  [-0.0297, -0.0013] -> [-0.0207, 0.0027]
+   zero: afr | share with a form no other species has | one WCVP area against more  [-0.183, -0.0043] -> [-0.142, 0.0237]
+   zero: one_state | mean distance to 10 nearest forms (traits differing) | one WCVP area against more  [-0.0097, 0.0534] -> [0.0039, 0.0678]
+out/sat_new_forms.tsv: 36 rows, 571 numbers, 460 moved, 181 by more than 5%
+out/sat_new_forms_state_r.tsv: 36 rows, 571 numbers, 493 moved, 263 by more than 5%
+   zero: fna | after2000 ratio [1, 1e+09] -> [0, 0]
+   zero: fna | after2000 ratio_all [0.5, 1e+09] -> [0, 0]

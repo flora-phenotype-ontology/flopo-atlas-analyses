@@ -1,0 +1,30 @@
+statements with class 4382261 taxa 134719 classes 12157
+classes in hierarchy 12157 of 12157
+taxon-class pairs 14295698
+                c  n_taxa                                    label  obits  direct   k
+0   FLOPO:0000000  134719                          flora phenotype   4095   False   0
+1   FLOPO:0980418  134719        plant anatomical entity phenotype   4095   False   1
+2   FLOPO:0980417  134719        plant continuant-target phenotype   4095   False   2
+3   FLOPO:0018579  134706                plant structure phenotype   4095   False   3
+4   FLOPO:0001313  133419                   shoot system phenotype   1407   False   4
+5   FLOPO:0000004  123814                           leaf phenotype     24   False   5
+6   FLOPO:0008318  111523                     shoot axis phenotype   1389   False   6
+7   FLOPO:0000122  109957                         flower phenotype    273   False   7
+8   FLOPO:0001095  102731  collective phyllome structure phenotype     21   False   8
+9   FLOPO:0000089   96045                    whole plant phenotype   1592   False   9
+10  FLOPO:0000034   91880                  inflorescence phenotype    285   False  10
+11  FLOPO:0000097   89580                       perianth phenotype     17   False  11
+12  FLOPO:0017022   86456                  shoot system morphology    311   False  12
+13  FLOPO:0000048   83197                         lamina phenotype     25   False  13
+14  FLOPO:0000451   82192                   whole plant morphology    544    True  14
+15  FLOPO:0000030   78119                          fruit phenotype      2   False  15
+16  FLOPO:0000051   78022                  vascular leaf phenotype     24   False  16
+17  FLOPO:0000500   77277                          leaf morphology     24    True  17
+18  FLOPO:0000019   74267                        corolla phenotype     17   False  18
+19  FLOPO:0003396   74238                         fruit morphology      2   False  19
+20  FLOPO:0980696   73447                     sporophyll phenotype      9   False  20
+21  FLOPO:0001059   73219                    leaf lamina phenotype      8   False  21
+22  FLOPO:0008449   72430                        lamina morphology     24   False  22
+23  FLOPO:0000001   69340                           stem phenotype   1056   False  23
+24  FLOPO:0000899   67566                          stalk phenotype    537   False  24
+classes with >=200 taxa 3640 >=1000 1536

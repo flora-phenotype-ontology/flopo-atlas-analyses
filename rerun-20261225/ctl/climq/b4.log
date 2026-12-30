@@ -1,0 +1,38 @@
+109875 species with flora traits and exposure; trait coverage: {'growth': 0.47, 'annual': 0.22, 'hairy': 0.35, 'spiny': 0.05, 'fleshy_fruit': 0.23, 'climber': 0.59, 'succulent': 0.28, 'height': 0.58, 'leaf_area': 0.58, 'seed_length': 0.2, 'flower_diameter': 0.09}
+small-ranged (1-2 regions): 49.1%; exposed (small and top quartile of warming / SD, >= 2.74): 14.5%, 15947 species
+          trait                                  contrast     n  base_rate      pp      lo      hi     p
+          woody                     exposed vs all others 51018      0.115   0.013  -1.230   1.256 0.984
+          woody among small-ranged: high vs lower warming 23666      0.247  -7.543 -10.698  -4.388 0.000
+          woody                small-ranged vs widespread 51018      0.464  13.158  10.000  16.315 0.000
+         annual                     exposed vs all others 23688      0.102  -0.828  -2.938   1.281 0.442
+         annual among small-ranged: high vs lower warming  9273      0.261   4.740  -2.125  11.605 0.176
+         annual                small-ranged vs widespread 23688      0.391  -8.424 -11.622  -5.225 0.000
+          hairy                     exposed vs all others 37584      0.142   0.770  -0.896   2.436 0.365
+          hairy among small-ranged: high vs lower warming 17702      0.302   2.462  -0.345   5.268 0.086
+          hairy                small-ranged vs widespread 37584      0.471  -1.404  -3.628   0.819 0.216
+          spiny                     exposed vs all others  5082      0.157  -6.583 -10.580  -2.586 0.001
+          spiny among small-ranged: high vs lower warming  2471      0.324  -7.021 -10.918  -3.125 0.000
+          spiny                small-ranged vs widespread  5082      0.486  -5.511 -15.009   3.987 0.255
+   fleshy_fruit                     exposed vs all others 25101      0.122  -8.187 -11.322  -5.052 0.000
+   fleshy_fruit among small-ranged: high vs lower warming  9837      0.312 -13.933 -20.160  -7.706 0.000
+   fleshy_fruit                small-ranged vs widespread 25101      0.392  -8.616 -12.362  -4.870 0.000
+        climber                     exposed vs all others 64431      0.123  -5.250  -7.424  -3.077 0.000
+        climber among small-ranged: high vs lower warming 29590      0.269  -3.816  -8.721   1.089 0.127
+        climber                small-ranged vs widespread 64431      0.459 -13.479 -16.131 -10.826 0.000
+      succulent                     exposed vs all others 30539      0.161  -4.642  -7.280  -2.004 0.001
+      succulent among small-ranged: high vs lower warming 15245      0.323  -8.575 -12.852  -4.298 0.000
+      succulent                small-ranged vs widespread 30539      0.499  -1.849  -5.354   1.657 0.301
+         height                     exposed vs all others 63611      0.119  -2.274  -3.894  -0.654 0.006
+         height among small-ranged: high vs lower warming 28594      0.264  -0.001  -2.370   2.369 1.000
+         height                small-ranged vs widespread 63611      0.450  -8.454 -11.301  -5.607 0.000
+      leaf_area                     exposed vs all others 63281      0.128  -0.991  -1.935  -0.048 0.040
+      leaf_area among small-ranged: high vs lower warming 29223      0.277  -0.085  -1.779   1.610 0.922
+      leaf_area                small-ranged vs widespread 63281      0.462  -3.171  -4.654  -1.689 0.000
+    seed_length                     exposed vs all others 21194      0.114  -0.600  -2.152   0.953 0.449
+    seed_length among small-ranged: high vs lower warming  7711      0.315  -2.530  -6.457   1.397 0.207
+    seed_length                small-ranged vs widespread 21194      0.364   0.863  -1.044   2.770 0.375
+flower_diameter                     exposed vs all others  9216      0.119  -0.196  -1.898   1.507 0.822
+flower_diameter among small-ranged: high vs lower warming  4186      0.262   0.751  -3.192   4.695 0.709
+flower_diameter                small-ranged vs widespread  9216      0.454  -0.823  -3.126   1.480 0.484
+
+38863 species, 1145 trait combinations; 4300 exposed species hold 19 combinations found in no other species; random sets of 4300: 45 (34-58); random small-ranged sets: 20 (12-28)

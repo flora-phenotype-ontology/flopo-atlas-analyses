@@ -1,0 +1,115 @@
+                                  subset                                  pair_type  pairs  species  alignment  al_lo  al_hi  mean_abs_shift_months  sh_lo  sh_hi  mean_rain_offset
+0                                    all       same hemisphere, rain within 1 month   5919      630       0.73   0.70   0.76                   1.13   1.05   1.22              0.29
+1                                    all     same hemisphere, rain 1-2 months apart    578       80       0.39   0.26   0.49                   2.06   1.79   2.36              1.44
+2                                    all     same hemisphere, rain 2-6 months apart    444       80       0.08  -0.06   0.23                   2.84   2.47   3.18              3.77
+3                                    all     same hemisphere, rain 3-6 months apart    282       62      -0.05  -0.21   0.11                   3.16   2.77   3.54              4.23
+4                                    all   across the equator, rain within 2 months    107       67       0.70   0.59   0.80                   1.24   0.99   1.51              0.46
+5                                    all  across the equator, rain 2-4 months apart    167       42      -0.17  -0.39   0.01                   3.42   2.98   3.97              3.10
+6                                    all  across the equator, rain 4-6 months apart   1360      129      -0.43  -0.50  -0.34                   4.04   3.83   4.24              5.32
+7                                  woody       same hemisphere, rain within 1 month   1858      192       0.71   0.65   0.76                   1.20   1.07   1.38              0.30
+8                                  woody     same hemisphere, rain 1-2 months apart    129       25       0.29   0.02   0.53                   2.29   1.68   2.97              1.46
+9                                  woody     same hemisphere, rain 2-6 months apart    126       32       0.06  -0.20   0.30                   2.88   2.29   3.47              3.69
+10                                 woody     same hemisphere, rain 3-6 months apart     78       23      -0.11  -0.37   0.17                   3.29   2.58   3.92              4.14
+11                                 woody   across the equator, rain within 2 months     31       26       0.72   0.51   0.88                   1.21   0.78   1.78              0.32
+12                                 woody  across the equator, rain 2-4 months apart     16       10      -0.37  -0.70  -0.17                   3.81   3.32   4.65              3.47
+13                                 woody  across the equator, rain 4-6 months apart    297       29      -0.53  -0.68  -0.39                   4.29   3.95   4.66              5.33
+14                                  herb       same hemisphere, rain within 1 month   3979      413       0.73   0.70   0.77                   1.12   1.02   1.21              0.28
+15                                  herb     same hemisphere, rain 1-2 months apart    446       54       0.43   0.33   0.54                   1.95   1.69   2.19              1.44
+16                                  herb     same hemisphere, rain 2-6 months apart    318       48       0.09  -0.06   0.27                   2.82   2.39   3.19              3.82
+17                                  herb     same hemisphere, rain 3-6 months apart    204       39      -0.02  -0.23   0.21                   3.08   2.53   3.61              4.29
+18                                  herb   across the equator, rain within 2 months     76       41       0.69   0.57   0.79                   1.27   0.99   1.60              0.57
+19                                  herb  across the equator, rain 2-4 months apart    151       32      -0.12  -0.36   0.08                   3.32   2.83   3.95              3.01
+20                                  herb  across the equator, rain 4-6 months apart   1047       98      -0.40  -0.50  -0.32                   3.98   3.77   4.23              5.31
+21                 phase SD < 0.75 month       same hemisphere, rain within 1 month   4855      577       0.79   0.77   0.81                   0.97   0.90   1.03              0.27
+22                 phase SD < 0.75 month     same hemisphere, rain 1-2 months apart    372       64       0.42   0.26   0.54                   1.97   1.66   2.35              1.44
+23                 phase SD < 0.75 month     same hemisphere, rain 2-6 months apart    249       48      -0.01  -0.20   0.19                   3.05   2.55   3.54              3.60
+24                 phase SD < 0.75 month     same hemisphere, rain 3-6 months apart    141       31      -0.27  -0.46  -0.04                   3.68   3.11   4.17              4.25
+25                 phase SD < 0.75 month   across the equator, rain within 2 months     67       49       0.74   0.60   0.85                   1.12   0.82   1.50              0.42
+26                 phase SD < 0.75 month  across the equator, rain 2-4 months apart     93       26      -0.28  -0.50  -0.08                   3.70   3.21   4.28              3.28
+27                 phase SD < 0.75 month  across the equator, rain 4-6 months apart    871      100      -0.49  -0.58  -0.40                   4.22   4.00   4.45              5.30
+28               without Pacific islands       same hemisphere, rain within 1 month   5919      630       0.73   0.70   0.76                   1.13   1.04   1.20              0.29
+29               without Pacific islands     same hemisphere, rain 1-2 months apart    578       80       0.39   0.28   0.49                   2.06   1.81   2.33              1.44
+30               without Pacific islands     same hemisphere, rain 2-6 months apart    444       80       0.08  -0.06   0.24                   2.84   2.46   3.16              3.77
+31               without Pacific islands     same hemisphere, rain 3-6 months apart    282       62      -0.05  -0.20   0.14                   3.16   2.71   3.53              4.23
+32               without Pacific islands   across the equator, rain within 2 months    107       67       0.70   0.60   0.80                   1.24   1.00   1.52              0.46
+33               without Pacific islands  across the equator, rain 2-4 months apart    167       42      -0.17  -0.35   0.02                   3.42   2.95   3.88              3.10
+34               without Pacific islands  across the equator, rain 4-6 months apart   1360      129      -0.43  -0.50  -0.34                   4.04   3.84   4.21              5.32
+35  cells >= 4 degrees of latitude apart       same hemisphere, rain within 1 month   2445      308       0.60   0.55   0.65                   1.50   1.36   1.63              0.35
+36  cells >= 4 degrees of latitude apart     same hemisphere, rain 1-2 months apart    414       77       0.36   0.24   0.47                   2.13   1.84   2.41              1.43
+37  cells >= 4 degrees of latitude apart     same hemisphere, rain 2-6 months apart    369       79       0.02  -0.14   0.17                   2.98   2.63   3.37              3.91
+38  cells >= 4 degrees of latitude apart     same hemisphere, rain 3-6 months apart    260       62      -0.08  -0.25   0.07                   3.23   2.86   3.65              4.27
+39  cells >= 4 degrees of latitude apart   across the equator, rain within 2 months     58       27       0.28  -0.03   0.53                   2.38   1.78   3.13              0.92
+40  cells >= 4 degrees of latitude apart  across the equator, rain 2-4 months apart    167       42      -0.17  -0.36   0.00                   3.42   3.00   3.89              3.10
+41  cells >= 4 degrees of latitude apart  across the equator, rain 4-6 months apart   1360      129      -0.43  -0.50  -0.35                   4.04   3.85   4.24              5.32
+42   cells < 6 degrees of latitude apart       same hemisphere, rain within 1 month   4446      605       0.77   0.74   0.79                   1.03   0.96   1.10              0.27
+43   cells < 6 degrees of latitude apart     same hemisphere, rain 1-2 months apart    329       55       0.43   0.28   0.55                   1.93   1.63   2.34              1.44
+44   cells < 6 degrees of latitude apart     same hemisphere, rain 2-6 months apart    136       45       0.03  -0.17   0.24                   2.97   2.43   3.43              3.36
+45   cells < 6 degrees of latitude apart     same hemisphere, rain 3-6 months apart     58       28      -0.24  -0.50   0.04                   3.61   2.91   4.25              3.93
+46   cells < 6 degrees of latitude apart   across the equator, rain within 2 months     56       52       0.77   0.66   0.86                   1.07   0.82   1.35              0.30/mnt/data1/leechuck/paper-f/tropics/tlib.py:25: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  m = (sm.WLS(x[y], X, weights=z[w]) if w else sm.OLS(x[y], X)).fit(cov_type='cluster', cov_kwds={'groups': grp}); ci = m.conf_int()
+
+                             pairs  mean_shift  mean_offset  woody       reg
+taxon                                                                       
+Catharanthus roseus             37    2.995209     4.188219    0.0   AsiaAus
+Asystasia intrusa               29    0.939517     3.683221    0.0    Africa
+Mimosa pudica                   25    3.760159     4.036000    0.0   AsiaAus
+Ipomoea pes-caprae              24    3.181693     3.043205    0.0   AsiaAus
+Sphagneticola trilobata         20    2.346780     2.895730    0.0   AsiaAus
+Tridax procumbens               18    2.623793     2.556443    0.0    Africa
+Antigonon leptopus              14    3.766989     2.756244    0.0   AsiaAus
+Castilleja arvensis             13    5.431581     4.672948    1.0  Americas
+Mirabilis jalapa                13    1.804533     4.662251    0.0  Americas
+Chromolaena odorata             11    0.536476     3.347434    1.0   AsiaAus
+Momordica charantia             11    3.516124     3.801266    0.0  Americas
+Gloriosa superba                10    2.167509     2.341829    0.0    Africa
+Thunbergia alata                10    3.274777     4.179074    0.0  Americas
+Torenia crustacea               10    3.772815     3.587025    0.0   AsiaAus
+Lantana camara                   9    3.601334     2.142677    1.0    Africa
+Leonotis nepetifolia             9    5.351238     4.533591    0.0  Americas
+Delonix regia                    8    0.980889     2.229091    1.0    Africa
+Hellenia speciosa                8    0.715616     3.184378    0.0   AsiaAus
+Nicotiana glauca                 7    5.406306     4.452093    1.0  Americas
+Calotropis gigantea              7    3.439639     2.343754    1.0   AsiaAus
+Megaskepasma erythrochlamys      7    3.846992     4.998471    1.0  Americas
+Cyanthillium cinereum            6    4.906730     4.132601    0.0   AsiaAus
+Tithonia diversifolia            6    2.403437     2.979244    0.0  Americas
+Urena lobata                     6    1.949593     4.455666    1.0   AsiaAus
+Cassia fistula                   6    1.142088     2.248294    1.0   AsiaAus
+Asystasia gangetica              5    1.581263     2.364508    0.0   AsiaAus
+Parthenium hysterophorus         5    3.309367     2.220624    0.0   AsiaAus
+Clitoria ternatea                5    1.913078     2.340237    0.0   AsiaAus
+Cleome viscosa                   5    0.706490     2.223041    0.0   AsiaAus
+Passiflora foetida               5    2.001982     2.665708    1.0   AsiaAus
+Allamanda cathartica             4    3.388022     4.381044    1.0  Americas
+Palicourea tomentosa             4    2.630655     4.084685    1.0  Americas
+Nicandra physalodes              4    5.331220     4.596231    0.0  Americas
+Muntingia calabura               4    1.920232     2.133437    1.0  Americas
+Turnera subulata                 4    2.786778     3.326822    0.0  Americas
+Ludwigia octovalvis              4    5.455106     4.017095    1.0  Americas
+Couroupita guianensis            4    4.614594     4.374216    1.0  Americas
+Heliconia psittacorum            4    4.036495     4.243142    0.0   AsiaAus
+Zingiber spectabile              4    4.961950     4.889264    0.0  Americas
+Melochia tomentosa               3    1.318839     2.924341    1.0  Americas
+{(1, -79): 119, (5, -53): 82, (7, 81): 75, (13, 81): 56, (11, 79): 52, (19, 73): 28, (11, 77): 25, (19, -99): 20, (13, -69): 18, (19, -97): 18, (5, -73): 15, (9, 77): 14, (7, 101): 13, (11, -85): 13, (13, 101): 13}
+                                    set  species  R_solar  R_rain  R_calendar  diff_solar_minus_rain     lo     hi  share_solar_tighter
+0           all species with >= 3 cells      390    0.830   0.845       0.781                 -0.015 -0.027 -0.003                0.515
+1                                 woody      116    0.837   0.861       0.791                 -0.023 -0.046 -0.003                0.491
+2                                  herb      261    0.823   0.834       0.770                 -0.012 -0.027  0.002                0.533
+3      rain phases spread (1 - R > 0.1)       58    0.631   0.728       0.599                 -0.097 -0.170 -0.027                0.345
+4             rain phases spread, woody       23    0.723   0.835       0.712                 -0.112 -0.209 -0.014                0.261
+5              rain phases spread, herb       35    0.570   0.657       0.525                 -0.087 -0.183  0.003                0.400
+6  species on both sides of the equator      114    0.704   0.749       0.539                 -0.045 -0.081 -0.011                0.421
+                                  subset                 growth_form  wet_half_woody  wet_half_herb   diff     lo     hi  within_family  wf_lo  wf_hi  within_genus  wg_lo  wg_hi  n_woody  n_herb  species  blocks
+0                                    all          flora/curated/WCVP           0.432          0.635 -0.204 -0.242 -0.166         -0.199 -0.225 -0.173        -0.072 -0.133 -0.010      929    1997     1367      47
+1                                    all  predicted from photographs           0.426          0.650 -0.223 -0.272 -0.175         -0.206 -0.244 -0.169        -0.138 -0.184 -0.093      800    1632     1175      45
+2                               Americas          flora/curated/WCVP           0.446          0.630 -0.184 -0.217 -0.152         -0.201 -0.215 -0.187        -0.093 -0.149 -0.038      711    1593     1095      22
+3                               Americas  predicted from photographs           0.439          0.642 -0.203 -0.246 -0.159         -0.210 -0.248 -0.172        -0.136 -0.171 -0.102      624    1321      938      21
+4                                AsiaAus          flora/curated/WCVP           0.389          0.661 -0.273 -0.358 -0.187         -0.193 -0.312 -0.075        -0.063 -0.316  0.190      193     378      307      16
+5                                AsiaAus  predicted from photographs           0.382          0.696 -0.313 -0.401 -0.225         -0.105 -0.239  0.030        -0.331 -1.090  0.428      157     289      255      16
+6                                 Africa          flora/curated/WCVP           0.360          0.577 -0.217 -0.381 -0.053         -0.313 -0.606 -0.019         0.000  0.000  0.000       25      26       44       9
+7                                 Africa  predicted from photographs           0.368          0.500 -0.132 -0.235 -0.028         -0.429 -0.735 -0.122         0.000  0.000  0.000       19      22       37       8
+8                rain seasonality >= 0.6          flora/curated/WCVP           0.415          0.661 -0.246 -0.285 -0.207         -0.214 -0.262 -0.166        -0.084 -0.155 -0.013      477    1171      920      24
+9                rain seasonality >= 0.6  predicted from photographs           0.395          0.679 -0.285 -0.316 -0.253         -0.242 -0.302 -0.182        -0.171 -0.240 -0.103      413     973      796      22
+10  trees (WCVP life form) against herbs          flora/curated/WCVP           0.376          0.635 -0.260 -0.318 -0.202         -0.267 -0.366 -0.168        -0.306 -0.427 -0.184      378    1997     1069      44
+11  trees (WCVP life form) against herbs  predicted from photographs           0.395          0.659 -0.264 -0.322 -0.205         -0.238 -0.316 -0.161        -0.270 -0.361 -0.180      443    1530      923      41
+[0.087 0.098 0.08  0.07  0.082 0.068 0.07  0.066 0.076 0.102 0.084 0.117] [0.052 0.058 0.044 0.051 0.062 0.104 0.167 0.143 0.108 0.081 0.068 0.062]

@@ -1,0 +1,484 @@
+/mnt/data2/leechuck/paper-g/e/sens/06_winter.py:7: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g['T_l35'] = g[['aT3', 'aT4', 'aT5']].mean(1); g['hemi'] = np.where(g.lat >= 0, 'N', 'S')
+growth
+NaN        62082
+woody      30393
+herb       19265
+climber     6805
+mixed        794
+Name: count, dtype: int64
+units with a winter before the preseason 181875 4533 of 302969
+within-unit correlation winter-preseason anomaly 0.09343663325754999
+                                                                                                 test  term   est     lo    hi  species    units
+                                                                                      N | all winters aTwin -0.40  -0.45 -0.36   3908.0 175426.0
+                                                                                      N | all winters anomT -3.44  -3.55 -3.34   3908.0 175426.0
+                                                 N | all winters | placebo (20 draws; mean, min, max) aTwin  0.00  -0.02  0.02   3908.0 175426.0
+                                                                    N | cold-season mean -40 to -10 C aTwin -0.09  -0.18 -0.01    463.0   8437.0
+                                                                    N | cold-season mean -40 to -10 C anomT -3.34  -3.59 -3.10    463.0   8437.0
+                               N | cold-season mean -40 to -10 C | placebo (10 draws; mean, min, max) aTwin  0.01  -0.06  0.13    463.0   8437.0
+                                                   N | cold-season mean -40 to -10 C | + effort onset aTwin -0.10  -0.19 -0.02    463.0   8437.0
+                                                   N | cold-season mean -40 to -10 C | + effort onset anomT -3.14  -3.39 -2.89    463.0   8437.0
+                                                    N | cold-season mean -40 to -10 C | equal numbers aTwin -0.08  -0.19  0.03    463.0   8437.0
+                                                    N | cold-season mean -40 to -10 C | equal numbers anomT -3.28  -3.58 -2.99    463.0   8437.0
+                                                N | cold-season mean -40 to -10 C | share-based onset aTwin  0.09  -0.11  0.30    293.0   1943.0
+                                                N | cold-season mean -40 to -10 C | share-based onset anomT -3.48  -4.04 -2.92    293.0   1943.0
+   N | cold-season mean -40 to -10 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.07  -0.18  0.03    329.0   5696.0
+   N | cold-season mean -40 to -10 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.41  -3.70 -3.11    329.0   5696.0
+                                     N | cold-season mean -40 to -10 C | later flowering (2-5 months) aTwin -0.13  -0.29  0.03    188.0   2741.0
+                                     N | cold-season mean -40 to -10 C | later flowering (2-5 months) anomT -3.42  -4.06 -2.78    188.0   2741.0
+                                              N | cold-season mean -40 to -10 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                              N | cold-season mean -40 to -10 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                               N | cold-season mean -40 to -10 C | herb (flora value) aTwin -0.02  -0.16  0.11    194.0   4223.0
+                                               N | cold-season mean -40 to -10 C | herb (flora value) anomT -3.29  -3.73 -2.84    194.0   4223.0
+                                                      N | cold-season mean -40 to -10 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                      N | cold-season mean -40 to -10 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                   N | cold-season mean -40 to -10 C | perennial herb aTwin -0.11  -0.25  0.04    159.0   3370.0
+                                                   N | cold-season mean -40 to -10 C | perennial herb anomT -3.24  -3.65 -2.82    159.0   3370.0
+     N | cold-season mean -40 to -10 C | months 3-5 before the onset month instead of the cold season T_l35 -0.16  -0.25 -0.06    463.0   8437.0
+                                                                     N | cold-season mean -10 to -5 C aTwin -0.22  -0.27 -0.17   1201.0  38818.0
+                                                                     N | cold-season mean -10 to -5 C anomT -2.90  -3.03 -2.77   1201.0  38818.0
+                                N | cold-season mean -10 to -5 C | placebo (10 draws; mean, min, max) aTwin -0.01  -0.03  0.03   1201.0  38818.0
+                                                    N | cold-season mean -10 to -5 C | + effort onset aTwin -0.13  -0.18 -0.07   1201.0  38818.0
+                                                    N | cold-season mean -10 to -5 C | + effort onset anomT -2.77  -2.90 -2.64   1201.0  38818.0
+                                                     N | cold-season mean -10 to -5 C | equal numbers aTwin -0.21  -0.27 -0.14   1201.0  38818.0
+                                                     N | cold-season mean -10 to -5 C | equal numbers anomT -2.83  -2.99 -2.68   1201.0  38818.0
+                                                 N | cold-season mean -10 to -5 C | share-based onset aTwin -0.22  -0.36 -0.08    764.0  10106.0
+                                                 N | cold-season mean -10 to -5 C | share-based onset anomT -3.39  -3.71 -3.07    764.0  10106.0
+    N | cold-season mean -10 to -5 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.22  -0.28 -0.17    862.0  26249.0
+    N | cold-season mean -10 to -5 C | spring flowering (winter ends 0-1 months before the preseason) anomT -2.99  -3.13 -2.85    862.0  26249.0
+                                      N | cold-season mean -10 to -5 C | later flowering (2-5 months) aTwin -0.20  -0.30 -0.10    501.0  12569.0
+                                      N | cold-season mean -10 to -5 C | later flowering (2-5 months) anomT -2.67  -2.97 -2.37    501.0  12569.0
+                                               N | cold-season mean -10 to -5 C | woody (flora value) aTwin -0.05  -0.30  0.21     65.0   1479.0
+                                               N | cold-season mean -10 to -5 C | woody (flora value) anomT -4.19  -4.77 -3.61     65.0   1479.0
+                                                N | cold-season mean -10 to -5 C | herb (flora value) aTwin -0.15  -0.23 -0.07    380.0  16695.0
+                                                N | cold-season mean -10 to -5 C | herb (flora value) anomT -2.56  -2.75 -2.37    380.0  16695.0
+                                                       N | cold-season mean -10 to -5 C | annual herb aTwin -0.03  -0.27  0.21     72.0   2019.0
+                                                       N | cold-season mean -10 to -5 C | annual herb anomT -1.55  -2.21 -0.89     72.0   2019.0
+                                                    N | cold-season mean -10 to -5 C | perennial herb aTwin -0.15  -0.24 -0.06    263.0  12799.0
+                                                    N | cold-season mean -10 to -5 C | perennial herb anomT -2.73  -2.93 -2.53    263.0  12799.0
+      N | cold-season mean -10 to -5 C | months 3-5 before the onset month instead of the cold season T_l35 -0.37  -0.42 -0.31   1201.0  38818.0
+                                                                       N | cold-season mean -5 to 0 C aTwin -0.24  -0.31 -0.17   1530.0  46594.0
+                                                                       N | cold-season mean -5 to 0 C anomT -3.73  -3.87 -3.58   1530.0  46594.0
+                                  N | cold-season mean -5 to 0 C | placebo (10 draws; mean, min, max) aTwin -0.01  -0.05  0.05   1530.0  46594.0
+                                                      N | cold-season mean -5 to 0 C | + effort onset aTwin -0.12  -0.19 -0.05   1530.0  46594.0
+                                                      N | cold-season mean -5 to 0 C | + effort onset anomT -3.59  -3.74 -3.45   1530.0  46594.0
+                                                       N | cold-season mean -5 to 0 C | equal numbers aTwin -0.20  -0.28 -0.11   1530.0  46594.0
+                                                       N | cold-season mean -5 to 0 C | equal numbers anomT -3.71  -3.89 -3.53   1530.0  46594.0
+                                                   N | cold-season mean -5 to 0 C | share-based onset aTwin -0.20  -0.39  0.00    837.0  10875.0
+                                                   N | cold-season mean -5 to 0 C | share-based onset anomT -3.17  -3.59 -2.76    837.0  10875.0
+      N | cold-season mean -5 to 0 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.17  -0.25 -0.09   1112.0  30797.0
+      N | cold-season mean -5 to 0 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.28  -4.44 -4.12   1112.0  30797.0
+                                        N | cold-season mean -5 to 0 C | later flowering (2-5 months) aTwin -0.17  -0.29 -0.05    580.0  15797.0
+                                        N | cold-season mean -5 to 0 C | later flowering (2-5 months) anomT -2.75  -3.04 -2.46    580.0  15797.0
+                                                 N | cold-season mean -5 to 0 C | woody (flora value) aTwin  0.14  -0.06  0.34    114.0   2403.0
+                                                 N | cold-season mean -5 to 0 C | woody (flora value) anomT -4.11  -4.63 -3.59    114.0   2403.0
+                                                  N | cold-season mean -5 to 0 C | herb (flora value) aTwin -0.23  -0.36 -0.11    408.0  17988.0
+                                                  N | cold-season mean -5 to 0 C | herb (flora value) anomT -3.67  -3.89 -3.46    408.0  17988.0
+                                                         N | cold-season mean -5 to 0 C | annual herb aTwin -0.19  -0.62  0.24     82.0   2879.0
+                                                         N | cold-season mean -5 to 0 C | annual herb anomT -2.78  -3.61 -1.95     82.0   2879.0
+                                                      N | cold-season mean -5 to 0 C | perennial herb aTwin -0.21  -0.34 -0.09    262.0  13027.0
+                                                      N | cold-season mean -5 to 0 C | perennial herb anomT -3.71  -3.93 -3.49    262.0  13027.0
+        N | cold-season mean -5 to 0 C | months 3-5 before the onset month instead of the cold season T_l35 -0.48  -0.56 -0.40   1530.0  46594.0
+                                                                        N | cold-season mean 0 to 5 C aTwin -0.72  -0.85 -0.60   1737.0  48225.0
+                                                                        N | cold-season mean 0 to 5 C anomT -3.82  -3.99 -3.64   1737.0  48225.0
+                                   N | cold-season mean 0 to 5 C | placebo (10 draws; mean, min, max) aTwin -0.01  -0.10  0.06   1737.0  48225.0
+                                                       N | cold-season mean 0 to 5 C | + effort onset aTwin -0.61  -0.74 -0.48   1737.0  48225.0
+                                                       N | cold-season mean 0 to 5 C | + effort onset anomT -3.77  -3.95 -3.60   1737.0  48225.0
+                                                        N | cold-season mean 0 to 5 C | equal numbers aTwin -0.67  -0.82 -0.53   1737.0  48225.0
+                                                        N | cold-season mean 0 to 5 C | equal numbers anomT -3.78  -4.00 -3.57   1737.0  48225.0
+                                                    N | cold-season mean 0 to 5 C | share-based onset aTwin -0.56  -0.84 -0.28    945.0  10445.0
+                                                    N | cold-season mean 0 to 5 C | share-based onset anomT -3.83  -4.32 -3.34    945.0  10445.0
+       N | cold-season mean 0 to 5 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.67  -0.80 -0.54   1299.0  35745.0
+       N | cold-season mean 0 to 5 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.21  -4.39 -4.02   1299.0  35745.0
+                                         N | cold-season mean 0 to 5 C | later flowering (2-5 months) aTwin -0.60  -0.84 -0.36    592.0  12480.0
+                                         N | cold-season mean 0 to 5 C | later flowering (2-5 months) anomT -2.43  -2.85 -2.00    592.0  12480.0
+                                                  N | cold-season mean 0 to 5 C | woody (flora value) aTwin -0.52  -0.95 -0.09    126.0   2576.0
+                                                  N | cold-season mean 0 to 5 C | woody (flora value) anomT -4.62  -5.48 -3.77    126.0   2576.0
+                                                   N | cold-season mean 0 to 5 C | herb (flora value) aTwin -0.53  -0.72 -0.33    427.0  18641.0
+                                                   N | cold-season mean 0 to 5 C | herb (flora value) anomT -3.81  -4.09 -3.53    427.0  18641.0
+                                                          N | cold-season mean 0 to 5 C | annual herb aTwin -0.71  -1.32 -0.11    118.0   4033.0
+                                                          N | cold-season mean 0 to 5 C | annual herb anomT -2.43  -3.17 -1.69    118.0   4033.0
+                                                       N | cold-season mean 0 to 5 C | perennial herb aTwin -0.49  -0.69 -0.28    263.0  12580.0
+                                                       N | cold-season mean 0 to 5 C | perennial herb anomT -3.99  -4.28 -3.69    263.0  12580.0
+         N | cold-season mean 0 to 5 C | months 3-5 before the onset month instead of the cold season T_l35 -1.09  -1.23 -0.95   1737.0  48225.0
+                                                                       N | cold-season mean 5 to 10 C aTwin -1.07  -1.33 -0.81   1297.0  21539.0
+                                                                       N | cold-season mean 5 to 10 C anomT -3.03  -3.42 -2.63   1297.0  21539.0
+                                  N | cold-season mean 5 to 10 C | placebo (10 draws; mean, min, max) aTwin -0.01  -0.15  0.30   1297.0  21539.0
+                                                      N | cold-season mean 5 to 10 C | + effort onset aTwin -0.89  -1.16 -0.62   1297.0  21539.0
+                                                      N | cold-season mean 5 to 10 C | + effort onset anomT -3.17  -3.56 -2.78   1297.0  21539.0
+                                                       N | cold-season mean 5 to 10 C | equal numbers aTwin -1.00  -1.29 -0.71   1297.0  21539.0
+                                                       N | cold-season mean 5 to 10 C | equal numbers anomT -2.87  -3.33 -2.41   1297.0  21539.0
+                                                   N | cold-season mean 5 to 10 C | share-based onset aTwin -0.71  -1.36 -0.05    660.0   4592.0
+                                                   N | cold-season mean 5 to 10 C | share-based onset anomT -2.77  -3.84 -1.71    660.0   4592.0
+      N | cold-season mean 5 to 10 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -1.24  -1.50 -0.97    984.0  15419.0
+      N | cold-season mean 5 to 10 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.66  -4.04 -3.29    984.0  15419.0
+                                        N | cold-season mean 5 to 10 C | later flowering (2-5 months) aTwin -0.68  -1.23 -0.13    413.0   6120.0
+                                        N | cold-season mean 5 to 10 C | later flowering (2-5 months) anomT -0.92  -1.96  0.12    413.0   6120.0
+                                                 N | cold-season mean 5 to 10 C | woody (flora value) aTwin -0.67  -1.34 -0.01    110.0   1606.0
+                                                 N | cold-season mean 5 to 10 C | woody (flora value) anomT -3.71  -5.08 -2.35    110.0   1606.0
+                                                  N | cold-season mean 5 to 10 C | herb (flora value) aTwin -1.07  -1.57 -0.57    340.0   7469.0
+                                                  N | cold-season mean 5 to 10 C | herb (flora value) anomT -2.78  -3.43 -2.13    340.0   7469.0
+                                                         N | cold-season mean 5 to 10 C | annual herb aTwin -1.54  -2.52 -0.57    136.0   2418.0
+                                                         N | cold-season mean 5 to 10 C | annual herb anomT -1.08  -2.18  0.01    136.0   2418.0
+                                                      N | cold-season mean 5 to 10 C | perennial herb aTwin -0.98  -1.47 -0.50    182.0   4266.0
+                                                      N | cold-season mean 5 to 10 C | perennial herb anomT -3.27  -4.01 -2.52    182.0   4266.0
+        N | cold-season mean 5 to 10 C | months 3-5 before the onset month instead of the cold season T_l35 -1.94  -2.23 -1.65   1297.0  21539.0
+                                                                      N | cold-season mean 10 to 15 C aTwin -2.63  -3.28 -1.98    854.0   9933.0
+                                                                      N | cold-season mean 10 to 15 C anomT -2.23  -3.18 -1.29    854.0   9933.0
+                                 N | cold-season mean 10 to 15 C | placebo (10 draws; mean, min, max) aTwin  0.13  -0.59  0.50    854.0   9933.0
+                                                     N | cold-season mean 10 to 15 C | + effort onset aTwin -2.38  -3.04 -1.72    854.0   9933.0
+                                                     N | cold-season mean 10 to 15 C | + effort onset anomT -2.41  -3.35 -1.47    854.0   9933.0
+                                                      N | cold-season mean 10 to 15 C | equal numbers aTwin -1.91  -2.56 -1.25    854.0   9933.0
+                                                      N | cold-season mean 10 to 15 C | equal numbers anomT -1.81  -2.87 -0.75    854.0   9933.0
+                                                  N | cold-season mean 10 to 15 C | share-based onset aTwin -1.93  -3.24 -0.61    488.0   2754.0
+                                                  N | cold-season mean 10 to 15 C | share-based onset anomT -1.98  -4.23  0.27    488.0   2754.0
+     N | cold-season mean 10 to 15 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -2.25  -3.00 -1.49    568.0   6378.0
+     N | cold-season mean 10 to 15 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.21  -5.16 -3.26    568.0   6378.0
+                                       N | cold-season mean 10 to 15 C | later flowering (2-5 months) aTwin -3.52  -4.58 -2.46    325.0   3555.0
+                                       N | cold-season mean 10 to 15 C | later flowering (2-5 months) anomT  2.43   0.54  4.32    325.0   3555.0
+                                                N | cold-season mean 10 to 15 C | woody (flora value) aTwin -3.06  -5.35 -0.78     83.0   1122.0
+                                                N | cold-season mean 10 to 15 C | woody (flora value) anomT -1.46  -4.28  1.35     83.0   1122.0
+                                                 N | cold-season mean 10 to 15 C | herb (flora value) aTwin -2.77  -3.84 -1.69    210.0   2740.0
+                                                 N | cold-season mean 10 to 15 C | herb (flora value) anomT -1.96  -4.00  0.07    210.0   2740.0
+                                                        N | cold-season mean 10 to 15 C | annual herb aTwin -2.45  -3.85 -1.05    101.0   1208.0
+                                                        N | cold-season mean 10 to 15 C | annual herb anomT  0.54  -1.86  2.94    101.0   1208.0
+                                                     N | cold-season mean 10 to 15 C | perennial herb aTwin -2.44  -3.90 -0.99    103.0   1407.0
+                                                     N | cold-season mean 10 to 15 C | perennial herb anomT -1.88  -5.09  1.32    103.0   1407.0
+       N | cold-season mean 10 to 15 C | months 3-5 before the onset month instead of the cold season T_l35 -3.59  -4.26 -2.91    854.0   9933.0
+                                                                      N | cold-season mean 15 to 40 C aTwin -1.48  -3.27  0.31    223.0   1880.0
+                                                                      N | cold-season mean 15 to 40 C anomT -3.38  -7.65  0.88    223.0   1880.0
+                                 N | cold-season mean 15 to 40 C | placebo (10 draws; mean, min, max) aTwin -0.16  -1.75  1.39    223.0   1880.0
+                                                     N | cold-season mean 15 to 40 C | + effort onset aTwin -1.25  -3.03  0.52    223.0   1880.0
+                                                     N | cold-season mean 15 to 40 C | + effort onset anomT -3.73  -7.89  0.43    223.0   1880.0
+                                                      N | cold-season mean 15 to 40 C | equal numbers aTwin -1.96  -3.71 -0.21    223.0   1880.0
+                                                      N | cold-season mean 15 to 40 C | equal numbers anomT -2.32  -7.14  2.50    223.0   1880.0
+                                                  N | cold-season mean 15 to 40 C | share-based onset aTwin  0.26  -4.06  4.57    128.0    497.0
+                                                  N | cold-season mean 15 to 40 C | share-based onset anomT -4.09 -12.14  3.97    128.0    497.0
+     N | cold-season mean 15 to 40 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.49  -3.55  2.56     90.0    769.0
+     N | cold-season mean 15 to 40 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.07 -10.06  1.93     90.0    769.0
+                                       N | cold-season mean 15 to 40 C | later flowering (2-5 months) aTwin -1.84  -4.50  0.83    136.0   1111.0
+                                       N | cold-season mean 15 to 40 C | later flowering (2-5 months) anomT -3.22 -10.04  3.60    136.0   1111.0
+                                                N | cold-season mean 15 to 40 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                N | cold-season mean 15 to 40 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                 N | cold-season mean 15 to 40 C | herb (flora value) aTwin -1.56  -3.97  0.86     50.0    434.0
+                                                 N | cold-season mean 15 to 40 C | herb (flora value) anomT  1.86  -5.54  9.27     50.0    434.0
+                                                        N | cold-season mean 15 to 40 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                        N | cold-season mean 15 to 40 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                     N | cold-season mean 15 to 40 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                     N | cold-season mean 15 to 40 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+       N | cold-season mean 15 to 40 C | months 3-5 before the onset month instead of the cold season T_l35 -0.63  -2.26  0.99    223.0   1880.0
+                               N | interaction model (cell cold-season mean centred at 5 C, per 10 C) aTwin -0.90  -1.02 -0.78   3908.0 175426.0
+                               N | interaction model (cell cold-season mean centred at 5 C, per 10 C)   w_x -0.53  -0.62 -0.43   3908.0 175426.0
+                               N | interaction model (cell cold-season mean centred at 5 C, per 10 C) anomT -3.44  -3.63 -3.24   3908.0 175426.0
+                               N | interaction model (cell cold-season mean centred at 5 C, per 10 C)   s_x -0.06  -0.24  0.12   3908.0 175426.0
+                                                                                      S | all winters aTwin -3.45  -5.03 -1.87    700.0   6449.0
+                                                                                      S | all winters anomT -2.58  -3.75 -1.41    700.0   6449.0
+                                                 S | all winters | placebo (20 draws; mean, min, max) aTwin -0.05  -1.09  1.73    700.0   6449.0
+                                                                    S | cold-season mean -40 to -10 C aTwin   NaN    NaN   NaN      NaN      NaN
+                                                                    S | cold-season mean -40 to -10 C anomT   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean -40 to -10 C | + effort onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean -40 to -10 C | + effort onset anomT   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean -40 to -10 C | equal numbers aTwin   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean -40 to -10 C | equal numbers anomT   NaN    NaN   NaN      NaN      NaN
+                                                S | cold-season mean -40 to -10 C | share-based onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                S | cold-season mean -40 to -10 C | share-based onset anomT   NaN    NaN   NaN      NaN      NaN
+   S | cold-season mean -40 to -10 C | spring flowering (winter ends 0-1 months before the preseason) aTwin   NaN    NaN   NaN      NaN      NaN
+   S | cold-season mean -40 to -10 C | spring flowering (winter ends 0-1 months before the preseason) anomT   NaN    NaN   NaN      NaN      NaN
+                                     S | cold-season mean -40 to -10 C | later flowering (2-5 months) aTwin   NaN    NaN   NaN      NaN      NaN
+                                     S | cold-season mean -40 to -10 C | later flowering (2-5 months) anomT   NaN    NaN   NaN      NaN      NaN
+                                              S | cold-season mean -40 to -10 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                              S | cold-season mean -40 to -10 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                               S | cold-season mean -40 to -10 C | herb (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                               S | cold-season mean -40 to -10 C | herb (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean -40 to -10 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean -40 to -10 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean -40 to -10 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean -40 to -10 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+     S | cold-season mean -40 to -10 C | months 3-5 before the onset month instead of the cold season T_l35   NaN    NaN   NaN      NaN      NaN
+                                                                     S | cold-season mean -10 to -5 C aTwin   NaN    NaN   NaN      NaN      NaN
+                                                                     S | cold-season mean -10 to -5 C anomT   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean -10 to -5 C | + effort onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean -10 to -5 C | + effort onset anomT   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean -10 to -5 C | equal numbers aTwin   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean -10 to -5 C | equal numbers anomT   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean -10 to -5 C | share-based onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean -10 to -5 C | share-based onset anomT   NaN    NaN   NaN      NaN      NaN
+    S | cold-season mean -10 to -5 C | spring flowering (winter ends 0-1 months before the preseason) aTwin   NaN    NaN   NaN      NaN      NaN
+    S | cold-season mean -10 to -5 C | spring flowering (winter ends 0-1 months before the preseason) anomT   NaN    NaN   NaN      NaN      NaN
+                                      S | cold-season mean -10 to -5 C | later flowering (2-5 months) aTwin   NaN    NaN   NaN      NaN      NaN
+                                      S | cold-season mean -10 to -5 C | later flowering (2-5 months) anomT   NaN    NaN   NaN      NaN      NaN
+                                               S | cold-season mean -10 to -5 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                               S | cold-season mean -10 to -5 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                S | cold-season mean -10 to -5 C | herb (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                S | cold-season mean -10 to -5 C | herb (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                       S | cold-season mean -10 to -5 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                       S | cold-season mean -10 to -5 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean -10 to -5 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean -10 to -5 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+      S | cold-season mean -10 to -5 C | months 3-5 before the onset month instead of the cold season T_l35   NaN    NaN   NaN      NaN      NaN
+                                                                       S | cold-season mean -5 to 0 C aTwin   NaN    NaN   NaN      NaN      NaN
+                                                                       S | cold-season mean -5 to 0 C anomT   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean -5 to 0 C | + effort onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean -5 to 0 C | + effort onset anomT   NaN    NaN   NaN      NaN      NaN
+                                                       S | cold-season mean -5 to 0 C | equal numbers aTwin   NaN    NaN   NaN      NaN      NaN
+                                                       S | cold-season mean -5 to 0 C | equal numbers anomT   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean -5 to 0 C | share-based onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean -5 to 0 C | share-based onset anomT   NaN    NaN   NaN      NaN      NaN
+      S | cold-season mean -5 to 0 C | spring flowering (winter ends 0-1 months before the preseason) aTwin   NaN    NaN   NaN      NaN      NaN
+      S | cold-season mean -5 to 0 C | spring flowering (winter ends 0-1 months before the preseason) anomT   NaN    NaN   NaN      NaN      NaN
+                                        S | cold-season mean -5 to 0 C | later flowering (2-5 months) aTwin   NaN    NaN   NaN      NaN      NaN
+                                        S | cold-season mean -5 to 0 C | later flowering (2-5 months) anomT   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean -5 to 0 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean -5 to 0 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean -5 to 0 C | herb (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean -5 to 0 C | herb (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                         S | cold-season mean -5 to 0 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                         S | cold-season mean -5 to 0 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean -5 to 0 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean -5 to 0 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+        S | cold-season mean -5 to 0 C | months 3-5 before the onset month instead of the cold season T_l35   NaN    NaN   NaN      NaN      NaN
+                                                                        S | cold-season mean 0 to 5 C aTwin -3.21  -6.65  0.22     89.0    817.0
+                                                                        S | cold-season mean 0 to 5 C anomT -3.42  -6.54 -0.30     89.0    817.0
+                                   S | cold-season mean 0 to 5 C | placebo (10 draws; mean, min, max) aTwin -1.05  -3.56  1.53     89.0    817.0
+                                                       S | cold-season mean 0 to 5 C | + effort onset aTwin -3.96  -7.63 -0.29     89.0    817.0
+                                                       S | cold-season mean 0 to 5 C | + effort onset anomT -3.40  -6.53 -0.28     89.0    817.0
+                                                        S | cold-season mean 0 to 5 C | equal numbers aTwin -1.26  -5.12  2.61     89.0    817.0
+                                                        S | cold-season mean 0 to 5 C | equal numbers anomT -4.40  -7.69 -1.11     89.0    817.0
+                                                    S | cold-season mean 0 to 5 C | share-based onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                    S | cold-season mean 0 to 5 C | share-based onset anomT   NaN    NaN   NaN      NaN      NaN
+       S | cold-season mean 0 to 5 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -2.44  -5.96  1.08     68.0    662.0
+       S | cold-season mean 0 to 5 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.30  -6.98 -1.62     68.0    662.0
+                                         S | cold-season mean 0 to 5 C | later flowering (2-5 months) aTwin   NaN    NaN   NaN      NaN      NaN
+                                         S | cold-season mean 0 to 5 C | later flowering (2-5 months) anomT   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean 0 to 5 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean 0 to 5 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean 0 to 5 C | herb (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                   S | cold-season mean 0 to 5 C | herb (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                          S | cold-season mean 0 to 5 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                          S | cold-season mean 0 to 5 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                       S | cold-season mean 0 to 5 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                       S | cold-season mean 0 to 5 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+         S | cold-season mean 0 to 5 C | months 3-5 before the onset month instead of the cold season T_l35 -3.57  -6.87 -0.26     89.0    817.0
+                                                                       S | cold-season mean 5 to 10 C aTwin -2.97  -5.13 -0.81    223.0   1739.0
+                                                                       S | cold-season mean 5 to 10 C anomT -4.30  -5.89 -2.71    223.0   1739.0
+                                  S | cold-season mean 5 to 10 C | placebo (10 draws; mean, min, max) aTwin  0.50  -1.18  3.00    223.0   1739.0
+                                                      S | cold-season mean 5 to 10 C | + effort onset aTwin -2.95  -5.10 -0.80    223.0   1739.0
+                                                      S | cold-season mean 5 to 10 C | + effort onset anomT -4.01  -5.58 -2.44    223.0   1739.0
+                                                       S | cold-season mean 5 to 10 C | equal numbers aTwin -2.52  -5.18  0.14    223.0   1739.0
+                                                       S | cold-season mean 5 to 10 C | equal numbers anomT -5.04  -6.98 -3.10    223.0   1739.0
+                                                   S | cold-season mean 5 to 10 C | share-based onset aTwin -5.54 -11.57  0.49    104.0    376.0
+                                                   S | cold-season mean 5 to 10 C | share-based onset anomT -0.87  -5.00  3.26    104.0    376.0
+      S | cold-season mean 5 to 10 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -2.74  -5.00 -0.48    179.0   1423.0
+      S | cold-season mean 5 to 10 C | spring flowering (winter ends 0-1 months before the preseason) anomT -5.50  -7.22 -3.77    179.0   1423.0
+                                        S | cold-season mean 5 to 10 C | later flowering (2-5 months) aTwin -7.18 -13.82 -0.54     46.0    316.0
+                                        S | cold-season mean 5 to 10 C | later flowering (2-5 months) anomT  1.54  -2.39  5.47     46.0    316.0
+                                                 S | cold-season mean 5 to 10 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean 5 to 10 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean 5 to 10 C | herb (flora value) aTwin -6.85 -12.55 -1.14     34.0    301.0
+                                                  S | cold-season mean 5 to 10 C | herb (flora value) anomT -6.15 -10.69 -1.61     34.0    301.0
+                                                         S | cold-season mean 5 to 10 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                         S | cold-season mean 5 to 10 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean 5 to 10 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean 5 to 10 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+        S | cold-season mean 5 to 10 C | months 3-5 before the onset month instead of the cold season T_l35 -5.01  -6.80 -3.21    223.0   1739.0
+                                                                      S | cold-season mean 10 to 15 C aTwin -4.25  -6.61 -1.89    437.0   3723.0
+                                                                      S | cold-season mean 10 to 15 C anomT -1.43  -3.10  0.24    437.0   3723.0
+                                 S | cold-season mean 10 to 15 C | placebo (10 draws; mean, min, max) aTwin -0.44  -1.61  1.33    437.0   3723.0
+                                                     S | cold-season mean 10 to 15 C | + effort onset aTwin -3.55  -5.89 -1.21    437.0   3723.0
+                                                     S | cold-season mean 10 to 15 C | + effort onset anomT -1.95  -3.61 -0.29    437.0   3723.0
+                                                      S | cold-season mean 10 to 15 C | equal numbers aTwin -5.41  -8.13 -2.69    437.0   3723.0
+                                                      S | cold-season mean 10 to 15 C | equal numbers anomT -1.63  -3.41  0.14    437.0   3723.0
+                                                  S | cold-season mean 10 to 15 C | share-based onset aTwin  0.20  -7.47  7.87    216.0    820.0
+                                                  S | cold-season mean 10 to 15 C | share-based onset anomT -3.59  -7.97  0.80    216.0    820.0
+     S | cold-season mean 10 to 15 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -2.10  -5.22  1.03    203.0   1640.0
+     S | cold-season mean 10 to 15 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.11  -4.92 -1.30    203.0   1640.0
+                                       S | cold-season mean 10 to 15 C | later flowering (2-5 months) aTwin -5.14  -8.59 -1.69    244.0   2083.0
+                                       S | cold-season mean 10 to 15 C | later flowering (2-5 months) anomT  0.03  -2.51  2.57    244.0   2083.0
+                                                S | cold-season mean 10 to 15 C | woody (flora value) aTwin -9.60 -16.28 -2.93     91.0    806.0
+                                                S | cold-season mean 10 to 15 C | woody (flora value) anomT -4.21  -9.00  0.59     91.0    806.0
+                                                 S | cold-season mean 10 to 15 C | herb (flora value) aTwin  4.67  -1.07 10.40     57.0    453.0
+                                                 S | cold-season mean 10 to 15 C | herb (flora value) anomT  3.38  -1.58  8.34     57.0    453.0
+                                                        S | cold-season mean 10 to 15 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                        S | cold-season mean 10 to 15 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean 10 to 15 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean 10 to 15 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+       S | cold-season mean 10 to 15 C | months 3-5 before the onset month instead of the cold season T_l35 -4.54  -6.13 -2.96    437.0   3723.0
+                                                                      S | cold-season mean 15 to 40 C aTwin   NaN    NaN   NaN      NaN      NaN
+                                                                      S | cold-season mean 15 to 40 C anomT   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean 15 to 40 C | + effort onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean 15 to 40 C | + effort onset anomT   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean 15 to 40 C | equal numbers aTwin   NaN    NaN   NaN      NaN      NaN
+                                                      S | cold-season mean 15 to 40 C | equal numbers anomT   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean 15 to 40 C | share-based onset aTwin   NaN    NaN   NaN      NaN      NaN
+                                                  S | cold-season mean 15 to 40 C | share-based onset anomT   NaN    NaN   NaN      NaN      NaN
+     S | cold-season mean 15 to 40 C | spring flowering (winter ends 0-1 months before the preseason) aTwin   NaN    NaN   NaN      NaN      NaN
+     S | cold-season mean 15 to 40 C | spring flowering (winter ends 0-1 months before the preseason) anomT   NaN    NaN   NaN      NaN      NaN
+                                       S | cold-season mean 15 to 40 C | later flowering (2-5 months) aTwin   NaN    NaN   NaN      NaN      NaN
+                                       S | cold-season mean 15 to 40 C | later flowering (2-5 months) anomT   NaN    NaN   NaN      NaN      NaN
+                                                S | cold-season mean 15 to 40 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                S | cold-season mean 15 to 40 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean 15 to 40 C | herb (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                                 S | cold-season mean 15 to 40 C | herb (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                                        S | cold-season mean 15 to 40 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                        S | cold-season mean 15 to 40 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean 15 to 40 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                     S | cold-season mean 15 to 40 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+       S | cold-season mean 15 to 40 C | months 3-5 before the onset month instead of the cold season T_l35   NaN    NaN   NaN      NaN      NaN
+                               S | interaction model (cell cold-season mean centred at 5 C, per 10 C) aTwin -2.83  -4.98 -0.68    700.0   6449.0
+                               S | interaction model (cell cold-season mean centred at 5 C, per 10 C)   w_x -1.22  -5.56  3.11    700.0   6449.0
+                               S | interaction model (cell cold-season mean centred at 5 C, per 10 C) anomT -4.68  -6.42 -2.94    700.0   6449.0
+                               S | interaction model (cell cold-season mean centred at 5 C, per 10 C)   s_x  3.99   0.80  7.17    700.0   6449.0
+                                                                                   both | all winters aTwin -0.41  -0.45 -0.36   4533.0 181875.0
+                                                                                   both | all winters anomT -3.43  -3.53 -3.32   4533.0 181875.0
+                                              both | all winters | placebo (20 draws; mean, min, max) aTwin  0.01  -0.01  0.04   4533.0 181875.0
+                                                                 both | cold-season mean -40 to -10 C aTwin -0.09  -0.18 -0.01    463.0   8437.0
+                                                                 both | cold-season mean -40 to -10 C anomT -3.34  -3.59 -3.10    463.0   8437.0
+                                                both | cold-season mean -40 to -10 C | + effort onset aTwin -0.10  -0.19 -0.02    463.0   8437.0
+                                                both | cold-season mean -40 to -10 C | + effort onset anomT -3.14  -3.39 -2.89    463.0   8437.0
+                                                 both | cold-season mean -40 to -10 C | equal numbers aTwin -0.08  -0.19  0.03    463.0   8437.0
+                                                 both | cold-season mean -40 to -10 C | equal numbers anomT -3.28  -3.58 -2.99    463.0   8437.0
+                                             both | cold-season mean -40 to -10 C | share-based onset aTwin  0.09  -0.11  0.30    293.0   1943.0
+                                             both | cold-season mean -40 to -10 C | share-based onset anomT -3.48  -4.04 -2.92    293.0   1943.0
+both | cold-season mean -40 to -10 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.07  -0.18  0.03    329.0   5696.0
+both | cold-season mean -40 to -10 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.41  -3.70 -3.11    329.0   5696.0
+                                  both | cold-season mean -40 to -10 C | later flowering (2-5 months) aTwin -0.13  -0.29  0.03    188.0   2741.0
+                                  both | cold-season mean -40 to -10 C | later flowering (2-5 months) anomT -3.42  -4.06 -2.78    188.0   2741.0
+                                           both | cold-season mean -40 to -10 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                           both | cold-season mean -40 to -10 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                            both | cold-season mean -40 to -10 C | herb (flora value) aTwin -0.02  -0.16  0.11    194.0   4223.0
+                                            both | cold-season mean -40 to -10 C | herb (flora value) anomT -3.29  -3.73 -2.84    194.0   4223.0
+                                                   both | cold-season mean -40 to -10 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                   both | cold-season mean -40 to -10 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                both | cold-season mean -40 to -10 C | perennial herb aTwin -0.11  -0.25  0.04    159.0   3370.0
+                                                both | cold-season mean -40 to -10 C | perennial herb anomT -3.24  -3.65 -2.82    159.0   3370.0
+  both | cold-season mean -40 to -10 C | months 3-5 before the onset month instead of the cold season T_l35 -0.16  -0.25 -0.06    463.0   8437.0
+                                                                  both | cold-season mean -10 to -5 C aTwin -0.22  -0.27 -0.17   1201.0  38818.0
+                                                                  both | cold-season mean -10 to -5 C anomT -2.90  -3.03 -2.77   1201.0  38818.0
+                                                 both | cold-season mean -10 to -5 C | + effort onset aTwin -0.13  -0.18 -0.07   1201.0  38818.0
+                                                 both | cold-season mean -10 to -5 C | + effort onset anomT -2.77  -2.90 -2.64   1201.0  38818.0
+                                                  both | cold-season mean -10 to -5 C | equal numbers aTwin -0.21  -0.27 -0.14   1201.0  38818.0
+                                                  both | cold-season mean -10 to -5 C | equal numbers anomT -2.83  -2.99 -2.68   1201.0  38818.0
+                                              both | cold-season mean -10 to -5 C | share-based onset aTwin -0.22  -0.36 -0.08    764.0  10106.0
+                                              both | cold-season mean -10 to -5 C | share-based onset anomT -3.39  -3.71 -3.07    764.0  10106.0
+ both | cold-season mean -10 to -5 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.22  -0.28 -0.17    862.0  26249.0
+ both | cold-season mean -10 to -5 C | spring flowering (winter ends 0-1 months before the preseason) anomT -2.99  -3.13 -2.85    862.0  26249.0
+                                   both | cold-season mean -10 to -5 C | later flowering (2-5 months) aTwin -0.20  -0.30 -0.10    501.0  12569.0
+                                   both | cold-season mean -10 to -5 C | later flowering (2-5 months) anomT -2.67  -2.97 -2.37    501.0  12569.0
+                                            both | cold-season mean -10 to -5 C | woody (flora value) aTwin -0.05  -0.30  0.21     65.0   1479.0
+                                            both | cold-season mean -10 to -5 C | woody (flora value) anomT -4.19  -4.77 -3.61     65.0   1479.0
+                                             both | cold-season mean -10 to -5 C | herb (flora value) aTwin -0.15  -0.23 -0.07    380.0  16695.0
+                                             both | cold-season mean -10 to -5 C | herb (flora value) anomT -2.56  -2.75 -2.37    380.0  16695.0
+                                                    both | cold-season mean -10 to -5 C | annual herb aTwin -0.03  -0.27  0.21     72.0   2019.0
+                                                    both | cold-season mean -10 to -5 C | annual herb anomT -1.55  -2.21 -0.89     72.0   2019.0
+                                                 both | cold-season mean -10 to -5 C | perennial herb aTwin -0.15  -0.24 -0.06    263.0  12799.0
+                                                 both | cold-season mean -10 to -5 C | perennial herb anomT -2.73  -2.93 -2.53    263.0  12799.0
+   both | cold-season mean -10 to -5 C | months 3-5 before the onset month instead of the cold season T_l35 -0.37  -0.42 -0.31   1201.0  38818.0
+                                                                    both | cold-season mean -5 to 0 C aTwin -0.24  -0.31 -0.17   1530.0  46594.0
+                                                                    both | cold-season mean -5 to 0 C anomT -3.73  -3.87 -3.58   1530.0  46594.0
+                                                   both | cold-season mean -5 to 0 C | + effort onset aTwin -0.12  -0.19 -0.05   1530.0  46594.0
+                                                   both | cold-season mean -5 to 0 C | + effort onset anomT -3.59  -3.74 -3.45   1530.0  46594.0
+                                                    both | cold-season mean -5 to 0 C | equal numbers aTwin -0.20  -0.28 -0.11   1530.0  46594.0
+                                                    both | cold-season mean -5 to 0 C | equal numbers anomT -3.71  -3.89 -3.53   1530.0  46594.0
+                                                both | cold-season mean -5 to 0 C | share-based onset aTwin -0.20  -0.39  0.00    837.0  10875.0
+                                                both | cold-season mean -5 to 0 C | share-based onset anomT -3.17  -3.59 -2.76    837.0  10875.0
+   both | cold-season mean -5 to 0 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.17  -0.25 -0.09   1112.0  30797.0
+   both | cold-season mean -5 to 0 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.28  -4.44 -4.12   1112.0  30797.0
+                                     both | cold-season mean -5 to 0 C | later flowering (2-5 months) aTwin -0.17  -0.29 -0.05    580.0  15797.0
+                                     both | cold-season mean -5 to 0 C | later flowering (2-5 months) anomT -2.75  -3.04 -2.46    580.0  15797.0
+                                              both | cold-season mean -5 to 0 C | woody (flora value) aTwin  0.14  -0.06  0.34    114.0   2403.0
+                                              both | cold-season mean -5 to 0 C | woody (flora value) anomT -4.11  -4.63 -3.59    114.0   2403.0
+                                               both | cold-season mean -5 to 0 C | herb (flora value) aTwin -0.23  -0.36 -0.11    408.0  17988.0
+                                               both | cold-season mean -5 to 0 C | herb (flora value) anomT -3.67  -3.89 -3.46    408.0  17988.0
+                                                      both | cold-season mean -5 to 0 C | annual herb aTwin -0.19  -0.62  0.24     82.0   2879.0
+                                                      both | cold-season mean -5 to 0 C | annual herb anomT -2.78  -3.61 -1.95     82.0   2879.0
+                                                   both | cold-season mean -5 to 0 C | perennial herb aTwin -0.21  -0.34 -0.09    262.0  13027.0
+                                                   both | cold-season mean -5 to 0 C | perennial herb anomT -3.71  -3.93 -3.49    262.0  13027.0
+     both | cold-season mean -5 to 0 C | months 3-5 before the onset month instead of the cold season T_l35 -0.48  -0.56 -0.40   1530.0  46594.0
+                                                                     both | cold-season mean 0 to 5 C aTwin -0.73  -0.86 -0.61   1802.0  49042.0
+                                                                     both | cold-season mean 0 to 5 C anomT -3.80  -3.98 -3.63   1802.0  49042.0
+                                                    both | cold-season mean 0 to 5 C | + effort onset aTwin -0.63  -0.76 -0.50   1802.0  49042.0
+                                                    both | cold-season mean 0 to 5 C | + effort onset anomT -3.76  -3.94 -3.59   1802.0  49042.0
+                                                     both | cold-season mean 0 to 5 C | equal numbers aTwin -0.68  -0.83 -0.53   1802.0  49042.0
+                                                     both | cold-season mean 0 to 5 C | equal numbers anomT -3.77  -3.98 -3.56   1802.0  49042.0
+                                                 both | cold-season mean 0 to 5 C | share-based onset aTwin -0.57  -0.85 -0.29    982.0  10600.0
+                                                 both | cold-season mean 0 to 5 C | share-based onset anomT -3.84  -4.33 -3.35    982.0  10600.0
+    both | cold-season mean 0 to 5 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.69  -0.82 -0.56   1347.0  36407.0
+    both | cold-season mean 0 to 5 C | spring flowering (winter ends 0-1 months before the preseason) anomT -4.19  -4.37 -4.01   1347.0  36407.0
+                                      both | cold-season mean 0 to 5 C | later flowering (2-5 months) aTwin -0.61  -0.86 -0.37    609.0  12635.0
+                                      both | cold-season mean 0 to 5 C | later flowering (2-5 months) anomT -2.44  -2.86 -2.01    609.0  12635.0
+                                               both | cold-season mean 0 to 5 C | woody (flora value) aTwin -0.54  -0.97 -0.11    131.0   2625.0
+                                               both | cold-season mean 0 to 5 C | woody (flora value) anomT -4.60  -5.44 -3.75    131.0   2625.0
+                                                both | cold-season mean 0 to 5 C | herb (flora value) aTwin -0.53  -0.73 -0.33    429.0  18823.0
+                                                both | cold-season mean 0 to 5 C | herb (flora value) anomT -3.80  -4.08 -3.53    429.0  18823.0
+                                                       both | cold-season mean 0 to 5 C | annual herb aTwin -0.74  -1.36 -0.13    118.0   4051.0
+                                                       both | cold-season mean 0 to 5 C | annual herb anomT -2.46  -3.20 -1.73    118.0   4051.0
+                                                    both | cold-season mean 0 to 5 C | perennial herb aTwin -0.49  -0.69 -0.28    264.0  12688.0
+                                                    both | cold-season mean 0 to 5 C | perennial herb anomT -3.97  -4.26 -3.67    264.0  12688.0
+      both | cold-season mean 0 to 5 C | months 3-5 before the onset month instead of the cold season T_l35 -1.09  -1.23 -0.95   1802.0  49042.0
+                                                                    both | cold-season mean 5 to 10 C aTwin -1.12  -1.38 -0.86   1487.0  23278.0
+                                                                    both | cold-season mean 5 to 10 C anomT -3.11  -3.49 -2.73   1487.0  23278.0
+                                                   both | cold-season mean 5 to 10 C | + effort onset aTwin -0.94  -1.21 -0.67   1487.0  23278.0
+                                                   both | cold-season mean 5 to 10 C | + effort onset anomT -3.21  -3.59 -2.84   1487.0  23278.0
+                                                    both | cold-season mean 5 to 10 C | equal numbers aTwin -1.03  -1.32 -0.74   1487.0  23278.0
+                                                    both | cold-season mean 5 to 10 C | equal numbers anomT -3.01  -3.45 -2.56   1487.0  23278.0
+                                                both | cold-season mean 5 to 10 C | share-based onset aTwin -0.78  -1.43 -0.12    751.0   4968.0
+                                                both | cold-season mean 5 to 10 C | share-based onset anomT -2.80  -3.83 -1.77    751.0   4968.0
+   both | cold-season mean 5 to 10 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -1.29  -1.55 -1.02   1135.0  16842.0
+   both | cold-season mean 5 to 10 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.77  -4.13 -3.40   1135.0  16842.0
+                                     both | cold-season mean 5 to 10 C | later flowering (2-5 months) aTwin -0.73  -1.29 -0.18    454.0   6436.0
+                                     both | cold-season mean 5 to 10 C | later flowering (2-5 months) anomT -0.90  -1.90  0.10    454.0   6436.0
+                                              both | cold-season mean 5 to 10 C | woody (flora value) aTwin -0.64  -1.31  0.04    115.0   1670.0
+                                              both | cold-season mean 5 to 10 C | woody (flora value) anomT -3.57  -4.91 -2.24    115.0   1670.0
+                                               both | cold-season mean 5 to 10 C | herb (flora value) aTwin -1.13  -1.62 -0.63    354.0   7770.0
+                                               both | cold-season mean 5 to 10 C | herb (flora value) anomT -2.86  -3.50 -2.22    354.0   7770.0
+                                                      both | cold-season mean 5 to 10 C | annual herb aTwin -1.56  -2.54 -0.59    139.0   2464.0
+                                                      both | cold-season mean 5 to 10 C | annual herb anomT -1.21  -2.31 -0.10    139.0   2464.0
+                                                   both | cold-season mean 5 to 10 C | perennial herb aTwin -1.02  -1.52 -0.53    188.0   4421.0
+                                                   both | cold-season mean 5 to 10 C | perennial herb anomT -3.34  -4.06 -2.62    188.0   4421.0
+     both | cold-season mean 5 to 10 C | months 3-5 before the onset month instead of the cold season T_l35 -2.02  -2.31 -1.73   1487.0  23278.0
+                                                                   both | cold-season mean 10 to 15 C aTwin -2.83  -3.45 -2.21   1269.0  13656.0
+                                                                   both | cold-season mean 10 to 15 C anomT -2.02  -2.82 -1.21   1269.0  13656.0
+                                                  both | cold-season mean 10 to 15 C | + effort onset aTwin -2.54  -3.16 -1.91   1269.0  13656.0
+                                                  both | cold-season mean 10 to 15 C | + effort onset anomT -2.26  -3.06 -1.46   1269.0  13656.0
+                                                   both | cold-season mean 10 to 15 C | equal numbers aTwin -2.18  -2.80 -1.55   1269.0  13656.0
+                                                   both | cold-season mean 10 to 15 C | equal numbers anomT -1.87  -2.76 -0.98   1269.0  13656.0
+                                               both | cold-season mean 10 to 15 C | share-based onset aTwin -2.07  -3.38 -0.77    695.0   3574.0
+                                               both | cold-season mean 10 to 15 C | share-based onset anomT -2.36  -4.31 -0.41    695.0   3574.0
+  both | cold-season mean 10 to 15 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -2.36  -3.08 -1.63    759.0   8018.0
+  both | cold-season mean 10 to 15 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.73  -4.60 -2.87    759.0   8018.0
+                                    both | cold-season mean 10 to 15 C | later flowering (2-5 months) aTwin -3.65  -4.66 -2.64    565.0   5638.0
+                                    both | cold-season mean 10 to 15 C | later flowering (2-5 months) anomT  1.01  -0.47  2.49    565.0   5638.0
+                                             both | cold-season mean 10 to 15 C | woody (flora value) aTwin -3.46  -5.63 -1.30    174.0   1928.0
+                                             both | cold-season mean 10 to 15 C | woody (flora value) anomT -2.56  -4.88 -0.23    174.0   1928.0
+                                              both | cold-season mean 10 to 15 C | herb (flora value) aTwin -2.64  -3.69 -1.59    255.0   3193.0
+                                              both | cold-season mean 10 to 15 C | herb (flora value) anomT -1.35  -3.24  0.55    255.0   3193.0
+                                                     both | cold-season mean 10 to 15 C | annual herb aTwin -2.29  -3.66 -0.92    121.0   1401.0
+                                                     both | cold-season mean 10 to 15 C | annual herb anomT  2.17  -0.20  4.53    121.0   1401.0
+                                                  both | cold-season mean 10 to 15 C | perennial herb aTwin -2.47  -3.89 -1.05    118.0   1570.0
+                                                  both | cold-season mean 10 to 15 C | perennial herb anomT -1.44  -4.43  1.54    118.0   1570.0
+    both | cold-season mean 10 to 15 C | months 3-5 before the onset month instead of the cold season T_l35 -3.76  -4.37 -3.14   1269.0  13656.0
+                                                                   both | cold-season mean 15 to 40 C aTwin -1.51  -3.25  0.22    253.0   2050.0
+                                                                   both | cold-season mean 15 to 40 C anomT -3.58  -7.59  0.43    253.0   2050.0
+                                                  both | cold-season mean 15 to 40 C | + effort onset aTwin -1.27  -2.99  0.45    253.0   2050.0
+                                                  both | cold-season mean 15 to 40 C | + effort onset anomT -3.92  -7.83 -0.00    253.0   2050.0
+                                                   both | cold-season mean 15 to 40 C | equal numbers aTwin -1.88  -3.57 -0.19    253.0   2050.0
+                                                   both | cold-season mean 15 to 40 C | equal numbers anomT -2.40  -6.98  2.17    253.0   2050.0
+                                               both | cold-season mean 15 to 40 C | share-based onset aTwin  0.14  -4.14  4.43    132.0    506.0
+                                               both | cold-season mean 15 to 40 C | share-based onset anomT -4.45 -12.48  3.58    132.0    506.0
+  both | cold-season mean 15 to 40 C | spring flowering (winter ends 0-1 months before the preseason) aTwin -0.41  -3.30  2.47    104.0    847.0
+  both | cold-season mean 15 to 40 C | spring flowering (winter ends 0-1 months before the preseason) anomT -3.89  -9.33  1.56    104.0    847.0
+                                    both | cold-season mean 15 to 40 C | later flowering (2-5 months) aTwin -1.90  -4.50  0.69    153.0   1203.0
+                                    both | cold-season mean 15 to 40 C | later flowering (2-5 months) anomT -3.97 -10.49  2.55    153.0   1203.0
+                                             both | cold-season mean 15 to 40 C | woody (flora value) aTwin   NaN    NaN   NaN      NaN      NaN
+                                             both | cold-season mean 15 to 40 C | woody (flora value) anomT   NaN    NaN   NaN      NaN      NaN
+                                              both | cold-season mean 15 to 40 C | herb (flora value) aTwin -0.97  -3.24  1.31     65.0    519.0
+                                              both | cold-season mean 15 to 40 C | herb (flora value) anomT -0.24  -6.38  5.90     65.0    519.0
+                                                     both | cold-season mean 15 to 40 C | annual herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                     both | cold-season mean 15 to 40 C | annual herb anomT   NaN    NaN   NaN      NaN      NaN
+                                                  both | cold-season mean 15 to 40 C | perennial herb aTwin   NaN    NaN   NaN      NaN      NaN
+                                                  both | cold-season mean 15 to 40 C | perennial herb anomT   NaN    NaN   NaN      NaN      NaN
+    both | cold-season mean 15 to 40 C | months 3-5 before the onset month instead of the cold season T_l35 -0.50  -2.09  1.10    253.0   2050.0
+                            both | interaction model (cell cold-season mean centred at 5 C, per 10 C) aTwin -0.94  -1.06 -0.83   4533.0 181875.0
+                            both | interaction model (cell cold-season mean centred at 5 C, per 10 C)   w_x -0.57  -0.67 -0.47   4533.0 181875.0
+                            both | interaction model (cell cold-season mean centred at 5 C, per 10 C) anomT -3.36  -3.55 -3.17   4533.0 181875.0
+                            both | interaction model (cell cold-season mean centred at 5 C, per 10 C)   s_x  0.02  -0.16  0.20   4533.0 181875.0

@@ -1,0 +1,7 @@
+check	contrast	est	sd_null	z	p	species_with	species_without	families_mixed
+V9 trends per species and cell removed	L1 evergreen against deciduous	0.016967	0.0082359	2.0601	0.044955	552	573	64
+V9 calendar year in place of the anomaly (per year)	L1 evergreen against deciduous	0.011165	0.0032716	3.4127	0.001998	552	573	64
+V9 trends per species and cell removed	L2 coriaceous lamina	0.018092	0.0067086	2.6969	0.010989	618	8808	124
+V9 calendar year in place of the anomaly (per year)	L2 coriaceous lamina	0.004539	0.0024672	1.8397	0.062937	618	8808	124
+V9 trends per species and cell removed	L3 evergreen against other described species	0.015417	0.0067213	2.2938	0.023976	576	8929	107
+V9 calendar year in place of the anomaly (per year)	L3 evergreen against other described species	0.012941	0.0024817	5.2147	0.000999	576	8929	107

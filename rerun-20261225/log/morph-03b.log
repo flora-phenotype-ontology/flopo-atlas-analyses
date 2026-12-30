@@ -1,0 +1,57 @@
+     null       kind  cells_tested  median_ratio  share_ratio_below_0_5  share_ratio_0_8_to_1_25  under_half_fdr  share_under_half_fdr  empty_cells  testable_in_both_halves  replicated_both_below_0_67  over_double_fdr
+0  family      cross          2058         1.000                  0.004                    0.925               9                 0.004            0                        8                           8                0
+1  family        rep           660         0.999                  0.017                    0.845              11                 0.017            0                        8                           5                0
+2  family        veg          1148         0.998                  0.024                    0.832              27                 0.024            2                       24                          23                4
+3  family  all pairs          3866         0.999                  0.012                    0.884              47                 0.012            2                       40                          36                4
+4   genus      cross          1986         1.000                  0.000                    0.990               0                 0.000            0                        0                           0                0
+5   genus        rep           635         1.000                  0.000                    0.983               0                 0.000            0                        0                           0                0
+6   genus        veg          1123         0.999                  0.011                    0.944              12                 0.011            2                       10                           8                0
+7   genus  all pairs          3744         1.000                  0.003                    0.975              12                 0.003            2                       10                           8                0
+                 t1          s1               t2            s2   kind  obs      exp  ratio  ratio_foc_species  ratio_other_species  ratio_reliable
+19            habit     climber          posture     prostrate    veg    0   144.04   0.00               0.00                 0.00            0.00
+1499     leaf_shape       round        leaf_base       cordate    veg    0    24.87   0.00               0.00                 0.00            0.00
+3359  inflorescence        cyme       fruit_type        legume    rep    2    25.88   0.08                NaN                 0.06            0.12
+78            habit     climber       leaf_shape        linear    veg    9    67.15   0.13               0.24                 0.12            0.08
+629         posture    climbing       leaf_shape        linear    veg   19   126.22   0.15               0.24                 0.14            0.17
+18            habit     climber          posture         erect    veg  170  1111.15   0.15               0.13                 0.17            0.15
+1479     leaf_shape     cordate        leaf_base     decurrent    veg    6    34.52   0.17               0.00                 0.29            0.23
+142           habit        tree     leaf_texture        fleshy    veg    7    40.04   0.17                NaN                 0.19            0.16
+3603  flower_colour        blue       fruit_type         drupe    rep    6    32.76   0.18               0.14                 0.23            0.11
+579         posture    climbing        branching    unbranched    veg   11    58.47   0.19               0.12                 0.23            0.12
+1476     leaf_shape     cordate        leaf_base       cuneate    veg  154   804.05   0.19               0.18                 0.20            0.21
+4             habit       shrub        life_span        annual    veg   54   252.82   0.21               0.47                 0.18            0.28
+312           habit        herb       fruit_type         drupe  cross   68   288.78   0.24               0.23                 0.29            0.21
+21            habit     climber          posture     ascending    veg   39   159.85   0.24               0.03                 0.31            0.23
+1585     leaf_shape      linear  leaf_attachment     petiolate    veg   43   161.51   0.27               0.26                 0.27            0.27
+3263  inflorescence       umbel    flower_colour        orange    rep   10    33.43   0.30                NaN                 0.48            0.54
+1502     leaf_shape     obovate        leaf_base       cordate    veg   29    89.93   0.32               0.42                 0.29            0.38
+3274  inflorescence      corymb    flower_colour          blue    rep    7    21.54   0.32               0.45                 0.27            0.39
+3306  inflorescence       umbel    corolla_shape           urn    rep   20    60.18   0.33               0.23                 0.34            0.28
+1845     leaf_shape      linear       fruit_type         drupe  cross    9    26.77   0.34               0.34                 0.33            0.42
+1435     leaf_shape  lanceolate        leaf_apex    emarginate    veg   10    28.04   0.36               0.25                 0.39            0.23
+2365      leaf_base    clasping  leaf_attachment     petiolate    veg   43   119.43   0.36               0.36                 0.36            0.43
+800         posture    climbing    flower_colour          blue  cross   36    98.90   0.36               0.22                 0.45            0.27
+575         posture   prostrate        branching    unbranched    veg   33    88.97   0.37               0.17                 0.47            0.22
+1481     leaf_shape     cordate        leaf_base      clasping    veg   11    29.60   0.37               0.10                 0.56            0.38
+1466     leaf_shape    elliptic        leaf_base       cordate    veg  469  1252.93   0.37               0.35                 0.40            0.38
+251           habit        tree    flower_colour          blue  cross   16    42.72   0.37               0.00                 0.57            0.11
+1496     leaf_shape      linear        leaf_base       cordate    veg   25    66.69   0.37               0.62                 0.26            0.43
+26            habit     climber        branching    unbranched    veg    8    21.24   0.38               0.19                 0.45            0.19
+1445     leaf_shape       ovate        leaf_apex    emarginate    veg    8    20.59   0.39               0.51                 0.36            0.46
+212           habit     climber    inflorescence     capitulum  cross   17    42.08   0.40                NaN                 0.34            0.74
+3356  inflorescence   capitulum       fruit_type           nut    rep    9    21.86   0.41               0.72                 0.35            0.74
+380       life_span      annual        branching    unbranched    veg  199   460.73   0.43               0.36                 0.52            0.42
+3381  inflorescence       spike     fruit_colour         white    rep   13    30.01   0.43               0.71                 0.27            0.53
+742         posture   prostrate    inflorescence       panicle  cross   43    96.55   0.45               0.49                 0.44            0.42
+3623  flower_colour         red       fruit_type         drupe    rep   21    46.00   0.46               0.21                 0.52            0.56
+14            habit        herb          posture      climbing    veg  946  2056.60   0.46               0.58                 0.44            0.54
+805         posture   ascending    corolla_shape    salverform  cross   10    21.68   0.46               0.32                 0.62            0.39
+2111      leaf_apex  emarginate      leaf_margin       toothed    veg   12    26.02   0.46               0.70                 0.30            0.47
+242           habit     climber    flower_colour          blue  cross   15    32.48   0.46               0.34                 0.50            0.30
+451       life_span      annual     leaf_texture    coriaceous    veg  109   234.09   0.47               0.56                 0.45            0.48
+679         posture    climbing        leaf_base      clasping    veg   13    27.89   0.47                NaN                 0.54            0.57
+3675  flower_colour      orange     fruit_colour           red    rep   16    33.03   0.48                NaN                 0.67            1.10
+1847     leaf_shape      linear       fruit_type         berry  cross   22    45.35   0.49               0.41                 0.60            0.34
+3510  flower_colour      purple    corolla_shape           urn    rep   20    41.06   0.49               0.66                 0.56            0.53
+3849     fruit_type         nut     fruit_colour           red    rep   19    38.23   0.50               0.00                 0.76            0.51
+41            habit        tree       stem_shape  quadrangular    veg   19    38.19   0.50                NaN                 0.50            0.16

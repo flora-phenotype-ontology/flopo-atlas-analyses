@@ -1,0 +1,31 @@
+species	outcome	cities	core minus ring	z	share of cities >0
+all species	mat	496	0.5588	13.21	0.7681
+all species	fti	496	0.01468	0.6484	0.4698
+all species	res	496	-0.1389	-6.698	0.3306
+all species	fam_fti	496	-0.1098	-5.985	0.3387
+all species	wc_woody	496	0.05135	14.07	0.7984
+all species	wc_annual	496	0.03092	9.554	0.7278
+never introduced anywhere	mat	163	0.3547	6.394	0.7301
+never introduced anywhere	fti	163	-0.04207	-1.073	0.454
+never introduced anywhere	res	163	-0.1395	-3.638	0.411
+never introduced anywhere	fam_fti	163	-0.125	-3.729	0.3742
+never introduced anywhere	wc_woody	163	0.08951	11.83	0.7914
+never introduced anywhere	wc_annual	163	-0.002894	-0.8852	0.4663
+introduced somewhere	mat	463	0.4908	13.13	0.7927
+introduced somewhere	fti	463	0.03853	1.698	0.5076
+introduced somewhere	res	463	-0.09635	-4.981	0.3521
+introduced somewhere	fam_fti	463	-0.06912	-3.9	0.3801
+introduced somewhere	wc_woody	463	0.04108	11.3	0.7624
+introduced somewhere	wc_annual	463	0.008214	2.645	0.568
+species with 3+ observations in the zone	mat	267	0.7253	12.23	0.8727
+species with 3+ observations in the zone	fti	267	-0.03582	-1.027	0.4457
+species with 3+ observations in the zone	res	267	-0.2352	-7.212	0.2884
+species with 3+ observations in the zone	fam_fti	267	-0.1777	-6.062	0.2921
+species with 3+ observations in the zone	wc_woody	267	0.04636	8.601	0.7828
+species with 3+ observations in the zone	wc_annual	267	0.06111	13.68	0.8539
+inner ring 5-15 km against countryside	mat	538	0.3354	9.256	0.7026
+inner ring 5-15 km against countryside	fti	538	0.05634	2.676	0.539
+inner ring 5-15 km against countryside	res	538	-0.03586	-1.986	0.4052
+inner ring 5-15 km against countryside	fam_fti	538	-0.02851	-1.743	0.4424
+inner ring 5-15 km against countryside	wc_woody	538	0.02857	8.409	0.7063
+inner ring 5-15 km against countryside	wc_annual	538	0.02192	7.96	0.6896

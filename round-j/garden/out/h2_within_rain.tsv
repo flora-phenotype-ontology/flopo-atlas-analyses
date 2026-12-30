@@ -1,0 +1,54 @@
+model	effects	term	pairs	species	regions	mean_established	coef	se_twoway	z	rel_change_pct	lo_blocks	hi_blocks
+M1 form mismatch alone	species and region	form	116033	4367	218	0.2586	-0.05067	0.009964	-5.085	-19.59		
+M2 home mismatch alone	species and region	home	116033	4367	218	0.2586	-0.08849	0.01225	-7.223	-34.21		
+M3 form + home mismatch	species and region	form	116033	4367	218	0.2586	-0.02094	0.007566	-2.768	-8.098		
+M3 form + home mismatch	species and region	home	116033	4367	218	0.2586	-0.08382	0.01153	-7.267	-32.41		
+M4 PRIMARY form + home + temperature mismatch	species and region	form	116033	4367	218	0.2586	-0.01809	0.006671	-2.712	-6.996	-0.03121	-0.005024
+M4 PRIMARY form + home + temperature mismatch	species and region	home	116033	4367	218	0.2586	-0.0605	0.009814	-6.165	-23.39	-0.08016	-0.03708
+M4 PRIMARY form + home + temperature mismatch	species and region	other	116033	4367	218	0.2586	-0.02277	0.001588	-14.34	-8.802	-0.02604	-0.0172
+M5 + outside native range + latitude mismatch	species and region	form	116033	4367	218	0.2586	-0.01277	0.006324	-2.02	-4.938		
+M5 + outside native range + latitude mismatch	species and region	home	116033	4367	218	0.2586	-0.03971	0.01053	-3.771	-15.35		
+M5 + outside native range + latitude mismatch	species and region	other	116033	4367	218	0.2586	-0.009748	0.001791	-5.444	-3.769		
+M5 + outside native range + latitude mismatch	species and region	outside	116033	4367	218	0.2586	-0.01032	0.007978	-1.293	-3.988		
+M5 + outside native range + latitude mismatch	species and region	lat	116033	4367	218	0.2586	-0.09442	0.01001	-9.432	-36.5		
+M7 + number of lists and first list year	species and region	form	116033	4367	218	0.2586	-0.01961	0.006377	-3.075	-7.582		
+M7 + number of lists and first list year	species and region	home	116033	4367	218	0.2586	-0.0563	0.009186	-6.129	-21.77		
+M7 + number of lists and first list year	species and region	other	116033	4367	218	0.2586	-0.01977	0.001461	-13.53	-7.643		
+M7 + number of lists and first list year	species and region	loglists	116033	4367	218	0.2586	0.0831	0.009356	8.882	32.13		
+M7 + number of lists and first list year	species and region	year	116033	4367	218	0.2586	0.009839	0.005103	1.928	3.804		
+M8 between species: family and region effects	family and region	form	116033	4367	218	0.2586	0.001687	0.00794	0.2124	0.6521		
+M8 between species: family and region effects	family and region	home	116033	4367	218	0.2586	-0.03047	0.00941	-3.238	-11.78		
+M8 between species: family and region effects	family and region	other	116033	4367	218	0.2586	-0.01857	0.001645	-11.29	-7.18		
+M9 primary model, botanic gardens removed	species and region	form	66279	3161	205	0.3074	-0.02317	0.007773	-2.98	-7.537	-0.03805	-0.006614
+M9 primary model, botanic gardens removed	species and region	home	66279	3161	205	0.3074	-0.05818	0.01031	-5.645	-18.93	-0.07844	-0.03622
+M9 primary model, botanic gardens removed	species and region	other	66279	3161	205	0.3074	-0.02138	0.001949	-10.97	-6.956	-0.02599	-0.01584
+M9b primary model, botanic gardens only	species and region	form	62560	3628	102	0.2596	-0.0135	0.009227	-1.463	-5.199		
+M9b primary model, botanic gardens only	species and region	home	62560	3628	102	0.2596	-0.06356	0.01406	-4.521	-24.48		
+M9b primary model, botanic gardens only	species and region	other	62560	3628	102	0.2596	-0.02543	0.002016	-12.61	-9.796		
+M10 primary model, regions on continents without native range	species and region	form	81609	3323	216	0.2587	-0.01744	0.007212	-2.418	-6.742		
+M10 primary model, regions on continents without native range	species and region	home	81609	3323	216	0.2587	-0.06606	0.01024	-6.452	-25.54		
+M10 primary model, regions on continents without native range	species and region	other	81609	3323	216	0.2587	-0.02265	0.00159	-14.24	-8.755		
+M11 primary model, woody	species and region	form	55480	1644	212	0.2064	-0.02562	0.008349	-3.069	-12.41		
+M11 primary model, woody	species and region	home	55480	1644	212	0.2064	-0.06017	0.009225	-6.523	-29.15		
+M11 primary model, woody	species and region	other	55480	1644	212	0.2064	-0.01969	0.001535	-12.83	-9.539		
+M11 primary model, not woody	species and region	form	46061	2117	207	0.3315	-0.01993	0.01007	-1.979	-6.012		
+M11 primary model, not woody	species and region	home	46061	2117	207	0.3315	-0.05959	0.01131	-5.267	-17.98		
+M11 primary model, not woody	species and region	other	46061	2117	207	0.3315	-0.0254	0.00175	-14.51	-7.662		
+M11 primary model, regions below 15 C	species and region	form	64458	3083	108	0.2622	-0.01287	0.009491	-1.356	-4.909		
+M11 primary model, regions below 15 C	species and region	home	64458	3083	108	0.2622	-0.03573	0.01603	-2.228	-13.63		
+M11 primary model, regions below 15 C	species and region	other	64458	3083	108	0.2622	-0.02324	0.002519	-9.227	-8.867		
+M11 primary model, regions 15 C and above	species and region	form	35790	2232	110	0.3418	-0.02475	0.00902	-2.744	-7.241		
+M11 primary model, regions 15 C and above	species and region	home	35790	2232	110	0.3418	-0.09174	0.01134	-8.089	-26.84		
+M11 primary model, regions 15 C and above	species and region	other	35790	2232	110	0.3418	-0.01447	0.003371	-4.293	-4.233		
+M11 primary model, northern America and Europe	species and region	form	57655	2912	99	0.2711	-0.0171	0.009639	-1.774	-6.307		
+M11 primary model, northern America and Europe	species and region	home	57655	2912	99	0.2711	-0.04547	0.01386	-3.281	-16.77		
+M11 primary model, northern America and Europe	species and region	other	57655	2912	99	0.2711	-0.02587	0.002236	-11.57	-9.543		
+M11 primary model, other continents	species and region	form	41052	2472	119	0.3249	-0.02203	0.007669	-2.873	-6.782		
+M11 primary model, other continents	species and region	home	41052	2472	119	0.3249	-0.0807	0.01066	-7.572	-24.84		
+M11 primary model, other continents	species and region	other	41052	2472	119	0.3249	-0.01454	0.001977	-7.354	-4.474		
+M12 primary model, pilot specification (lists spanning countries included)	species and region	form	245526	4945	227	0.1897	-0.003582	0.005068	-0.7067	-1.888		
+M12 primary model, pilot specification (lists spanning countries included)	species and region	home	245526	4945	227	0.1897	-0.03167	0.00732	-4.327	-16.7		
+M12 primary model, pilot specification (lists spanning countries included)	species and region	other	245526	4945	227	0.1897	-0.01728	0.001146	-15.07	-9.108		
+M13 primary model, outcome: naturalised in GloNAF	species and region	form	106808	3764	211	0.2259	-0.007368	0.006527	-1.129	-3.262	-0.01885	0.002903
+M13 primary model, outcome: naturalised in GloNAF	species and region	home	106808	3764	211	0.2259	-0.05286	0.01187	-4.454	-23.4	-0.07518	-0.02477
+M13 primary model, outcome: naturalised in GloNAF	species and region	other	106808	3764	211	0.2259	-0.02003	0.001359	-14.74	-8.868	-0.02332	-0.0152

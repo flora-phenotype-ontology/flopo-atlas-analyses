@@ -1,0 +1,16 @@
+model	effects	term	pairs	species	regions	mean_established	coef	se_twoway	z	rel_change_pct	lo_blocks	hi_blocks
+primary model, first listed before 1950	species and region	form	38475	2717	94	0.3147	-0.03212	0.007154	-4.489	-10.21		
+primary model, first listed before 1950	species and region	home	38475	2717	94	0.3147	-0.1382	0.01195	-11.57	-43.92		
+primary model, first listed before 1950	species and region	other	38475	2717	94	0.3147	-0.2731	0.06117	-4.465	-86.8		
+primary model, first listed 1950-1989	species and region	form	3769	550	34	0.3492	-0.06299	0.03002	-2.098	-18.04		
+primary model, first listed 1950-1989	species and region	home	3769	550	34	0.3492	-0.1218	0.02064	-5.903	-34.89		
+primary model, first listed 1950-1989	species and region	other	3769	550	34	0.3492	-0.2964	0.132	-2.245	-84.88		
+primary model, first listed 1990 or later	species and region	form	57737	3250	210	0.2623	-0.03287	0.005719	-5.747	-12.53		
+primary model, first listed 1990 or later	species and region	home	57737	3250	210	0.2623	-0.09184	0.007986	-11.5	-35.02		
+primary model, first listed 1990 or later	species and region	other	57737	3250	210	0.2623	-0.2011	0.03533	-5.692	-76.68		
+primary model with centuries since first list (interaction)	species and region	form	116033	4367	218	0.2586	-0.03196	0.005176	-6.174	-12.36		
+primary model with centuries since first list (interaction)	species and region	home	116033	4367	218	0.2586	-0.08248	0.0085	-9.704	-31.89		
+primary model with centuries since first list (interaction)	species and region	other	116033	4367	218	0.2586	-0.2156	0.03294	-6.546	-83.37		
+primary model with centuries since first list (interaction)	species and region	form_x_time	116033	4367	218	0.2586	-0.002054	0.003174	-0.6473	-0.7943		
+primary model with centuries since first list (interaction)	species and region	home_x_time	116033	4367	218	0.2586	-0.03026	0.007363	-4.11	-11.7		
+primary model with centuries since first list (interaction)	species and region	time	116033	4367	218	0.2586	0.05683	0.01392	4.082	21.97		

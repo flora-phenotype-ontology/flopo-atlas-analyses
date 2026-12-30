@@ -1,0 +1,99 @@
+detector units 90921                 units  pairs  species  photos  flowering
+period zone                                             
+autumn N 23-30   1347    151      120   13451       2956
+       N 30-65  79314  11199     2208  675096     178674
+       S 23-60   2341    333      253   22543       3593
+winter N 23-30    691    109       91    4637        758
+       N 30-65   6140   1569      412   32277       4505
+       S 23-60   1088    147      121    8166       1230
+detector, score >= 0.5|autumn, all zones|T+yr|23117|1013|0.196|1.032 (1.008,1.056)|0.61|trend -0.020
+detector, score >= 0.5|autumn, all zones|T+zone x per|23117|1013|0.196|1.036 (1.004,1.069)|0.80|trend nan
+detector, score >= 0.5|autumn, N 30-65|T+yr|22021|891|0.199|1.034 (1.010,1.060)|0.68|trend -0.020
+detector, score >= 0.5|autumn, N 30-65|T+zone x per|22021|891|0.199|1.037 (1.003,1.071)|0.86|trend nan
+detector, score >= 0.5|autumn, S 23-60|T+yr|602|88|0.102|0.930 (0.854,1.012)|-1.00|trend -0.061
+detector, score >= 0.5|autumn, S 23-60|T+zone x per|602|88|0.102|0.990 (0.916,1.069)|-0.42|trend nan
+detector, score >= 0.5|autumn, N 30-65, season ended 60 days or more before the period (second flowering)|T+yr|3325|187|0.013|1.252 (1.016,1.542)|0.37|trend -0.024
+detector, score >= 0.5|autumn, N 30-65, season ended less than 60 days before (extension)|T+yr|18696|762|0.242|1.032 (1.009,1.055)|0.76|trend -0.020
+detector, score >= 0.5|autumn, N 30-65, season ended 60 days or more before|T+zone x per|3325|187|0.013|1.365 (1.128,1.650)|0.70|trend nan
+detector, score >= 0.5|autumn, N 30-65, season ended less than 60 days before|T+zone x per|18696|762|0.242|1.032 (1.002,1.064)|0.91|trend nan
+detector, score >= 0.5|autumn, N 30-65, normal temperature of the period -40 to 0 C|T+yr|219|40|0.104|1.328 (1.100,1.603)|2.95|trend -0.300
+detector, score >= 0.5|autumn, N 30-65, normal temperature of the period 0 to 5 C|T+yr|734|79|0.218|1.004 (0.926,1.089)|0.14|trend -0.026
+detector, score >= 0.5|autumn, N 30-65, normal temperature of the period 5 to 10 C|T+yr|9237|511|0.232|1.039 (1.002,1.078)|1.00|trend -0.011
+detector, score >= 0.5|autumn, N 30-65, normal temperature of the period 10 to 15 C|T+yr|9422|429|0.181|1.050 (1.022,1.080)|0.81|trend -0.025
+detector, score >= 0.5|autumn, N 30-65, normal temperature of the period 15 to 40 C|T+yr|2409|187|0.168|0.961 (0.925,0.999)|-1.11|trend -0.019
+detector, score >= 0.5|autumn, N 30-65, growth: climber|T+yr|2015|30|0.125|1.061 (1.012,1.113)|0.69|trend -0.027
+detector, score >= 0.5|autumn, N 30-65, growth: herb|T+yr|8108|269|0.247|1.043 (1.014,1.073)|1.06|trend -0.022
+detector, score >= 0.5|autumn, N 30-65, growth: woody|T+yr|3682|133|0.042|1.030 (0.970,1.094)|0.09|trend -0.041
+detector, score >= 0.5|autumn, N 30-65, status: introduced|T+yr|4295|142|0.200|1.028 (1.004,1.052)|0.47|trend -0.019
+detector, score >= 0.5|autumn, N 30-65, status: native|T+yr|14879|744|0.194|1.035 (1.004,1.066)|0.67|trend -0.021
+detector, score >= 0.5|autumn, N 30-65, status: not listed in region|T+yr|584|24|0.290|1.044 (1.014,1.075)|1.19|trend -0.024
+detector, score >= 0.5|autumn, N 30-65, status: unknown|T+yr|2263|161|0.212|1.046 (1.012,1.081)|1.20|trend -0.013
+detector, score >= 0.5|autumn, N 30-65, life cycle: annual|T+yr|582|30|0.514|1.017 (0.992,1.042)|0.72|trend -0.025
+detector, score >= 0.5|autumn, N 30-65, life cycle: perennial|T+yr|12901|393|0.200|1.049 (1.018,1.082)|0.97|trend -0.025
+detector, score >= 0.5|autumn, all zones, at least 10 photographs per unit|T+yr|10205|564|0.151|1.042 (1.005,1.079)|0.62|trend -0.021
+detector, score >= 0.5|autumn, all zones, at least 20 photographs per unit|T+yr|4080|276|0.100|1.069 (1.006,1.135)|0.69|trend -0.025
+detector, score >= 0.5|autumn, trend only, all zones|yr|23117|1013|0.196|0.983 (0.976,0.990)|-0.31|trend -0.017
+detector, score >= 0.5|autumn, all zones, shuffled years (200 draws): mean and 2.5-97.5 percentiles|T+yr|23117|1013|nan|1.000 (0.991,1.009)|nan|trend nan
+detector, score >= 0.5|autumn, all zones, equal numbers (5 photographs per unit, mean of 20 draws)|T+yr|23117|1013|nan|1.020 (1.003,1.037)|nan|trend nan
+detector, score >= 0.5|winter, all zones|T+yr|1225|120|0.103|0.966 (0.921,1.013)|-0.31|trend 0.020
+detector, score >= 0.5|winter, all zones|T+zone x per|1225|120|0.103|0.979 (0.920,1.041)|-0.32|trend nan
+detector, score >= 0.5|winter, N 30-65|T+yr|850|74|0.119|0.961 (0.914,1.011)|-0.37|trend 0.035
+detector, score >= 0.5|winter, N 30-65|T+zone x per|850|74|0.119|0.977 (0.914,1.045)|-0.33|trend nan
+detector, score >= 0.5|winter, S 23-60|T+yr|235|30|0.058|0.871 (0.568,1.335)|-0.74|trend -0.039
+detector, score >= 0.5|winter, S 23-60|T+zone x per|235|30|0.058|1.007 (0.657,1.543)|-0.53|trend nan
+detector, score >= 0.5|winter, N 30-65, season ended less than 60 days before (extension)|T+yr|789|69|0.125|0.961 (0.914,1.011)|-0.41|trend 0.035
+detector, score >= 0.5|winter, N 30-65, season ended less than 60 days before|T+zone x per|789|69|0.125|0.977 (0.914,1.045)|-0.34|trend nan
+detector, score >= 0.5|winter, N 30-65, normal temperature of the period 5 to 10 C|T+yr|283|33|0.175|0.993 (0.930,1.059)|-0.10|trend 0.013
+detector, score >= 0.5|winter, N 30-65, normal temperature of the period 10 to 15 C|T+yr|256|30|0.143|0.952 (0.902,1.005)|-0.80|trend 0.039
+detector, score >= 0.5|winter, N 30-65, growth: herb|T+yr|335|27|0.148|0.915 (0.845,0.991)|-0.89|trend 0.049
+detector, score >= 0.5|winter, N 30-65, status: native|T+yr|542|51|0.118|0.999 (0.944,1.057)|-0.03|trend 0.022
+detector, score >= 0.5|winter, N 30-65, life cycle: perennial|T+yr|321|25|0.107|0.884 (0.789,0.991)|-0.74|trend 0.069
+detector, score >= 0.5|winter, all zones, at least 10 photographs per unit|T+yr|561|68|0.090|1.010 (0.941,1.085)|0.04|trend 0.030
+detector, score >= 0.5|winter, all zones, at least 20 photographs per unit|T+yr|208|30|0.070|0.917 (0.834,1.008)|-0.62|trend 0.041
+detector, score >= 0.5|winter, trend only, all zones|yr|1225|120|0.103|1.019 (0.997,1.043)|0.20|trend 0.019
+detector, score >= 0.5|winter, all zones, shuffled years (200 draws): mean and 2.5-97.5 percentiles|T+yr|1225|120|nan|1.000 (0.942,1.056)|nan|trend nan
+detector, score >= 0.5|winter, all zones, equal numbers (5 photographs per unit, mean of 20 draws)|T+yr|1225|120|nan|0.979 (0.911,1.052)|nan|trend nan
+detector, score >= 0.9|autumn, all zones|T+yr|23117|1013|0.079|1.022 (0.999,1.046)|0.16|trend -0.020
+detector, score >= 0.9|autumn, all zones|T+zone x per|23117|1013|0.079|1.027 (0.998,1.056)|0.23|trend nan
+detector, score >= 0.9|autumn, N 30-65|T+yr|22021|891|0.080|1.025 (1.002,1.050)|0.19|trend -0.018
+detector, score >= 0.9|autumn, N 30-65|T+zone x per|22021|891|0.080|1.027 (0.998,1.057)|0.25|trend nan
+detector, score >= 0.9|autumn, S 23-60|T+yr|602|88|0.052|0.971 (0.878,1.074)|-0.31|trend -0.068
+detector, score >= 0.9|autumn, S 23-60|T+zone x per|602|88|0.052|1.036 (0.933,1.149)|0.03|trend nan
+detector, score >= 0.9|winter, all zones|T+yr|1225|120|0.042|0.983 (0.923,1.048)|-0.07|trend 0.018
+detector, score >= 0.9|winter, all zones|T+zone x per|1225|120|0.042|0.974 (0.900,1.055)|-0.11|trend nan
+detector, score >= 0.9|winter, N 30-65|T+yr|850|74|0.047|0.981 (0.923,1.042)|-0.08|trend 0.035
+detector, score >= 0.9|winter, N 30-65|T+zone x per|850|74|0.047|0.989 (0.909,1.075)|-0.08|trend nan
+detector, score >= 0.9|winter, S 23-60|T+yr|235|30|0.029|0.934 (0.487,1.791)|-0.17|trend -0.014
+detector, score >= 0.9|winter, S 23-60|T+zone x per|235|30|0.029|0.933 (0.498,1.751)|-0.21|trend nan
+detector, score >= 0.3|autumn, all zones|T+yr|23117|1013|0.246|1.030 (1.007,1.053)|0.72|trend -0.018
+detector, score >= 0.3|autumn, all zones|T+zone x per|23117|1013|0.246|1.034 (1.003,1.066)|0.95|trend nan
+detector, score >= 0.3|autumn, N 30-65|T+yr|22021|891|0.250|1.032 (1.009,1.056)|0.81|trend -0.018
+detector, score >= 0.3|autumn, N 30-65|T+zone x per|22021|891|0.250|1.035 (1.003,1.067)|1.02|trend nan
+detector, score >= 0.3|autumn, S 23-60|T+yr|602|88|0.138|0.915 (0.853,0.982)|-1.47|trend -0.037
+detector, score >= 0.3|autumn, S 23-60|T+zone x per|602|88|0.138|0.957 (0.892,1.028)|-0.98|trend nan
+detector, score >= 0.3|winter, all zones|T+yr|1225|120|0.144|0.978 (0.937,1.021)|-0.29|trend 0.014
+detector, score >= 0.3|winter, all zones|T+zone x per|1225|120|0.144|0.975 (0.926,1.027)|-0.44|trend nan
+detector, score >= 0.3|winter, N 30-65|T+yr|850|74|0.163|0.967 (0.926,1.011)|-0.46|trend 0.031
+detector, score >= 0.3|winter, N 30-65|T+zone x per|850|74|0.163|0.973 (0.921,1.027)|-0.47|trend nan
+detector, score >= 0.3|winter, S 23-60|T+yr|235|30|0.087|1.053 (0.816,1.359)|0.38|trend -0.038
+detector, score >= 0.3|winter, S 23-60|T+zone x per|235|30|0.087|1.150 (0.875,1.512)|0.52|trend nan
+human annotations|autumn, all zones|T+yr|1364|91|0.077|1.127 (1.034,1.229)|0.93|trend -0.027
+human annotations|autumn, all zones|T+zone x per|1364|91|0.077|1.148 (1.032,1.277)|1.21|trend nan
+human annotations|autumn, N 30-65|T+yr|1327|87|0.075|1.082 (0.996,1.176)|0.57|trend -0.020
+human annotations|autumn, N 30-65|T+zone x per|1327|87|0.075|1.088 (0.976,1.211)|0.58|trend nan
+detector on the annotated observations|autumn, all zones|T+yr|1364|91|0.065|1.078 (0.983,1.182)|0.49|trend -0.011
+detector on the annotated observations|autumn, all zones|T+zone x per|1364|91|0.065|1.123 (1.007,1.253)|0.95|trend nan
+detector on the annotated observations|autumn, N 30-65|T+yr|1327|87|0.064|1.032 (0.943,1.130)|0.20|trend -0.002
+detector on the annotated observations|autumn, N 30-65|T+zone x per|1327|87|0.064|1.064 (0.950,1.192)|0.45|trend nan
+human annotations|autumn, all zones, at least 3 annotated and 4 years|T+yr|3405|243|0.129|1.067 (1.022,1.113)|0.80|trend -0.023
+human annotations|autumn, all zones, at least 3 annotated and 4 years|T+zone x per|3405|243|0.129|1.057 (1.000,1.117)|0.67|trend nan
+detector, photographs without human annotation|autumn, all zones|T+yr|20215|931|0.189|1.034 (1.007,1.061)|0.62|trend -0.021
+detector, photographs without human annotation|autumn, all zones|T+zone x per|20215|931|0.189|1.040 (1.004,1.078)|0.86|trend nan
+detector, photographs without human annotation|autumn, N 30-65|T+yr|19263|820|0.192|1.036 (1.008,1.065)|0.70|trend -0.021
+detector, photographs without human annotation|autumn, N 30-65|T+zone x per|19263|820|0.192|1.041 (1.004,1.080)|0.92|trend nan
+detector, photographs without human annotation|autumn, S 23-60|T+yr|529|79|0.100|0.917 (0.843,0.997)|-1.09|trend -0.040
+detector, photographs without human annotation|autumn, S 23-60|T+zone x per|529|79|0.100|0.997 (0.920,1.079)|-0.44|trend nan
+detector, photographs without human annotation|winter, all zones|T+yr|1073|109|0.085|0.960 (0.907,1.015)|-0.32|trend 0.026
+detector, photographs without human annotation|winter, all zones|T+zone x per|1073|109|0.085|0.963 (0.908,1.022)|-0.36|trend nan
+detector, photographs without human annotation|winter, N 30-65|T+yr|753|70|0.096|0.955 (0.901,1.011)|-0.38|trend 0.040
+detector, photographs without human annotation|winter, N 30-65|T+zone x per|753|70|0.096|0.961 (0.902,1.023)|-0.41|trend nan

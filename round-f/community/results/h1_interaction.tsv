@@ -1,0 +1,45 @@
+test	term	est	lo	hi	n	species	clusters	outcome	Edef	T	extra
+N	TxE	-0.7424	-1.1230	-0.3618	260723	5442.0000	846.0000	on	half	Tc	
+N placebo	TxE	-0.0056	-0.1964	0.2043	200			on	half	Tc	
+N +observer onset	TxE	-0.7167	-1.0996	-0.3339	260723	5442.0000	846.0000	on	half	Tc	effon
+N equal numbers	TxE	-0.5984	-0.9593	-0.2375	260723	5442.0000	846.0000	on10	half	Tc	
+S	TxE	0.8844	-0.3244	2.0932	23156	2129.0000	179.0000	on	half	Tc	
+S placebo	TxE	0.0301	-1.4454	1.3841	200			on	half	Tc	
+N	TxE	-0.1941	-0.5462	0.1580	260723	5442.0000	846.0000	on	half	Tcal	
+N placebo	TxE	-0.0046	-0.1937	0.2012	200			on	half	Tcal	
+N +observer onset	TxE	-0.1852	-0.5367	0.1663	260723	5442.0000	846.0000	on	half	Tcal	effon
+N equal numbers	TxE	-0.0951	-0.4252	0.2349	260723	5442.0000	846.0000	on10	half	Tcal	
+S	TxE	0.8999	0.3591	1.4406	23156	2129.0000	179.0000	on	half	Tcal	
+N	TxE	-0.5419	-0.8628	-0.2209	261961	5474.0000	847.0000	on	all	Tc	
+N +observer onset	TxE	-0.5520	-0.8727	-0.2314	261961	5474.0000	847.0000	on	all	Tc	effon
+N equal numbers	TxE	-0.4548	-0.7722	-0.1373	261961	5474.0000	847.0000	on10	all	Tc	
+S	TxE	1.0965	-0.4208	2.6138	23295	2145.0000	183.0000	on	all	Tc	
+N	TxE	-0.1228	-0.4368	0.1913	261961	5474.0000	847.0000	on	all	Tcal	
+N +observer onset	TxE	-0.1396	-0.4527	0.1734	261961	5474.0000	847.0000	on	all	Tcal	effon
+N equal numbers	TxE	-0.0630	-0.3673	0.2412	261961	5474.0000	847.0000	on10	all	Tcal	
+S	TxE	0.8616	0.0849	1.6382	23295	2145.0000	183.0000	on	all	Tcal	
+N	TxE	-0.4349	-0.7027	-0.1671	250199	3560.0000	836.0000	on	other	Tc	
+N +observer onset	TxE	-0.4600	-0.7263	-0.1937	250199	3560.0000	836.0000	on	other	Tc	effon
+N equal numbers	TxE	-0.3782	-0.6500	-0.1064	250199	3560.0000	836.0000	on10	other	Tc	
+S	TxE	1.1208	-0.5621	2.8038	15261	823.0000	158.0000	on	other	Tc	
+N	TxE	0.0252	-0.2222	0.2727	250199	3560.0000	836.0000	on	other	Tcal	
+N +observer onset	TxE	0.0005	-0.2466	0.2476	250199	3560.0000	836.0000	on	other	Tcal	effon
+N equal numbers	TxE	0.0554	-0.1903	0.3010	250199	3560.0000	836.0000	on10	other	Tcal	
+S	TxE	0.6390	-0.3003	1.5782	15261	823.0000	158.0000	on	other	Tcal	
+NAm	TxE	-0.7605	-1.2804	-0.2407	163577	3953.0000	418.0000	on	half	Tc	
+Eur	TxE	-0.7962	-1.1694	-0.4229	91333	1753.0000	348.0000	on	half	Tc	
+Asia	TxE	0.1471	-0.3822	0.6765	5813	404.0000	80.0000	on	half	Tc	
+N 2008-2019	TxE	-0.7581	-1.3889	-0.1274	27263	2735.0000	221.0000	on	all	Tc	
+N 2020-2025	TxE	-0.4555	-0.8229	-0.0880	222557	5474.0000	578.0000	on	all	Tc	
+N 2020-2022	TxE	-0.5010	-0.8192	-0.1827	106066	5294.0000	278.0000	on	all	Tc	
+N 2023-2025	TxE	-0.0908	-0.5547	0.3730	115364	5451.0000	297.0000	on	all	Tc	
+N	TxE	0.2826	0.0543	0.5110	260723	5442.0000	846.0000	md	half	Tc	
+N	TxE	0.4127	0.2332	0.5922	260723	5442.0000	846.0000	md	half	Tcal	
+N	TxE	0.5960	0.4049	0.7870	260723	5442.0000	846.0000	en	half	Tc	
+N	TxE	0.5834	0.4347	0.7321	260723	5442.0000	846.0000	en	half	Tcal	
+N thirds (against early third)	Txlate	-2.0699	-3.2420	-0.8978	260723	5442.0000	846.0000	on	half	Tc	
+N thirds (against early third)	Txmid	-1.8083	-2.5515	-1.0650	260723	5442.0000	846.0000	on	half	Tc	
+N thirds (against early third)	Txlate	-0.3264	-1.2711	0.6183	260723	5442.0000	846.0000	on	half	Tcal	
+N thirds (against early third)	Txmid	-0.2866	-0.9461	0.3729	260723	5442.0000	846.0000	on	half	Tcal	
+N own window, no cell-year FE	AxE	-0.0994	-0.3367	0.1379	260723	5442.0000	846.0000	on	half	anomT	
+N own window, no cell-year FE	anomT	-3.1663	-3.4688	-2.8638	260723	5442.0000	846.0000	on	half	anomT	

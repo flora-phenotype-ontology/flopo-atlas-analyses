@@ -1,0 +1,17 @@
+test	regions	blocks	slope neither source	slope established class	slope native	gap	gap lo	gap hi	gap lo (blocks)	gap hi (blocks)	planting share	share lo	share hi	share lo (blocks)	share hi (blocks)
+all lists of one botanical country | fti | GloNAF naturalised against neither source	160	42	0.1302	0.2348	0.2069	0.1045	0.07968	0.1322	0.07219	0.1403	0.5547	0.498	0.6166	0.4863	0.6366
+all lists of one botanical country | fti | WCVP introduced, not in GloNAF against neither source	121	35	0.1308	0.199	0.2257	0.06826	0.04718	0.09116	0.02938	0.09853	0.657	0.5765	0.7428	0.5564	0.8174
+all lists of one botanical country | fti | GloNAF and WCVP against neither source	139	40	0.1232	0.2363	0.2041	0.1131	0.07464	0.1499	0.07173	0.1539	0.5214	0.45	0.6092	0.4471	0.6201
+all lists of one botanical country | fti | GloNAF invasive against neither source	94	31	0.1213	0.3233	0.2304	0.202	0.1752	0.2359	0.1683	0.2392	0.3752	0.3188	0.424	0.3224	0.4352
+all lists of one botanical country | fti_gen | GloNAF naturalised against neither source	160	42	0.03067	0.07911	0.05233	0.04844	0.03729	0.06298	0.03388	0.06584	0.3877	0.3079	0.467	0.297	0.4887
+all lists of one botanical country | fti_gen | WCVP introduced, not in GloNAF against neither source	121	35	0.03017	0.05488	0.04985	0.0247	0.01446	0.03571	0.006426	0.03964	0.5498	0.4195	0.702	0.3919	0.8442
+all lists of one botanical country | fti_gen | GloNAF and WCVP against neither source	139	40	0.02782	0.08158	0.05112	0.05376	0.03816	0.07132	0.0357	0.07335	0.3411	0.2494	0.4336	0.2507	0.453
+all lists of one botanical country | fti_gen | GloNAF invasive against neither source	94	31	0.02444	0.1407	0.04974	0.1163	0.0994	0.1368	0.09303	0.1483	0.1737	0.1223	0.2262	0.1281	0.2263
+botanic gardens removed | fti | GloNAF naturalised against neither source	139	40	0.1481	0.2388	0.2089	0.09073	0.06451	0.118	0.06053	0.1232	0.6201	0.5669	0.6827	0.5537	0.6968
+botanic gardens removed | fti | WCVP introduced, not in GloNAF against neither source	98	32	0.1639	0.2166	0.2399	0.0527	0.02869	0.07942	0.01661	0.08746	0.7568	0.6711	0.851	0.6575	0.9016
+botanic gardens removed | fti | GloNAF and WCVP against neither source	118	38	0.1417	0.2386	0.2062	0.09695	0.05551	0.1361	0.05149	0.1421	0.5938	0.5185	0.6973	0.5184	0.7057
+botanic gardens removed | fti | GloNAF invasive against neither source	69	27	0.1558	0.3185	0.2392	0.1627	0.1277	0.2002	0.1231	0.2106	0.4893	0.4212	0.5596	0.4046	0.5648
+botanic gardens removed | fti_gen | GloNAF naturalised against neither source	139	40	0.03754	0.08141	0.05376	0.04388	0.03217	0.05679	0.0303	0.06025	0.4611	0.3859	0.5438	0.3691	0.5503
+botanic gardens removed | fti_gen | WCVP introduced, not in GloNAF against neither source	98	32	0.04631	0.06647	0.05239	0.02016	0.003625	0.03949	-0.002763	0.04231	0.6967	0.5019	0.9279	0.4951	1.065
+botanic gardens removed | fti_gen | GloNAF and WCVP against neither source	118	38	0.03402	0.08164	0.0538	0.04762	0.03016	0.06535	0.02889	0.06896	0.4167	0.3277	0.528	0.3131	0.5294
+botanic gardens removed | fti_gen | GloNAF invasive against neither source	69	27	0.0361	0.1398	0.05229	0.1037	0.07856	0.1301	0.07481	0.139	0.2583	0.1891	0.3371	0.1702	0.3402

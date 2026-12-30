@@ -1,0 +1,92 @@
+statements 5455906
+orders ['Acorales', 'Alismatales', 'Amphidiales', 'Andreaeales', 'Andreaeobryales', 'Anthocerotales', 'Apiales', 'Aquifoliales', 'Araucariales', 'Archidiales', 'Arecales', 'Asparagales', 'Asterales', 'Aulacomniales', 'Austrobaileyales', 'Bartramiales', 'Boraginales', 'Brassicales', 'Bruchiales', 'Bruniales', 'Bryales', 'Bryoxiphiales', 'Buxales', 'Buxbaumiales', 'Calobryales', 'Canellales', 'Caryophyllales', 'Catoscopiales', 'Celastrales', 'Ceratophyllales', 'Chloranthales', 'Commelinales', 'Cornales', 'Crossosomatales', 'Cucurbitales', 'Cupressales', 'Cyatheales', 'Cycadales', 'Dicranales', 'Dilleniales', 'Dioscoreales', 'Diphysciales', 'Dipsacales', 'Disceliales', 'Distichiales', 'Encalyptales', 'Ephedrales', 'Equisetales', 'Ericales', 'Erpodiales', 'Escalloniales', 'Eustichiales', 'Fabales', 'Fagales', 'Flexitrichales', 'Fossombroniales', 'Frullaniales', 'Funariales', 'Garryales', 'Gentianales', 'Geraniales', 'Gigaspermales', 'Ginkgoales', 'Gleicheniales', 'Gnetales', 'Grimmiales', 'Gunnerales', 'Hedwigiales', 'Hookeriales', 'Huerteales', 'Hymenophyllales', 'Hypnales', 'Hypnodendrales', 'Hypopterygiales', 'Icacinales', 'Isoetales', 'Jungermanniales', 'Lamiales', 'Laurales', 'Lejeuneales', 'Lepidoziales', 'Liliales', 'Lophoziales', 'Lunulariales', 'Lycopodiales', 'Magnoliales', 'Malpighiales', 'Malvales', 'Marattiales', 'Marchantiales', 'Metteniusales', 'Metzgeriales', 'Myliales', 'Myrtales', 'Nymphaeales', 'Oedipodiales', 'Ophioglossales', 'Orthodontiales', 'Orthotrichales', 'Osmundales', 'Oxalidales', 'Pallaviciniales', 'Pandanales', 'Perssoniellales', 'Petrosaviales', 'Picramniales', 'Pinales', 'Piperales', 'Pleuroziales', 'Poales', 'Polypodiales', 'Polytrichales', 'Porellales', 'Pottiales', 'Proteales', 'Pseudoditrichales', 'Psilotales', 'Ptychomniales', 'Radulales', 'Ranunculales', 'Rhabdoweisiales', 'Rhizogoniales', 'Rosales', 'Salviniales', 'Santalales', 'Sapindales', 'Saxifragales', 'Schizaeales', 'Scouleriales', 'Selaginellales', 'Solanales', 'Sphaerocarpales', 'Sphagnales', 'Splachnales', 'Takakiales', 'Tetraphidales', 'Timmiales', 'Trochodendrales', 'Vahliales', 'Vitales', 'Welwitschiales', 'Zingiberales', 'Zygophyllales']
+angiosperm species statements 5168289 species 117142
+records 153866 independent 78376 species 115676 61132
+flora
+wfo                     75490
+eflora-foc              26536
+eflora-fna               9929
+ftea                     8842
+nybg-naf                 7317
+fdac                     5325
+eflora-fop               3174
+flora-zimbabwe           2677
+flora-gabon              2371
+flora-malesiana          2163
+powo-neotropical         1847
+illinois-wildflowers     1152
+collenette               1026
+flora-guianas             920
+powo-fz                   758
+feis-plants               696
+smithsonian-botany        635
+africa-tree-db            613
+usda-plants               598
+plants-tibet              417
+powo-fwta                 348
+ncvc                      285
+powo-fsom                 228
+powo-cayman               163
+korup-flora               128
+silvics-na                115
+powo-fiq                   78
+eflora-fom                 27
+powo-tong                   7
+eflora-andes                1
+numeric traits 127
+binary states 805
+kind
+trait-shape        321
+trait-surface      156
+size                96
+trait-colour        84
+trait-position      69
+trait-structure     45
+trait-size          36
+trait-other         34
+trait-presence      32
+count               31
+trait-habit         27
+trait-scent          1
+                                         kind                       char   entity_id         entity               quality          organ_group  n_rec                char_coarse
+trait                                                                                                                                                                           
+size:PO:0000003:PATO:0000119             size                             PO:0000003    whole plant                height          organ-plant  67221                           
+size:PO:0020039:PATO:0000122             size                             PO:0020039    leaf lamina                length           organ-leaf  64855                           
+size:PO:0020039:PATO:0000921             size                             PO:0020039    leaf lamina                 width           organ-leaf  64060                           
+size:PO:0020038:PATO:0000122             size                             PO:0020038        petiole                length           organ-leaf  57758                           
+size:PO:0030112:PATO:0000122             size                             PO:0030112        pedicel                length           organ-stem  51670                           
+size:PO:0009001:PATO:0000122             size                             PO:0009001          fruit                length          organ-fruit  49015                           
+size:PO:0009031:PATO:0000122             size                             PO:0009031          sepal                length         organ-flower  43733                           
+size:PO:0009032:PATO:0000122             size                             PO:0009032          petal                length         organ-flower  38937                           
+size:PO:0009055:PATO:0000122             size                             PO:0009055          bract                length           organ-leaf  36838                           
+size:PO:0009049:PATO:0000122             size                             PO:0009049  inflorescence                length  organ-inflorescence  35647                           
+count:PO:0009046:PATO:0000070           count                             PO:0009046         flower                amount         organ-flower  34917                           
+size:PO:0025034:PATO:0000122             size                             PO:0025034           leaf                length           organ-leaf  30608                           
+size:PO:0009066:PATO:0000122             size                             PO:0009066         anther                length         organ-flower  28206                           
+size:PO:0009001:PATO:0000921             size                             PO:0009001          fruit                 width          organ-fruit  28060                           
+bin:PO:0000003:FLOPO:0987002      trait-habit     PO:0000003:trait-habit  PO:0000003    whole plant      frutescent habit          organ-plant  27311    organ-plant:trait-habit
+size:PO:0009059:PATO:0000122             size                             PO:0009059        corolla                length         organ-flower  25971                           
+bin:PO:0000003:PATO:0002352       trait-habit     PO:0000003:trait-habit  PO:0000003    whole plant            herbaceous          organ-plant  25577    organ-plant:trait-habit
+size:PO:0009074:PATO:0000122             size                             PO:0009074          style                length         organ-flower  24258                           
+size:PO:0009010:PATO:0000122             size                             PO:0009010           seed                length           organ-seed  24217                           
+bin:PO:0000003:PATO:0104361       trait-habit     PO:0000003:trait-habit  PO:0000003    whole plant   perennial life span          organ-plant  23685    organ-plant:trait-habit
+size:PO:0009053:PATO:0000122             size                             PO:0009053       peduncle                length  organ-inflorescence  23604                           
+size:PO:0009032:PATO:0000921             size                             PO:0009032          petal                 width         organ-flower  22340                           
+bin:PO:0000003:FLOPO:0987001      trait-habit     PO:0000003:trait-habit  PO:0000003    whole plant     arborescent habit          organ-plant  20916    organ-plant:trait-habit
+bin:PO:0020039:PATO:0000947       trait-shape     PO:0020039:trait-shape  PO:0020039    leaf lamina              elliptic           organ-leaf  20828     organ-leaf:trait-shape
+size:PO:0025034:PATO:0000921             size                             PO:0025034           leaf                 width           organ-leaf  20575                           
+size:PO:0009060:PATO:0000122             size                             PO:0009060          calyx                length         organ-flower  20248                           
+bin:PO:0020039:PATO:0000453     trait-surface   PO:0020039:trait-surface  PO:0020039    leaf lamina              glabrous           organ-leaf  20010   organ-leaf:trait-surface
+count:PO:0009029:PATO:0000070           count                             PO:0009029         stamen                amount         organ-flower  19904                           
+size:PO:0009031:PATO:0000921             size                             PO:0009031          sepal                 width         organ-flower  19183                           
+bin:PO:0020039:PATO:0001935       trait-shape     PO:0020039:trait-shape  PO:0020039    leaf lamina                obtuse           organ-leaf  19110     organ-leaf:trait-shape
+size:PO:0020041:PATO:0000122             size                             PO:0020041        stipule                length           organ-leaf  18467                           
+size:PO:0009029:PATO:0000122             size                             PO:0009029         stamen                length         organ-flower  18240                           
+bin:PO:0020039:FLOPO:0991024      trait-shape     PO:0020039:trait-shape  PO:0020039    leaf lamina                 ovate           organ-leaf  18131     organ-leaf:trait-shape
+size:PO:0009047:PATO:0000119             size                             PO:0009047           stem                height           organ-stem  17763                           
+bin:PO:0020039:FLOPO:0991095      trait-shape     PO:0020039:trait-shape  PO:0020039    leaf lamina  acute (sensu botany)           organ-leaf  17261     organ-leaf:trait-shape
+bin:PO:0009047:PATO:0000622    trait-position  PO:0009047:trait-position  PO:0009047           stem                 erect           organ-stem  16712  organ-stem:trait-position
+bin:PO:0020039:PATO:0002228       trait-shape     PO:0020039:trait-shape  PO:0020039    leaf lamina             acuminate           organ-leaf  15822     organ-leaf:trait-shape
+size:PO:0009001:PATO:0001334             size                             PO:0009001          fruit              diameter          organ-fruit  14780                           
+bin:PO:0020039:PATO:0000946       trait-shape     PO:0020039:trait-shape  PO:0020039    leaf lamina                oblong           organ-leaf  14263     organ-leaf:trait-shape
+size:PO:0020049:PATO:0000122             size                             PO:0020049        leaflet                length           organ-leaf  14075                           

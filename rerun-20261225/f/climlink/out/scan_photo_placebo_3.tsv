@@ -1,0 +1,1560 @@
+variant	kind	cls	label	est	se	n_has	n_ref	p	units	species
+photo_placebo	flopo	FLOPO:0000004	leaf phenotype	0.64723	0.45411	3921	46	0.15408	264711	5512
+photo_placebo	flopo	FLOPO:0008318	shoot axis phenotype	0.051466	0.12004	3596	317	0.6681	264711	5512
+photo_placebo	flopo	FLOPO:0000122	flower phenotype	-0.54879	0.60845	3852	49	0.36709	264711	5512
+photo_placebo	flopo	FLOPO:0001095	collective phyllome structure phenotype	-0.1332	0.18971	3697	196	0.48261	264711	5512
+photo_placebo	flopo	FLOPO:0000089	whole plant phenotype	0.10257	0.11426	3471	531	0.36936	264711	5512
+photo_placebo	flopo	FLOPO:0000034	inflorescence phenotype	0.12307	0.082769	3084	785	0.13704	264711	5512
+photo_placebo	flopo	FLOPO:0000097	perianth phenotype	-0.035395	0.15328	3459	377	0.81738	264711	5512
+photo_placebo	flopo	FLOPO:0017022	shoot system morphology	0.086253	0.096533	2846	1056	0.37158	264711	5512
+photo_placebo	flopo	FLOPO:0000048	lamina phenotype	0.035602	0.066477	3046	823	0.59227	264711	5512
+photo_placebo	flopo	FLOPO:0000451	whole plant morphology	0.10862	0.088793	3027	513	0.22122	264711	5512
+photo_placebo	flopo	FLOPO:0000051	vascular leaf phenotype	0.14393	0.063173	2179	1631	0.022709	264711	5512
+photo_placebo	flopo	FLOPO:0000500	leaf morphology	0.139	0.084168	2808	1098	0.098636	264711	5512
+photo_placebo	flopo	FLOPO:0000019	corolla phenotype	-0.07626	0.08629	3127	680	0.37682	264711	5512
+photo_placebo	flopo	FLOPO:0003396	fruit morphology	0.24896	0.29243	3067	89	0.39458	264711	5512
+photo_placebo	flopo	FLOPO:0980696	sporophyll phenotype	-0.03501	0.075535	2332	1484	0.64301	264711	5512
+photo_placebo	flopo	FLOPO:0001059	leaf lamina phenotype	0.087649	0.064602	2807	987	0.17486	264711	5512
+photo_placebo	flopo	FLOPO:0008449	lamina morphology	0.044582	0.066922	2794	1026	0.5053	264711	5512
+photo_placebo	flopo	FLOPO:0000001	stem phenotype	0.027991	0.082945	2966	850	0.73577	264711	5512
+photo_placebo	flopo	FLOPO:0000899	stalk phenotype	0.077384	0.060931	2027	1787	0.20408	264711	5512
+photo_placebo	flopo	FLOPO:0012912	shoot system amount	0.039609	0.077525	2746	1115	0.60941	264711	5512
+photo_placebo	flopo	FLOPO:0000042	calyx phenotype	-0.041174	0.073052	2266	1494	0.57301	264711	5512
+photo_placebo	flopo	FLOPO:0003366	stalk morphology	0.072617	0.059632	1980	1832	0.22331	264711	5512
+photo_placebo	flopo	FLOPO:0001918	stem morphology	0.070792	0.084495	2778	1027	0.40213	264711	5512
+photo_placebo	flopo	FLOPO:0008587	lamina size	0.0027917	0.067063	2520	1279	0.9668	264711	5512
+photo_placebo	flopo	FLOPO:0003053	inflorescence morphology	0.083565	0.078633	2084	1323	0.28791	264711	5512
+photo_placebo	flopo	FLOPO:0014827	whole plant size	0.069306	0.085357	2657	866	0.41681	264711	5512
+photo_placebo	flopo	FLOPO:0010175	leaf lamina size	-0.0034447	0.066766	2508	1265	0.95885	264711	5512
+photo_placebo	flopo	FLOPO:0004480	fruit size	0.034767	0.11282	2781	370	0.75795	264711	5512
+photo_placebo	flopo	FLOPO:0000111	bract phenotype	0.045412	0.071724	2074	1743	0.52664	264711	5512
+photo_placebo	flopo	FLOPO:0980611	whole plant height	0.0072702	0.092233	2613	908	0.93717	264711	5512
+photo_placebo	flopo	FLOPO:0000288	lamina length	0.0069191	0.065832	2418	1368	0.91629	264711	5512
+photo_placebo	flopo	FLOPO:0001898	lamina width	-0.0060809	0.066655	2160	1625	0.92731	264711	5512
+photo_placebo	flopo	FLOPO:0980070	whole plant lifestyle	-0.071705	0.12003	2375	1045	0.55026	264711	5512
+photo_placebo	flopo	FLOPO:0000720	androecium phenotype	0.0088961	0.065451	1872	1822	0.89188	264711	5512
+photo_placebo	flopo	FLOPO:0002934	stalk length	0.10843	0.062409	1704	2102	0.082309	264711	5512
+photo_placebo	flopo	FLOPO:0024014	leaf lamina length	0.0013006	0.06552	2406	1354	0.98416	264711	5512
+photo_placebo	flopo	FLOPO:0000188	stamen phenotype	0.012799	0.064786	1843	1850	0.84339	264711	5512
+photo_placebo	flopo	FLOPO:0012834	shoot system size	0.11343	0.077741	2060	1785	0.14456	264711	5512
+photo_placebo	flopo	FLOPO:0980843	leaf lamina width	-0.017245	0.066951	2149	1610	0.79674	264711	5512
+photo_placebo	flopo	FLOPO:0000117	petiole phenotype	0.11035	0.060914	1729	2027	0.070053	264711	5512
+photo_placebo	flopo	FLOPO:0900032	whole plant growth form	0.075812	0.15171	1621	1791	0.61727	264711	5512
+photo_placebo	flopo	FLOPO:0980932	pedicel phenotype	-0.009064	0.068354	2068	1727	0.89451	264711	5512
+photo_placebo	flopo	FLOPO:0003834	gynoecium phenotype	0.027096	0.071177	1754	1938	0.70344	264711	5512
+photo_placebo	flopo	FLOPO:0000758	petiole morphology	0.11132	0.060494	1684	2070	0.06575	264711	5512
+photo_placebo	flopo	FLOPO:0001625	bract morphology	0.058902	0.072374	1884	1928	0.41573	264711	5512
+photo_placebo	flopo	FLOPO:0000973	carpel phenotype	0.03677	0.069021	1706	1986	0.59421	264711	5512
+photo_placebo	flopo	FLOPO:0980073	whole plant perennial	0.089055	0.14051	1864	1544	0.52622	264711	5512
+photo_placebo	flopo	FLOPO:0009126	petiole size	0.13022	0.062109	1510	2238	0.036019	264711	5512
+photo_placebo	flopo	FLOPO:0000232	sepal phenotype	-0.033225	0.065965	1943	1762	0.61449	264711	5512
+photo_placebo	flopo	FLOPO:0001795	petiole length	0.12452	0.062434	1494	2254	0.046097	264711	5512
+photo_placebo	flopo	FLOPO:0900040	portion of plant tissue phenotype	0.076072	0.067598	1287	2523	0.26043	264711	5512
+photo_placebo	flopo	FLOPO:0001366	fruit length	0.032305	0.088932	2454	692	0.71641	264711	5512
+photo_placebo	flopo	FLOPO:0004571	sepal morphology	-0.037097	0.063954	1894	1807	0.56187	264711	5512
+photo_placebo	flopo	FLOPO:0000013	petal phenotype	-0.046484	0.066726	1992	1767	0.48602	264711	5512
+photo_placebo	flopo	FLOPO:0980934	pedicel length	0.013497	0.070987	1824	1558	0.84921	264711	5512
+photo_placebo	flopo	FLOPO:0000236	lamina shape	-0.022898	0.064433	1692	2110	0.72231	264711	5512
+photo_placebo	flopo	FLOPO:0000032	fruit shape	-0.014996	0.082264	1846	1294	0.85536	264711	5512
+photo_placebo	flopo	FLOPO:0003016	petal morphology	-0.045141	0.066352	1953	1803	0.4963	264711	5512
+photo_placebo	flopo	FLOPO:0000143	inflorescence amount	-0.039152	0.075894	1811	1214	0.60594	264711	5512
+photo_placebo	flopo	FLOPO:0003589	leaf lamina shape	-0.020575	0.064629	1684	2092	0.75022	264711	5512
+photo_placebo	flopo	FLOPO:0019017	shoot system length	0.0041003	0.065051	1396	2431	0.94974	264711	5512
+photo_placebo	flopo	FLOPO:0000149	leaf shape	0.059578	0.06493	1620	2233	0.35884	264711	5512
+photo_placebo	flopo	FLOPO:0980977	pubescence phenotype	0.051382	0.068233	1525	2333	0.45142	264711	5512
+photo_placebo	flopo	FLOPO:0001484	inflorescence size	0.19893	0.074619	1275	2098	0.0076774	264711	5512
+photo_placebo	flopo	FLOPO:0010677	bract size	-0.069263	0.067692	1330	2442	0.30621	264711	5512
+photo_placebo	flopo	FLOPO:0005890	inflorescence present	-0.016	0.075828	1591	1429	0.83288	264711	5512
+photo_placebo	flopo	FLOPO:0000994	flower morphology	0.037568	0.074617	1665	2086	0.61463	264711	5512
+photo_placebo	flopo	FLOPO:0015971	sepal size	-0.070963	0.065764	1609	2084	0.28056	264711	5512
+photo_placebo	flopo	FLOPO:0003958	leaf size	0.045319	0.065217	1815	2015	0.48713	264711	5512
+photo_placebo	flopo	FLOPO:0000912	bract length	-0.062532	0.068641	1230	2540	0.36229	264711	5512
+photo_placebo	flopo	FLOPO:0001070	flower amount	-0.030125	0.070131	1951	1765	0.66751	264711	5512
+photo_placebo	flopo	FLOPO:0003464	sepal length	-0.083906	0.065334	1586	2107	0.19905	264711	5512
+photo_placebo	flopo	FLOPO:0000113	bract shape	0.0051692	0.068766	1297	2503	0.94008	264711	5512
+photo_placebo	flopo	FLOPO:0000701	sepal shape	-0.0095573	0.065278	1330	2361	0.8836	264711	5512
+photo_placebo	flopo	FLOPO:0010337	collective phyllome structure length	-0.012408	0.0723	1710	2095	0.86374	264711	5512
+photo_placebo	flopo	FLOPO:0005356	lamina texture	0.071031	0.070807	1071	2702	0.31578	264711	5512
+photo_placebo	flopo	FLOPO:0009948	petal size	-0.055588	0.060916	1645	2096	0.36148	264711	5512
+photo_placebo	flopo	FLOPO:0000228	inflorescence length	0.13726	0.074508	906	2102	0.065445	264711	5512
+photo_placebo	flopo	FLOPO:0000154	style phenotype	-0.047128	0.068956	1267	2421	0.49432	264711	5512
+photo_placebo	flopo	FLOPO:0002468	corolla morphology	-0.0055499	0.067941	1651	2078	0.9349	264711	5512
+photo_placebo	flopo	FLOPO:0000224	anther phenotype	0.053729	0.067656	1133	2557	0.42711	264711	5512
+photo_placebo	flopo	FLOPO:0001133	leaf length	0.0391	0.064547	1599	2206	0.54467	264711	5512
+photo_placebo	flopo	FLOPO:0002063	stem size	-0.072444	0.083702	1773	1630	0.38676	264711	5512
+photo_placebo	flopo	FLOPO:0001283	petal length	-0.044904	0.060912	1616	2078	0.461	264711	5512
+photo_placebo	flopo	FLOPO:0015604	shoot axis position	0.012849	0.069479	1619	2202	0.85329	264711	5512
+photo_placebo	flopo	FLOPO:0004140	anther morphology	0.059894	0.068932	1101	2589	0.38491	264711	5512
+photo_placebo	flopo	FLOPO:0003608	style morphology	-0.073678	0.070145	1132	2556	0.29354	264711	5512
+photo_placebo	flopo	FLOPO:0003216	inflorescence axis phenotype	0.0631	0.073362	947	2853	0.38972	264711	5512
+photo_placebo	flopo	FLOPO:0980776	plant ovary phenotype	0.074066	0.079821	713	2972	0.35346	264711	5512
+photo_placebo	flopo	FLOPO:0003571	seed morphology	0.19269	0.12245	1586	148	0.11558	264711	5512
+photo_placebo	flopo	FLOPO:0000066	vascular bundle phenotype	0.17629	0.081198	668	3103	0.029917	264711	5512
+photo_placebo	flopo	FLOPO:0001452	stem texture	0.0023695	0.07107	1471	1929	0.9734	264711	5512
+photo_placebo	flopo	FLOPO:0000093	stem shape	0.043174	0.068371	1465	2279	0.52774	264711	5512
+photo_placebo	flopo	FLOPO:0001912	shoot system position	0.18379	0.078623	849	2954	0.019405	264711	5512
+photo_placebo	flopo	FLOPO:0000100	branch phenotype	-0.0012561	0.091171	713	2664	0.98901	264711	5512
+photo_placebo	flopo	FLOPO:0000015	petal shape	0.051271	0.065145	1194	2497	0.43126	264711	5512
+photo_placebo	flopo	FLOPO:0001570	calyx morphology	0.042172	0.076253	851	2841	0.58022	264711	5512
+photo_placebo	flopo	FLOPO:0000283	peduncle phenotype	-0.021665	0.079159	853	2147	0.78432	264711	5512
+photo_placebo	flopo	FLOPO:0015921	fruit width	0.15556	0.07679	1132	2005	0.042788	264711	5512
+photo_placebo	flopo	FLOPO:0001066	leaf texture	0.0094504	0.071334	1024	2745	0.8946	264711	5512
+photo_placebo	flopo	FLOPO:0004290	shoot system shape	0.0013857	0.061681	1128	2697	0.98208	264711	5512
+photo_placebo	flopo	FLOPO:0003777	peduncle morphology	-0.015395	0.07937	789	2211	0.84621	264711	5512
+photo_placebo	flopo	FLOPO:0003000	collective phyllome structure shape	-0.076067	0.069916	1118	2668	0.27661	264711	5512
+photo_placebo	flopo	FLOPO:0000785	stem pilosity	0.010519	0.069739	1397	2000	0.8801	264711	5512
+photo_placebo	flopo	FLOPO:0000929	fruit texture	0.049614	0.073788	1215	1922	0.50134	264711	5512
+photo_placebo	flopo	FLOPO:0001704	lamina pilosity	0.096592	0.071447	921	2851	0.17639	264711	5512
+photo_placebo	flopo	FLOPO:0020778	anther size	0.11645	0.073563	797	2889	0.11343	264711	5512
+photo_placebo	flopo	FLOPO:0000495	fruit convex 3-D shape	-0.1413	0.066235	994	2141	0.032901	264711	5512
+photo_placebo	flopo	FLOPO:0002914	branch morphology	-0.061808	0.089065	543	2834	0.4877	264711	5512
+photo_placebo	flopo	FLOPO:0006414	leaf lamina pilosity	0.094214	0.071636	918	2828	0.18845	264711	5512
+photo_placebo	flopo	FLOPO:0007133	corolla size	0.035465	0.068193	1391	2321	0.60301	264711	5512
+photo_placebo	flopo	FLOPO:0001537	anther length	0.11235	0.074854	773	2912	0.13336	264711	5512
+photo_placebo	flopo	FLOPO:0009207	style size	-0.024098	0.074698	843	2845	0.74699	264711	5512
+photo_placebo	flopo	FLOPO:0000115	inflorescence position	0.23989	0.089292	642	2359	0.0072192	264711	5512
+photo_placebo	flopo	FLOPO:0005768	whole plant shedability	0.25927	0.1529	1273	2128	0.089942	264711	5512
+photo_placebo	flopo	FLOPO:0003003	style length	-0.030057	0.074446	826	2862	0.6864	264711	5512
+photo_placebo	flopo	FLOPO:0010427	peduncle size	-0.080774	0.08186	657	2342	0.32377	264711	5512
+photo_placebo	flopo	FLOPO:0007742	stalk texture	-0.010568	0.079662	534	3265	0.89446	264711	5512
+photo_placebo	flopo	FLOPO:0013175	seed size	0.0068535	0.080793	1213	521	0.9324	264711	5512
+photo_placebo	flopo	FLOPO:0900038	shoot axis woodiness	0.051187	0.1442	580	3156	0.7226	264711	5512
+photo_placebo	flopo	FLOPO:0900039	shoot axis ligneous	0.051187	0.1442	580	3156	0.7226	264711	5512
+photo_placebo	flopo	FLOPO:0005561	stamen morphology	0.066733	0.073241	843	2844	0.36222	264711	5512
+photo_placebo	flopo	FLOPO:0001078	corolla length	-0.028168	0.071306	1251	2456	0.69282	264711	5512
+photo_placebo	flopo	FLOPO:0000436	lamina 2-D shape	-0.098768	0.082292	720	3056	0.23006	264711	5512
+photo_placebo	flopo	FLOPO:0003344	peduncle length	-0.068637	0.086387	610	2389	0.42689	264711	5512
+photo_placebo	flopo	FLOPO:0005578	collective phyllome structure color	-0.0053354	0.072765	1058	2739	0.94155	264711	5512
+photo_placebo	flopo	FLOPO:0001061	leaf lamina 2-D shape	-0.091435	0.081699	713	3037	0.26307	264711	5512
+photo_placebo	flopo	FLOPO:0004627	leaf width	0.061408	0.067832	1063	2727	0.36531	264711	5512
+photo_placebo	flopo	FLOPO:0000337	sepal 2-D shape	0.023252	0.081045	691	2995	0.77419	264711	5512
+photo_placebo	flopo	FLOPO:0012011	fruit spheroid	-0.22093	0.069187	781	2354	0.0014068	264711	5512
+photo_placebo	flopo	FLOPO:0023817	shoot system color	0.17587	0.071764	823	3022	0.01426	264711	5512
+photo_placebo	flopo	FLOPO:0000901	stalk pilosity	-0.012027	0.081056	517	3282	0.88204	264711	5512
+photo_placebo	flopo	FLOPO:0004957	fruit amount	0.043868	0.067362	1256	1886	0.5149	264711	5512
+photo_placebo	flopo	FLOPO:0000167	stipule phenotype	0.032631	0.091931	540	3205	0.72263	264711	5512
+photo_placebo	flopo	FLOPO:0000333	lamina sharpness	-0.054977	0.075285	676	3100	0.46524	264711	5512
+photo_placebo	flopo	FLOPO:0993681	sporophyll amount	-0.022478	0.073787	718	3080	0.76065	264711	5512
+photo_placebo	flopo	FLOPO:0022142	whole plant herbaceous	0.14064	0.17553	1108	2292	0.423	264711	5512
+photo_placebo	flopo	FLOPO:0000316	fruit pilosity	0.13663	0.081172	972	2164	0.092343	264711	5512
+photo_placebo	flopo	FLOPO:0016797	collective phyllome structure texture	-0.06577	0.075263	663	3108	0.38219	264711	5512
+photo_placebo	flopo	FLOPO:0001747	leaf lamina sharpness	-0.058123	0.075537	676	3074	0.44162	264711	5512
+photo_placebo	flopo	FLOPO:0000668	petiole texture	-0.008342	0.084355	448	3293	0.92122	264711	5512
+photo_placebo	flopo	FLOPO:0008440	fruit present	0.053783	0.066374	1226	1916	0.41777	264711	5512
+photo_placebo	flopo	FLOPO:0006662	lamina sharp	-0.034362	0.074942	646	3130	0.64659	264711	5512
+photo_placebo	flopo	FLOPO:0989296	compound leaf phenotype	0.11829	0.077472	655	3133	0.12678	264711	5512
+photo_placebo	flopo	FLOPO:0980697	sporophyll length	0.075991	0.079363	687	3112	0.33831	264711	5512
+photo_placebo	flopo	FLOPO:0013556	shoot system spatial pattern	-0.16029	0.077268	725	3089	0.03804	264711	5512
+photo_placebo	flopo	FLOPO:0000314	seed length	-0.095295	0.082137	987	744	0.24597	264711	5512
+photo_placebo	flopo	FLOPO:0993682	microsporophyll amount	-0.029565	0.074029	695	3103	0.68962	264711	5512
+photo_placebo	flopo	FLOPO:0009620	collective phyllome structure pilosity	-0.06902	0.074693	645	3125	0.35546	264711	5512
+photo_placebo	flopo	FLOPO:0980714	petal width	0.1417	0.080124	707	3024	0.076979	264711	5512
+photo_placebo	flopo	FLOPO:0004320	vascular bundle amount	0.14775	0.080422	595	3176	0.066174	264711	5512
+photo_placebo	flopo	FLOPO:0014434	calyx size	-0.038965	0.089391	622	3066	0.66292	264711	5512
+photo_placebo	flopo	FLOPO:0007538	stipule morphology	0.021147	0.091544	524	3220	0.81731	264711	5512
+photo_placebo	flopo	FLOPO:0007750	bract texture	0.17585	0.10248	640	3124	0.086171	264711	5512
+photo_placebo	flopo	FLOPO:0000743	leaf structure	0.037178	0.067926	1047	2740	0.58415	264711	5512
+photo_placebo	flopo	FLOPO:0009609	stamen amount	-0.012718	0.074447	684	3000	0.86436	264711	5512
+photo_placebo	flopo	FLOPO:0009248	stamen size	0.1095	0.08102	666	3020	0.17654	264711	5512
+photo_placebo	flopo	FLOPO:0000219	corolla color	-0.03315	0.082752	892	2817	0.68871	264711	5512
+photo_placebo	flopo	FLOPO:0000193	leaf pilosity	0.010502	0.074948	849	2913	0.88856	264711	5512
+photo_placebo	flopo	FLOPO:0900034	whole plant frutescent	0.071292	0.20406	434	2947	0.72682	264711	5512
+photo_placebo	flopo	FLOPO:0000709	stamen length	0.10937	0.08267	652	3033	0.18586	264711	5512
+photo_placebo	flopo	FLOPO:0000045	leaflet phenotype	0.11852	0.077763	649	3139	0.12748	264711	5512
+photo_placebo	flopo	FLOPO:0000508	whole plant position	0.11369	0.085112	687	2718	0.18164	264711	5512
+photo_placebo	flopo	FLOPO:0000619	petiole pilosity	-0.011573	0.085301	432	3309	0.89208	264711	5512
+photo_placebo	flopo	FLOPO:0000658	calyx length	-0.035858	0.092203	576	3112	0.69735	264711	5512
+photo_placebo	flopo	FLOPO:0000583	seed shape	0.14746	0.085293	831	897	0.083837	264711	5512
+photo_placebo	flopo	FLOPO:0000036	inflorescence shape	0.08947	0.078982	784	2232	0.2573	264711	5512
+photo_placebo	flopo	FLOPO:0015403	shoot system structure	-0.11447	0.089884	485	3321	0.20282	264711	5512
+photo_placebo	flopo	FLOPO:0000481	stem position	0.029435	0.073058	1155	2237	0.68703	264711	5512
+photo_placebo	flopo	FLOPO:0008320	shoot axis color	0.057149	0.079164	727	3066	0.47035	264711	5512
+photo_placebo	flopo	FLOPO:0000107	stigma phenotype	-0.045785	0.082188	435	3251	0.57748	264711	5512
+photo_placebo	flopo	FLOPO:0000147	fruit color	-0.1103	0.07853	674	2462	0.16016	264711	5512
+photo_placebo	flopo	FLOPO:0001221	flower color	0.1823	0.072025	750	2979	0.01137	264711	5512
+photo_placebo	flopo	FLOPO:0019252	sepal width	0.030437	0.084865	556	3127	0.71986	264711	5512
+photo_placebo	flopo	FLOPO:0010720	flower size	0.011601	0.069929	1121	2595	0.86824	264711	5512
+photo_placebo	flopo	FLOPO:0000614	petal 2-D shape	0.10743	0.09226	624	3063	0.24425	264711	5512
+photo_placebo	flopo	FLOPO:0000557	bract sharpness	0.094152	0.078289	696	3068	0.22912	264711	5512
+photo_placebo	flopo	FLOPO:0000061	petal color	0.01518	0.065951	996	2745	0.81796	264711	5512
+photo_placebo	flopo	FLOPO:0004187	leaflet morphology	0.061387	0.074264	622	3139	0.40846	264711	5512
+photo_placebo	flopo	FLOPO:0002496	stem hairy	0.062424	0.080009	862	2527	0.43527	264711	5512
+photo_placebo	flopo	FLOPO:0022260	stem height	-0.10046	0.077234	1223	2170	0.19337	264711	5512
+photo_placebo	flopo	FLOPO:0018872	stipule size	0.078894	0.11474	392	3351	0.4917	264711	5512
+photo_placebo	flopo	FLOPO:0000104	leaf 2-D shape	0.063506	0.084769	481	3305	0.45376	264711	5512
+photo_placebo	flopo	FLOPO:0000006	leaf sharpness	0.0017568	0.081998	520	3252	0.98291	264711	5512
+photo_placebo	flopo	FLOPO:0009095	prophyll phenotype	-0.23111	0.097292	398	3343	0.017529	264711	5512
+photo_placebo	flopo	FLOPO:0001703	lamina glabrous	0.051895	0.085551	485	3282	0.54412	264711	5512
+photo_placebo	flopo	FLOPO:0000345	bracteole phenotype	-0.23042	0.0973	397	3344	0.01788	264711	5512
+photo_placebo	flopo	FLOPO:0000624	bract 2-D shape	0.00073877	0.099598	386	3413	0.99408	264711	5512
+photo_placebo	flopo	FLOPO:0019447	leaf sharp	-0.027188	0.081179	500	3272	0.73769	264711	5512
+photo_placebo	flopo	FLOPO:0001264	stipule length	0.070502	0.1203	369	3372	0.55783	264711	5512
+photo_placebo	flopo	FLOPO:0000198	filament phenotype	0.11084	0.071894	548	3135	0.12316	264711	5512
+photo_placebo	flopo	FLOPO:0002066	filament morphology	0.10332	0.071648	544	3139	0.14928	264711	5512
+photo_placebo	flopo	FLOPO:0006413	leaf lamina glabrous	0.050378	0.085718	484	3257	0.55673	264711	5512
+photo_placebo	flopo	FLOPO:0013947	stigma morphology	-0.054578	0.08377	358	3327	0.51471	264711	5512
+photo_placebo	flopo	FLOPO:0001707	sepal sharpness	-0.11486	0.060534	640	3046	0.057775	264711	5512
+photo_placebo	flopo	FLOPO:0000711	corolla shape	-0.06053	0.073144	590	3101	0.40793	264711	5512
+photo_placebo	flopo	FLOPO:0011568	shoot system texture	0.022341	0.099661	267	3534	0.82263	264711	5512
+photo_placebo	flopo	FLOPO:0001115	bract pilosity	0.17496	0.10185	487	3277	0.08584	264711	5512
+photo_placebo	flopo	FLOPO:0003999	sepal texture	0.041734	0.099869	500	3185	0.67603	264711	5512
+photo_placebo	flopo	FLOPO:0003325	leaf attachment quality	0.035725	0.072595	916	2868	0.62264	264711	5512
+photo_placebo	flopo	FLOPO:0002921	inflorescence spatial pattern	-0.215	0.088569	575	2436	0.015202	264711	5512
+photo_placebo	flopo	FLOPO:0010543	stalk hairy	-0.053608	0.085277	359	3440	0.52959	264711	5512
+photo_placebo	flopo	FLOPO:0000102	branch texture	0.027459	0.12133	231	3144	0.82096	264711	5512
+photo_placebo	flopo	FLOPO:0003073	fruit diameter	-0.038123	0.091564	451	2685	0.67715	264711	5512
+photo_placebo	flopo	FLOPO:0009776	shoot system pilosity	-0.0047412	0.10202	255	3546	0.96293	264711	5512
+photo_placebo	flopo	FLOPO:0980958	raceme inflorescence phenotype	0.12497	0.10215	585	2418	0.22117	264711	5512
+photo_placebo	flopo	FLOPO:0005110	leaflet size	0.030838	0.082456	550	3201	0.70841	264711	5512
+photo_placebo	flopo	FLOPO:0000169	stipule shape	0.073454	0.098026	402	3341	0.45366	264711	5512
+photo_placebo	flopo	FLOPO:0001559	stalk shape	-0.0085581	0.077685	506	3295	0.91228	264711	5512
+photo_placebo	flopo	FLOPO:0000226	anther shape	0.16063	0.092919	390	3295	0.083866	264711	5512
+photo_placebo	flopo	FLOPO:0001361	sepal pilosity	0.038416	0.10378	468	3217	0.71127	264711	5512
+photo_placebo	flopo	FLOPO:0994045	raceme inflorescence amount	0.12143	0.10234	581	2422	0.2354	264711	5512
+photo_placebo	flopo	FLOPO:0001178	branch pilosity	0.028129	0.12327	214	3161	0.8195	264711	5512
+photo_placebo	flopo	FLOPO:0900033	whole plant arborescent	0.10217	0.29879	72	3303	0.73238	264711	5512
+photo_placebo	flopo	FLOPO:0000841	stem length	-0.16463	0.096879	598	2784	0.089257	264711	5512
+photo_placebo	flopo	FLOPO:0000194	rhizome phenotype	0.016334	0.065075	785	2597	0.80181	264711	5512
+photo_placebo	flopo	FLOPO:0001280	leaflet length	0.030318	0.083682	520	3226	0.71713	264711	5512
+photo_placebo	flopo	FLOPO:0003160	lamina hairy	0.089128	0.099108	483	3288	0.36849	264711	5512
+photo_placebo	flopo	FLOPO:0006257	bracteole morphology	-0.25097	0.097372	300	3440	0.0099545	264711	5512
+photo_placebo	flopo	FLOPO:0000913	lamina elliptic	-0.093242	0.093549	405	3364	0.3189	264711	5512
+photo_placebo	flopo	FLOPO:0008274	collective phyllome structure structure	-0.01089	0.078903	501	3266	0.89023	264711	5512
+photo_placebo	flopo	FLOPO:0989002	raceme inflorescence present	0.12285	0.10232	579	2424	0.22988	264711	5512
+photo_placebo	flopo	FLOPO:0000312	leaflet shape	0.045885	0.080137	464	3291	0.56692	264711	5512
+photo_placebo	flopo	FLOPO:0013293	lamina tapered	-0.015484	0.10132	262	3504	0.87854	264711	5512
+photo_placebo	flopo	FLOPO:0001021	stem erect	0.11277	0.073466	935	2454	0.12477	264711	5512
+photo_placebo	flopo	FLOPO:0011632	collective phyllome structure hairy	-0.03012	0.087059	384	3384	0.72936	264711	5512
+photo_placebo	flopo	FLOPO:0002170	petiole hairy	-0.075818	0.087726	325	3416	0.38745	264711	5512
+photo_placebo	flopo	FLOPO:0989175	leaf lamina hairy	0.087454	0.099409	480	3265	0.379	264711	5512
+photo_placebo	flopo	FLOPO:0000863	lamina color	-0.029199	0.088371	494	3274	0.74109	264711	5512
+photo_placebo	flopo	FLOPO:0003815	leaf lamina elliptic	-0.08683	0.093765	402	3341	0.35443	264711	5512
+photo_placebo	flopo	FLOPO:0980746	bract width	0.080709	0.10208	398	3367	0.42916	264711	5512
+photo_placebo	flopo	FLOPO:0980778	plant ovary length	-0.024679	0.10321	270	3414	0.81101	264711	5512
+photo_placebo	flopo	FLOPO:0001104	epidermis phenotype	-0.23901	0.10851	404	3399	0.027625	264711	5512
+photo_placebo	flopo	FLOPO:0006147	whole plant texture	0.019024	0.098416	623	2783	0.84673	264711	5512
+photo_placebo	flopo	FLOPO:0007390	leaf lamina color	-0.029512	0.088662	489	3253	0.73924	264711	5512
+photo_placebo	flopo	FLOPO:0001911	shoot system terminal	0.25305	0.099488	345	3454	0.010973	264711	5512
+photo_placebo	flopo	FLOPO:0000003	stem branchiness	0.043036	0.066164	841	2546	0.5154	264711	5512
+photo_placebo	flopo	FLOPO:0000172	leaf vascular system phenotype	0.14372	0.17561	89	3650	0.41315	264711	5512
+photo_placebo	flopo	FLOPO:0005363	vascular system phenotype	0.14372	0.17561	89	3650	0.41315	264711	5512
+photo_placebo	flopo	FLOPO:0000367	calyx shape	-0.047281	0.095265	363	3322	0.61968	264711	5512
+photo_placebo	flopo	FLOPO:0003280	bract amount	-0.099029	0.080641	767	3002	0.21944	264711	5512
+photo_placebo	flopo	FLOPO:0001167	whole plant shape	0.030839	0.085743	658	2737	0.7191	264711	5512
+photo_placebo	flopo	FLOPO:0989309	leaf lamina vascular system phenotype	0.13814	0.18949	83	3656	0.46599	264711	5512
+photo_placebo	flopo	FLOPO:0001870	calyx texture	-0.10524	0.089167	329	3357	0.2379	264711	5512
+photo_placebo	flopo	FLOPO:0000076	seed color	0.013625	0.093416	655	1073	0.88404	264711	5512
+photo_placebo	flopo	FLOPO:0000992	branch shape	0.12729	0.13321	254	3122	0.33929	264711	5512
+photo_placebo	flopo	FLOPO:0002367	leaf hairy	0.0030736	0.098088	520	3237	0.975	264711	5512
+photo_placebo	flopo	FLOPO:0001057	leaf amount	-0.0068464	0.071448	634	3153	0.92366	264711	5512
+photo_placebo	flopo	FLOPO:0000849	receptacle phenotype	-0.10418	0.10391	339	1998	0.31607	264711	5512
+photo_placebo	flopo	FLOPO:0000091	whole plant pilosity	0.016868	0.097619	599	2806	0.86281	264711	5512
+photo_placebo	flopo	FLOPO:0013381	seed width	0.11615	0.12035	407	1321	0.33449	264711	5512
+photo_placebo	flopo	FLOPO:0008113	leaflet width	-0.015182	0.094061	401	3343	0.87177	264711	5512
+photo_placebo	flopo	FLOPO:0000114	inflorescence terminal	0.25278	0.10203	326	2673	0.013226	264711	5512
+photo_placebo	flopo	FLOPO:0008552	filament size	0.16479	0.090905	366	3317	0.069866	264711	5512
+photo_placebo	flopo	FLOPO:0000044	calyx pilosity	-0.11322	0.088042	314	3371	0.19844	264711	5512
+photo_placebo	flopo	FLOPO:0980503	stem pubescent	0.08362	0.088957	584	2804	0.34721	264711	5512
+photo_placebo	flopo	FLOPO:0009834	corolla texture	-0.061857	0.11044	297	3388	0.57542	264711	5512
+photo_placebo	flopo	FLOPO:0003346	inflorescence bract phenotype	-0.054303	0.10563	496	2504	0.6072	264711	5512
+photo_placebo	flopo	FLOPO:0989292	capsule fruit phenotype	-0.011174	0.083812	548	2590	0.89394	264711	5512
+photo_placebo	flopo	FLOPO:0009514	seed amount	-0.012596	0.10164	445	1284	0.90137	264711	5512
+photo_placebo	flopo	FLOPO:0000600	fruit glabrous	0.13772	0.099886	519	2616	0.16798	264711	5512
+photo_placebo	flopo	FLOPO:0003205	inflorescence texture	0.036795	0.12663	199	2800	0.77138	264711	5512
+photo_placebo	flopo	FLOPO:0000315	fruit hairy	0.10888	0.11291	458	2678	0.33488	264711	5512
+photo_placebo	flopo	FLOPO:0003758	filament length	0.16178	0.094165	332	3351	0.085792	264711	5512
+photo_placebo	flopo	FLOPO:0000002	stem branched	0.027	0.06998	714	2665	0.69963	264711	5512
+photo_placebo	flopo	FLOPO:0992797	leaf lamina lobe amount	0.12621	0.082787	538	1812	0.12739	264711	5512
+photo_placebo	flopo	FLOPO:0000290	fruit 2-D shape	0.20125	0.092092	481	2654	0.028864	264711	5512
+photo_placebo	flopo	FLOPO:0000401	leaf position	0.041129	0.074673	571	3177	0.58178	264711	5512
+photo_placebo	flopo	FLOPO:0000080	inflorescence structure	-0.11822	0.11108	316	2687	0.28719	264711	5512
+photo_placebo	flopo	FLOPO:0001399	inflorescence pilosity	0.0050381	0.12976	190	2809	0.96903	264711	5512
+photo_placebo	flopo	FLOPO:0000010	bark phenotype	0.0074223	0.27572	184	3227	0.97852	264711	5512
+photo_placebo	flopo	FLOPO:0000784	stem glabrous	0.033119	0.092345	584	2799	0.71986	264711	5512
+photo_placebo	flopo	FLOPO:0022688	inflorescence width	0.13805	0.089395	396	2966	0.12252	264711	5512
+photo_placebo	flopo	FLOPO:0000021	corolla pilosity	-0.061679	0.11083	292	3393	0.57785	264711	5512
+photo_placebo	flopo	FLOPO:0019795	shoot system attachment quality	-0.1602	0.13053	184	3616	0.2197	264711	5512
+photo_placebo	flopo	FLOPO:0000332	lamina acuminate	-0.055116	0.12059	168	3598	0.64763	264711	5512
+photo_placebo	flopo	FLOPO:0020938	bracteole size	-0.16324	0.095184	204	3535	0.086343	264711	5512
+photo_placebo	flopo	FLOPO:0003827	rhizome morphology	0.04355	0.070925	498	2882	0.5392	264711	5512
+photo_placebo	flopo	FLOPO:0001044	petiole shape	-0.013822	0.085476	364	3379	0.87153	264711	5512
+photo_placebo	flopo	FLOPO:0000414	stem color	0.084037	0.086398	550	2829	0.33072	264711	5512
+photo_placebo	flopo	FLOPO:0000595	style shape	-0.133	0.078877	369	3314	0.091769	264711	5512
+photo_placebo	flopo	FLOPO:0014901	shoot system hairy	-0.03134	0.13344	176	3625	0.81431	264711	5512
+photo_placebo	flopo	FLOPO:0001050	fruit structure	0.052362	0.098526	425	2711	0.5951	264711	5512
+photo_placebo	flopo	FLOPO:0000875	stem diameter	-0.0054891	0.18775	119	3260	0.97668	264711	5512
+photo_placebo	flopo	FLOPO:0980556	stalk pubescent	-0.032508	0.09783	244	3555	0.73967	264711	5512
+photo_placebo	flopo	FLOPO:0006266	branch size	-0.10192	0.10208	236	3140	0.31808	264711	5512
+photo_placebo	flopo	FLOPO:0993844	plant ovary shape	0.16997	0.13368	178	3505	0.20355	264711	5512
+photo_placebo	flopo	FLOPO:0001482	petal elliptic	0.075759	0.1106	347	3339	0.49336	264711	5512
+photo_placebo	flopo	FLOPO:0004777	leaf lamina acuminate	-0.058344	0.12083	168	3572	0.6292	264711	5512
+photo_placebo	flopo	FLOPO:0009619	collective phyllome structure glabrous	-0.068072	0.11383	292	3476	0.54982	264711	5512
+photo_placebo	flopo	FLOPO:0020542	prophyll length	-0.14853	0.10069	195	3544	0.14017	264711	5512
+photo_placebo	flopo	FLOPO:0992416	inflorescence axillary	0.030827	0.14828	154	2845	0.83531	264711	5512
+photo_placebo	flopo	FLOPO:0001114	bract hairy	-0.041123	0.1174	290	3474	0.72614	264711	5512
+photo_placebo	flopo	FLOPO:0000022	involucre phenotype	0.00061796	0.10596	774	2229	0.99535	264711	5512
+photo_placebo	flopo	FLOPO:0011994	shoot system convex 3-D shape	-0.0027998	0.089167	328	3477	0.97495	264711	5512
+photo_placebo	flopo	FLOPO:0980555	lamina pubescent	0.079979	0.1109	334	3435	0.47079	264711	5512
+photo_placebo	flopo	FLOPO:0907001	fused corolla phenotype	0.14321	0.093817	195	2144	0.12689	264711	5512
+photo_placebo	flopo	FLOPO:0980553	collective phyllome structure pubescent	-0.055932	0.0905	262	3505	0.53655	264711	5512
+photo_placebo	flopo	FLOPO:0980972	panicle inflorescence phenotype	0.030076	0.11295	251	2749	0.79002	264711	5512
+photo_placebo	flopo	FLOPO:0993022	perianth lobe length	0.16163	0.11912	203	2135	0.17485	264711	5512
+photo_placebo	flopo	FLOPO:0980536	leaf lamina pubescent	0.078581	0.11118	333	3410	0.47968	264711	5512
+photo_placebo	flopo	FLOPO:0000939	bracteole length	-0.14718	0.10069	194	3545	0.14382	264711	5512
+photo_placebo	flopo	FLOPO:0000255	stem structure	-0.092323	0.079838	474	2914	0.24753	264711	5512
+photo_placebo	flopo	FLOPO:0000579	leaf elliptic	-0.13746	0.097237	202	3569	0.15746	264711	5512
+photo_placebo	flopo	FLOPO:0002269	sepal hairy	0.10977	0.1318	303	3381	0.40496	264711	5512
+photo_placebo	flopo	FLOPO:0000584	bract lanceolate	0.01809	0.089086	450	3314	0.83909	264711	5512
+photo_placebo	flopo	FLOPO:0002610	collective phyllome structure convex 3-D shape	-0.0015066	0.077308	441	3326	0.98445	264711	5512
+photo_placebo	flopo	FLOPO:0000862	lamina green	-0.015097	0.092372	424	3344	0.87017	264711	5512
+photo_placebo	flopo	FLOPO:0000786	sepal elliptic	0.10836	0.18924	243	3443	0.56691	264711	5512
+photo_placebo	flopo	FLOPO:0001534	leaf color	0.11026	0.085826	440	3336	0.19892	264711	5512
+photo_placebo	flopo	FLOPO:0000251	stigma shape	0.038358	0.12164	190	3495	0.75251	264711	5512
+photo_placebo	flopo	FLOPO:0004352	vascular bundle morphology	0.060385	0.11385	75	3690	0.59585	264711	5512
+photo_placebo	flopo	FLOPO:0993846	plant ovary hairy	0.017642	0.18195	102	3581	0.92276	264711	5512
+photo_placebo	flopo	FLOPO:0011351	prophyll shape	-0.35921	0.11366	213	3527	0.0015755	264711	5512
+photo_placebo	flopo	FLOPO:0000507	whole plant erect	0.037584	0.098403	480	2915	0.7025	264711	5512
+photo_placebo	flopo	FLOPO:0007389	leaf lamina green	-0.018497	0.092436	423	3319	0.8414	264711	5512
+photo_placebo	flopo	FLOPO:0980535	petiole pubescent	-0.071712	0.10157	219	3522	0.48017	264711	5512
+photo_placebo	flopo	FLOPO:0017858	plant anatomical space quality	0.078983	0.10714	123	3675	0.46102	264711	5512
+photo_placebo	flopo	FLOPO:0017857	plant anatomical space phenotype	0.078983	0.10714	123	3675	0.46102	264711	5512
+photo_placebo	flopo	FLOPO:0002318	bracteole shape	-0.35921	0.11366	213	3527	0.0015755	264711	5512
+photo_placebo	flopo	FLOPO:0003696	lamina circular	-0.095274	0.097024	323	3446	0.32611	264711	5512
+photo_placebo	flopo	FLOPO:0994062	panicle inflorescence present	0.030408	0.11349	250	2750	0.78875	264711	5512
+photo_placebo	flopo	FLOPO:0015084	leaf tapered	-0.021236	0.10243	233	3512	0.83577	264711	5512
+photo_placebo	flopo	FLOPO:0002625	flower structure	-0.13172	0.11185	192	3494	0.23894	264711	5512
+photo_placebo	flopo	FLOPO:0000192	leaf glabrous	-0.0040531	0.099955	371	3375	0.96765	264711	5512
+photo_placebo	flopo	FLOPO:0012684	root morphology	0.024559	0.16548	894	220	0.88202	264711	5512
+photo_placebo	flopo	FLOPO:0989000	capsule fruit present	-0.025817	0.086627	492	2646	0.76569	264711	5512
+photo_placebo	flopo	FLOPO:0003356	petal texture	-0.22027	0.10219	153	3532	0.031118	264711	5512
+photo_placebo	flopo	FLOPO:0016817	leaf lamina circular	-0.098521	0.097232	323	3420	0.31094	264711	5512
+photo_placebo	flopo	FLOPO:0001223	locule phenotype	0.08446	0.10799	117	3633	0.43415	264711	5512
+photo_placebo	flopo	FLOPO:0000900	stalk glabrous	0.085139	0.15242	186	3611	0.57644	264711	5512
+photo_placebo	flopo	FLOPO:0006872	whole plant spatial pattern	0.031987	0.13251	221	3157	0.80924	264711	5512
+photo_placebo	flopo	FLOPO:0002028	branch hairy	0.024698	0.13201	154	3221	0.85159	264711	5512
+photo_placebo	flopo	FLOPO:0002332	leaflet texture	-0.034676	0.095004	258	3484	0.71511	264711	5512
+photo_placebo	flopo	FLOPO:0019244	stipule shedability	0.32053	0.25403	96	3643	0.20702	264711	5512
+photo_placebo	flopo	FLOPO:0011560	locule amount	0.10212	0.10686	114	3636	0.33926	264711	5512
+photo_placebo	flopo	FLOPO:0000753	petal pilosity	-0.23107	0.12511	136	3548	0.064763	264711	5512
+photo_placebo	flopo	FLOPO:0002694	style texture	-0.073294	0.14606	119	3564	0.6158	264711	5512
+photo_placebo	flopo	FLOPO:0001769	lamina obtuse	-0.10966	0.10059	284	3484	0.27565	264711	5512
+photo_placebo	flopo	FLOPO:0003919	leaf margin phenotype	-0.11867	0.12412	246	3494	0.339	264711	5512
+photo_placebo	flopo	FLOPO:0000043	calyx hairy	-0.084621	0.089395	226	3459	0.34384	264711	5512
+photo_placebo	flopo	FLOPO:0989300	cyme inflorescence phenotype	-0.33841	0.099143	304	2695	0.00064171	264711	5512
+photo_placebo	flopo	FLOPO:0001017	style pilosity	-0.045333	0.1471	116	3567	0.75794	264711	5512
+photo_placebo	flopo	FLOPO:0994065	cyme inflorescence amount	-0.33841	0.099143	304	2695	0.00064171	264711	5512
+photo_placebo	flopo	FLOPO:0006535	sepal amount	-0.021931	0.062243	339	3350	0.72458	264711	5512
+photo_placebo	flopo	FLOPO:0000751	peduncle texture	0.077156	0.13478	239	2759	0.567	264711	5512
+photo_placebo	flopo	FLOPO:0993568	whole plant aggregated	0.039896	0.13862	199	3178	0.77349	264711	5512
+photo_placebo	flopo	FLOPO:0002031	lamina triangular	0.0016802	0.15249	214	3552	0.99121	264711	5512
+photo_placebo	flopo	FLOPO:0008799	bark morphology	-0.065046	0.27662	179	3196	0.8141	264711	5512
+photo_placebo	flopo	FLOPO:0015507	leaf lamina obtuse	-0.11241	0.10082	284	3458	0.26484	264711	5512
+photo_placebo	flopo	FLOPO:0989030	cyme inflorescence present	-0.34293	0.099455	303	2696	0.00056465	264711	5512
+photo_placebo	flopo	FLOPO:0001692	petal circular	0.0090737	0.10556	267	3418	0.9315	264711	5512
+photo_placebo	flopo	FLOPO:0001398	inflorescence hairy	-0.074863	0.14256	138	2861	0.5995	264711	5512
+photo_placebo	flopo	FLOPO:0012872	sepal pointed	-0.18795	0.092336	257	3427	0.041798	264711	5512
+photo_placebo	flopo	FLOPO:0980948	pedicel pubescent hair	-0.15616	0.078762	244	3135	0.047399	264711	5512
+photo_placebo	flopo	FLOPO:0003848	involucre morphology	0.058256	0.11036	677	2326	0.59759	264711	5512
+photo_placebo	flopo	FLOPO:0000429	leaflet 2-D shape	0.079073	0.10363	258	3485	0.44545	264711	5512
+photo_placebo	flopo	FLOPO:0002962	seed brown	0.0022545	0.098518	459	1269	0.98174	264711	5512
+photo_placebo	flopo	FLOPO:0008342	leaflet amount	0.22048	0.11699	319	3425	0.059479	264711	5512
+photo_placebo	flopo	FLOPO:0993882	leaf lamina triangular	-0.0027781	0.15279	213	3527	0.98549	264711	5512
+photo_placebo	flopo	FLOPO:0002936	rhizome size	0.076867	0.077133	346	3033	0.31898	264711	5512
+photo_placebo	flopo	FLOPO:0000293	peduncle pilosity	0.079717	0.13887	229	2769	0.56595	264711	5512
+photo_placebo	flopo	FLOPO:0006206	leaf apex phenotype	-0.13668	0.2182	113	3626	0.53105	264711	5512
+photo_placebo	flopo	FLOPO:0001032	leaf alternate placement	0.1371	0.072285	499	3243	0.057875	264711	5512
+photo_placebo	flopo	FLOPO:0000632	bract ovate	0.080727	0.13587	185	3578	0.55241	264711	5512
+photo_placebo	flopo	FLOPO:0000126	flower length	-0.056534	0.077055	479	3221	0.46314	264711	5512
+photo_placebo	flopo	FLOPO:0000569	sepal ovate	-0.1605	0.085878	228	3456	0.061637	264711	5512
+photo_placebo	flopo	FLOPO:0007447	leaf apex morphology	-0.13987	0.22276	107	3632	0.53006	264711	5512
+photo_placebo	flopo	FLOPO:0016878	leaf apex shape	-0.1433	0.22302	106	3633	0.52051	264711	5512
+photo_placebo	flopo	FLOPO:0003435	flower diameter	0.031054	0.073962	533	3161	0.67459	264711	5512
+photo_placebo	flopo	FLOPO:0993566	whole plant caespitose	0.044137	0.14517	172	3205	0.76109	264711	5512
+photo_placebo	flopo	FLOPO:0002607	seed texture	-0.057871	0.10391	401	1327	0.57756	264711	5512
+photo_placebo	flopo	FLOPO:0002893	sepal circular	0.020499	0.13687	187	3498	0.88095	264711	5512
+photo_placebo	flopo	FLOPO:0001437	anther 2-D shape	0.13718	0.11917	236	3448	0.24968	264711	5512
+photo_placebo	flopo	FLOPO:0980784	plant ovary glabrous	0.04992	0.14478	156	3527	0.73025	264711	5512
+photo_placebo	flopo	FLOPO:0993420	leaf petiolate	0.1459	0.088871	441	3308	0.10065	264711	5512
+photo_placebo	flopo	FLOPO:0014794	lamina pointed	-0.019253	0.11278	298	3467	0.86445	264711	5512
+photo_placebo	flopo	FLOPO:0993873	leaf lamina acute (sensu botany)	-0.022181	0.11285	298	3441	0.84418	264711	5512
+photo_placebo	flopo	FLOPO:0000666	leaflet pilosity	-0.037259	0.094115	233	3509	0.69219	264711	5512
+photo_placebo	flopo	FLOPO:0001403	bract color	0.11899	0.086129	286	3455	0.16713	264711	5512
+photo_placebo	flopo	FLOPO:0989007	leaf sessile (sensu botany)	-0.030263	0.083807	592	3184	0.71802	264711	5512
+photo_placebo	flopo	FLOPO:0000090	whole plant glabrous	0.055702	0.1176	339	3046	0.63575	264711	5512
+photo_placebo	flopo	FLOPO:0000415	hypanthium phenotype	-0.11127	0.10743	246	2091	0.3003	264711	5512
+photo_placebo	flopo	FLOPO:0985031	whole plant climbing phenotype	-0.067836	0.19014	84	3295	0.72126	264711	5512
+photo_placebo	flopo	FLOPO:0010217	hypanthium morphology	-0.11127	0.10743	246	2091	0.3003	264711	5512
+photo_placebo	flopo	FLOPO:0980963	spike inflorescence phenotype	0.13545	0.12242	182	2821	0.26852	264711	5512
+photo_placebo	flopo	FLOPO:0000494	fruit spherical	-0.11895	0.10273	193	2942	0.24692	264711	5512
+photo_placebo	flopo	FLOPO:0000853	branch length	-0.058507	0.10546	200	3176	0.57903	264711	5512
+photo_placebo	flopo	FLOPO:0003932	inflorescence diameter	0.19064	0.098442	294	2706	0.052801	264711	5512
+photo_placebo	flopo	FLOPO:0993695	sepal acute (sensu botany)	-0.22237	0.094692	234	3450	0.018854	264711	5512
+photo_placebo	flopo	FLOPO:0980071	whole plant annual	0.098258	0.17819	538	2846	0.58134	264711	5512
+photo_placebo	flopo	FLOPO:0009802	stigma size	-0.027856	0.086554	171	3513	0.74758	264711	5512
+photo_placebo	flopo	FLOPO:0000124	flower attachment quality	-0.16382	0.13569	120	3565	0.22732	264711	5512
+photo_placebo	flopo	FLOPO:0002298	sepal color	0.063384	0.095677	327	3359	0.50766	264711	5512
+photo_placebo	flopo	FLOPO:0001714	leaf midvein phenotype	-0.18955	0.23702	66	3673	0.42387	264711	5512
+photo_placebo	flopo	FLOPO:0005502	collective phyllome structure cylindrical	0.015196	0.079878	312	3455	0.84912	264711	5512
+photo_placebo	flopo	FLOPO:0980485	shoot system pubescent	-0.029078	0.16421	117	3684	0.85945	264711	5512
+photo_placebo	flopo	FLOPO:0002886	petal amount	-0.055824	0.068833	401	3287	0.41736	264711	5512
+photo_placebo	flopo	FLOPO:0000420	leaf opposite	-0.17044	0.10885	300	3442	0.1174	264711	5512
+photo_placebo	flopo	FLOPO:0993865	plant ovule amount	0.15058	0.15007	141	2196	0.31566	264711	5512
+photo_placebo	flopo	FLOPO:0002227	seed convex 3-D shape	0.18489	0.12412	248	1480	0.13633	264711	5512
+photo_placebo	flopo	FLOPO:0000355	trichome phenotype	-0.33933	0.15674	196	3592	0.030392	264711	5512
+photo_placebo	flopo	FLOPO:0007468	branch color	-0.36619	0.21184	125	3250	0.083881	264711	5512
+photo_placebo	flopo	FLOPO:0000684	lamina cuneate	0.013877	0.17896	186	3580	0.93819	264711	5512
+photo_placebo	flopo	FLOPO:0992702	lamina coriaceous	-0.46929	0.21557	69	3697	0.029479	264711	5512
+photo_placebo	flopo	FLOPO:0980482	fruit pubescent	0.052029	0.12203	258	2878	0.66984	264711	5512
+photo_placebo	flopo	FLOPO:0000112	bract linear	-0.10655	0.12573	291	3472	0.39675	264711	5512
+photo_placebo	flopo	FLOPO:0993021	perianth lobe amount	0.16235	0.13284	174	2163	0.22163	264711	5512
+photo_placebo	flopo	FLOPO:0980916	achene fruit phenotype	-0.017024	0.0848	465	2670	0.84089	264711	5512
+photo_placebo	flopo	FLOPO:0010881	leaf pointed	0.017157	0.1148	177	3565	0.8812	264711	5512
+photo_placebo	flopo	FLOPO:0000942	fruit ovoid	-0.1684	0.084105	338	2797	0.045263	264711	5512
+photo_placebo	flopo	FLOPO:0000613	petal oblong	0.065887	0.11939	234	3449	0.58103	264711	5512
+photo_placebo	flopo	FLOPO:0000137	bud phenotype	0.025472	0.17292	129	3247	0.88289	264711	5512
+photo_placebo	flopo	FLOPO:0000369	sepal obtuse	0.067108	0.14845	170	3515	0.65124	264711	5512
+photo_placebo	flopo	FLOPO:0001060	leaf lamina cuneate	0.0084685	0.17915	185	3555	0.9623	264711	5512
+photo_placebo	flopo	FLOPO:0014037	bract pointed	0.1177	0.13945	191	3572	0.39867	264711	5512
+photo_placebo	flopo	FLOPO:0980848	leaf lamina coriaceous	-0.47171	0.21579	69	3671	0.02882	264711	5512
+photo_placebo	flopo	FLOPO:0992701	lamina papyraceous	0.20346	0.16028	75	3690	0.20429	264711	5512
+photo_placebo	flopo	FLOPO:0015408	leaf margin shape	-0.21006	0.14761	173	3567	0.15471	264711	5512
+photo_placebo	flopo	FLOPO:0001208	flower spatial pattern	-0.23378	0.14618	177	3509	0.10976	264711	5512
+photo_placebo	flopo	FLOPO:0019912	involucre size	0.088252	0.10807	652	2351	0.41414	264711	5512
+photo_placebo	flopo	FLOPO:0004976	flower yellow	0.057941	0.094388	290	3405	0.53931	264711	5512
+photo_placebo	flopo	FLOPO:0980492	sepal pubescent	0.24573	0.18308	176	3508	0.17952	264711	5512
+photo_placebo	flopo	FLOPO:0000905	corolla white	-0.016357	0.13368	273	3414	0.90262	264711	5512
+photo_placebo	flopo	FLOPO:0000539	sepal triangular	0.025872	0.13436	171	3512	0.84731	264711	5512
+photo_placebo	flopo	FLOPO:0980554	leaf pubescent	0.04405	0.10939	300	3456	0.68719	264711	5512
+photo_placebo	flopo	FLOPO:0008109	petal white	0.038765	0.088173	456	3231	0.66019	264711	5512
+photo_placebo	flopo	FLOPO:0014031	bud morphology	0.12959	0.1753	112	3263	0.45974	264711	5512
+photo_placebo	flopo	FLOPO:0004152	leaf base phenotype	-0.26139	0.25736	83	3657	0.30979	264711	5512
+photo_placebo	flopo	FLOPO:0993062	corolla lobe length	0.10904	0.13964	132	2205	0.43491	264711	5512
+photo_placebo	flopo	FLOPO:0000947	whole plant branchiness	0.0088634	0.09289	513	2877	0.92398	264711	5512
+photo_placebo	flopo	FLOPO:0002729	petal obtuse	-0.052995	0.11449	229	3456	0.64346	264711	5512
+photo_placebo	flopo	FLOPO:0001706	sepal lanceolate	-0.0058419	0.082833	371	3314	0.94377	264711	5512
+photo_placebo	flopo	FLOPO:0012950	stipule texture	-0.17369	0.17299	101	3638	0.31536	264711	5512
+photo_placebo	flopo	FLOPO:0021608	shoot axis brown	0.10607	0.14228	130	3659	0.45598	264711	5512
+photo_placebo	flopo	FLOPO:0993803	bract acute (sensu botany)	0.10173	0.13808	180	3583	0.46126	264711	5512
+photo_placebo	flopo	FLOPO:0992582	leaf lamina papyraceous	0.20487	0.16058	74	3665	0.20201	264711	5512
+photo_placebo	flopo	FLOPO:0007116	trichome morphology	-0.41932	0.16312	172	3616	0.010149	264711	5512
+photo_placebo	flopo	FLOPO:0001360	sepal glabrous	-0.051069	0.12753	203	3481	0.68883	264711	5512
+photo_placebo	flopo	FLOPO:0013584	vascular bundle present	0.15324	0.10771	290	3478	0.15481	264711	5512
+photo_placebo	flopo	FLOPO:0980507	bract pubescent	0.00387	0.1669	154	3585	0.9815	264711	5512
+photo_placebo	flopo	FLOPO:0015382	seed spheroid	0.22416	0.12614	224	1504	0.07555	264711	5512
+photo_placebo	flopo	FLOPO:0994048	spike inflorescence amount	0.1477	0.12275	178	2825	0.22888	264711	5512
+photo_placebo	flopo	FLOPO:0017404	leaf base morphology	-0.383	0.22544	80	3660	0.089342	264711	5512
+photo_placebo	flopo	FLOPO:0003332	stipule pilosity	-0.17853	0.17393	97	3642	0.30467	264711	5512
+photo_placebo	flopo	FLOPO:0993946	leaf acute (sensu botany)	0.06576	0.12598	156	3584	0.60167	264711	5512
+photo_placebo	flopo	FLOPO:0004008	anther color	-0.041084	0.074913	416	3269	0.5834	264711	5512
+photo_placebo	flopo	FLOPO:0980970	capitulum inflorescence phenotype	0.061285	0.10822	362	2642	0.57119	264711	5512
+photo_placebo	flopo	FLOPO:0001386	seed 2-D shape	0.010209	0.13539	261	1467	0.93989	264711	5512
+photo_placebo	flopo	FLOPO:0001124	pappus phenotype	0.080619	0.10774	526	1816	0.4543	264711	5512
+photo_placebo	flopo	FLOPO:0000769	fruit brown	-0.23397	0.10032	284	2851	0.019689	264711	5512
+photo_placebo	flopo	FLOPO:0980510	calyx pubescent	0.021603	0.090089	167	3517	0.81049	264711	5512
+photo_placebo	flopo	FLOPO:0000221	flower phenotypic sex	0.049277	0.096814	191	3493	0.61076	264711	5512
+photo_placebo	flopo	FLOPO:0002798	stalk color	0.040629	0.086373	199	3598	0.63807	264711	5512
+photo_placebo	flopo	FLOPO:0000301	petal sharpness	0.070227	0.10039	252	3432	0.4842	264711	5512
+photo_placebo	flopo	FLOPO:0011843	inflorescence bract shape	0.17438	0.14385	161	2839	0.22543	264711	5512
+photo_placebo	flopo	FLOPO:0000275	leaf circular	-0.09277	0.099511	162	3607	0.3512	264711	5512
+photo_placebo	flopo	FLOPO:0001517	bract glabrous	0.64608	0.18863	187	3576	0.00061457	264711	5512
+photo_placebo	flopo	FLOPO:0000020	corolla glabrous	-0.056745	0.12374	154	3531	0.64654	264711	5512
+photo_placebo	flopo	FLOPO:0000291	fruit oblong	0.12283	0.11499	278	2857	0.28544	264711	5512
+photo_placebo	flopo	FLOPO:0000946	whole plant branched	0.018248	0.11058	401	2983	0.86892	264711	5512
+photo_placebo	flopo	FLOPO:0000394	petal convex 3-D shape	0.15953	0.11688	305	3379	0.17229	264711	5512
+photo_placebo	flopo	FLOPO:0000493	corolla yellow	-0.057401	0.1218	359	3327	0.63745	264711	5512
+photo_placebo	flopo	FLOPO:0000891	bark color	-0.18363	0.24	99	3276	0.4442	264711	5512
+photo_placebo	flopo	FLOPO:0001083	leaflet sharpness	-0.064586	0.11182	170	3575	0.56353	264711	5512
+photo_placebo	flopo	FLOPO:0004002	inflorescence bract length	-0.16431	0.30011	152	2848	0.58403	264711	5512
+photo_placebo	flopo	FLOPO:0980557	branch pubescent	0.016509	0.16539	86	3289	0.92049	264711	5512
+photo_placebo	flopo	FLOPO:0992020	corolla tube length	0.13391	0.10508	82	2255	0.20253	264711	5512
+photo_placebo	flopo	FLOPO:0000393	petal obovate	0.17772	0.12073	299	3384	0.14103	264711	5512
+photo_placebo	flopo	FLOPO:0018071	pappus morphology	0.11275	0.10907	502	1840	0.30124	264711	5512
+photo_placebo	flopo	FLOPO:0000467	secretory tissue phenotype	0.040736	0.17703	185	3402	0.81801	264711	5512
+photo_placebo	flopo	FLOPO:0001177	branch glabrous	0.27354	0.20911	70	3305	0.19082	264711	5512
+photo_placebo	flopo	FLOPO:0000618	petiole glabrous	0.12513	0.17921	113	3626	0.48503	264711	5512
+photo_placebo	flopo	FLOPO:0993809	bract tapered	0.073246	0.11836	220	3543	0.53603	264711	5512
+photo_placebo	flopo	FLOPO:0000774	leaf linear	0.084234	0.1208	275	3472	0.48562	264711	5512
+photo_placebo	flopo	FLOPO:0002333	corolla hairy	0.02704	0.16338	157	3526	0.86855	264711	5512
+photo_placebo	flopo	FLOPO:0013802	petal yellow	0.035039	0.10933	342	3389	0.74861	264711	5512
+photo_placebo	flopo	FLOPO:0014646	epidermis morphology	-0.049631	0.13412	215	3578	0.71135	264711	5512
+photo_placebo	flopo	FLOPO:0003323	inflorescence loose	0.0048282	0.16565	188	2815	0.97675	264711	5512
+photo_placebo	flopo	FLOPO:0006028	leaf base shape	-0.35806	0.23037	70	3670	0.12012	264711	5512
+photo_placebo	flopo	FLOPO:0002305	stem slender	-0.0087648	0.14437	231	3144	0.95159	264711	5512
+photo_placebo	flopo	FLOPO:0005120	flower present	-0.057621	0.12531	209	3477	0.64563	264711	5512
+photo_placebo	flopo	FLOPO:0001820	leaf acuminate	0.16071	0.14952	90	3650	0.28244	264711	5512
+photo_placebo	flopo	FLOPO:0980751	corolla width	-0.11908	0.10481	248	3438	0.25589	264711	5512
+photo_placebo	flopo	FLOPO:0980730	involucral bract phenotype	-0.017181	0.10472	443	2555	0.86968	264711	5512
+photo_placebo	flopo	FLOPO:0006208	leaf apex sharpness	-0.16296	0.2368	76	3663	0.49135	264711	5512
+photo_placebo	flopo	FLOPO:0980738	inflorescence pubescent hair	-0.064998	0.17647	91	2908	0.71263	264711	5512
+photo_placebo	flopo	FLOPO:0989045	stipule deciduous (generic)	-0.074316	0.38399	51	3688	0.84654	264711	5512
+photo_placebo	flopo	FLOPO:0002003	leaf obtuse	-0.081914	0.13039	111	3658	0.52986	264711	5512
+photo_placebo	flopo	FLOPO:0018077	leaflet sharp	-0.14741	0.1154	148	3597	0.20146	264711	5512
+photo_placebo	flopo	FLOPO:0000871	bract elliptic	0.027272	0.14063	134	3629	0.84623	264711	5512
+photo_placebo	flopo	FLOPO:0002085	leaf green	0.095137	0.10414	333	3439	0.36097	264711	5512
+photo_placebo	flopo	FLOPO:0000605	lamina ovate	0.046842	0.18936	195	3578	0.80462	264711	5512
+photo_placebo	flopo	FLOPO:0000903	leaf spatial pattern	0.16219	0.2144	90	3682	0.44936	264711	5512
+photo_placebo	flopo	FLOPO:0003106	whole plant structure	0.031869	0.14994	211	3166	0.83168	264711	5512
+photo_placebo	flopo	FLOPO:0000702	tepal phenotype	0.077501	0.1498	162	3523	0.60489	264711	5512
+photo_placebo	flopo	FLOPO:0000386	bark texture	-0.19464	0.26121	152	3223	0.45618	264711	5512
+photo_placebo	flopo	FLOPO:0000839	peduncle hairy	-0.15841	0.16804	136	2862	0.34583	264711	5512
+photo_placebo	flopo	FLOPO:0000419	stipule sharpness	-0.010667	0.14429	180	3559	0.94107	264711	5512
+photo_placebo	flopo	FLOPO:0001016	style glabrous	-0.016225	0.20241	68	3615	0.93611	264711	5512
+photo_placebo	flopo	FLOPO:0001722	flower white	0.24572	0.12199	230	3461	0.043986	264711	5512
+photo_placebo	flopo	FLOPO:0003416	leaf sheath phenotype	0.55572	0.37403	50	3689	0.13734	264711	5512
+photo_placebo	flopo	FLOPO:0980918	achene fruit length	0.061542	0.10022	302	2833	0.53916	264711	5512
+photo_placebo	flopo	FLOPO:0989178	stipule sharp	-0.010667	0.14429	180	3559	0.94107	264711	5512
+photo_placebo	flopo	FLOPO:0008273	collective phyllome structure fused with	0.057167	0.13393	176	3590	0.66949	264711	5512
+photo_placebo	flopo	FLOPO:0000738	ligule phenotype	0.27011	0.17657	120	3620	0.12608	264711	5512
+photo_placebo	flopo	FLOPO:0014098	lamina serrated	0.1654	0.10085	334	3442	0.10099	264711	5512
+photo_placebo	flopo	FLOPO:0000752	petal glabrous	-0.28097	0.19453	72	3611	0.14864	264711	5512
+photo_placebo	flopo	FLOPO:0993880	leaf lamina serrated	0.16294	0.10098	334	3416	0.1066	264711	5512
+photo_placebo	flopo	FLOPO:0001304	leaf lamina ovate	0.035929	0.18929	193	3554	0.84946	264711	5512
+photo_placebo	flopo	FLOPO:0000556	bract acuminate	0.070761	0.13783	189	3574	0.60769	264711	5512
+photo_placebo	flopo	FLOPO:0980793	plant ovary pubescent hair	0.10503	0.22639	60	3623	0.6427	264711	5512
+photo_placebo	flopo	FLOPO:0001599	stipule 2-D shape	0.016871	0.1444	99	3640	0.90699	264711	5512
+photo_placebo	flopo	FLOPO:0989076	stem terete	0.18037	0.10446	331	3045	0.08422	264711	5512
+photo_placebo	flopo	FLOPO:0000522	flower position	-0.047551	0.099243	230	3454	0.63184	264711	5512
+photo_placebo	flopo	FLOPO:0009453	ligule morphology	0.2941	0.17824	116	3624	0.098934	264711	5512
+photo_placebo	flopo	FLOPO:0020187	leaf sheath morphology	0.578	0.38291	45	3694	0.13117	264711	5512
+photo_placebo	flopo	FLOPO:0002246	peduncle shape	0.25797	0.12233	133	2866	0.034962	264711	5512
+photo_placebo	flopo	FLOPO:0005944	whole plant hairy	-0.034667	0.12751	294	3102	0.78572	264711	5512
+photo_placebo	flopo	FLOPO:0993233	bract deciduous (generic)	0.25528	0.23516	132	3607	0.27768	264711	5512
+photo_placebo	flopo	FLOPO:0000601	staminode phenotype	-0.32084	0.1676	64	3621	0.055579	264711	5512
+photo_placebo	flopo	FLOPO:0989019	spike inflorescence present	0.17372	0.12219	170	2833	0.15512	264711	5512
+photo_placebo	flopo	FLOPO:0993667	shoot system aggregated	-0.21712	0.11558	183	3616	0.060299	264711	5512
+photo_placebo	flopo	FLOPO:0000235	lamina linear	0.1008	0.15627	238	3527	0.51889	264711	5512
+photo_placebo	flopo	FLOPO:0000969	fruit sharpness	0.049803	0.11853	217	2919	0.67435	264711	5512
+photo_placebo	flopo	FLOPO:0005647	branch amount	0.034345	0.11488	245	3130	0.76497	264711	5512
+photo_placebo	flopo	FLOPO:0993215	inflorescence solitary	0.063139	0.16618	185	2819	0.70398	264711	5512
+photo_placebo	flopo	FLOPO:0000690	stigma length	-0.028043	0.089857	119	3565	0.75498	264711	5512
+photo_placebo	flopo	FLOPO:0007846	stamen texture	-0.083642	0.20416	107	3576	0.68203	264711	5512
+photo_placebo	flopo	FLOPO:0000870	corolla convex 3-D shape	0.12234	0.08526	188	3495	0.15131	264711	5512
+photo_placebo	flopo	FLOPO:0000361	inflorescence convex 3-D shape	0.07974	0.1426	174	2830	0.57602	264711	5512
+photo_placebo	flopo	FLOPO:0012632	trichome size	-0.18713	0.22177	104	3684	0.39877	264711	5512
+photo_placebo	flopo	FLOPO:0001698	leaflet elliptic	-0.037841	0.13068	116	3624	0.77215	264711	5512
+photo_placebo	flopo	FLOPO:0000344	flower shape	-0.020531	0.084562	313	3376	0.80816	264711	5512
+photo_placebo	flopo	FLOPO:0000621	stamen pilosity	-0.073482	0.20552	106	3577	0.72068	264711	5512
+photo_placebo	flopo	FLOPO:0011793	shoot system glabrous	-0.006573	0.12568	75	3724	0.95829	264711	5512
+photo_placebo	flopo	FLOPO:0000336	sepal oblong	0.2051	0.16168	178	3505	0.2046	264711	5512
+photo_placebo	flopo	FLOPO:0013601	leaf lamina linear	0.097807	0.15641	238	3501	0.53177	264711	5512
+photo_placebo	flopo	FLOPO:0018845	fruit prolate	-0.13954	0.16063	122	3013	0.385	264711	5512
+photo_placebo	flopo	FLOPO:0980733	flower sessile (sensu botany)	-0.062444	0.16669	73	3612	0.70796	264711	5512
+photo_placebo	flopo	FLOPO:0993808	bract ciliated	-0.063489	0.16737	193	3570	0.70444	264711	5512
+photo_placebo	flopo	FLOPO:0002853	involucre shape	0.0014845	0.13054	305	2693	0.99093	264711	5512
+photo_placebo	flopo	FLOPO:0003902	receptacle morphology	-0.1134	0.2184	96	2241	0.60362	264711	5512
+photo_placebo	flopo	FLOPO:0001339	pericarp phenotype	-0.4425	0.31597	41	3094	0.16137	264711	5512
+photo_placebo	flopo	FLOPO:0992344	flower solitary	-0.18131	0.14932	124	3562	0.22464	264711	5512
+photo_placebo	flopo	FLOPO:0002728	trichome length	-0.18366	0.22167	104	3657	0.40738	264711	5512
+photo_placebo	flopo	FLOPO:0001942	whole plant color	0.098216	0.16174	196	3183	0.54368	264711	5512
+photo_placebo	flopo	FLOPO:0000572	stem amount	0.00091252	0.10859	456	2923	0.9933	264711	5512
+photo_placebo	flopo	FLOPO:0006595	shoot system branchiness	0.050774	0.13349	154	3646	0.70367	264711	5512
+photo_placebo	flopo	FLOPO:0007113	hypanthium size	0.020244	0.11925	182	2155	0.8652	264711	5512
+photo_placebo	flopo	FLOPO:0993345	leaf lamina green (ISCC-NBS level 2)	0.0093496	0.14397	226	3515	0.94822	264711	5512
+photo_placebo	flopo	FLOPO:0002849	corolla structure	0.1236	0.105	193	3490	0.23913	264711	5512
+photo_placebo	flopo	FLOPO:0003967	collective phyllome structure 2-D shape	-0.13858	0.084323	157	3621	0.10028	264711	5512
+photo_placebo	flopo	FLOPO:0011992	inflorescence aggregated	-0.24479	0.11684	180	2819	0.036153	264711	5512
+photo_placebo	flopo	FLOPO:0017359	pappus size	0.14061	0.11151	435	1906	0.20732	264711	5512
+photo_placebo	flopo	FLOPO:0000460	lamina curvature	0.16607	0.2546	185	3582	0.51422	264711	5512
+photo_placebo	flopo	FLOPO:0016513	prophyll amount	-0.2591	0.20492	180	3560	0.20609	264711	5512
+photo_placebo	flopo	FLOPO:0007730	pappus length	0.11805	0.11035	432	1909	0.28471	264711	5512
+photo_placebo	flopo	FLOPO:0000299	calyx structure	-0.10712	0.093518	177	3507	0.25202	264711	5512
+photo_placebo	flopo	FLOPO:0004183	bracteole amount	-0.2591	0.20492	180	3560	0.20609	264711	5512
+photo_placebo	flopo	FLOPO:0000223	inflorescence branchiness	0.0099735	0.13212	150	2850	0.93982	264711	5512
+photo_placebo	flopo	FLOPO:0001766	lamina lanceolate	-0.11295	0.12058	208	3567	0.34888	264711	5512
+photo_placebo	flopo	FLOPO:0000005	leaf lanceolate	-0.04254	0.097791	178	3589	0.66356	264711	5512
+photo_placebo	flopo	FLOPO:0006637	stipule hairy	-0.14295	0.17418	64	3675	0.41182	264711	5512
+photo_placebo	flopo	FLOPO:0000439	petiolule phenotype	-0.034607	0.17817	88	3651	0.84599	264711	5512
+photo_placebo	flopo	FLOPO:0000836	rhizome length	0.070769	0.084435	202	3175	0.40195	264711	5512
+photo_placebo	flopo	FLOPO:0001761	thorn phenotype	-0.15652	0.2098	148	3228	0.45566	264711	5512
+photo_placebo	flopo	FLOPO:0000607	petiolule morphology	-0.034607	0.17817	88	3651	0.84599	264711	5512
+photo_placebo	flopo	FLOPO:0003557	leaflet hairy	-0.16495	0.11945	141	3601	0.1673	264711	5512
+photo_placebo	flopo	FLOPO:0017004	leaf lamina curvature	0.17453	0.25418	184	3557	0.49231	264711	5512
+photo_placebo	flopo	FLOPO:0004769	shoot system erect	-0.012656	0.10197	269	3532	0.90123	264711	5512
+photo_placebo	flopo	FLOPO:0003706	filament texture	0.17876	0.19217	116	3567	0.35226	264711	5512
+photo_placebo	flopo	FLOPO:0994060	capitulum inflorescence amount	0.054489	0.11334	338	2666	0.63069	264711	5512
+photo_placebo	flopo	FLOPO:0020525	ligule size	0.24363	0.1786	110	3630	0.17254	264711	5512
+photo_placebo	flopo	FLOPO:0993701	sepal ciliated	-0.0042751	0.14145	131	3552	0.97589	264711	5512
+photo_placebo	flopo	FLOPO:0000978	corolla cylindrical	0.16372	0.09255	170	3513	0.076899	264711	5512
+photo_placebo	flopo	FLOPO:0000359	filament pilosity	0.17839	0.19314	115	3568	0.35568	264711	5512
+photo_placebo	flopo	FLOPO:0000923	root structure	-0.042301	0.094537	528	586	0.65455	264711	5512
+photo_placebo	flopo	FLOPO:0980940	pedicel glabrous	-0.036046	0.13896	200	3176	0.79533	264711	5512
+photo_placebo	flopo	FLOPO:0980509	corolla pubescent	-0.14567	0.16696	105	3578	0.38295	264711	5512
+photo_placebo	flopo	FLOPO:0001321	petal hairy	-0.099181	0.12983	72	3612	0.4449	264711	5512
+photo_placebo	flopo	FLOPO:0989074	shoot system dense	0.32428	0.21748	210	3593	0.13594	264711	5512
+photo_placebo	flopo	FLOPO:0993950	leaf decreased size	-0.054261	0.11412	232	3537	0.63445	264711	5512
+photo_placebo	flopo	FLOPO:0021091	shoot system cylindrical	-0.061368	0.12424	160	3640	0.62134	264711	5512
+photo_placebo	flopo	FLOPO:0993025	perianth lobe width	0.086527	0.19465	43	2294	0.65666	264711	5512
+photo_placebo	flopo	FLOPO:0993996	ray flower amount	0.0018628	0.10808	502	3183	0.98625	264711	5512
+photo_placebo	flopo	FLOPO:0011367	ligule length	0.2195	0.18088	105	3635	0.22494	264711	5512
+photo_placebo	flopo	FLOPO:0001746	leaf lamina lanceolate	-0.11557	0.12081	208	3541	0.33878	264711	5512
+photo_placebo	flopo	FLOPO:0013887	petiolule size	0.062349	0.16906	85	3654	0.71227	264711	5512
+photo_placebo	flopo	FLOPO:0012111	tepal morphology	-0.050076	0.15336	131	3554	0.74403	264711	5512
+photo_placebo	flopo	FLOPO:0002892	petiolule length	0.062349	0.16906	85	3654	0.71227	264711	5512
+photo_placebo	flopo	FLOPO:0993807	bract decreased size	-0.085125	0.10678	141	3598	0.42533	264711	5512
+photo_placebo	flopo	FLOPO:0000776	bud shape	0.16529	0.19161	61	3313	0.38835	264711	5512
+photo_placebo	flopo	FLOPO:0000928	fruit smooth	0.091347	0.16562	184	2951	0.58127	264711	5512
+photo_placebo	flopo	FLOPO:0006796	shoot system 2-D shape	0.073711	0.14817	99	3701	0.61885	264711	5512
+photo_placebo	flopo	FLOPO:0001550	rhizome position	0.065544	0.094439	150	3226	0.48766	264711	5512
+photo_placebo	flopo	FLOPO:0000665	leaflet glabrous	0.050482	0.108	126	3613	0.6402	264711	5512
+photo_placebo	flopo	FLOPO:0000677	bract leaf-like	-0.16649	0.22076	166	3597	0.45075	264711	5512
+photo_placebo	flopo	FLOPO:0000082	fruit attachment quality	-0.18993	0.13954	112	3023	0.17349	264711	5512
+photo_placebo	flopo	FLOPO:0989004	leaf coriaceous	0.32646	0.30202	59	3682	0.27973	264711	5512
+photo_placebo	flopo	FLOPO:0005577	collective phyllome structure purple	-0.16995	0.14241	207	3568	0.23271	264711	5512
+photo_placebo	flopo	FLOPO:0000286	leaf ovate	0.19284	0.13181	152	3599	0.14346	264711	5512
+photo_placebo	flopo	FLOPO:0023614	stipule width	0.20581	0.15377	86	3654	0.18075	264711	5512
+photo_placebo	flopo	FLOPO:0014813	perianth morphology	0.049905	0.16307	200	3492	0.75958	264711	5512
+photo_placebo	flopo	FLOPO:0007569	seed diameter	-0.11708	0.11855	195	1534	0.32334	264711	5512
+photo_placebo	flopo	FLOPO:0000563	fruit elliptic	0.17659	0.14551	138	2997	0.2249	264711	5512
+photo_placebo	flopo	FLOPO:0003858	anther oblong	0.072342	0.10597	126	3557	0.49482	264711	5512
+photo_placebo	flopo	FLOPO:0993241	calyx campanulate	-0.27817	0.11476	115	3568	0.01535	264711	5512
+photo_placebo	flopo	FLOPO:0011868	anther width	0.2429	0.26522	41	3643	0.35975	264711	5512
+photo_placebo	flopo	FLOPO:0015066	root size	0.038287	0.095491	449	665	0.68846	264711	5512
+photo_placebo	flopo	FLOPO:0009082	inflorescence bract amount	-0.1503	0.12344	313	2687	0.22341	264711	5512
+photo_placebo	flopo	FLOPO:0993040	calyx lobe length	0.20698	0.21252	70	2267	0.33008	264711	5512
+photo_placebo	flopo	FLOPO:0000244	leaf curvature	-0.17007	0.11191	114	3630	0.12857	264711	5512
+photo_placebo	flopo	FLOPO:0000444	inflorescence mass density	0.29818	0.21739	206	2797	0.17018	264711	5512
+photo_placebo	flopo	FLOPO:0000443	inflorescence dense	0.29818	0.21739	206	2797	0.17018	264711	5512
+photo_placebo	flopo	FLOPO:0019641	thorn morphology	-0.10144	0.22015	137	3239	0.64495	264711	5512
+photo_placebo	flopo	FLOPO:0003707	leaf present	0.074128	0.11213	226	3546	0.50856	264711	5512
+photo_placebo	flopo	FLOPO:0003636	style amount	0.17974	0.12142	207	3477	0.13878	264711	5512
+photo_placebo	flopo	FLOPO:0002998	fruit curvature	0.16556	0.14375	227	2908	0.24946	264711	5512
+photo_placebo	flopo	FLOPO:0005103	lamina concave 3-D shape	-0.094505	0.11494	167	3604	0.41096	264711	5512
+photo_placebo	flopo	FLOPO:0008834	hypanthium length	0.068877	0.1346	137	2200	0.60884	264711	5512
+photo_placebo	flopo	FLOPO:0018761	leaf lamina concave 3-D shape	-0.095209	0.11503	166	3579	0.40784	264711	5512
+photo_placebo	flopo	FLOPO:0006644	portion of secretory tissue morphology	-0.12141	0.18614	135	3452	0.51425	264711	5512
+photo_placebo	flopo	FLOPO:0015223	fruit sharp	0.012304	0.11462	202	2934	0.91451	264711	5512
+photo_placebo	flopo	FLOPO:0015425	shoot system branched	-0.020913	0.13168	135	3665	0.87381	264711	5512
+photo_placebo	flopo	FLOPO:0000121	branch position	0.15573	0.16804	151	3225	0.35407	264711	5512
+photo_placebo	flopo	FLOPO:0008010	stigma amount	-0.029697	0.11396	100	3584	0.7944	264711	5512
+photo_placebo	flopo	FLOPO:0009740	lamina flattened	0.11159	0.29784	174	3593	0.70793	264711	5512
+photo_placebo	flopo	FLOPO:0989306	leaf adaxial epidermis phenotype	-0.13583	0.18242	120	3619	0.45654	264711	5512
+photo_placebo	flopo	FLOPO:0009668	corolla diameter	0.17613	0.14817	168	3518	0.23456	264711	5512
+photo_placebo	flopo	FLOPO:0000222	inflorescence branched	-0.06426	0.13095	131	2869	0.62364	264711	5512
+photo_placebo	flopo	FLOPO:0000459	lamina flat	0.11159	0.29784	174	3593	0.70793	264711	5512
+photo_placebo	flopo	FLOPO:0993061	corolla lobe amount	-0.056717	0.13609	114	2223	0.67685	264711	5512
+photo_placebo	flopo	FLOPO:0980506	peduncle pubescent	0.18429	0.1624	86	2912	0.25649	264711	5512
+photo_placebo	flopo	FLOPO:0000256	flower hermaphrodite	-0.095684	0.13105	127	3556	0.46529	264711	5512
+photo_placebo	flopo	FLOPO:0010716	stem prostrate	-0.065761	0.17549	187	3192	0.70786	264711	5512
+photo_placebo	flopo	FLOPO:0005167	bract circular	0.13711	0.13269	103	3636	0.30143	264711	5512
+photo_placebo	flopo	FLOPO:0993948	leaf orientation	-0.15476	0.14885	157	3582	0.29848	264711	5512
+photo_placebo	flopo	FLOPO:0001387	fruit red	-0.031192	0.13575	95	3040	0.81827	264711	5512
+photo_placebo	flopo	FLOPO:0989295	berry fruit phenotype	-0.038389	0.17379	92	3044	0.82517	264711	5512
+photo_placebo	flopo	FLOPO:0993354	leaf lamina heart shaped	-0.098454	0.13303	151	3593	0.45925	264711	5512
+photo_placebo	flopo	FLOPO:0001649	filament shape	0.048819	0.1077	169	3514	0.65035	264711	5512
+photo_placebo	flopo	FLOPO:0993875	leaf lamina flat	0.12136	0.29733	173	3568	0.68316	264711	5512
+photo_placebo	flopo	FLOPO:0003143	lamina attenuate	0.069972	0.15298	106	3659	0.6474	264711	5512
+photo_placebo	flopo	FLOPO:0001800	sepal acuminate	-0.24667	0.11524	150	3533	0.032325	264711	5512
+photo_placebo	flopo	FLOPO:0001719	calyx color	0.060164	0.125	203	3482	0.63029	264711	5512
+photo_placebo	flopo	FLOPO:0005556	leaflet circular	-0.034397	0.145	90	3649	0.81248	264711	5512
+photo_placebo	flopo	FLOPO:0000872	leaf pinnate	0.0027305	0.11713	203	3575	0.9814	264711	5512
+photo_placebo	flopo	FLOPO:0004445	leaf serrated	0.20448	0.11694	262	3519	0.080377	264711	5512
+photo_placebo	flopo	FLOPO:0000694	leaf complexity	0.10818	0.16273	81	3658	0.50621	264711	5512
+photo_placebo	flopo	FLOPO:0005636	hypanthium shape	0.018673	0.16249	119	2218	0.90851	264711	5512
+photo_placebo	flopo	FLOPO:0000693	leaf simple	0.10818	0.16273	81	3658	0.50621	264711	5512
+photo_placebo	flopo	FLOPO:0000435	lamina oblong	-0.031267	0.19115	88	3677	0.87006	264711	5512
+photo_placebo	flopo	FLOPO:0993686	stamen protruding	-0.0262	0.111	177	3507	0.81341	264711	5512
+photo_placebo	flopo	FLOPO:0000548	calyx glabrous	-0.1117	0.24631	74	3609	0.65021	264711	5512
+photo_placebo	flopo	FLOPO:0019533	collective phyllome structure attachment quality	0.040988	0.22765	96	3670	0.85711	264711	5512
+photo_placebo	flopo	FLOPO:0000396	stem complexity	0.021152	0.087477	164	3211	0.80893	264711	5512
+photo_placebo	flopo	FLOPO:0000395	stem simple	0.021152	0.087477	164	3211	0.80893	264711	5512
+photo_placebo	flopo	FLOPO:0993797	bract membranous	0.49436	0.24907	89	3650	0.047166	264711	5512
+photo_placebo	flopo	FLOPO:0001931	rhizome amount	0.060419	0.066047	390	2988	0.3603	264711	5512
+photo_placebo	flopo	FLOPO:0014549	leaf lamina attenuate	0.068627	0.15299	106	3633	0.65374	264711	5512
+photo_placebo	flopo	FLOPO:0002365	leaflet obtuse	-0.02833	0.14527	86	3653	0.84538	264711	5512
+photo_placebo	flopo	FLOPO:0989303	leaf lamina adaxial epidermis phenotype	-0.092989	0.22002	102	3637	0.67255	264711	5512
+photo_placebo	flopo	FLOPO:0001027	stamen exserted	-0.014674	0.11854	168	3516	0.90148	264711	5512
+photo_placebo	flopo	FLOPO:0005532	rhizome present	0.057083	0.066106	387	2991	0.38786	264711	5512
+photo_placebo	flopo	FLOPO:0000411	corolla purple	-0.16466	0.15328	182	3510	0.28271	264711	5512
+photo_placebo	flopo	FLOPO:0992515	plant ovary ovoid	-0.11968	0.11541	59	3624	0.29976	264711	5512
+photo_placebo	flopo	FLOPO:0010529	involucre length	0.043066	0.14361	341	2661	0.76426	264711	5512
+photo_placebo	flopo	FLOPO:0000904	bract triangular	-0.056065	0.39889	64	3733	0.88822	264711	5512
+photo_placebo	flopo	FLOPO:0989301	umbel inflorescence phenotype	-0.04789	0.16163	160	2839	0.767	264711	5512
+photo_placebo	flopo	FLOPO:0992008	corolla lip length	0.17345	0.12922	94	2244	0.17951	264711	5512
+photo_placebo	flopo	FLOPO:0010690	bud size	-0.12704	0.24143	63	3311	0.59877	264711	5512
+photo_placebo	flopo	FLOPO:0989293	legume fruit phenotype	0.13698	0.17211	114	3021	0.42609	264711	5512
+photo_placebo	flopo	FLOPO:0001134	leaf triangular	0.14535	0.16922	98	3642	0.39037	264711	5512
+photo_placebo	flopo	FLOPO:0001639	style hairy	-0.10435	0.17565	53	3630	0.55248	264711	5512
+photo_placebo	flopo	FLOPO:0000620	stamen glabrous	-0.26915	0.25618	59	3624	0.29342	264711	5512
+photo_placebo	flopo	FLOPO:0001668	stem spatial pattern	-0.049784	0.1898	146	3230	0.7931	264711	5512
+photo_placebo	flopo	FLOPO:0993810	bract non-deciduous (any body part)	0.17572	0.28916	79	3660	0.5434	264711	5512
+photo_placebo	flopo	FLOPO:0004691	thorn length	0.065503	0.19373	121	3255	0.73528	264711	5512
+photo_placebo	flopo	FLOPO:0001165	inflorescence attachment quality	-0.086307	0.29343	57	2944	0.76866	264711	5512
+photo_placebo	flopo	FLOPO:0000103	leaf oblong	-0.050628	0.17194	100	3641	0.76842	264711	5512
+photo_placebo	flopo	FLOPO:0005913	stem base phenotype	0.096856	0.3543	80	3648	0.78456	264711	5512
+photo_placebo	flopo	FLOPO:0980540	leaflet pubescent	-0.031198	0.13628	102	3640	0.81893	264711	5512
+photo_placebo	flopo	FLOPO:0007693	leaf base 2-D shape	-0.3143	0.40054	50	3690	0.43264	264711	5512
+photo_placebo	flopo	FLOPO:0002582	bract obtuse	0.12143	0.15126	97	3642	0.42209	264711	5512
+photo_placebo	flopo	FLOPO:0001538	petal ovate	0.68651	0.28979	71	3613	0.017837	264711	5512
+photo_placebo	flopo	FLOPO:0001739	leaf lamina oblong	0.02299	0.1749	85	3654	0.89542	264711	5512
+photo_placebo	flopo	FLOPO:0994067	umbel inflorescence amount	-0.050585	0.16195	158	2841	0.75477	264711	5512
+photo_placebo	flopo	FLOPO:0000234	sepal position	-0.05652	0.087887	210	3475	0.52016	264711	5512
+photo_placebo	flopo	FLOPO:0989304	shoot-borne shoot system phenotype	-0.22986	0.11153	132	3245	0.03931	264711	5512
+photo_placebo	flopo	FLOPO:0001185	short shoot phenotype	-0.22986	0.11153	132	3245	0.03931	264711	5512
+photo_placebo	flopo	FLOPO:0980788	plant ovary width	0.032127	0.18059	47	3636	0.8588	264711	5512
+photo_placebo	flopo	FLOPO:0000653	corolla 2-D shape	-0.018734	0.10668	117	3567	0.8606	264711	5512
+photo_placebo	flopo	FLOPO:0000858	stamen shape	0.17089	0.14182	113	3570	0.22819	264711	5512
+photo_placebo	flopo	FLOPO:0002826	stalk slender	-0.077376	0.11259	172	3625	0.49192	264711	5512
+photo_placebo	flopo	FLOPO:0001948	stem thickness	0.14487	0.096547	206	3171	0.13348	264711	5512
+photo_placebo	flopo	FLOPO:0003175	androecium structure	0.084222	0.15394	70	3613	0.58432	264711	5512
+photo_placebo	flopo	FLOPO:0993746	involucral bract amount	-0.11907	0.12364	284	2714	0.33554	264711	5512
+photo_placebo	flopo	FLOPO:0992663	leaf basal	0.052924	0.084804	323	3420	0.53258	264711	5512
+photo_placebo	flopo	FLOPO:0001149	petal position	-0.13003	0.083465	217	3467	0.11925	264711	5512
+photo_placebo	flopo	FLOPO:0005204	anther yellow	-0.018986	0.080126	219	3464	0.8127	264711	5512
+photo_placebo	flopo	FLOPO:0992535	involucre width	0.083648	0.12943	338	2661	0.51809	264711	5512
+photo_placebo	flopo	FLOPO:0011738	branch slender	0.30984	0.33165	80	3296	0.35017	264711	5512
+photo_placebo	flopo	FLOPO:0000331	inflorescence color	-0.20076	0.20507	69	3292	0.32759	264711	5512
+photo_placebo	flopo	FLOPO:0989040	umbel inflorescence present	-0.050952	0.16185	157	2842	0.75291	264711	5512
+photo_placebo	flopo	FLOPO:0992395	stem glabrescent	0.16476	0.16811	85	3290	0.32705	264711	5512
+photo_placebo	flopo	FLOPO:0000700	sepal linear	-0.021048	0.12853	136	3547	0.86992	264711	5512
+photo_placebo	flopo	FLOPO:0001000	inflorescence erect	0.1563	0.14225	136	2863	0.27187	264711	5512
+photo_placebo	flopo	FLOPO:0007656	fruit ridged	0.086059	0.13789	117	3018	0.53256	264711	5512
+photo_placebo	flopo	FLOPO:0018304	leaflet tapered	-0.14654	0.15029	45	3694	0.32953	264711	5512
+photo_placebo	flopo	FLOPO:0001041	fruit cylindrical	0.20069	0.12167	119	3016	0.099042	264711	5512
+photo_placebo	flopo	FLOPO:0016404	branch brown	0.053315	0.21317	45	3330	0.80251	264711	5512
+photo_placebo	flopo	FLOPO:0000796	corolla funnel-shaped	-0.042552	0.1993	101	3582	0.83093	264711	5512
+photo_placebo	flopo	FLOPO:0019794	shoot system pedicellate	-0.36292	0.14524	53	3744	0.012464	264711	5512
+photo_placebo	flopo	FLOPO:0000512	bract position	-0.046678	0.22598	111	3653	0.83636	264711	5512
+photo_placebo	flopo	FLOPO:0000368	stipule linear	0.40359	0.21927	72	3668	0.065678	264711	5512
+photo_placebo	flopo	FLOPO:0008548	leaf shedability	0.054712	0.13592	280	3459	0.6873	264711	5512
+photo_placebo	flopo	FLOPO:0000670	inflorescence pedunculate	-0.13685	0.13295	114	2885	0.3033	264711	5512
+photo_placebo	flopo	FLOPO:0000418	stipule lanceolate	0.10682	0.16667	122	3617	0.52159	264711	5512
+photo_placebo	flopo	FLOPO:0007520	bract present	0.10094	0.13293	143	3600	0.44764	264711	5512
+photo_placebo	flopo	FLOPO:0004848	rhizome diameter	0.056356	0.16574	67	3308	0.73384	264711	5512
+photo_placebo	flopo	FLOPO:0993039	calyx lobe amount	0.41347	0.29162	55	2282	0.15623	264711	5512
+photo_placebo	flopo	FLOPO:0014485	tepal size	-0.066084	0.1945	89	3594	0.73404	264711	5512
+photo_placebo	flopo	FLOPO:0003162	petiole color	0.022897	0.12097	100	3639	0.84987	264711	5512
+photo_placebo	flopo	FLOPO:0003071	stem increased size	0.089561	0.093141	206	3171	0.33627	264711	5512
+photo_placebo	flopo	FLOPO:0001736	petal concavity	-0.0073323	0.13055	146	3537	0.95521	264711	5512
+photo_placebo	flopo	FLOPO:0004360	corolla structure, cavities	0.21596	0.10932	133	3550	0.048221	264711	5512
+photo_placebo	flopo	FLOPO:0980538	stipule pubescent	0.028116	0.18999	48	3691	0.88236	264711	5512
+photo_placebo	flopo	FLOPO:0018946	calyx width	-0.4011	0.20427	88	3595	0.049583	264711	5512
+photo_placebo	flopo	FLOPO:0000828	stem 2-D shape	-0.39334	0.1135	95	3281	0.0005291	264711	5512
+photo_placebo	flopo	FLOPO:0003677	hypanthium texture	-0.25116	0.1503	115	2222	0.094704	264711	5512
+photo_placebo	flopo	FLOPO:0001735	petal concave	-0.0073323	0.13055	146	3537	0.95521	264711	5512
+photo_placebo	flopo	FLOPO:0980050	leaf lamina glossy	-0.58145	0.20304	76	3663	0.0041875	264711	5512
+photo_placebo	flopo	FLOPO:0003957	leaf increased size	-0.15625	0.12981	148	3618	0.2287	264711	5512
+photo_placebo	flopo	FLOPO:0012431	bract oblong	0.14968	0.15778	80	3660	0.34277	264711	5512
+photo_placebo	flopo	FLOPO:0000578	calyx convex 3-D shape	-0.11549	0.089016	150	3534	0.19448	264711	5512
+photo_placebo	flopo	FLOPO:0005915	stem base structure	0.68069	0.50109	65	3663	0.17433	264711	5512
+photo_placebo	flopo	FLOPO:0989023	stem base ligneous	0.68069	0.50109	65	3663	0.17433	264711	5512
+photo_placebo	flopo	FLOPO:0000166	stem striated	0.11342	0.14324	104	3271	0.42846	264711	5512
+photo_placebo	flopo	FLOPO:0993773	stem orientation	0.054224	0.13414	185	3194	0.68603	264711	5512
+photo_placebo	flopo	FLOPO:0987004	whole plant suffrutescent	0.67778	0.4998	65	3310	0.17507	264711	5512
+photo_placebo	flopo	FLOPO:0019885	petal pointed	0.11825	0.15308	94	3589	0.43985	264711	5512
+photo_placebo	flopo	FLOPO:0980432	whole plant pubescent	0.16159	0.15043	188	3207	0.28277	264711	5512
+photo_placebo	flopo	FLOPO:0000014	petal linear	-0.041174	0.13626	113	3570	0.76252	264711	5512
+photo_placebo	flopo	FLOPO:0000358	filament glabrous	0.02659	0.28054	76	3607	0.92449	264711	5512
+photo_placebo	flopo	FLOPO:0002606	seed smooth	-0.15782	0.12485	150	1578	0.20622	264711	5512
+photo_placebo	flopo	FLOPO:0993326	style decreased length	-0.22383	0.146	76	3609	0.12526	264711	5512
+photo_placebo	flopo	FLOPO:0002997	fruit flattened	0.15407	0.15759	170	2965	0.32825	264711	5512
+photo_placebo	flopo	FLOPO:0010759	epidermis texture	-0.24553	0.1787	92	3685	0.16945	264711	5512
+photo_placebo	flopo	FLOPO:0005871	root amount	0.051755	0.097114	420	695	0.59408	264711	5512
+photo_placebo	flopo	FLOPO:0993713	petal acute (sensu botany)	0.12464	0.16171	90	3593	0.44084	264711	5512
+photo_placebo	flopo	FLOPO:0008981	tepal length	-0.11006	0.20648	86	3597	0.59403	264711	5512
+photo_placebo	flopo	FLOPO:0989290	corymb inflorescence present	0.27947	0.15998	100	2900	0.080644	264711	5512
+photo_placebo	flopo	FLOPO:0989316	corymb inflorescence phenotype	0.27947	0.15998	100	2900	0.080644	264711	5512
+photo_placebo	flopo	FLOPO:0012007	corolla hollow	0.22213	0.10853	129	3554	0.04068	264711	5512
+photo_placebo	flopo	FLOPO:0002300	corolla tubular	0.22213	0.10853	129	3554	0.04068	264711	5512
+photo_placebo	flopo	FLOPO:0017367	whole plant prostrate	0.097125	0.16869	106	3278	0.56479	264711	5512
+photo_placebo	flopo	FLOPO:0019723	short shoot size	-0.24469	0.12767	124	3252	0.055286	264711	5512
+photo_placebo	flopo	FLOPO:0989066	shoot-borne shoot system length	-0.24469	0.12767	124	3252	0.055286	264711	5512
+photo_placebo	flopo	FLOPO:0992574	leaf lamina glabrescent	0.43168	0.28583	73	3666	0.13097	264711	5512
+photo_placebo	flopo	FLOPO:0001106	epidermis pilosity	-0.24553	0.1787	92	3685	0.16945	264711	5512
+photo_placebo	flopo	FLOPO:0992153	short shoot length	-0.24469	0.12767	124	3252	0.055286	264711	5512
+photo_placebo	flopo	FLOPO:0000930	bark brown	0.1293	0.27287	56	3319	0.63562	264711	5512
+photo_placebo	flopo	FLOPO:0001465	fruit condensed	0.41447	0.21937	145	2990	0.058835	264711	5512
+photo_placebo	flopo	FLOPO:0021611	prophyll sharpness	-0.4626	0.19562	97	3643	0.018041	264711	5512
+photo_placebo	flopo	FLOPO:0000835	bud length	-0.40349	0.24359	56	3318	0.097626	264711	5512
+photo_placebo	flopo	FLOPO:0002454	stem brown	-0.22131	0.24288	63	3312	0.36218	264711	5512
+photo_placebo	flopo	FLOPO:0002823	seed curvature	0.029519	0.10532	198	1530	0.77925	264711	5512
+photo_placebo	flopo	FLOPO:0001779	bracteole sharpness	-0.4626	0.19562	97	3643	0.018041	264711	5512
+photo_placebo	flopo	FLOPO:0005870	root present	0.069574	0.097318	413	702	0.47466	264711	5512
+photo_placebo	flopo	FLOPO:0992578	leaf lamina rough	0.13375	0.33237	84	3655	0.68737	264711	5512
+photo_placebo	flopo	FLOPO:0993445	branch terete	-0.50328	0.27305	48	3327	0.065306	264711	5512
+photo_placebo	flopo	FLOPO:0011428	flower odor	0.043522	0.10078	190	3494	0.66585	264711	5512
+photo_placebo	flopo	FLOPO:0992793	phyllome lamina tooth amount	-0.12453	0.10351	271	2071	0.22896	264711	5512
+photo_placebo	flopo	FLOPO:0989093	capsule fruit length	0.23197	0.18747	110	3026	0.21594	264711	5512
+photo_placebo	flopo	FLOPO:0001662	hypanthium pilosity	-0.25163	0.15008	113	2224	0.09362	264711	5512
+photo_placebo	flopo	FLOPO:0001510	seed oblong	0.26412	0.18776	120	1608	0.15953	264711	5512
+photo_placebo	flopo	FLOPO:0007983	portion of secretory tissue amount	0.24474	0.2225	101	3486	0.27136	264711	5512
+photo_placebo	flopo	FLOPO:0006943	stalk thickness	0.015618	0.1253	62	3735	0.9008	264711	5512
+photo_placebo	flopo	FLOPO:0012786	lamina thickness	-0.10122	0.16452	130	3635	0.53838	264711	5512
+photo_placebo	flopo	FLOPO:0989011	berry fruit present	0.0016191	0.17451	84	3052	0.9926	264711	5512
+photo_placebo	flopo	FLOPO:0980842	leaf lamina thickness	-0.10489	0.16482	130	3609	0.52454	264711	5512
+photo_placebo	flopo	FLOPO:0993782	inflorescence decreased size	0.16536	0.14899	105	2895	0.26704	264711	5512
+photo_placebo	flopo	FLOPO:0989294	drupe fruit phenotype	0.027031	0.29507	57	3078	0.92701	264711	5512
+photo_placebo	flopo	FLOPO:0002317	bracteole linear	-0.28096	0.17218	84	3655	0.10274	264711	5512
+photo_placebo	flopo	FLOPO:0011427	flower odorous	0.045081	0.10084	182	3502	0.65484	264711	5512
+photo_placebo	flopo	FLOPO:0008131	carpel amount	0.097692	0.20748	73	3610	0.63774	264711	5512
+photo_placebo	flopo	FLOPO:0003746	leaf flattened	-0.10221	0.10295	81	3661	0.3208	264711	5512
+photo_placebo	flopo	FLOPO:0012160	bracteole sharp	-0.43002	0.19428	93	3646	0.026868	264711	5512
+photo_placebo	flopo	FLOPO:0003233	stem green	0.06709	0.092852	291	3084	0.46996	264711	5512
+photo_placebo	flopo	FLOPO:0992224	fruit ribbed	0.18378	0.15974	100	3035	0.24994	264711	5512
+photo_placebo	flopo	FLOPO:0001075	valve phenotype	0.055336	0.21822	102	3354	0.79982	264711	5512
+photo_placebo	flopo	FLOPO:0013628	petiole increased size	0.10143	0.10997	146	3594	0.35634	264711	5512
+photo_placebo	flopo	FLOPO:0000285	peduncle position	0.2237	0.16264	86	2912	0.169	264711	5512
+photo_placebo	flopo	FLOPO:0008945	rhizome prostrate	0.08444	0.10769	76	3300	0.433	264711	5512
+photo_placebo	flopo	FLOPO:0989083	leaf apex pointed	-0.24267	0.3037	55	3684	0.42426	264711	5512
+photo_placebo	flopo	FLOPO:0000547	rhizome shape	0.010684	0.083083	192	3184	0.89768	264711	5512
+photo_placebo	flopo	FLOPO:0993234	corolla campanulate	-0.071956	0.16385	105	3579	0.66054	264711	5512
+photo_placebo	flopo	FLOPO:0006519	gynoecium structure	0.00072605	0.17103	112	3571	0.99661	264711	5512
+photo_placebo	flopo	FLOPO:0002244	inflorescence glabrous	0.20355	0.23802	44	2954	0.39245	264711	5512
+photo_placebo	flopo	FLOPO:0993918	leaf apex acute (sensu botany)	-0.24343	0.30413	53	3686	0.42347	264711	5512
+photo_placebo	flopo	FLOPO:0001555	fruit green	0.063557	0.1169	116	3019	0.58666	264711	5512
+photo_placebo	flopo	FLOPO:0005670	bract green	0.087083	0.11101	161	3580	0.43277	264711	5512
+photo_placebo	flopo	FLOPO:0980739	inflorescence sessile (sensu botany)	-0.19675	0.31842	48	2951	0.53664	264711	5512
+photo_placebo	flopo	FLOPO:0000289	fruit circular	0.18652	0.18446	90	3045	0.31193	264711	5512
+photo_placebo	flopo	FLOPO:0003805	seed ovoid	0.057551	0.13969	102	1626	0.68035	264711	5512
+photo_placebo	flopo	FLOPO:0001222	leaf cuneate	0.19518	0.20245	66	3673	0.33501	264711	5512
+photo_placebo	flopo	FLOPO:0002419	stem increased thickness	0.12506	0.095321	196	3181	0.18953	264711	5512
+photo_placebo	flopo	FLOPO:0005974	seed flattened	0.022161	0.10786	192	1536	0.83721	264711	5512
+photo_placebo	flopo	FLOPO:0001808	root shape	-0.084586	0.12588	203	911	0.50161	264711	5512
+photo_placebo	flopo	FLOPO:0002735	bract structure	-0.11643	0.17912	118	3645	0.51567	264711	5512
+photo_placebo	flopo	FLOPO:0005891	branch present	0.046055	0.15276	106	3269	0.76304	264711	5512
+photo_placebo	flopo	FLOPO:0993668	seed brown (ISCC-NBS level 2)	-0.065459	0.11085	169	1559	0.55486	264711	5512
+photo_placebo	flopo	FLOPO:0003234	petiole slender	-0.092825	0.12167	136	3603	0.44551	264711	5512
+photo_placebo	flopo	FLOPO:0017918	collective phyllome structure amount	-0.026726	0.095096	179	3598	0.77868	264711	5512
+photo_placebo	flopo	FLOPO:0000123	flower pedicellate	-0.43415	0.16177	42	3641	0.00728	264711	5512
+photo_placebo	flopo	FLOPO:0992009	corolla lip width	0.07215	0.1734	74	2264	0.67734	264711	5512
+photo_placebo	flopo	FLOPO:0013429	shoot system ovoid	0.35157	0.16855	75	3724	0.036991	264711	5512
+photo_placebo	flopo	FLOPO:0980732	flower width	0.19167	0.1208	241	3448	0.11261	264711	5512
+photo_placebo	flopo	FLOPO:0989022	whole plant ligneous	-0.32514	0.15281	84	3290	0.033358	264711	5512
+photo_placebo	flopo	FLOPO:0993879	leaf lamina dentated	0.13198	0.1047	188	3554	0.20749	264711	5512
+photo_placebo	flopo	FLOPO:0001985	anther elliptic	0.0026815	0.21028	53	3631	0.98983	264711	5512
+photo_placebo	flopo	FLOPO:0900074	leaf margin serrate	-0.053118	0.2121	85	3654	0.80225	264711	5512
+photo_placebo	flopo	FLOPO:0006397	sepal green	0.15803	0.14628	152	3532	0.27999	264711	5512
+photo_placebo	flopo	FLOPO:0001248	leaf erect	0.42494	0.24792	54	3685	0.086521	264711	5512
+photo_placebo	flopo	FLOPO:0992148	rhizome creeping	0.080439	0.10761	73	3303	0.45478	264711	5512
+photo_placebo	flopo	FLOPO:0009756	collective phyllome structure concave 3-D shape	-0.013413	0.1878	41	3725	0.94306	264711	5512
+photo_placebo	flopo	FLOPO:0993464	leaf lamina lobe length	0.070797	0.18679	78	2260	0.70467	264711	5512
+photo_placebo	flopo	FLOPO:0012833	shoot system increased size	0.090001	0.11646	98	3701	0.43965	264711	5512
+photo_placebo	flopo	FLOPO:0001126	pappus color	0.21551	0.13917	112	2225	0.12149	264711	5512
+photo_placebo	flopo	FLOPO:0023816	shoot system purple	0.199	0.18808	108	3698	0.29004	264711	5512
+photo_placebo	flopo	FLOPO:0000106	fruit position	-0.051832	0.10175	210	2926	0.61048	264711	5512
+photo_placebo	flopo	FLOPO:0992550	petiole winged	0.073303	0.14542	135	3608	0.6142	264711	5512
+photo_placebo	flopo	FLOPO:0993939	leaf green (ISCC-NBS level 2)	-0.020063	0.089332	167	3599	0.82229	264711	5512
+photo_placebo	flopo	FLOPO:0000298	calyx fused with	0.21977	0.24803	54	3629	0.37559	264711	5512
+photo_placebo	flopo	FLOPO:0000421	involucre diameter	0.15118	0.13337	276	2725	0.25699	264711	5512
+photo_placebo	flopo	FLOPO:0996046	ovary position	0.059442	0.20129	62	3621	0.76776	264711	5512
+photo_placebo	flopo	FLOPO:0001385	seed elliptic	-0.2848	0.17663	82	1646	0.10687	264711	5512
+photo_placebo	flopo	FLOPO:0001105	epidermis glabrous	-0.17225	0.26735	56	3721	0.51937	264711	5512
+photo_placebo	flopo	FLOPO:0992207	fruit beaked	-0.10993	0.11891	155	2980	0.3552	264711	5512
+photo_placebo	flopo	FLOPO:0004148	flower green	0.1111	0.21182	43	3641	0.59994	264711	5512
+photo_placebo	flopo	FLOPO:0000354	anther convex 3-D shape	0.18257	0.18342	46	3637	0.31956	264711	5512
+photo_placebo	flopo	FLOPO:0000292	peduncle glabrous	0.33133	0.17473	78	2920	0.057919	264711	5512
+photo_placebo	flopo	FLOPO:0013382	shoot system elliptic	-0.10381	0.17518	65	3733	0.55347	264711	5512
+photo_placebo	flopo	FLOPO:0992570	leaf lamina membranous	-0.1291	0.25928	49	3690	0.61854	264711	5512
+photo_placebo	flopo	FLOPO:0992575	leaf lamina scabrous	0.16264	0.36527	75	3664	0.65613	264711	5512
+photo_placebo	flopo	FLOPO:0992353	flower decreased size	0.16688	0.18873	78	3605	0.37659	264711	5512
+photo_placebo	flopo	FLOPO:0000890	bark grey	-0.10156	0.26958	40	3335	0.70636	264711	5512
+photo_placebo	flopo	FLOPO:0003331	stipule glabrous	-0.18002	0.3282	45	3694	0.58335	264711	5512
+photo_placebo	flopo	FLOPO:0002689	fruit black	-0.28764	0.18514	82	3053	0.12028	264711	5512
+photo_placebo	flopo	FLOPO:0002812	receptacle shape	0.042413	0.20315	47	2290	0.83463	264711	5512
+photo_placebo	flopo	FLOPO:0013324	leaflet pointed	-0.1932	0.20389	85	3655	0.34335	264711	5512
+photo_placebo	flopo	FLOPO:0007428	petal notched	0.045386	0.15411	119	3564	0.76838	264711	5512
+photo_placebo	flopo	FLOPO:0989064	leaf lamina adaxial epidermis glabrous	-0.17121	0.27227	55	3684	0.52946	264711	5512
+photo_placebo	flopo	FLOPO:0007118	flower texture	-0.16021	0.196	40	3645	0.41371	264711	5512
+photo_placebo	flopo	FLOPO:0993414	leaf spreading	-0.12002	0.17557	85	3654	0.49423	264711	5512
+photo_placebo	flopo	FLOPO:0002760	leaf concave 3-D shape	-0.024479	0.16671	80	3660	0.88326	264711	5512
+photo_placebo	flopo	FLOPO:0992151	rhizome decreased length	0.0016065	0.094019	114	3261	0.98637	264711	5512
+photo_placebo	flopo	FLOPO:0000704	tepal shape	-0.10706	0.31695	74	3609	0.73554	264711	5512
+photo_placebo	flopo	FLOPO:0004303	epidermis color	-0.017906	0.23827	88	3689	0.9401	264711	5512
+photo_placebo	flopo	FLOPO:0003181	style protruding	0.31496	0.18805	112	3571	0.093963	264711	5512
+photo_placebo	flopo	FLOPO:0021671	shoot system drooping	-0.065751	0.085904	171	3631	0.44403	264711	5512
+photo_placebo	flopo	FLOPO:0992258	seed prolate	0.94602	0.39865	63	1665	0.017643	264711	5512
+photo_placebo	flopo	FLOPO:0023923	inflorescence bract pilosity	0.27333	0.18987	99	2901	0.15	264711	5512
+photo_placebo	flopo	FLOPO:0013305	collective phyllome structure elliptic	-0.027908	0.10182	72	3705	0.78402	264711	5512
+photo_placebo	flopo	FLOPO:0002548	peduncle slender	0.35098	0.15082	55	2943	0.019959	264711	5512
+photo_placebo	flopo	FLOPO:0001618	corolla red	0.019569	0.2061	72	3611	0.92435	264711	5512
+photo_placebo	flopo	FLOPO:0012606	whole plant green	-0.22449	0.17317	89	3288	0.19485	264711	5512
+photo_placebo	flopo	FLOPO:0993147	sepal connate	0.25507	0.25005	48	3635	0.30769	264711	5512
+photo_placebo	flopo	FLOPO:0992392	stem puberulous	-0.10867	0.17202	114	3262	0.52759	264711	5512
+photo_placebo	flopo	FLOPO:0002662	leaf thickness	-0.0086663	0.19649	155	3611	0.96482	264711	5512
+photo_placebo	flopo	FLOPO:0001024	petiole thickness	0.017332	0.15889	49	3690	0.91313	264711	5512
+photo_placebo	flopo	FLOPO:0005795	leaflet oblong	-0.2203	0.20059	65	3674	0.2721	264711	5512
+photo_placebo	flopo	FLOPO:0000654	style exserted	0.31342	0.18876	111	3572	0.096837	264711	5512
+photo_placebo	flopo	FLOPO:0003133	seed structure	-0.12549	0.20657	86	1642	0.54352	264711	5512
+photo_placebo	flopo	FLOPO:0980908	nut fruit phenotype	-0.25581	0.15215	91	3045	0.092701	264711	5512
+photo_placebo	flopo	FLOPO:0006868	stem present	-0.27509	0.17446	136	3241	0.11484	264711	5512
+photo_placebo	flopo	FLOPO:0000924	inflorescence cylindrical	0.028502	0.15338	68	2931	0.85258	264711	5512
+photo_placebo	flopo	FLOPO:0989001	legume fruit present	0.1209	0.17109	105	3030	0.47976	264711	5512
+photo_placebo	flopo	FLOPO:0002643	stem smooth	-0.13925	0.24612	48	3327	0.57153	264711	5512
+photo_placebo	flopo	FLOPO:0993465	leaf lamina lobe width	-0.17953	0.15478	112	2226	0.24608	264711	5512
+photo_placebo	flopo	FLOPO:0014376	fruit tapered	0.015634	0.1327	123	3012	0.90622	264711	5512
+photo_placebo	flopo	FLOPO:0000148	leaf dentated	0.13531	0.15217	161	3585	0.37387	264711	5512
+photo_placebo	flopo	FLOPO:0000499	leaf glandular	0.40119	0.27037	51	3690	0.13786	264711	5512
+photo_placebo	flopo	FLOPO:0989031	stem ligneous	0.066265	0.24726	113	3264	0.7887	264711	5512
+photo_placebo	flopo	FLOPO:0000243	leaf flat	-0.1045	0.10673	71	3670	0.32754	264711	5512
+photo_placebo	flopo	FLOPO:0001418	anther sharpness	0.057623	0.27733	40	3644	0.8354	264711	5512
+photo_placebo	flopo	FLOPO:0992205	fruit obovoid	-0.65406	0.23291	77	3058	0.0049814	264711	5512
+photo_placebo	flopo	FLOPO:0021464	androecium attachment quality	0.22955	0.34641	44	3639	0.50755	264711	5512
+photo_placebo	flopo	FLOPO:0011993	shoot system spherical	0.13008	0.22264	60	3740	0.55904	264711	5512
+photo_placebo	flopo	FLOPO:0003664	fruit obtuse	0.122	0.20639	68	3067	0.55444	264711	5512
+photo_placebo	flopo	FLOPO:0992674	leaf glabrescent	0.21104	0.244	56	3683	0.38709	264711	5512
+photo_placebo	flopo	FLOPO:0006696	seed black	-0.090386	0.12636	134	1594	0.47441	264711	5512
+photo_placebo	flopo	FLOPO:0002759	leaf heart shaped	0.022792	0.1675	73	3666	0.89176	264711	5512
+photo_placebo	flopo	FLOPO:0001684	stamen color	0.32362	0.15936	138	3546	0.042285	264711	5512
+photo_placebo	flopo	FLOPO:0003978	calyx cylindrical	-0.14965	0.093279	134	3550	0.10864	264711	5512
+photo_placebo	flopo	FLOPO:0993895	leaflet acute (sensu botany)	-0.027273	0.33809	69	3670	0.93571	264711	5512
+photo_placebo	flopo	FLOPO:0992914	pedicel puberulous	-0.32602	0.2334	61	3314	0.16246	264711	5512
+photo_placebo	flopo	FLOPO:0007519	stalk increased thickness	-0.062527	0.14974	53	3744	0.67627	264711	5512
+photo_placebo	flopo	FLOPO:0005860	perianth size	0.308	0.25687	73	3616	0.23052	264711	5512
+photo_placebo	flopo	FLOPO:0989006	drupe fruit present	0.0041116	0.29707	55	3080	0.98896	264711	5512
+photo_placebo	flopo	FLOPO:0006466	stalk curvature	0.51755	0.33703	47	3750	0.12462	264711	5512
+photo_placebo	flopo	FLOPO:0001293	leaf attenuate	-0.42214	0.2294	55	3684	0.065741	264711	5512
+photo_placebo	flopo	FLOPO:0001587	bract subulate	-0.024772	0.21014	89	3650	0.90616	264711	5512
+photo_placebo	flopo	FLOPO:0002564	branch thickness	0.34954	0.37839	51	3324	0.35561	264711	5512
+photo_placebo	flopo	FLOPO:0993122	root fibrous-rooted	0.14829	0.092595	367	747	0.10926	264711	5512
+photo_placebo	flopo	FLOPO:0005767	whole plant evergreen (plant)	-0.12582	0.22823	79	3295	0.58143	264711	5512
+photo_placebo	flopo	FLOPO:0993876	leaf lamina decreased size	0.090196	0.20196	104	3636	0.65516	264711	5512
+photo_placebo	flopo	FLOPO:0002677	petal purple	-0.28963	0.11494	129	3605	0.011744	264711	5512
+photo_placebo	flopo	FLOPO:0015939	branch increased size	-0.031066	0.25614	62	3313	0.90346	264711	5512
+photo_placebo	flopo	FLOPO:0000056	keel phenotype	-0.073063	0.24033	56	3627	0.76112	264711	5512
+photo_placebo	flopo	FLOPO:0003078	seed reflectivity	-0.032691	0.15524	103	1625	0.83322	264711	5512
+photo_placebo	flopo	FLOPO:0003077	seed glistening	-0.032691	0.15524	103	1625	0.83322	264711	5512
+photo_placebo	flopo	FLOPO:0992529	involucre campanulate	0.067521	0.12777	147	2851	0.59718	264711	5512
+photo_placebo	flopo	FLOPO:0001097	collective phyllome structure spatial pattern	-0.46552	0.25711	57	3713	0.070201	264711	5512
+photo_placebo	flopo	FLOPO:0993505	achene fruit width	-0.024311	0.16277	85	3050	0.88127	264711	5512
+photo_placebo	flopo	FLOPO:0992342	flower axillary	0.051103	0.22038	53	3630	0.81662	264711	5512
+photo_placebo	flopo	FLOPO:0005586	petal emarginate	0.077061	0.17094	73	3610	0.65213	264711	5512
+photo_placebo	flopo	FLOPO:0000896	stipule structure	-0.24422	0.18176	75	3664	0.17905	264711	5512
+photo_placebo	flopo	FLOPO:0007221	rhizome increased size	0.043389	0.10887	158	3219	0.69025	264711	5512
+photo_placebo	flopo	FLOPO:0005607	thorn shape	0.28775	0.33633	75	3300	0.39225	264711	5512
+photo_placebo	flopo	FLOPO:0001307	portion of secretory tissue shape	0.11894	0.45949	58	3529	0.79575	264711	5512
+photo_placebo	flopo	FLOPO:0001205	whole plant length	0.46098	0.31574	68	3306	0.1443	264711	5512
+photo_placebo	flopo	FLOPO:0002115	nectary phenotype	-0.15719	0.23136	77	3297	0.49689	264711	5512
+photo_placebo	flopo	FLOPO:0993216	inflorescence capitate	0.55548	0.5342	60	2939	0.29842	264711	5512
+photo_placebo	flopo	FLOPO:0003018	rhizome thickness	0.041174	0.11459	144	3233	0.71937	264711	5512
+photo_placebo	flopo	FLOPO:0002287	rhizome structure	-0.0054459	0.13824	120	3255	0.96858	264711	5512
+photo_placebo	flopo	FLOPO:0003966	collective phyllome structure circular	0.047154	0.15765	46	3731	0.76486	264711	5512
+photo_placebo	flopo	FLOPO:0992554	petiole puberulous	0.12517	0.34821	45	3694	0.71925	264711	5512
+photo_placebo	flopo	FLOPO:0005785	petal orbicular	0.040893	0.19722	47	3636	0.83574	264711	5512
+photo_placebo	flopo	FLOPO:0994061	capitulum inflorescence present	0.16741	0.16126	85	2915	0.2992	264711	5512
+photo_placebo	flopo	FLOPO:0011105	stipule color	0.12137	0.18499	79	3660	0.51176	264711	5512
+photo_placebo	flopo	FLOPO:0001907	leaf composition	-0.18114	0.21967	86	3655	0.4096	264711	5512
+photo_placebo	flopo	FLOPO:0006089	stem quadrangular	-0.39291	0.12694	79	3297	0.0019663	264711	5512
+photo_placebo	flopo	FLOPO:0008448	lamina glandular	-0.036117	0.31287	76	3689	0.9081	264711	5512
+photo_placebo	flopo	FLOPO:0001028	stamen position	0.48235	0.37101	42	3641	0.19357	264711	5512
+photo_placebo	flopo	FLOPO:0992918	pedicel decreased length	0.18678	0.15446	93	3282	0.22656	264711	5512
+photo_placebo	flopo	FLOPO:0993224	inflorescence corymb-like	-0.033935	0.14583	167	2831	0.81599	264711	5512
+photo_placebo	flopo	FLOPO:0001451	stem grooved	-0.017395	0.18372	68	3308	0.92457	264711	5512
+photo_placebo	flopo	FLOPO:0000385	bark smooth	0.23454	0.447	63	3312	0.59979	264711	5512
+photo_placebo	flopo	FLOPO:0000807	disk flower phenotype	0.052718	0.11669	297	3386	0.65143	264711	5512
+photo_placebo	flopo	FLOPO:0000428	leaflet triangular	-0.037809	0.18971	68	3671	0.84203	264711	5512
+photo_placebo	flopo	FLOPO:0993765	stem ascending	-0.11545	0.15056	117	3262	0.44321	264711	5512
+photo_placebo	flopo	FLOPO:0011471	arilloid phenotype	0.35395	0.57926	42	1686	0.54117	264711	5512
+photo_placebo	flopo	FLOPO:0002904	seed coat phenotype	0.12046	0.23612	94	1634	0.60993	264711	5512
+photo_placebo	flopo	FLOPO:0992571	leaf lamina puberulous	0.049806	0.2165	87	3652	0.81805	264711	5512
+photo_placebo	flopo	FLOPO:0992385	stem leafy	-0.43636	0.13536	86	3295	0.0012649	264711	5512
+photo_placebo	flopo	FLOPO:0993194	involucral bract length	-0.18136	0.32763	121	2877	0.57989	264711	5512
+photo_placebo	flopo	FLOPO:0000812	fruit linear	0.052873	0.19465	105	3030	0.7859	264711	5512
+photo_placebo	flopo	FLOPO:0004984	leaflet structure	0.15378	0.12677	75	3664	0.2251	264711	5512
+photo_placebo	flopo	FLOPO:0000628	involucre convex 3-D shape	0.10212	0.17676	136	2862	0.56343	264711	5512
+photo_placebo	flopo	FLOPO:0992580	leaf lamina glandular	-0.037094	0.31271	76	3663	0.90558	264711	5512
+photo_placebo	flopo	FLOPO:0002103	fruit composition	-0.10445	0.13299	111	3025	0.43222	264711	5512
+photo_placebo	flopo	FLOPO:0001063	fruit yellow	-0.27908	0.2342	53	3082	0.23341	264711	5512
+photo_placebo	flopo	FLOPO:0007032	collective phyllome structure sharpness	0.017405	0.13018	101	3667	0.89364	264711	5512
+photo_placebo	flopo	FLOPO:0020984	whole plant slender	-0.24966	0.14041	62	3313	0.0754	264711	5512
+photo_placebo	flopo	FLOPO:0001838	perianth color	0.22591	0.24921	66	3620	0.36468	264711	5512
+photo_placebo	flopo	FLOPO:0002018	collective phyllome structure position	-0.18598	0.17953	115	3651	0.30025	264711	5512
+photo_placebo	flopo	FLOPO:0000168	stipule subulate	0.73917	0.17305	46	3693	1.9411e-05	264711	5512
+photo_placebo	flopo	FLOPO:0000406	lamina convex 3-D shape	0.39924	0.34923	56	3711	0.25296	264711	5512
+photo_placebo	flopo	FLOPO:0000405	lamina obovate	0.38468	0.35058	54	3713	0.27253	264711	5512
+photo_placebo	flopo	FLOPO:0992560	petiole decreased length	0.0089872	0.16351	134	3607	0.95617	264711	5512
+photo_placebo	flopo	FLOPO:0001272	fruit thickness	0.17197	0.25685	77	3058	0.50315	264711	5512
+photo_placebo	flopo	FLOPO:0000300	petal lanceolate	-0.17822	0.18514	78	3605	0.33575	264711	5512
+photo_placebo	flopo	FLOPO:0002120	peduncle erect	0.21868	0.15756	67	2931	0.16517	264711	5512
+photo_placebo	flopo	FLOPO:0001125	pappus white	0.1658	0.14197	87	2250	0.24287	264711	5512
+photo_placebo	flopo	FLOPO:0007041	stipule amount	0.12228	0.28047	54	3686	0.66285	264711	5512
+photo_placebo	flopo	FLOPO:0003379	leaflet cuneate	-0.030248	0.18915	66	3673	0.87295	264711	5512
+photo_placebo	flopo	FLOPO:0015402	shoot system condensed	0.0168	0.12616	71	3725	0.89407	264711	5512
+photo_placebo	flopo	FLOPO:0980675	fruit sessile (sensu botany)	-0.063942	0.19988	62	3073	0.74904	264711	5512
+photo_placebo	flopo	FLOPO:0001499	style slender	-0.1196	0.15301	69	3614	0.43443	264711	5512
+photo_placebo	flopo	FLOPO:0012046	peduncle increased size	0.090311	0.1966	72	2926	0.64598	264711	5512
+photo_placebo	flopo	FLOPO:0003132	seed condensed	-0.38018	0.27703	61	1667	0.16996	264711	5512
+photo_placebo	flopo	FLOPO:0006330	tepal amount	0.30007	0.19962	58	3626	0.13278	264711	5512
+photo_placebo	flopo	FLOPO:0001220	flower purple	0.21482	0.20054	90	3601	0.28407	264711	5512
+photo_placebo	flopo	FLOPO:0021610	prophyll lanceolate	-0.42619	0.24451	69	3670	0.08132	264711	5512
+photo_placebo	flopo	FLOPO:0006234	lamina dark green	-0.066872	0.23568	73	3693	0.77661	264711	5512
+photo_placebo	flopo	FLOPO:0004642	leaflet color	0.22545	0.15764	87	3652	0.15269	264711	5512
+photo_placebo	flopo	FLOPO:0002730	bracteole lanceolate	-0.42619	0.24451	69	3670	0.08132	264711	5512
+photo_placebo	flopo	FLOPO:0007136	disk flower amount	0.03851	0.12756	280	3403	0.76273	264711	5512
+photo_placebo	flopo	FLOPO:0012954	epidermis green	0.0070022	0.24274	71	3694	0.97699	264711	5512
+photo_placebo	flopo	FLOPO:0014932	shoot system circular	-0.08767	0.18236	57	3741	0.63068	264711	5512
+photo_placebo	flopo	FLOPO:0001305	leaf lamina convex 3-D shape	0.34158	0.34637	54	3687	0.32405	264711	5512
+photo_placebo	flopo	FLOPO:0015065	root increased size	-0.049199	0.10506	204	910	0.63956	264711	5512
+photo_placebo	flopo	FLOPO:0007098	stem ridged	-0.11288	0.16763	80	3295	0.50069	264711	5512
+photo_placebo	flopo	FLOPO:0005399	leaf lamina obovate	0.32623	0.34773	52	3689	0.34816	264711	5512
+photo_placebo	flopo	FLOPO:0001836	fruit spatial pattern	-0.30444	0.28234	49	3086	0.28091	264711	5512
+photo_placebo	flopo	FLOPO:0003964	leaflet attachment quality	0.16905	0.1255	74	3665	0.17796	264711	5512
+photo_placebo	flopo	FLOPO:0013594	leaf lamina dark green	-0.069213	0.23595	73	3667	0.76926	264711	5512
+photo_placebo	flopo	FLOPO:0989070	leaf adaxial epidermis green	0.0060757	0.24261	71	3668	0.98002	264711	5512
+photo_placebo	flopo	FLOPO:0001023	petiole increased thickness	-0.030208	0.15399	44	3695	0.84448	264711	5512
+photo_placebo	flopo	FLOPO:0001857	leaf reflectivity	-0.24768	0.25464	57	3684	0.33072	264711	5512
+photo_placebo	flopo	FLOPO:0001856	leaf glistening	-0.24768	0.25464	57	3684	0.33072	264711	5512
+photo_placebo	flopo	FLOPO:0002563	branch increased thickness	0.36973	0.40058	47	3328	0.35602	264711	5512
+photo_placebo	flopo	FLOPO:0000733	seed pilosity	-0.26566	0.27192	72	1656	0.32858	264711	5512
+photo_placebo	flopo	FLOPO:0006465	stalk flattened	0.41336	0.3436	40	3757	0.22897	264711	5512
+photo_placebo	flopo	FLOPO:0000145	flower convex 3-D shape	-0.050212	0.14633	91	3593	0.73148	264711	5512
+photo_placebo	flopo	FLOPO:0009856	trichome color	-0.43521	0.28881	45	1763	0.13184	264711	5512
+photo_placebo	flopo	FLOPO:0992657	leaf clasping	0.19699	0.22181	123	3619	0.37449	264711	5512
+photo_placebo	flopo	FLOPO:0000233	sepal erect	0.024441	0.11538	78	3605	0.83224	264711	5512
+photo_placebo	flopo	FLOPO:0989003	whole plant deciduous (plant)	0.50515	0.29768	98	3277	0.089708	264711	5512
+photo_placebo	flopo	FLOPO:0005608	stem unbranched	0.0046408	0.091196	156	3227	0.95941	264711	5512
+photo_placebo	flopo	FLOPO:0004993	seed concave 3-D shape	-0.097473	0.10614	106	1622	0.35843	264711	5512
+photo_placebo	flopo	FLOPO:0989307	schizocarp fruit phenotype	-0.17905	0.12608	91	3044	0.15557	264711	5512
+photo_placebo	flopo	FLOPO:0993912	primary root present	0.036711	0.10376	350	765	0.72349	264711	5512
+photo_placebo	flopo	FLOPO:0016172	primary root phenotype	0.036711	0.10376	350	765	0.72349	264711	5512
+photo_placebo	flopo	FLOPO:0002307	stem tomentose	0.70927	0.42995	61	3314	0.099015	264711	5512
+photo_placebo	flopo	FLOPO:0006467	stem aggregated	-0.15478	0.16874	82	3293	0.35899	264711	5512
+photo_placebo	flopo	FLOPO:0004382	rhizome increased thickness	-0.014633	0.11584	128	3249	0.89947	264711	5512
+photo_placebo	flopo	FLOPO:0018067	shoot system obtuse	-0.067691	0.18819	55	3743	0.71907	264711	5512
+photo_placebo	flopo	FLOPO:0992402	stem decreased size	0.22592	0.35028	57	3318	0.51894	264711	5512
+photo_placebo	flopo	FLOPO:0001917	stem glandular	-0.029395	0.14555	108	3271	0.83995	264711	5512
+photo_placebo	flopo	FLOPO:0014540	collective phyllome structure obtuse	-0.028547	0.14997	42	3735	0.84903	264711	5512
+photo_placebo	flopo	FLOPO:0020817	stem width	-0.27561	0.28033	49	3327	0.32553	264711	5512
+photo_placebo	flopo	FLOPO:0003996	perianth length	0.35955	0.26506	66	3623	0.17495	264711	5512
+photo_placebo	flopo	FLOPO:0004096	fruit rough	-0.36588	0.23118	67	3069	0.11351	264711	5512
+photo_placebo	flopo	FLOPO:0021952	shoot system closure	0.10701	0.14038	115	3683	0.44589	264711	5512
+photo_placebo	flopo	FLOPO:0001659	flower pink	0.17289	0.18755	64	3624	0.3566	264711	5512
+photo_placebo	flopo	FLOPO:0022859	short shoot shape	-0.32735	0.19178	49	3327	0.087838	264711	5512
+photo_placebo	flopo	FLOPO:0003904	leaf rough	0.12652	0.23498	87	3653	0.59027	264711	5512
+photo_placebo	flopo	FLOPO:0000218	corolla pink	-0.2834	0.23143	76	3610	0.22073	264711	5512
+photo_placebo	flopo	FLOPO:0021951	shoot system open	0.10701	0.14038	115	3683	0.44589	264711	5512
+photo_placebo	flopo	FLOPO:0004889	petal triangular	0.45493	0.42934	70	3613	0.28932	264711	5512
+photo_placebo	flopo	FLOPO:0993663	shoot system spreading	-0.099602	0.22468	46	3753	0.65754	264711	5512
+photo_placebo	flopo	FLOPO:0013509	lamina tomentose	0.81757	0.36544	54	3713	0.025274	264711	5512
+photo_placebo	flopo	FLOPO:0004951	portion of secretory tissue length	-0.43581	0.17416	41	3546	0.012338	264711	5512
+photo_placebo	flopo	FLOPO:0980857	mericarp phenotype	-0.21234	0.15635	81	3054	0.17444	264711	5512
+photo_placebo	flopo	FLOPO:0017107	carpel morphology	0.016423	0.1672	54	3629	0.92175	264711	5512
+photo_placebo	flopo	FLOPO:0001018	stolon phenotype	-0.042662	0.14475	77	3298	0.7682	264711	5512
+photo_placebo	flopo	FLOPO:0013654	fruit increased size	-0.12898	0.27303	72	3064	0.63664	264711	5512
+photo_placebo	flopo	FLOPO:0004304	corolla elliptic	0.24083	0.19946	52	3632	0.22728	264711	5512
+photo_placebo	flopo	FLOPO:0000723	lamina oblanceolate	0.047482	0.21815	92	3673	0.8277	264711	5512
+photo_placebo	flopo	FLOPO:0993641	fruit decreased size	0.23926	0.15743	91	3045	0.12856	264711	5512
+photo_placebo	flopo	FLOPO:0005511	calyx structure, cavities	-0.20462	0.091358	113	3571	0.025103	264711	5512
+photo_placebo	flopo	FLOPO:0015582	shoot system curvature	0.20872	0.20784	71	3730	0.31526	264711	5512
+photo_placebo	flopo	FLOPO:0993141	sepal spreading	-0.05277	0.10506	135	3549	0.61547	264711	5512
+photo_placebo	flopo	FLOPO:0005619	leaf surface feature shape	-0.16261	0.21868	54	3685	0.45712	264711	5512
+photo_placebo	flopo	FLOPO:0001241	style color	-0.10235	0.15086	127	3556	0.49752	264711	5512
+photo_placebo	flopo	FLOPO:0002809	style branchiness	-0.31804	0.13475	52	3631	0.018268	264711	5512
+photo_placebo	flopo	FLOPO:0006917	filament color	0.035762	0.10186	95	3588	0.72552	264711	5512
+photo_placebo	flopo	FLOPO:0001048	stamen hairy	0.40245	0.303	54	3629	0.18411	264711	5512
+photo_placebo	flopo	FLOPO:0003588	leaf lamina oblanceolate	0.044757	0.21847	92	3647	0.83767	264711	5512
+photo_placebo	flopo	FLOPO:0993340	involucre height	0.35546	0.16232	181	2817	0.028528	264711	5512
+photo_placebo	flopo	FLOPO:0013724	leaf lamina tomentose	0.81673	0.36516	54	3687	0.025308	264711	5512
+photo_placebo	flopo	FLOPO:0002446	lamina pinnate	0.41972	0.30705	48	3717	0.17165	264711	5512
+photo_placebo	flopo	FLOPO:0992421	inflorescence umbelliform	0.43853	0.28726	64	2934	0.12686	264711	5512
+photo_placebo	flopo	FLOPO:0020666	thorn amount	-0.29529	0.27172	72	3303	0.27715	264711	5512
+photo_placebo	flopo	FLOPO:0980853	leaflet sessile (sensu botany)	0.15536	0.12866	69	3670	0.22721	264711	5512
+photo_placebo	flopo	FLOPO:0992242	seed winged	-0.065264	0.17363	113	1615	0.70701	264711	5512
+photo_placebo	flopo	FLOPO:0004129	root thickness	-0.078756	0.12656	162	952	0.53374	264711	5512
+photo_placebo	flopo	FLOPO:0003732	style branched	-0.36138	0.1333	47	3636	0.0067086	264711	5512
+photo_placebo	flopo	FLOPO:0993798	bract scarious	-0.062258	0.21487	96	3643	0.77201	264711	5512
+photo_placebo	flopo	FLOPO:0993708	petal spreading	-0.067069	0.090558	126	3558	0.45892	264711	5512
+photo_placebo	flopo	FLOPO:0013842	rhizome ligneous	-0.063239	0.18734	58	3317	0.7357	264711	5512
+photo_placebo	flopo	FLOPO:0993699	sepal decreased size	-0.21531	0.11442	75	3608	0.059856	264711	5512
+photo_placebo	flopo	FLOPO:0989123	leaf lamina adaxial epidermis green	0.18356	0.35693	54	3685	0.60705	264711	5512
+photo_placebo	flopo	FLOPO:0014000	calyx hollow	-0.20926	0.09526	110	3574	0.02804	264711	5512
+photo_placebo	flopo	FLOPO:0000577	calyx tubular	-0.20926	0.09526	110	3574	0.02804	264711	5512
+photo_placebo	flopo	FLOPO:0007640	lamina smooth	-0.15515	0.16224	73	3692	0.33892	264711	5512
+photo_placebo	flopo	FLOPO:0011069	leaflet serrated	0.030536	0.11823	147	3599	0.79619	264711	5512
+photo_placebo	flopo	FLOPO:0018454	sepal shedability	0.2314	0.15693	65	3618	0.14032	264711	5512
+photo_placebo	flopo	FLOPO:0993843	plant ovary color	0.167	0.14862	55	3628	0.26115	264711	5512
+photo_placebo	flopo	FLOPO:0001190	style thickness	0.21729	0.20975	51	3632	0.30022	264711	5512
+photo_placebo	flopo	FLOPO:0004541	fruit reflectivity	-0.21792	0.17829	64	3071	0.22159	264711	5512
+photo_placebo	flopo	FLOPO:0023922	inflorescence bract glabrous	0.48673	0.24087	63	2937	0.043306	264711	5512
+photo_placebo	flopo	FLOPO:0004540	fruit glistening	-0.21792	0.17829	64	3071	0.22159	264711	5512
+photo_placebo	flopo	FLOPO:0004399	sepal subulate	-0.037394	0.15661	77	3606	0.81128	264711	5512
+photo_placebo	flopo	FLOPO:0001709	stipule acuminate	-0.023529	0.19738	55	3684	0.90511	264711	5512
+photo_placebo	flopo	FLOPO:0992268	stamen decreased length	0.15123	0.23347	61	3622	0.51715	264711	5512
+photo_placebo	flopo	FLOPO:0021773	valve morphology	0.44972	0.34312	61	3395	0.18996	264711	5512
+photo_placebo	flopo	FLOPO:0019769	tepal width	-0.15414	0.16889	43	3640	0.36142	264711	5512
+photo_placebo	flopo	FLOPO:0021533	nectary morphology	-0.41734	0.22729	61	3313	0.066329	264711	5512
+photo_placebo	flopo	FLOPO:0001661	hypanthium glabrous	-0.0049013	0.18727	59	2278	0.97912	264711	5512
+photo_placebo	flopo	FLOPO:0005949	hypanthium hairy	-0.40977	0.15266	66	2271	0.0072704	264711	5512
+photo_placebo	flopo	FLOPO:0980841	leaf lamina smooth	-0.15523	0.16212	73	3666	0.33833	264711	5512
+photo_placebo	flopo	FLOPO:0993125	root ligneous	-0.43394	0.15894	123	991	0.0063288	264711	5512
+photo_placebo	flopo	FLOPO:0007766	fruit pointed	0.0059178	0.29503	63	3073	0.984	264711	5512
+photo_placebo	flopo	FLOPO:0017957	seed dark brown	0.091095	0.1479	94	1634	0.53794	264711	5512
+photo_placebo	flopo	FLOPO:0001250	petal structure	0.02071	0.18117	49	3634	0.90899	264711	5512
+photo_placebo	flopo	FLOPO:0003392	flower cylindrical	-0.050462	0.15307	80	3604	0.74165	264711	5512
+photo_placebo	flopo	FLOPO:0000060	petal pink	0.081596	0.13583	107	3577	0.54802	264711	5512
+photo_placebo	flopo	FLOPO:0002933	stalk increased length	0.12936	0.12578	104	3694	0.30371	264711	5512
+photo_placebo	flopo	FLOPO:0013007	stipule pointed	-0.31368	0.14694	56	3683	0.03278	264711	5512
+photo_placebo	flopo	FLOPO:0989016	leaf deciduous (generic)	0.2417	0.15713	123	3616	0.12398	264711	5512
+photo_placebo	flopo	FLOPO:0000360	inflorescence spherical	0.11352	0.24897	50	2950	0.64841	264711	5512
+photo_placebo	flopo	FLOPO:0010836	gynoecium attachment quality	-0.13086	0.24896	49	3634	0.59915	264711	5512
+photo_placebo	flopo	FLOPO:0009325	root length	0.050807	0.12242	92	1022	0.67812	264711	5512
+photo_placebo	flopo	FLOPO:0019092	petal red	-0.27488	0.25507	57	3626	0.28119	264711	5512
+photo_placebo	flopo	FLOPO:0003767	seed circular	-0.64149	0.20865	51	1677	0.0021087	264711	5512
+photo_placebo	flopo	FLOPO:0000745	peduncle thickness	-0.13745	0.15853	46	2952	0.38592	264711	5512
+photo_placebo	flopo	FLOPO:0992430	inflorescence decreased length	0.15424	0.17534	51	2949	0.37906	264711	5512
+photo_placebo	flopo	FLOPO:0021442	seed present	-0.20265	0.18171	53	1676	0.26475	264711	5512
+photo_placebo	flopo	FLOPO:0001362	petal spatulate	0.23353	0.19072	65	3618	0.22076	264711	5512
+photo_placebo	flopo	FLOPO:0992141	bark exfoliating	-0.17052	0.46534	43	3332	0.71404	264711	5512
+photo_placebo	flopo	FLOPO:0993772	stem caespitose	-0.15782	0.19526	47	3328	0.41895	264711	5512
+photo_placebo	flopo	FLOPO:0003477	stigma color	-0.00077984	0.12144	71	3612	0.99488	264711	5512
+photo_placebo	flopo	FLOPO:0007159	peduncle amount	-0.03604	0.1456	99	2900	0.8045	264711	5512
+photo_placebo	flopo	FLOPO:0993962	branch spreading	-0.25588	0.22718	45	3331	0.26003	264711	5512
+photo_placebo	flopo	FLOPO:0003505	inflorescence drooping	0.066863	0.1715	71	2930	0.69663	264711	5512
+photo_placebo	flopo	FLOPO:0000566	leaf oblanceolate	0.22586	0.19692	85	3654	0.2514	264711	5512
+photo_placebo	flopo	FLOPO:0003765	inflorescence closure	0.12137	0.17026	104	2894	0.47592	264711	5512
+photo_placebo	flopo	FLOPO:0003764	inflorescence open	0.12137	0.17026	104	2894	0.47592	264711	5512
+photo_placebo	flopo	FLOPO:0992894	achene fruit color	-0.27684	0.23176	56	3079	0.23229	264711	5512
+photo_placebo	flopo	FLOPO:0001201	petal oblanceolate	-0.15341	0.17175	83	3600	0.37175	264711	5512
+photo_placebo	flopo	FLOPO:0001497	inflorescence condensed	0.017475	0.1313	64	2935	0.89412	264711	5512
+photo_placebo	flopo	FLOPO:0002102	fruit fleshy	-0.03808	0.13412	102	3034	0.77647	264711	5512
+photo_placebo	flopo	FLOPO:0989028	leaf margin dentated	-0.09662	0.22177	57	3682	0.66308	264711	5512
+photo_placebo	flopo	FLOPO:0000762	stipule ovate	-0.010938	0.17261	46	3693	0.94947	264711	5512
+photo_placebo	flopo	FLOPO:0992577	leaf lamina decreased thickness	-0.062427	0.20233	71	3668	0.75767	264711	5512
+photo_placebo	flopo	FLOPO:0993934	leaf ascending	-0.47257	0.35398	72	3667	0.18187	264711	5512
+photo_placebo	flopo	FLOPO:0004128	root increased thickness	-0.083515	0.12677	156	958	0.51003	264711	5512
+photo_placebo	flopo	FLOPO:0001624	bract glandular	0.2955	0.20021	61	3678	0.13996	264711	5512
+photo_placebo	flopo	FLOPO:0004992	seed reniform	-0.085662	0.10706	103	1625	0.42364	264711	5512
+photo_placebo	flopo	FLOPO:0008272	sepal bent	-0.24603	0.13925	94	3590	0.077262	264711	5512
+photo_placebo	flopo	FLOPO:0993350	leaf lamina pinnate	0.41711	0.30705	48	3691	0.17431	264711	5512
+photo_placebo	flopo	FLOPO:0993889	stipule acute (sensu botany)	-0.32497	0.14921	53	3686	0.029416	264711	5512
+photo_placebo	flopo	FLOPO:0001189	style increased thickness	0.31987	0.20147	49	3634	0.11237	264711	5512
+photo_placebo	flopo	FLOPO:0992216	fruit puberulous	-0.11574	0.21608	62	3073	0.59222	264711	5512
+photo_placebo	flopo	FLOPO:0993139	sepal reflexed	-0.24603	0.13925	94	3590	0.077262	264711	5512
+photo_placebo	flopo	FLOPO:0004493	seed rough	0.16056	0.25403	82	1646	0.52736	264711	5512
+photo_placebo	flopo	FLOPO:0000581	corolla sharpness	-0.0046293	0.1329	74	3610	0.97221	264711	5512
+photo_placebo	flopo	FLOPO:0006923	sepal white	0.14052	0.15871	61	3622	0.37593	264711	5512
+photo_placebo	flopo	FLOPO:0019766	valve amount	-0.4616	0.18293	42	3414	0.011623	264711	5512
+photo_placebo	flopo	FLOPO:0992603	leaflet mucronate	-0.24699	0.17636	45	3695	0.16135	264711	5512
+photo_placebo	flopo	FLOPO:0009150	flower structure, cavities	-0.08379	0.16529	72	3612	0.61221	264711	5512
+photo_placebo	flopo	FLOPO:0008153	collective phyllome structure oblong	-0.25617	0.20298	41	3725	0.20693	264711	5512
+photo_placebo	flopo	FLOPO:0007599	flower red	0.037352	0.17041	41	3646	0.82651	264711	5512
+photo_placebo	flopo	FLOPO:0002313	stem furrowed	0.070572	0.22328	40	3335	0.75195	264711	5512
+photo_placebo	flopo	FLOPO:0004570	sepal glandular	0.0008025	0.11581	52	3631	0.99447	264711	5512
+photo_placebo	flopo	FLOPO:0001516	flower tubular	-0.08379	0.16529	72	3612	0.61221	264711	5512
+photo_placebo	flopo	FLOPO:0001483	inflorescence increased size	0.21013	0.19968	59	2939	0.29265	264711	5512
+photo_placebo	flopo	FLOPO:0000063	fruit surface feature shape	-0.22083	0.28142	63	3073	0.43263	264711	5512
+photo_placebo	flopo	FLOPO:0002352	fruit concavity	1.2933	0.33891	50	3085	0.00013569	264711	5512
+photo_placebo	flopo	FLOPO:0000220	flower female	0.23403	0.13975	52	3632	0.094003	264711	5512
+photo_placebo	flopo	FLOPO:0013426	stem surface feature shape	0.1207	0.2291	50	3327	0.59832	264711	5512
+photo_placebo	flopo	FLOPO:0002979	leaf increased thickness	0.073946	0.30914	83	3656	0.81095	264711	5512
+photo_placebo	flopo	FLOPO:0992679	leaf scabrous	0.05792	0.30529	69	3670	0.84953	264711	5512
+photo_placebo	flopo	FLOPO:0002543	leaflet ovate	0.098362	0.16214	52	3690	0.54408	264711	5512
+photo_placebo	flopo	FLOPO:0004693	petal curvature	-0.022726	0.16621	81	3602	0.89125	264711	5512
+photo_placebo	flopo	FLOPO:0001148	petal erect	-0.086404	0.17589	84	3599	0.62325	264711	5512
+photo_placebo	flopo	FLOPO:0000384	corolla position	-0.12204	0.19107	77	3606	0.523	264711	5512
+photo_placebo	flopo	FLOPO:0010322	collective phyllome structure curvature	0.093606	0.17973	50	3718	0.6025	264711	5512
+photo_placebo	flopo	FLOPO:0000907	anther linear	-0.042022	0.22312	43	3640	0.85061	264711	5512
+photo_placebo	flopo	FLOPO:0015792	stalk amount	-0.21033	0.27535	65	3734	0.44496	264711	5512
+photo_placebo	flopo	FLOPO:0003354	inflorescence slender	0.18052	0.2564	44	2956	0.48139	264711	5512
+photo_placebo	flopo	FLOPO:0004038	leaf flexibility	-0.43161	0.17807	47	3694	0.015358	264711	5512
+photo_placebo	flopo	FLOPO:0993272	anther ovate	0.48776	0.35647	53	3630	0.17121	264711	5512
+photo_placebo	flopo	FLOPO:0993352	leaf lamina increased thickness	-0.26604	0.25306	61	3678	0.29312	264711	5512
+photo_placebo	flopo	FLOPO:0992294	petal decreased size	-0.15991	0.11307	63	3620	0.15728	264711	5512
+photo_placebo	flopo	FLOPO:0992393	stem hirsute	-0.15767	0.1317	75	3301	0.23125	264711	5512
+photo_placebo	flopo	FLOPO:0000278	inflorescence 2-D shape	0.43803	0.1743	40	2960	0.011968	264711	5512
+photo_placebo	flopo	FLOPO:0002388	leaflet linear	-0.1139	0.11313	51	3689	0.31401	264711	5512
+photo_placebo	flopo	FLOPO:0001906	leaf fleshy	-0.26811	0.26499	57	3683	0.31164	264711	5512
+photo_placebo	flopo	FLOPO:0000197	stem angular	-0.0094444	0.1357	48	3329	0.94451	264711	5512
+photo_placebo	flopo	FLOPO:0004086	fruit curved	0.040984	0.22118	68	3067	0.853	264711	5512
+photo_placebo	flopo	FLOPO:0002111	stem white	0.129	0.16611	58	3317	0.43741	264711	5512
+photo_placebo	flopo	FLOPO:0992685	leaf ciliated	0.083612	0.16406	67	3674	0.6103	264711	5512
+photo_placebo	flopo	FLOPO:0000525	corolla blue	0.078882	0.20693	85	3602	0.70306	264711	5512
+photo_placebo	flopo	FLOPO:0993428	leaf non-deciduous (any body part)	-0.17466	0.15345	124	3615	0.25505	264711	5512
+photo_placebo	flopo	FLOPO:0993961	branch ascending	0.2277	0.21041	66	3309	0.27918	264711	5512
+photo_placebo	flopo	FLOPO:0993591	stolon present	0.040508	0.19454	57	3318	0.83505	264711	5512
+photo_placebo	flopo	FLOPO:0992401	stem decreased length	0.04961	0.34786	47	3328	0.8866	264711	5512
+photo_placebo	flopo	FLOPO:0980922	achene fruit glabrous	-0.30449	0.31925	76	3059	0.34019	264711	5512
+photo_placebo	flopo	FLOPO:0000744	peduncle increased thickness	-0.13518	0.15801	45	2953	0.39228	264711	5512
+photo_placebo	flopo	FLOPO:0993325	style free	0.15539	0.27785	40	3643	0.57597	264711	5512
+photo_placebo	flopo	FLOPO:0015264	stem spiny	0.1207	0.2291	50	3327	0.59832	264711	5512
+photo_placebo	flopo	FLOPO:0006226	style split	-0.073029	0.13277	43	3640	0.5823	264711	5512
+photo_placebo	flopo	FLOPO:0002002	leaf smooth	-0.13356	0.086269	132	3607	0.12157	264711	5512
+photo_placebo	flopo	FLOPO:0009010	lamina structure	0.0031994	0.2122	57	3711	0.98797	264711	5512
+photo_placebo	flopo	FLOPO:0980613	whole plant width	-0.39495	0.30954	87	3287	0.20198	264711	5512
+photo_placebo	flopo	FLOPO:0007606	calyx green	0.044722	0.13833	131	3552	0.74646	264711	5512
+photo_placebo	flopo	FLOPO:0004019	stem decumbent	-0.062002	0.23791	89	3287	0.79439	264711	5512
+photo_placebo	flopo	FLOPO:0001119	hypanthium convex 3-D shape	0.38904	0.24484	51	2286	0.11208	264711	5512
+photo_placebo	flopo	FLOPO:0002312	fruit grooved	-0.41981	0.21852	51	3084	0.054716	264711	5512
+photo_placebo	flopo	FLOPO:0009251	gynoecium fused with	0.057275	0.23661	65	3618	0.80873	264711	5512
+photo_placebo	flopo	FLOPO:0005674	petal green	-0.2845	0.15715	40	3643	0.070236	264711	5512
+photo_placebo	flopo	FLOPO:0007890	root diameter	-0.019502	0.15202	54	1060	0.89792	264711	5512
+photo_placebo	flopo	FLOPO:0992808	leaf lamina lobe obtuse	0.13972	0.20629	45	2292	0.4982	264711	5512
+photo_placebo	flopo	FLOPO:0993820	corolla yellow (ISCC-NBS level 2)	0.59078	0.3127	58	3625	0.05885	264711	5512
+photo_placebo	flopo	FLOPO:0993369	stipule ciliated	-0.23714	0.2355	46	3693	0.31397	264711	5512
+photo_placebo	flopo	FLOPO:0005020	tepal color	-0.017254	0.1397	41	3644	0.90171	264711	5512
+photo_placebo	flopo	FLOPO:0989010	achene fruit present	0.10874	0.094251	198	2937	0.24863	264711	5512
+photo_placebo	flopo	FLOPO:0993640	fruit acute (sensu botany)	0.32537	0.38096	51	3085	0.39307	264711	5512
+photo_placebo	flopo	FLOPO:0992293	petal increased size	0.042543	0.12549	71	3612	0.7346	264711	5512
+photo_placebo	flopo	FLOPO:0993328	style non-deciduous (any body part)	-0.075418	0.10868	48	3635	0.4877	264711	5512
+photo_placebo	flopo	FLOPO:0014274	stem bent	0.15804	0.21884	57	3318	0.47018	264711	5512
+photo_placebo	flopo	FLOPO:0016294	petal bent	-0.13115	0.16066	53	3631	0.41432	264711	5512
+photo_placebo	flopo	FLOPO:0002725	bract white	0.16791	0.18224	45	3694	0.35688	264711	5512
+photo_placebo	flopo	FLOPO:0002374	fruit erect	0.023969	0.13147	143	2993	0.85533	264711	5512
+photo_placebo	flopo	FLOPO:0001210	fruit white	-0.34831	0.24107	50	3085	0.1485	264711	5512
+photo_placebo	flopo	FLOPO:0001082	leaflet lanceolate	0.028878	0.15965	45	3699	0.85645	264711	5512
+photo_placebo	flopo	FLOPO:0001756	pappus shape	-0.1361	0.18676	104	2234	0.46615	264711	5512
+photo_placebo	flopo	FLOPO:0000707	perianth shape	-0.41746	0.39085	45	3639	0.28548	264711	5512
+photo_placebo	flopo	FLOPO:0004692	petal curved	-0.095829	0.19981	65	3618	0.63151	264711	5512
+photo_placebo	flopo	FLOPO:0993561	whole plant spreading	0.37326	0.26482	59	3315	0.15868	264711	5512
+photo_placebo	flopo	FLOPO:0000521	flower erect	-0.077437	0.14218	122	3562	0.58599	264711	5512
+photo_placebo	flopo	FLOPO:0989297	follicle fruit phenotype	-0.34822	0.15077	52	3083	0.020907	264711	5512
+photo_placebo	flopo	FLOPO:0003395	fruit glandular	0.070894	0.36308	58	3077	0.84519	264711	5512
+photo_placebo	flopo	FLOPO:0007969	stalk linear	0.10135	0.25456	48	3749	0.69053	264711	5512
+photo_placebo	flopo	FLOPO:0002306	stem red	0.1772	0.27283	65	3310	0.51601	264711	5512
+photo_placebo	flopo	FLOPO:0992394	stem villous	-0.10282	0.15148	80	3296	0.49725	264711	5512
+photo_placebo	flopo	FLOPO:0001137	leaflet convex 3-D shape	-0.21675	0.11676	43	3697	0.063401	264711	5512
+photo_placebo	flopo	FLOPO:0006834	leaf lobed	0.19493	0.26113	56	3712	0.45538	264711	5512
+photo_placebo	flopo	FLOPO:0010082	leaf lamina structure	0.00046291	0.21246	57	3685	0.99826	264711	5512
+photo_placebo	flopo	FLOPO:0004747	lamina lobed	0.57446	0.22378	66	3699	0.010255	264711	5512
+photo_placebo	flopo	FLOPO:0003474	epidermis length	0.017886	0.17393	81	2873	0.9181	264711	5512
+photo_placebo	flopo	FLOPO:0021249	inflorescence height	0.033599	0.083115	80	2918	0.68603	264711	5512
+photo_placebo	flopo	FLOPO:0004945	pappus texture	0.016502	0.28524	62	2275	0.95387	264711	5512
+photo_placebo	flopo	FLOPO:0002260	fruit purple	0.30657	0.28807	43	3092	0.28723	264711	5512
+photo_placebo	flopo	FLOPO:0002255	bulb phenotype	0.10156	0.13396	148	3229	0.44838	264711	5512
+photo_placebo	flopo	FLOPO:0001136	leaflet obovate	-0.21675	0.11676	43	3697	0.063401	264711	5512
+photo_placebo	flopo	FLOPO:0002775	fruit spindle-shaped	-0.077581	0.14444	56	3079	0.59119	264711	5512
+photo_placebo	flopo	FLOPO:0992391	stem pilose	0.075665	0.23842	41	3334	0.75096	264711	5512
+photo_placebo	flopo	FLOPO:0023986	leaf lamina lobed	0.57122	0.2238	66	3673	0.010698	264711	5512
+photo_placebo	flopo	FLOPO:0992283	petal reflexed	-0.12373	0.15701	52	3632	0.43068	264711	5512
+photo_placebo	flopo	FLOPO:0005508	rhizome slender	0.028107	0.11783	82	3294	0.81147	264711	5512
+photo_placebo	flopo	FLOPO:0992399	stem ribbed	0.053427	0.33361	48	3327	0.87276	264711	5512
+photo_placebo	flopo	FLOPO:0001648	filament linear	0.11329	0.25399	48	3635	0.65557	264711	5512
+photo_placebo	flopo	FLOPO:0010352	leaflet green	0.21538	0.15869	71	3668	0.1747	264711	5512
+photo_placebo	flopo	FLOPO:0001700	fruit fusiform	0.01887	0.15814	52	3083	0.90502	264711	5512
+photo_placebo	flopo	FLOPO:0992568	leaf lamina pale green	0.20523	0.24864	64	3675	0.40914	264711	5512
+photo_placebo	flopo	FLOPO:0005930	seed concavity	0.28162	0.35976	49	1679	0.43375	264711	5512
+photo_placebo	flopo	FLOPO:0007957	fruit flat	0.24827	0.31334	44	3091	0.42817	264711	5512
+photo_placebo	flopo	FLOPO:0993324	style connate	0.1408	0.28556	52	3631	0.62196	264711	5512
+photo_placebo	flopo	FLOPO:0007589	seed red brown	0.40077	0.42502	57	1671	0.34571	264711	5512
+photo_placebo	flopo	FLOPO:0003276	seed hairy	-0.061007	0.35568	51	1677	0.86381	264711	5512
+photo_placebo	flopo	FLOPO:0992256	seed decreased size	0.0040468	0.16781	125	1604	0.98076	264711	5512
+photo_placebo	flopo	FLOPO:0993980	fruit locule amount	0.10487	0.12711	40	3095	0.40937	264711	5512
+photo_placebo	flopo	FLOPO:0009061	corolla fused with	-0.38592	0.26482	50	3633	0.14504	264711	5512
+photo_placebo	flopo	FLOPO:0010546	stem structure, cavities	0.03984	0.19128	58	3322	0.83501	264711	5512
+photo_placebo	flopo	FLOPO:0000638	fruit straight	0.74769	0.4391	47	3088	0.088608	264711	5512
+photo_placebo	flopo	FLOPO:0993709	petal yellow (ISCC-NBS level 2)	-0.24367	0.19843	61	3622	0.21944	264711	5512
+photo_placebo	flopo	FLOPO:0005242	sepal curvature	-0.10801	0.14352	49	3635	0.45169	264711	5512
+photo_placebo	flopo	FLOPO:0001219	rhizome color	0.20161	0.15113	49	3326	0.18219	264711	5512
+photo_placebo	flopo	FLOPO:0000810	stem purple	-0.16617	0.29686	50	3325	0.57565	264711	5512
+photo_placebo	flopo	FLOPO:0006044	collective phyllome structure erect	-0.38718	0.259	58	3708	0.13494	264711	5512
+photo_placebo	flopo	FLOPO:0980941	pedicel erect	0.3935	0.11622	54	3321	0.00070988	264711	5512
+photo_placebo	flopo	FLOPO:0010545	stem hollow	0.03984	0.19128	58	3322	0.83501	264711	5512
+photo_placebo	flopo	FLOPO:0022970	hypanthium width	-0.029526	0.26845	57	2280	0.91242	264711	5512
+photo_placebo	flopo	FLOPO:0003336	pollen phenotype	0.42217	0.29284	68	3306	0.1494	264711	5512
+photo_placebo	flopo	FLOPO:0002661	leaf decreased thickness	-0.08741	0.2172	72	3693	0.68736	264711	5512
+photo_placebo	flopo	FLOPO:0001672	stem composition	-0.00056225	0.23272	46	3329	0.99807	264711	5512
+photo_placebo	flopo	FLOPO:0014211	stalk white	0.071937	0.14044	49	3748	0.60849	264711	5512
+photo_placebo	flopo	FLOPO:0003340	petal spatial pattern	-0.15725	0.2346	47	3637	0.50267	264711	5512
+photo_placebo	flopo	FLOPO:0000120	branch erect	0.60249	0.45778	40	3335	0.18813	264711	5512
+photo_placebo	flopo	FLOPO:0992895	achene fruit hairy	-0.021699	0.2213	52	3083	0.92189	264711	5512
+photo_placebo	flopo	FLOPO:0994037	follicle fruit amount	-0.35069	0.15074	51	3084	0.019996	264711	5512
+photo_placebo	flopo	FLOPO:0001173	petiole amount	-0.20265	0.2949	59	3682	0.49197	264711	5512
+photo_placebo	flopo	FLOPO:0992910	pedicel filiform	0.035733	0.35134	42	3333	0.91899	264711	5512
+photo_placebo	flopo	FLOPO:0993195	involucral bract width	0.011384	0.31394	41	2957	0.97107	264711	5512
+photo_placebo	flopo	FLOPO:0004811	perianth texture	0.49229	0.91514	43	3640	0.59062	264711	5512
+photo_placebo	flopo	FLOPO:0000755	bract attachment quality	-0.18461	0.24294	50	3689	0.44733	264711	5512
+photo_placebo	flopo	FLOPO:0008742	collective phyllome structure triangular	-0.15854	0.13522	44	3723	0.24101	264711	5512
+photo_placebo	flopo	FLOPO:0992246	seed ovate	-0.11913	0.22074	47	1681	0.58942	264711	5512
+photo_placebo	flopo	FLOPO:0001077	valve texture	0.59819	0.39554	42	3414	0.13045	264711	5512
+photo_placebo	flopo	FLOPO:0002486	flower drooping	-0.11065	0.091282	102	3582	0.22546	264711	5512
+photo_placebo	flopo	FLOPO:0004248	rhizome branchiness	0.010602	0.11441	84	3291	0.92617	264711	5512
+photo_placebo	flopo	FLOPO:0007292	petiole present	-0.24728	0.3002	58	3683	0.4101	264711	5512
+photo_placebo	flopo	FLOPO:0992106	whole plant leafy	0.044805	0.20281	84	3292	0.82515	264711	5512
+photo_placebo	flopo	FLOPO:0992431	inflorescence decreased width	0.090422	0.16643	42	2956	0.58692	264711	5512
+photo_placebo	flopo	FLOPO:0012876	stamen present	0.23448	0.15565	47	3636	0.13195	264711	5512
+photo_placebo	flopo	FLOPO:0002293	seed spherical	0.031109	0.22723	43	1685	0.89111	264711	5512
+photo_placebo	flopo	FLOPO:0992252	seed tuberculate	-0.20074	0.16721	65	1663	0.22994	264711	5512
+photo_placebo	flopo	FLOPO:0993906	mericarp amount	-0.049671	0.20824	40	3095	0.81147	264711	5512
+photo_placebo	flopo	FLOPO:0002805	perianth pilosity	0.48895	0.91598	42	3641	0.59348	264711	5512
+photo_placebo	flopo	FLOPO:0007516	fruit dark brown	-0.37879	0.17078	55	3080	0.026556	264711	5512
+photo_placebo	flopo	FLOPO:0004760	seed foveate	0.088918	0.17275	46	1682	0.60676	264711	5512
+photo_placebo	flopo	FLOPO:0992291	petal connate	-0.40894	0.27526	49	3634	0.13738	264711	5512
+photo_placebo	flopo	FLOPO:0006025	corolla lobed	-0.048068	0.10435	42	3641	0.64506	264711	5512
+photo_placebo	flopo	FLOPO:0004247	rhizome branched	-0.021919	0.11137	82	3293	0.84397	264711	5512
+photo_placebo	flopo	FLOPO:0992222	fruit tuberculate	-0.61301	0.3015	46	3089	0.042035	264711	5512
+photo_placebo	flopo	FLOPO:0014118	fruit orientation	-0.302	0.12725	59	3076	0.017626	264711	5512
+photo_placebo	flopo	FLOPO:0006633	bract purple	0.29441	0.12891	41	3698	0.022378	264711	5512
+photo_placebo	flopo	FLOPO:0994032	nut fruit amount	-0.27803	0.15307	75	3060	0.06931	264711	5512
+photo_placebo	flopo	FLOPO:0993770	stem green (ISCC-NBS level 2)	-0.012495	0.12427	134	3241	0.91991	264711	5512
+photo_placebo	flopo	FLOPO:0003577	seed spatial pattern	0.047431	0.19612	52	1676	0.8089	264711	5512
+photo_placebo	flopo	FLOPO:0023534	shoot system fertility	0.16392	0.14632	51	3744	0.2626	264711	5512
+photo_placebo	flopo	FLOPO:0012217	branch green	0.055966	0.3332	43	3332	0.86661	264711	5512
+photo_placebo	flopo	FLOPO:0004589	lamina orbicular	-0.040195	0.19969	48	3718	0.84047	264711	5512
+photo_placebo	flopo	FLOPO:0013203	pollen morphology	0.40516	0.29331	67	3307	0.16717	264711	5512
+photo_placebo	flopo	FLOPO:0010404	seed flat	0.073037	0.27181	63	1665	0.78816	264711	5512
+photo_placebo	flopo	FLOPO:0993197	involucral bract lanceolate	0.13157	0.17492	64	2934	0.45194	264711	5512
+photo_placebo	flopo	FLOPO:0993828	calyx decreased size	-0.13429	0.20229	66	3617	0.50678	264711	5512
+photo_placebo	flopo	FLOPO:0980731	involucral bract glabrous	0.47682	0.24097	58	2940	0.047842	264711	5512
+photo_placebo	flopo	FLOPO:0993766	stem spreading	0.083029	0.20813	70	3305	0.68995	264711	5512
+photo_placebo	flopo	FLOPO:0000041	root composition	-0.07611	0.1107	77	1037	0.49176	264711	5512
+photo_placebo	flopo	FLOPO:0000040	root fleshy	-0.07611	0.1107	77	1037	0.49176	264711	5512
+photo_placebo	flopo	FLOPO:0005031	involucre texture	-0.082658	0.21848	61	2937	0.70519	264711	5512
+photo_placebo	flopo	FLOPO:0993395	leaf margin ciliated	0.12022	0.17233	57	3682	0.48544	264711	5512
+photo_placebo	flopo	FLOPO:0017811	leaf lamina orbicular	-0.045882	0.19973	48	3692	0.81831	264711	5512
+photo_placebo	flopo	FLOPO:0992376	stem winged	0.26284	0.19804	48	3327	0.18446	264711	5512
+photo_placebo	flopo	FLOPO:0005557	stem hispid	-0.37445	0.28761	44	3331	0.19294	264711	5512
+photo_placebo	flopo	FLOPO:0007588	involucre pilosity	-0.10592	0.21508	59	2939	0.62238	264711	5512
+photo_placebo	flopo	FLOPO:0002797	stalk green	-0.17836	0.09597	63	3734	0.0631	264711	5512
+photo_placebo	flopo	FLOPO:0008693	vascular leaf amount	0.048604	0.14845	97	3668	0.74335	264711	5512
+photo_placebo	flopo	FLOPO:0002261	fruit conical	0.56382	0.33136	42	3093	0.088845	264711	5512
+photo_placebo	flopo	FLOPO:0004927	leaf dark green	0.02533	0.12726	51	3688	0.84223	264711	5512
+photo_placebo	flopo	FLOPO:0005119	inflorescence elongated	-0.1723	0.45285	46	2953	0.70359	264711	5512
+photo_placebo	flopo	FLOPO:0980858	mericarp length	-0.14003	0.26886	48	3087	0.60248	264711	5512
+photo_placebo	flopo	FLOPO:0017021	shoot system glandular	-0.1044	0.10247	47	3748	0.30827	264711	5512
+photo_placebo	flopo	FLOPO:0015681	stigma protruding	-0.21615	0.42497	40	3643	0.61102	264711	5512
+photo_placebo	flopo	FLOPO:0989312	leaf abaxial epidermis phenotype	0.051301	0.32072	47	3692	0.87292	264711	5512
+photo_placebo	flopo	FLOPO:0993819	corolla spreading	-0.049059	0.24489	55	3628	0.84122	264711	5512
+photo_placebo	flopo	FLOPO:0003153	style linear	0.10172	0.25249	56	3627	0.68705	264711	5512
+photo_placebo	flopo	FLOPO:0993365	stipule entire	0.0084237	0.21087	56	3683	0.96814	264711	5512
+photo_placebo	flopo	FLOPO:0009175	peduncle present	-0.22738	0.19971	49	2949	0.2549	264711	5512
+photo_placebo	flopo	FLOPO:0001807	root slender	-0.12803	0.24486	67	1047	0.60108	264711	5512
+photo_placebo	flopo	FLOPO:0000257	fruit lobed	0.18614	0.21734	40	3095	0.39174	264711	5512
+photo_placebo	flopo	FLOPO:0015377	stamen white	0.44273	0.29491	49	3634	0.1333	264711	5512
+photo_placebo	flopo	FLOPO:0001794	petiole increased length	0.12146	0.12993	90	3650	0.34992	264711	5512
+photo_placebo	flopo	FLOPO:0008137	whole plant aromaticity	0.16355	0.22467	63	3312	0.46665	264711	5512
+photo_placebo	flopo	FLOPO:0008136	whole plant aromatic	0.16355	0.22467	63	3312	0.46665	264711	5512
+photo_placebo	flopo	FLOPO:0992609	leaflet decreased size	-0.098259	0.30902	46	3693	0.75051	264711	5512
+photo_placebo	flopo	FLOPO:0006378	petal cuneate	0.66561	0.48384	52	3631	0.16892	264711	5512
+photo_placebo	flopo	FLOPO:0993647	fruit bristly	0.18346	0.31096	44	3091	0.55521	264711	5512
+photo_placebo	flopo	FLOPO:0005429	leaf orbicular	-0.078887	0.16777	49	3690	0.6382	264711	5512
+photo_placebo	flopo	FLOPO:0004173	flower fertility	0.16033	0.14659	50	3633	0.27406	264711	5512
+photo_placebo	flopo	FLOPO:0992538	involucre hemispheroid	-0.057678	0.31106	77	2921	0.8529	264711	5512
+photo_placebo	flopo	FLOPO:0004583	sepal purple	0.44862	0.46075	48	3635	0.33021	264711	5512
+photo_placebo	flopo	FLOPO:0002071	leaf hardness	-0.56514	0.3628	56	3683	0.1193	264711	5512
+photo_placebo	flopo	FLOPO:0007271	leaflet dentated	0.066221	0.13816	71	3671	0.63172	264711	5512
+photo_placebo	flopo	FLOPO:0016668	filament white	0.051537	0.12432	42	3641	0.67847	264711	5512
+photo_placebo	flopo	FLOPO:0010894	hypanthium diameter	0.034713	0.26969	44	2293	0.89758	264711	5512
+photo_placebo	flopo	FLOPO:0993658	root depth	0.046419	0.1246	219	895	0.70948	264711	5512
+photo_placebo	flopo	FLOPO:0980072	whole plant biennial	0.2075	0.16853	141	3235	0.21824	264711	5512
+photo_placebo	flopo	FLOPO:0007168	inflorescence curvature	0.16955	0.36412	42	2958	0.64146	264711	5512
+photo_placebo	flopo	FLOPO:0003613	petiole green	-0.19264	0.095769	60	3679	0.044267	264711	5512
+photo_placebo	flopo	FLOPO:0012838	seed light brown	-0.14842	0.23732	52	1676	0.5317	264711	5512
+photo_placebo	flopo	FLOPO:0010595	gynoecium amount	-0.015837	0.099808	72	3611	0.87393	264711	5512
+photo_placebo	flopo	FLOPO:0012101	petal recurved	0.050858	0.24495	44	3639	0.83552	264711	5512
+photo_placebo	flopo	FLOPO:0013817	corolla bent	-0.098721	0.18205	46	3638	0.58762	264711	5512
+photo_placebo	flopo	FLOPO:0989302	leaf lamina abaxial epidermis phenotype	0.27659	0.43597	40	3699	0.52581	264711	5512
+photo_placebo	flopo	FLOPO:0003673	root branchiness	-0.19411	0.16014	101	1013	0.22547	264711	5512
+photo_placebo	flopo	FLOPO:0006033	coma phenotype	-0.13197	0.20165	52	1676	0.51281	264711	5512
+photo_placebo	flopo	FLOPO:0003672	root branched	-0.19159	0.15987	100	1014	0.23074	264711	5512
+photo_placebo	flopo	FLOPO:0003052	inflorescence glandular	-0.19978	0.15164	42	2956	0.18767	264711	5512
+photo_placebo	flopo	FLOPO:0013828	pappus pilosity	0.38182	0.3055	42	2295	0.21136	264711	5512
+photo_placebo	flopo	FLOPO:0989017	nut fruit present	-0.28589	0.1742	54	3081	0.10076	264711	5512
+photo_placebo	flopo	FLOPO:0992464	bract appressed	-0.38037	0.41444	51	3688	0.35873	264711	5512
+photo_placebo	flopo	FLOPO:0992405	stem solid configuration	-0.68428	0.29306	67	3308	0.019546	264711	5512
+photo_placebo	flopo	FLOPO:0012753	epidermis hairy	-0.058161	0.2526	44	3733	0.8179	264711	5512
+photo_placebo	flopo	FLOPO:0001640	corolla violet	0.53523	0.46198	42	3644	0.24663	264711	5512
+photo_placebo	flopo	FLOPO:0993196	involucral bract ciliated	-0.24394	0.63484	50	2948	0.70079	264711	5512
+photo_placebo	flopo	FLOPO:0992326	flower campanulate	-0.14858	0.19574	44	3639	0.4478	264711	5512
+photo_placebo	flopo	FLOPO:0001282	petal increased length	0.0024208	0.1423	53	3630	0.98643	264711	5512
+photo_placebo	flopo	FLOPO:0015302	pappus hairy	0.38182	0.3055	42	2295	0.21136	264711	5512
+photo_placebo	flopo	FLOPO:0993716	petal blunt	0.08168	0.19193	51	3633	0.67043	264711	5512
+photo_placebo	flopo	FLOPO:0992251	seed papillose	0.25319	0.25332	47	1681	0.31756	264711	5512
+photo_placebo	flopo	FLOPO:0008464	anther purple	-0.11384	0.24933	40	3644	0.64799	264711	5512
+photo_placebo	flopo	FLOPO:0019520	stamen yellow	0.38633	0.20549	48	3635	0.060107	264711	5512
+photo_placebo	flopo	FLOPO:0993386	ligule width	0.60966	0.22315	47	3692	0.0062953	264711	5512
+photo_placebo	flopo	FLOPO:0022632	collective phyllome structure closure	-0.1613	0.25817	63	3712	0.53211	264711	5512
+photo_placebo	flopo	FLOPO:0021079	whole plant unbranched	-0.025163	0.084011	119	3262	0.76454	264711	5512
+photo_placebo	flopo	FLOPO:0003684	petal color pattern	-0.13269	0.24175	44	3640	0.58308	264711	5512
+photo_placebo	flopo	FLOPO:0012416	petal violet	-0.31388	0.21083	48	3636	0.13655	264711	5512
+photo_placebo	flopo	FLOPO:0000450	whole plant glandular	0.17126	0.16779	43	3331	0.30742	264711	5512
+photo_placebo	flopo	FLOPO:0989027	compound leaf present	0.031203	0.1477	93	3646	0.83269	264711	5512
+photo_placebo	flopo	FLOPO:0011508	fruit quadrangular	0.22937	0.26172	40	3095	0.38082	264711	5512
+photo_placebo	flopo	FLOPO:0992456	bract greatly reduced	-0.28004	0.1833	44	3695	0.12657	264711	5512
+photo_placebo	flopo	FLOPO:0008075	whole plant yellow	-0.14413	0.19859	41	3333	0.468	264711	5512
+photo_placebo	flopo	FLOPO:0992477	corolla reflexed	-0.042618	0.18041	43	3640	0.81325	264711	5512
+photo_placebo	flopo	FLOPO:0003665	rhizome horizontal	-0.12663	0.15911	56	3319	0.42612	264711	5512
+photo_placebo	flopo	FLOPO:0004068	petal retuse	0.086171	0.20272	47	3637	0.67078	264711	5512
+photo_placebo	flopo	FLOPO:0009636	coma length	-0.15233	0.20493	51	1677	0.45728	264711	5512
+photo_placebo	flopo	FLOPO:0001327	style white	-0.11204	0.15992	51	3632	0.48358	264711	5512
+photo_placebo	flopo	FLOPO:0015394	fruit bent	-0.70448	0.21453	43	3093	0.0010243	264711	5512
+photo_placebo	flopo	FLOPO:0015261	flower blue	0.089697	0.35054	40	3648	0.79804	264711	5512
+photo_placebo	flopo	FLOPO:0993665	shoot system leafy	-0.60146	0.46677	46	3597	0.19755	264711	5512
+photo_placebo	flopo	FLOPO:0022631	collective phyllome structure open	-0.063518	0.25334	57	3718	0.80203	264711	5512
+photo_placebo	flopo	FLOPO:0022647	stipule serrated	0.042964	0.1543	51	3690	0.78067	264711	5512
+photo_placebo	flopo	FLOPO:0993217	inflorescence leafy	-0.58281	0.47484	44	2954	0.21968	264711	5512
+photo_placebo	flopo	FLOPO:0002276	pappus amount	0.16892	0.21991	44	2294	0.4424	264711	5512
+photo_placebo	flopo	FLOPO:0005447	bulb length	-0.089547	0.12241	99	3276	0.46446	264711	5512
+photo_placebo	flopo	FLOPO:0003338	pollen color	0.35352	0.32653	57	3317	0.27896	264711	5512
+photo_placebo	flopo	FLOPO:0016324	bulb amount	0.28069	0.20877	63	3312	0.17879	264711	5512
+photo_placebo	flopo	FLOPO:0017083	bulb shape	0.22029	0.26684	57	3318	0.40905	264711	5512
+photo_placebo	flopo	FLOPO:0001791	root position	0.16462	0.17258	41	1073	0.34016	264711	5512
+photo_placebo	flopo	FLOPO:0980936	pedicel green	-0.35233	0.088199	46	3329	6.478e-05	264711	5512
+photo_placebo	flopo	FLOPO:0009972	bulb convex 3-D shape	0.12534	0.2518	45	3329	0.61866	264711	5512
+photo_placebo	flopo	FLOPO:0021221	stem light green	0.058906	0.13217	103	3272	0.65583	264711	5512
+photo_placebo	flopo	FLOPO:0002131	stipule dentated	-0.034301	0.13916	40	3700	0.8053	264711	5512
+photo_placebo	flopo	FLOPO:0994001	bulb present	0.31122	0.22077	43	3332	0.15863	264711	5512
+photo_placebo	flopo	FLOPO:0993656	root decreased depth	0.10807	0.16598	101	1013	0.515	264711	5512
+photo_placebo	flopo	FLOPO:0000660	rhizome composition	-0.10975	0.2104	42	3333	0.60194	264711	5512
+photo_placebo	flopo	FLOPO:0018973	bulb ovoid	0.22791	0.25204	40	3334	0.36586	264711	5512
+photo_placebo	flopo	FLOPO:0000659	rhizome fleshy	-0.10975	0.2104	42	3333	0.60194	264711	5512
+photo_placebo	flopo	FLOPO:0993659	root increased depth	-0.36778	0.19597	44	1070	0.060563	264711	5512
+photo_placebo	flopo	FLOPO:0993867	petiole green (ISCC-NBS level 2)	-0.23987	0.12373	41	3698	0.052551	264711	5512
+photo_placebo	flopo	FLOPO:0001278	perianth closure	-0.24353	0.31451	46	3637	0.43873	264711	5512
+photo_placebo	flopo	FLOPO:0001277	perianth open	-0.035808	0.29656	42	3641	0.90389	264711	5512
+photo_placebo	label	absent_petiole=absent	absent_petiole=absent	-0.20062	0.09937	303	1613	0.043491	264711	5512
+photo_placebo	label	absent_petiole=present	absent_petiole=present	0.20062	0.09937	1613	303	0.043491	264711	5512
+photo_placebo	label	absent_spines=absent	absent_spines=absent	0.38118	0.26387	59	184	0.14857	264711	5512
+photo_placebo	label	absent_spines=present	absent_spines=present	-0.38118	0.26387	184	59	0.14857	264711	5512
+photo_placebo	label	branching=branched	branching=branched	0.045235	0.091957	799	259	0.62278	264711	5512
+photo_placebo	label	branching=unbranched	branching=unbranched	-0.029022	0.084815	409	649	0.73221	264711	5512
+photo_placebo	label	corolla_shape=bell	corolla_shape=bell	-0.16797	0.14609	235	399	0.25023	264711	5512
+photo_placebo	label	corolla_shape=funnel	corolla_shape=funnel	-0.15355	0.17978	139	495	0.39305	264711	5512
+photo_placebo	label	corolla_shape=rotate	corolla_shape=rotate	0.44432	0.32035	67	567	0.16545	264711	5512
+photo_placebo	label	corolla_shape=tubular	corolla_shape=tubular	0.035782	0.14708	198	436	0.80778	264711	5512
+photo_placebo	label	corolla_shape=urn	corolla_shape=urn	-0.22288	0.22452	61	573	0.32087	264711	5512
+photo_placebo	label	flower_colour=blue	flower_colour=blue	0.029976	0.10642	343	2665	0.77818	264711	5512
+photo_placebo	label	flower_colour=brown	flower_colour=brown	0.14754	0.1493	99	2909	0.32304	264711	5512
+photo_placebo	label	flower_colour=green	flower_colour=green	0.18011	0.12732	259	2749	0.15718	264711	5512
+photo_placebo	label	flower_colour=orange	flower_colour=orange	-0.40979	0.14555	135	2873	0.0048718	264711	5512
+photo_placebo	label	flower_colour=pink	flower_colour=pink	-0.0066479	0.095575	823	2185	0.94455	264711	5512
+photo_placebo	label	flower_colour=purple	flower_colour=purple	-0.032419	0.075472	858	2150	0.66752	264711	5512
+photo_placebo	label	flower_colour=red	flower_colour=red	-0.11636	0.098138	358	2650	0.23574	264711	5512
+photo_placebo	label	flower_colour=white	flower_colour=white	-0.054507	0.073698	1373	1635	0.45955	264711	5512
+photo_placebo	label	flower_colour=yellow	flower_colour=yellow	-0.075517	0.072856	1160	1848	0.29995	264711	5512
+photo_placebo	label	flower_position=axillary	flower_position=axillary	-0.20792	0.1439	242	313	0.1485	264711	5512
+photo_placebo	label	flower_position=terminal	flower_position=terminal	0.052644	0.15615	410	145	0.73602	264711	5512
+photo_placebo	label	fruit_colour=black	fruit_colour=black	-0.079441	0.15891	137	724	0.61715	264711	5512
+photo_placebo	label	fruit_colour=brown	fruit_colour=brown	-0.11588	0.11976	455	406	0.33324	264711	5512
+photo_placebo	label	fruit_colour=green	fruit_colour=green	0.05564	0.13059	125	736	0.67005	264711	5512
+photo_placebo	label	fruit_colour=orange	fruit_colour=orange	0.24246	0.18702	96	765	0.19482	264711	5512
+photo_placebo	label	fruit_colour=purple	fruit_colour=purple	0.0086043	0.19307	94	767	0.96445	264711	5512
+photo_placebo	label	fruit_colour=red	fruit_colour=red	0.012302	0.14707	142	719	0.93333	264711	5512
+photo_placebo	label	fruit_colour=white	fruit_colour=white	0.043327	0.27178	58	803	0.87334	264711	5512
+photo_placebo	label	fruit_colour=yellow	fruit_colour=yellow	-0.14274	0.20431	122	739	0.48477	264711	5512
+photo_placebo	label	fruit_shape=elongate	fruit_shape=elongate	0.12398	0.084272	892	842	0.14123	264711	5512
+photo_placebo	label	fruit_shape=flattened	fruit_shape=flattened	0.083685	0.15327	139	1595	0.58506	264711	5512
+photo_placebo	label	fruit_shape=globose	fruit_shape=globose	-0.074156	0.084837	444	1290	0.38207	264711	5512
+photo_placebo	label	fruit_shape=ovoid	fruit_shape=ovoid	-0.1774	0.074787	779	955	0.017688	264711	5512
+photo_placebo	label	fruit_type=achene	fruit_type=achene	-0.027009	0.089364	471	999	0.76247	264711	5512
+photo_placebo	label	fruit_type=berry	fruit_type=berry	-0.038759	0.17202	95	1375	0.82173	264711	5512
+photo_placebo	label	fruit_type=capsule	fruit_type=capsule	0.00032611	0.090023	567	903	0.99711	264711	5512
+photo_placebo	label	fruit_type=drupe	fruit_type=drupe	0.018067	0.29697	59	1411	0.95149	264711	5512
+photo_placebo	label	fruit_type=follicle	fruit_type=follicle	-0.35365	0.17376	43	1427	0.041823	264711	5512
+photo_placebo	label	fruit_type=legume	fruit_type=legume	0.10322	0.17059	123	1347	0.54513	264711	5512
+photo_placebo	label	fruit_type=nut	fruit_type=nut	-0.26958	0.14835	81	1389	0.069181	264711	5512
+photo_placebo	label	habit=climber	habit=climber	-0.11088	0.24497	89	1627	0.65082	264711	5512
+photo_placebo	label	habit=herb	habit=herb	0.40334	0.25108	1164	552	0.10817	264711	5512
+photo_placebo	label	habit=shrub	habit=shrub	-0.051007	0.27935	522	1194	0.85512	264711	5512
+photo_placebo	label	habit=tree	habit=tree	-0.064363	0.28252	144	1572	0.81979	264711	5512
+photo_placebo	label	inflorescence=capitulum	inflorescence=capitulum	0.14871	0.17769	84	1434	0.40266	264711	5512
+photo_placebo	label	inflorescence=corymb	inflorescence=corymb	0.31267	0.16514	111	1407	0.058317	264711	5512
+photo_placebo	label	inflorescence=cyme	inflorescence=cyme	-0.33945	0.10479	319	1199	0.001198	264711	5512
+photo_placebo	label	inflorescence=panicle	inflorescence=panicle	0.020727	0.11718	250	1268	0.8596	264711	5512
+photo_placebo	label	inflorescence=raceme	inflorescence=raceme	0.15183	0.10651	594	924	0.15404	264711	5512
+photo_placebo	label	inflorescence=spike	inflorescence=spike	0.17336	0.1227	177	1341	0.1577	264711	5512
+photo_placebo	label	inflorescence=umbel	inflorescence=umbel	-0.089064	0.1618	161	1357	0.58202	264711	5512
+photo_placebo	label	leaf_apex=acuminate	leaf_apex=acuminate	0.11311	0.11925	456	959	0.34287	264711	5512
+photo_placebo	label	leaf_apex=acute	leaf_apex=acute	0.12185	0.099177	919	496	0.21923	264711	5512
+photo_placebo	label	leaf_apex=mucronate	leaf_apex=mucronate	-0.28885	0.2213	103	1312	0.19182	264711	5512
+photo_placebo	label	leaf_apex=obtuse	leaf_apex=obtuse	-0.077809	0.10747	728	687	0.46906	264711	5512
+photo_placebo	label	leaf_arrangement=alternate	leaf_arrangement=alternate	0.23624	0.10105	503	290	0.019392	264711	5512
+photo_placebo	label	leaf_arrangement=opposite	leaf_arrangement=opposite	-0.22892	0.10308	293	500	0.026366	264711	5512
+photo_placebo	label	leaf_attachment=petiolate	leaf_attachment=petiolate	0.227	0.11269	453	402	0.043969	264711	5512
+photo_placebo	label	leaf_attachment=sessile	leaf_attachment=sessile	-0.070144	0.14674	590	265	0.63263	264711	5512
+photo_placebo	label	leaf_base=clasping	leaf_base=clasping	0.11066	0.17739	183	1207	0.53276	264711	5512
+photo_placebo	label	leaf_base=cordate	leaf_base=cordate	-0.073008	0.10262	263	1127	0.47679	264711	5512
+photo_placebo	label	leaf_base=cuneate	leaf_base=cuneate	0.055245	0.10154	892	498	0.58641	264711	5512
+photo_placebo	label	leaf_base=decurrent	leaf_base=decurrent	0.14439	0.1433	85	1305	0.31362	264711	5512
+photo_placebo	label	leaf_base=rounded	leaf_base=rounded	-0.0044687	0.10987	337	1053	0.96756	264711	5512
+photo_placebo	label	leaf_base=truncate	leaf_base=truncate	0.18158	0.13966	227	1163	0.19355	264711	5512
+photo_placebo	label	leaf_complexity=compound	leaf_complexity=compound	-0.16581	0.1566	728	76	0.28967	264711	5512
+photo_placebo	label	leaf_complexity=simple	leaf_complexity=simple	0.14989	0.14085	96	708	0.28726	264711	5512
+photo_placebo	label	leaf_hair=glabrous	leaf_hair=glabrous	0.050896	0.085497	1265	920	0.55165	264711	5512
+photo_placebo	label	leaf_hair=hairy	leaf_hair=hairy	0.016835	0.087323	1627	558	0.84713	264711	5512
+photo_placebo	label	leaf_margin=entire	leaf_margin=entire	-0.20108	0.08672	705	956	0.02041	264711	5512
+photo_placebo	label	leaf_margin=lobed	leaf_margin=lobed	0.25544	0.11904	214	1447	0.031886	264711	5512
+photo_placebo	label	leaf_margin=toothed	leaf_margin=toothed	0.093152	0.091788	1071	590	0.31018	264711	5512
+photo_placebo	label	leaf_persistence=deciduous	leaf_persistence=deciduous	0.3806	0.22655	200	169	0.092962	264711	5512
+photo_placebo	label	leaf_persistence=evergreen	leaf_persistence=evergreen	-0.4468	0.22386	184	185	0.04595	264711	5512
+photo_placebo	label	leaf_position=basal	leaf_position=basal	-0.05637	0.64678	379	106	0.93055	264711	5512
+photo_placebo	label	leaf_position=cauline	leaf_position=cauline	0.013559	0.16566	211	274	0.93477	264711	5512
+photo_placebo	label	leaf_shape=cordate	leaf_shape=cordate	-0.036142	0.089887	374	2415	0.68762	264711	5512
+photo_placebo	label	leaf_shape=elliptic	leaf_shape=elliptic	0.12827	0.085631	929	1860	0.13415	264711	5512
+photo_placebo	label	leaf_shape=lanceolate	leaf_shape=lanceolate	0.11935	0.080228	1548	1241	0.13684	264711	5512
+photo_placebo	label	leaf_shape=linear	leaf_shape=linear	0.079693	0.10913	693	2096	0.46525	264711	5512
+photo_placebo	label	leaf_shape=oblong	leaf_shape=oblong	0.020013	0.078996	814	1975	0.8	264711	5512
+photo_placebo	label	leaf_shape=obovate	leaf_shape=obovate	-0.064499	0.088522	438	2351	0.46623	264711	5512
+photo_placebo	label	leaf_shape=ovate	leaf_shape=ovate	-0.050763	0.073112	1176	1613	0.48748	264711	5512
+photo_placebo	label	leaf_shape=round	leaf_shape=round	0.1083	0.1027	277	2512	0.29165	264711	5512
+photo_placebo	label	leaf_texture=coriaceous	leaf_texture=coriaceous	0.027125	0.17291	292	433	0.87535	264711	5512
+photo_placebo	label	leaf_texture=fleshy	leaf_texture=fleshy	0.036818	0.24982	141	584	0.88283	264711	5512
+photo_placebo	label	leaf_texture=membranous	leaf_texture=membranous	0.050796	0.15355	282	443	0.74078	264711	5512
+photo_placebo	label	leaf_texture=papery	leaf_texture=papery	-0.019726	0.16226	117	608	0.90324	264711	5512
+photo_placebo	label	life_span=annual	life_span=annual	0.3219	0.14935	633	1483	0.031135	264711	5512
+photo_placebo	label	life_span=biennial	life_span=biennial	0.12933	0.10568	259	1857	0.22104	264711	5512
+photo_placebo	label	life_span=perennial	life_span=perennial	0.16794	0.16502	1561	555	0.30883	264711	5512
+photo_placebo	label	posture=ascending	posture=ascending	-0.040815	0.087178	743	1320	0.63966	264711	5512
+photo_placebo	label	posture=climbing	posture=climbing	-0.03258	0.14941	115	1948	0.82739	264711	5512
+photo_placebo	label	posture=erect	posture=erect	0.011646	0.11348	1691	372	0.91826	264711	5512
+photo_placebo	label	posture=prostrate	posture=prostrate	-0.035985	0.10934	330	1733	0.74207	264711	5512
+photo_placebo	label	spines=absent	spines=absent	0.2323	0.28467	45	167	0.4145	264711	5512
+photo_placebo	label	spines=present	spines=present	-0.2323	0.28467	167	45	0.4145	264711	5512
+photo_placebo	label	stem_hair=glabrous	stem_hair=glabrous	-0.051911	0.093806	924	875	0.58	264711	5512
+photo_placebo	label	stem_hair=hairy	stem_hair=hairy	0.015016	0.10275	1310	489	0.88381	264711	5512
+photo_placebo	label	stem_shape=angular	stem_shape=angular	-0.042282	0.1379	134	439	0.75914	264711	5512
+photo_placebo	label	stem_shape=quadrangular	stem_shape=quadrangular	-0.3518	0.13681	82	491	0.010126	264711	5512
+photo_placebo	label	stem_shape=terete	stem_shape=terete	0.27587	0.12923	411	162	0.032793	264711	5512
+photo_placebo	pred	branching=branched	branching=branched	-0.070037	0.094411	2316	509	0.45819	264711	5512
+photo_placebo	pred	branching=unbranched	branching=unbranched	0.070037	0.094411	509	2316	0.45819	264711	5512
+photo_placebo	pred	corolla_shape=bell	corolla_shape=bell	-0.1894	0.17547	133	249	0.28043	264711	5512
+photo_placebo	pred	corolla_shape=tubular	corolla_shape=tubular	0.16246	0.16943	217	165	0.33764	264711	5512
+photo_placebo	pred	flower_colour=blue	flower_colour=blue	0.0049265	0.15622	60	1196	0.97484	264711	5512
+photo_placebo	pred	flower_colour=pink	flower_colour=pink	-0.16709	0.49842	41	1215	0.73745	264711	5512
+photo_placebo	pred	flower_colour=purple	flower_colour=purple	0.013334	0.18096	96	1160	0.94126	264711	5512
+photo_placebo	pred	flower_colour=white	flower_colour=white	0.22748	0.13592	439	817	0.094207	264711	5512
+photo_placebo	pred	flower_colour=yellow	flower_colour=yellow	-0.21725	0.16312	601	655	0.1829	264711	5512
+photo_placebo	pred	flower_position=axillary	flower_position=axillary	0.078369	0.10521	656	3569	0.45634	264711	5512
+photo_placebo	pred	flower_position=terminal	flower_position=terminal	-0.078369	0.10521	3569	656	0.45634	264711	5512
+photo_placebo	pred	fruit_shape=elongate	fruit_shape=elongate	-0.088393	0.17954	645	181	0.62249	264711	5512
+photo_placebo	pred	fruit_shape=globose	fruit_shape=globose	0.39823	0.3033	69	757	0.18918	264711	5512
+photo_placebo	pred	fruit_shape=ovoid	fruit_shape=ovoid	-0.10641	0.1671	112	714	0.52427	264711	5512
+photo_placebo	pred	fruit_type=achene	fruit_type=achene	0.092317	0.11007	820	2436	0.40164	264711	5512
+photo_placebo	pred	fruit_type=capsule	fruit_type=capsule	-0.14902	0.088884	1696	1560	0.093635	264711	5512
+photo_placebo	pred	fruit_type=follicle	fruit_type=follicle	-0.12453	0.29624	55	3201	0.67422	264711	5512
+photo_placebo	pred	fruit_type=legume	fruit_type=legume	0.11606	0.13205	302	2954	0.37942	264711	5512
+photo_placebo	pred	fruit_type=nut	fruit_type=nut	-0.23709	0.18258	210	3046	0.19409	264711	5512
+photo_placebo	pred	fruit_type=silique	fruit_type=silique	0.39539	0.41132	88	3168	0.33642	264711	5512
+photo_placebo	pred	habit=herb	habit=herb	-0.054762	0.29777	3354	277	0.85409	264711	5512
+photo_placebo	pred	habit=shrub	habit=shrub	-0.20452	0.33268	247	3384	0.53871	264711	5512
+photo_placebo	pred	inflorescence=corymb	inflorescence=corymb	-0.59712	0.73792	44	1642	0.4184	264711	5512
+photo_placebo	pred	inflorescence=cyme	inflorescence=cyme	-0.057077	0.12189	562	1124	0.63959	264711	5512
+photo_placebo	pred	inflorescence=raceme	inflorescence=raceme	-0.053498	0.11292	852	834	0.63565	264711	5512
+photo_placebo	pred	inflorescence=spike	inflorescence=spike	0.3018	0.21639	73	1613	0.16311	264711	5512
+photo_placebo	pred	inflorescence=umbel	inflorescence=umbel	0.20866	0.1865	126	1560	0.26322	264711	5512
+photo_placebo	pred	leaf_apex=acuminate	leaf_apex=acuminate	-0.07703	0.11848	226	2010	0.51561	264711	5512
+photo_placebo	pred	leaf_apex=acute	leaf_apex=acute	-0.1108	0.099276	790	1446	0.26438	264711	5512
+photo_placebo	pred	leaf_apex=obtuse	leaf_apex=obtuse	0.13341	0.097324	1220	1016	0.17043	264711	5512
+photo_placebo	pred	leaf_arrangement=alternate	leaf_arrangement=alternate	0.03337	0.10026	2869	509	0.73925	264711	5512
+photo_placebo	pred	leaf_arrangement=opposite	leaf_arrangement=opposite	-0.050484	0.10611	463	2915	0.63424	264711	5512
+photo_placebo	pred	leaf_arrangement=whorled	leaf_arrangement=whorled	0.19969	0.4233	46	3332	0.63711	264711	5512
+photo_placebo	pred	leaf_attachment=petiolate	leaf_attachment=petiolate	0.11254	0.086046	1545	1807	0.1909	264711	5512
+photo_placebo	pred	leaf_attachment=sessile	leaf_attachment=sessile	-0.11254	0.086046	1807	1545	0.1909	264711	5512
+photo_placebo	pred	leaf_base=clasping	leaf_base=clasping	0.015521	0.1267	258	2281	0.90251	264711	5512
+photo_placebo	pred	leaf_base=cordate	leaf_base=cordate	0.00034088	0.10812	323	2216	0.99748	264711	5512
+photo_placebo	pred	leaf_base=cuneate	leaf_base=cuneate	0.0077101	0.082031	1888	651	0.92512	264711	5512
+photo_placebo	pred	leaf_base=rounded	leaf_base=rounded	-0.19683	0.40178	44	2495	0.6242	264711	5512
+photo_placebo	pred	leaf_complexity=compound	leaf_complexity=compound	0.01176	0.11567	1608	504	0.91902	264711	5512
+photo_placebo	pred	leaf_complexity=simple	leaf_complexity=simple	-0.01176	0.11567	504	1608	0.91902	264711	5512
+photo_placebo	pred	leaf_hair=glabrous	leaf_hair=glabrous	0.056307	0.087469	1397	1679	0.51974	264711	5512
+photo_placebo	pred	leaf_hair=hairy	leaf_hair=hairy	-0.056307	0.087469	1679	1397	0.51974	264711	5512
+photo_placebo	pred	leaf_margin=entire	leaf_margin=entire	0.068413	0.088843	1263	1166	0.44127	264711	5512
+photo_placebo	pred	leaf_margin=toothed	leaf_margin=toothed	-0.079022	0.087678	1142	1287	0.36744	264711	5512
+photo_placebo	pred	leaf_persistence=deciduous	leaf_persistence=deciduous	-0.011986	0.098284	557	1360	0.90294	264711	5512
+photo_placebo	pred	leaf_persistence=evergreen	leaf_persistence=evergreen	0.011986	0.098284	1360	557	0.90294	264711	5512
+photo_placebo	pred	leaf_position=basal	leaf_position=basal	0.17341	0.081764	1800	1077	0.03393	264711	5512
+photo_placebo	pred	leaf_position=cauline	leaf_position=cauline	-0.17341	0.081764	1077	1800	0.03393	264711	5512
+photo_placebo	pred	leaf_shape=lanceolate	leaf_shape=lanceolate	-0.083239	0.14802	533	623	0.57389	264711	5512
+photo_placebo	pred	leaf_shape=linear	leaf_shape=linear	0.23368	0.18581	421	735	0.20853	264711	5512
+photo_placebo	pred	leaf_shape=ovate	leaf_shape=ovate	-0.17565	0.17009	161	995	0.30175	264711	5512
+photo_placebo	pred	leaf_texture=coriaceous	leaf_texture=coriaceous	-0.42688	0.31888	216	392	0.18068	264711	5512
+photo_placebo	pred	leaf_texture=fleshy	leaf_texture=fleshy	-0.26118	0.33412	72	536	0.43439	264711	5512
+photo_placebo	pred	leaf_texture=membranous	leaf_texture=membranous	0.4232	0.26229	318	290	0.10664	264711	5512
+photo_placebo	pred	life_span=annual	life_span=annual	-0.25157	0.19471	511	2264	0.19633	264711	5512
+photo_placebo	pred	life_span=perennial	life_span=perennial	0.25999	0.19369	2257	518	0.1795	264711	5512
+photo_placebo	pred	posture=ascending	posture=ascending	0.67728	0.49618	82	2445	0.17226	264711	5512
+photo_placebo	pred	posture=erect	posture=erect	-0.39228	0.44989	2405	122	0.38324	264711	5512
+photo_placebo	pred	spines=absent	spines=absent	0.12737	0.22296	64	1065	0.56781	264711	5512
+photo_placebo	pred	spines=present	spines=present	-0.12737	0.22296	1065	64	0.56781	264711	5512
+photo_placebo	pred	stem_hair=glabrous	stem_hair=glabrous	0.0043677	0.080591	1378	1914	0.95678	264711	5512
+photo_placebo	pred	stem_hair=hairy	stem_hair=hairy	-0.0043677	0.080591	1914	1378	0.95678	264711	5512
+photo_placebo	pred	stem_shape=angular	stem_shape=angular	0.35977	0.21613	177	3181	0.095998	264711	5512
+photo_placebo	pred	stem_shape=quadrangular	stem_shape=quadrangular	0.019315	0.20323	218	3140	0.92428	264711	5512
+photo_placebo	pred	stem_shape=terete	stem_shape=terete	-0.16549	0.15436	2963	395	0.28368	264711	5512

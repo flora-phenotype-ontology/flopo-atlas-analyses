@@ -1,0 +1,37 @@
+                    group      sample                            set  n  median   min  max  within_margin  above  below  positive_sig  negative_sig
+Lepidoptera, larval hosts   all pairs                            all 23    0.44 -1.73 2.74              9      3      1             8             2
+Lepidoptera, larval hosts   all pairs                   observations 16    0.06 -1.73 1.70              9      2      1             4             2
+Lepidoptera, larval hosts   all pairs observations, same temperature 13    0.10 -0.38 1.70              8      2      0             3             0
+Lepidoptera, larval hosts within 30 d                            all 23   -0.26 -1.07 1.93              6      0      0             5             8
+Lepidoptera, larval hosts within 30 d                   observations 16   -0.63 -1.07 0.60              6      0      0             2             8
+Lepidoptera, larval hosts within 30 d observations, same temperature 13   -0.59 -1.07 0.60              5      0      0             2             5
+Lepidoptera, larval hosts        both                            all 46    0.18 -1.73 2.74             15      3      1            13            10
+Lepidoptera, larval hosts        both                   observations 32   -0.09 -1.73 1.70             15      2      1             6            10
+Lepidoptera, larval hosts        both observations, same temperature 26   -0.03 -1.07 1.70             13      2      0             5             5
+     Lepidoptera, flowers   all pairs                            all 23    0.44 -1.65 2.92             10      3      1             6             2
+     Lepidoptera, flowers   all pairs                   observations 16    0.25 -1.65 1.65             10      2      1             4             2
+     Lepidoptera, flowers   all pairs observations, same temperature 13    0.29  0.03 1.65              9      2      0             4             0
+     Lepidoptera, flowers within 30 d                            all 23   -0.13 -1.02 1.96              8      0      0             3             7
+     Lepidoptera, flowers within 30 d                   observations 16   -0.52 -1.02 0.98              8      0      0             2             7
+     Lepidoptera, flowers within 30 d observations, same temperature 13   -0.26 -0.65 0.98              7      0      0             2             4
+     Lepidoptera, flowers        both                            all 46    0.26 -1.65 2.92             18      3      1             9             9
+     Lepidoptera, flowers        both                   observations 32    0.06 -1.65 1.65             18      2      1             6             9
+     Lepidoptera, flowers        both observations, same temperature 26    0.10 -0.65 1.65             16      2      0             6             4
+            Bees, flowers   all pairs                            all 18    1.35 -0.52 3.77              0      4      0            14             0
+            Bees, flowers   all pairs                   observations 16    1.34 -0.52 2.86              0      2      0            12             0
+            Bees, flowers   all pairs observations, same temperature 13    1.35  0.81 2.86              0      2      0            11             0
+            Bees, flowers within 30 d                            all 18    0.21 -0.15 2.44              9      2      0             4             0
+            Bees, flowers within 30 d                   observations 16    0.18 -0.15 2.01              9      2      0             2             0
+            Bees, flowers within 30 d observations, same temperature 13    0.23 -0.15 2.01              6      2      0             2             0
+            Bees, flowers        both                            all 36    0.97 -0.52 3.77              9      6      0            18             0
+            Bees, flowers        both                   observations 32    0.89 -0.52 2.86              9      4      0            14             0
+            Bees, flowers        both observations, same temperature 26    0.97 -0.15 2.86              6      4      0            13             0
+      Hoverflies, flowers   all pairs                            all 16   -0.65 -2.72 1.60              0      2      2             2             8
+      Hoverflies, flowers   all pairs                   observations 16   -0.65 -2.72 1.60              0      2      2             2             8
+      Hoverflies, flowers   all pairs observations, same temperature 13   -0.31 -1.56 1.60              0      2      0             2             5
+      Hoverflies, flowers within 30 d                            all 16   -1.66 -2.15 1.04              0      0      8             2            10
+      Hoverflies, flowers within 30 d                   observations 16   -1.66 -2.15 1.04              0      0      8             2            10
+      Hoverflies, flowers within 30 d observations, same temperature 13   -1.38 -2.15 1.04              0      0      5             2             7
+      Hoverflies, flowers        both                            all 32   -1.00 -2.72 1.60              0      2     10             4            18
+      Hoverflies, flowers        both                   observations 32   -1.00 -2.72 1.60              0      2     10             4            18
+      Hoverflies, flowers        both observations, same temperature 26   -0.37 -2.15 1.60              0      2      5             4            12

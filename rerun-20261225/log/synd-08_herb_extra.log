@@ -1,0 +1,46 @@
+SD of present-natural richness (species) 14.352155232828862
+no family effect, source effect cw_spiny 55968 z_pn10_union=1.02(0.88,1.20) logmap=0.47(0.33,0.67) mat=1.04(1.01,1.06) lognveg=3.21(1.84,5.59)
+no family effect, no climate cw_spiny 55992 z_pn10_union=1.04(0.88,1.23)
+no family effect, legacy cw_spiny 55968 z_cur10_union=0.96(0.81,1.14) z_lost=1.12(0.94,1.34) logmap=0.44(0.30,0.64) mat=1.04(1.02,1.06) lognveg=3.34(1.93,5.78)
+no family effect ph_spiny 138700 z_pn10_union=1.16(1.03,1.31) logmap=0.96(0.54,1.71) mat=1.02(1.00,1.03)
+no family effect, legacy ph_spiny 138700 z_cur10_union=1.00(0.88,1.13) z_lost=1.39(1.20,1.61) logmap=0.91(0.56,1.49) mat=1.02(1.00,1.04)
+WFO source only, family effect cw_spiny 28904 z_pn10_union=0.87(0.76,0.99) logmap=0.24(0.14,0.43) mat=1.06(1.03,1.09) lognveg=4.24(1.90,9.43)
+WFO source only, family effect, legacy cw_spiny 28904 z_cur10_union=0.88(0.76,1.02) z_lost=0.87(0.74,1.01) logmap=0.24(0.14,0.42) mat=1.06(1.03,1.09) lognveg=4.39(2.01,9.57)
+WFO source only, no family effect cw_spiny 28904 z_pn10_union=0.98(0.79,1.22) logmap=0.43(0.25,0.75) mat=1.03(1.00,1.07) lognveg=3.04(1.32,7.03)
+post hoc: Africa, current richness cw_spiny 7726 z_cur10_union=0.99(0.81,1.21) logmap=0.13(0.07,0.26) mat=1.02(0.94,1.10) lognveg=5.93(1.48,23.73)
+post hoc: Africa, woody, current richness cw_spiny 4189 z_cur10_union=0.92(0.81,1.05) logmap=0.16(0.07,0.34) mat=1.02(0.94,1.10) lognveg=5.50(1.12,27.07)
+post hoc: Africa, woody, current richness, no climate cw_spiny 4192 z_cur10_union=0.73(0.55,0.97) lognveg=6.99(1.80,27.09)
+post hoc: Africa, woody, current richness, no family effect cw_spiny 4189 z_cur10_union=0.73(0.44,1.23) logmap=0.18(0.05,0.67) mat=1.14(1.08,1.21) lognveg=7.64(3.71,15.77)
+post hoc: Africa, current richness ph_spiny 24298 z_cur10_union=1.11(0.98,1.25) logmap=0.60(0.32,1.13) mat=1.09(1.05,1.13)
+post hoc: Africa, woody, current richness ph_spiny 9836 z_cur10_union=1.12(0.98,1.29) logmap=0.46(0.30,0.69) mat=1.09(1.05,1.13)
+post hoc: Africa, woody, current richness, no climate ph_spiny 9993 z_cur10_union=1.17(1.05,1.29)
+post hoc: Africa, woody, current richness, no family effect ph_spiny 9836 z_cur10_union=1.07(0.87,1.31) logmap=0.58(0.25,1.32) mat=1.13(1.09,1.18)
+post hoc: South America, legacy cw_spiny 10232 z_cur10_union=0.20(0.06,0.69) z_lost=1.40(1.00,1.97) logmap=1.20(0.36,4.04) mat=0.97(0.93,1.01) lognveg=1.96(1.18,3.28)
+post hoc: South America, woody, legacy cw_spiny 5895 z_cur10_union=0.18(0.05,0.68) z_lost=1.31(0.88,1.97) logmap=0.69(0.20,2.35) mat=0.93(0.85,1.02) lognveg=1.81(1.12,2.93)
+post hoc: South America, legacy ph_spiny 29448 z_cur10_union=1.14(0.85,1.54) z_lost=1.09(0.91,1.31) logmap=0.98(0.76,1.27) mat=0.99(0.97,1.01)
+post hoc: South America, woody, legacy ph_spiny 11242 z_cur10_union=0.70(0.29,1.72) z_lost=1.27(0.87,1.84) logmap=0.74(0.54,1.03) mat=0.98(0.95,1.01)
+rainfall class: dry (under 630 mm) cw_spiny 13050 z_pn10_union=0.94(0.80,1.11) mat=1.07(1.04,1.09) lognveg=5.11(2.34,11.18)
+rainfall class: dry (under 630 mm) ph_spiny 50526 z_pn10_union=0.82(0.62,1.10) mat=1.02(1.00,1.04)
+rainfall class: middle cw_spiny 14849 z_pn10_union=0.91(0.83,0.98) mat=1.04(1.02,1.07) lognveg=3.58(1.55,8.27)
+rainfall class: middle ph_spiny 35888 z_pn10_union=1.08(0.94,1.24) mat=1.03(1.01,1.05)
+rainfall class: wet (over 1260 mm) cw_spiny 21549 z_pn10_union=0.82(0.68,0.99) mat=0.99(0.94,1.04) lognveg=3.63(2.40,5.47)
+rainfall class: wet (over 1260 mm) ph_spiny 50588 z_pn10_union=1.23(1.10,1.37) mat=1.03(1.01,1.05)
+     rain  herb      n  spiny_share  share_family_source_adjusted   richness
+0     dry   low   4168     0.050624                      0.051450  24.089713
+1     dry   mid   9591     0.065687                      0.063851  35.369485
+2     dry  high   2795     0.064401                      0.057046  46.991294
+3  middle   low   4791     0.058025                      0.055448  23.388142
+4  middle   mid   3712     0.072468                      0.060420  34.611696
+5  middle  high  11321     0.054059                      0.053998  48.282956
+6     wet   low  12577     0.051046                      0.057151  16.810684
+7     wet   mid   8560     0.037033                      0.042418  33.896505
+8     wet  high   7083     0.046873                      0.042578  44.340787
+          continent      n  spiny_share  share_family_source_adjusted   richness    current
+0            AFRICA  10862     0.061223                      0.062873  38.730240  30.442339
+1    ASIA-TEMPERATE  11206     0.042210                      0.050138  40.283034  27.224659
+2     ASIA-TROPICAL   1863     0.053677                      0.057436  24.716590  17.956535
+3       AUSTRALASIA    213     0.244131                      0.157624  31.351381  10.854946
+4            EUROPE    228     0.065789                      0.056480  22.440452   6.576652
+5  NORTHERN AMERICA   9075     0.068430                      0.052121  29.569896   6.164717
+6           PACIFIC     62     0.112903                      0.065825   0.000000   0.000000
+7  SOUTHERN AMERICA  16264     0.054599                      0.048477  33.389288  10.031565

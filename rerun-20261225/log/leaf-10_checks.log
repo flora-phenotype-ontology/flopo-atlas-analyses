@@ -1,0 +1,151 @@
+   growth estimator              region  units      mat_range     slope        lo        hi         r
+0   woody         F  north extratropics    158  -13.5 to 27.7  0.004602  0.001912  0.006997  0.333902
+1   woody         F             tropics    114   17.2 to 28.4  0.008902  0.003896  0.013157  0.343841
+2   woody         F  south extratropics     12   11.7 to 22.7  0.012662  0.005534  0.023265  0.487972
+3   woody         F              Africa     56   11.7 to 28.4  0.006034  0.003100  0.008598  0.451162
+4   woody         F      Asia-Temperate     47  -12.1 to 27.7  0.005031  0.002820  0.007311  0.536004
+5   woody         F       Asia-Tropical     33    4.0 to 26.8  0.010558  0.008176  0.023138  0.707460
+6   woody         F              Europe     36   -0.6 to 15.8  0.000501 -0.003728  0.004795  0.046749
+7   woody         F    Northern America     70  -13.5 to 25.1  0.006887  0.002037  0.011273  0.437332
+8   woody         F    Southern America     38   14.8 to 28.0  0.016277  0.011455  0.021852  0.678416
+9   woody         C  north extratropics    168  -17.9 to 27.7  0.011368  0.008112  0.014211  0.475807
+10  woody         C             tropics    125   17.2 to 28.4  0.013669  0.009049  0.017756  0.477152
+11  woody         C  south extratropics     24    6.2 to 22.7  0.009610 -0.003164  0.019037  0.374365
+12  woody         C              Africa     63   11.7 to 28.4  0.009388  0.006489  0.013511  0.520050
+13  woody         C      Asia-Temperate     50  -12.1 to 27.7  0.010445  0.007373  0.013230  0.651549
+14  woody         C       Asia-Tropical     39    4.0 to 27.7  0.012194  0.009443  0.021628  0.719526
+15  woody         C         Australasia     11    8.7 to 25.1  0.010614  0.001937  0.019564  0.660690
+16  woody         C              Europe     38   -0.6 to 16.3  0.026234  0.018976  0.034673  0.771121
+17  woody         C    Northern America     72  -17.9 to 25.1  0.009151  0.004480  0.013438  0.406833
+18  woody         C    Southern America     44    6.2 to 28.0  0.008695  0.003490  0.014037  0.608449
+19  woody        PH  north extratropics    168  -17.9 to 27.7  0.012954  0.009555  0.016038  0.485566
+20  woody        PH             tropics    125   17.2 to 28.4  0.012991  0.008044  0.017102  0.425353
+21  woody        PH  south extratropics     24    6.2 to 22.7  0.008863 -0.004837  0.019039  0.324384
+22  woody        PH              Africa     63   11.7 to 28.4  0.008646  0.005551  0.013303  0.441090
+23  woody        PH      Asia-Temperate     50  -12.1 to 27.7  0.011548  0.007998  0.014973  0.620344
+24  woody        PH       Asia-Tropical     39    4.0 to 27.7  0.013290  0.010480  0.021359  0.721885
+25  woody        PH         Australasia     11    8.7 to 25.1  0.010390  0.001454  0.019508  0.653061
+26  woody        PH              Europe     38   -0.6 to 16.3  0.031129  0.022900  0.040330  0.782614
+27  woody        PH    Northern America     72  -17.9 to 25.1  0.010160  0.005249  0.014837  0.390955
+28  woody        PH    Southern America     44    6.2 to 28.0  0.008177  0.002603  0.014174  0.534595
+29   tree         F  north extratropics    114   -2.5 to 25.9  0.014515  0.009173  0.019253  0.696843
+30   tree         F             tropics    111   17.2 to 28.4  0.009009  0.003141  0.014685  0.319705
+31   tree         F  south extratropics     11   11.7 to 22.7  0.014618  0.005879  0.026510  0.582602
+32   tree         F              Africa     52   11.7 to 28.4  0.004983  0.001592  0.008376  0.356269
+33   tree         F      Asia-Temperate     25   -2.5 to 27.3  0.011934  0.006127  0.020110  0.769233
+34   tree         F       Asia-Tropical     31    4.0 to 26.8  0.012446  0.010468  0.032415  0.755062
+35   tree         F              Europe     23    2.6 to 15.8  0.008069  0.004971  0.011700  0.694755
+36   tree         F    Northern America     64   -2.3 to 25.1  0.021248  0.015444  0.024428  0.858977
+37   tree         F    Southern America     38   14.8 to 28.0  0.016725  0.011170  0.023326  0.651801
+38   tree         C  north extratropics    149  -12.1 to 25.9  0.019599  0.013772  0.024987  0.693007
+39   tree         C             tropics    124   17.2 to 28.4  0.011849  0.006894  0.016332  0.458957
+40   tree         C  south extratropics     22    6.2 to 22.7  0.025006  0.006988  0.038689  0.618900
+41   tree         C              Africa     60   11.7 to 28.4  0.015070  0.011781  0.018453  0.669320
+42   tree         C      Asia-Temperate     41  -12.1 to 27.3  0.015407  0.009481  0.021988  0.738673
+43   tree         C       Asia-Tropical     39    4.0 to 27.7  0.013366  0.010959  0.020681  0.740872
+44   tree         C         Australasia     10    8.7 to 25.1  0.015836  0.000226  0.032098  0.628987
+45   tree         C              Europe     36    1.6 to 16.2  0.015972  0.012211  0.020263  0.796299
+46   tree         C    Northern America     66   -3.9 to 25.1  0.028410  0.022881  0.032569  0.854266
+47   tree         C    Southern America     43    6.2 to 28.0  0.017592  0.010571  0.024046  0.758109
+48   tree        PH  north extratropics    149  -12.1 to 25.9  0.024447  0.018135  0.030377  0.741875
+49   tree        PH             tropics    124   17.2 to 28.4  0.012992  0.007834  0.017853  0.431284
+50   tree        PH  south extratropics     22    6.2 to 22.7  0.025174  0.004729  0.040412  0.573351
+51   tree        PH              Africa     60   11.7 to 28.4  0.018174  0.014237  0.021876  0.701793
+52   tree        PH      Asia-Temperate     41  -12.1 to 27.3  0.018275  0.011970  0.025705  0.754770
+53   tree        PH       Asia-Tropical     39    4.0 to 27.7  0.014123  0.010954  0.020743  0.742621
+54   tree        PH         Australasia     10    8.7 to 25.1  0.016632  0.001612  0.032385  0.653384
+55   tree        PH              Europe     36    1.6 to 16.2  0.029346  0.024016  0.035785  0.817234
+56   tree        PH    Northern America     66   -3.9 to 25.1  0.033433  0.028461  0.037500  0.891734
+57   tree        PH    Southern America     43    6.2 to 28.0  0.019446  0.012230  0.025878  0.747388
+58   herb         F  north extratropics    172  -17.9 to 27.7 -0.000923 -0.002068  0.000189 -0.121747
+59   herb         F             tropics    111   17.2 to 28.4  0.003323 -0.000379  0.007329  0.154843
+60   herb         F  south extratropics     18    6.2 to 22.7  0.003071 -0.001016  0.006934  0.292775
+61   herb         F              Africa     62   11.7 to 28.4 -0.000371 -0.002567  0.001910 -0.032564
+62   herb         F      Asia-Temperate     50  -12.1 to 27.7  0.000167 -0.001226  0.001379  0.037282
+63   herb         F       Asia-Tropical     27    4.0 to 26.8  0.002400  0.000005  0.015637  0.253602
+64   herb         F              Europe     41   -8.2 to 16.3 -0.003227 -0.006235 -0.000372 -0.433486
+65   herb         F    Northern America     72  -17.9 to 25.1 -0.001786 -0.003377  0.000143 -0.179865
+66   herb         F    Southern America     43    6.2 to 28.0 -0.000763 -0.003160  0.001286 -0.083407
+67   herb         C  north extratropics    172  -17.9 to 27.7  0.000739 -0.000626  0.002137  0.078887
+68   herb         C             tropics    122   17.2 to 28.4  0.008370  0.003114  0.013748  0.243810
+69   herb         C  south extratropics     26    6.2 to 22.7 -0.002764 -0.013463  0.005906 -0.145713
+70   herb         C              Africa     63   11.7 to 28.4  0.007171  0.004575  0.010868  0.481728
+71   herb         C      Asia-Temperate     50  -12.1 to 27.7  0.002134  0.000106  0.003970  0.275290
+72   herb         C       Asia-Tropical     37    4.0 to 26.8  0.006098  0.001584  0.016509  0.305351
+73   herb         C         Australasia     12    6.9 to 25.1  0.009433  0.005579  0.013348  0.844938
+74   herb         C              Europe     41   -8.2 to 16.3 -0.001641 -0.004849  0.002237 -0.171500
+75   herb         C    Northern America     72  -17.9 to 25.1 -0.000921 -0.002351  0.000916 -0.089288
+76   herb         C    Southern America     44    6.2 to 28.0 -0.004489 -0.007459  0.000165 -0.375779
+77   herb        PH  north extratropics    172  -17.9 to 27.7  0.000040 -0.002016  0.002160  0.003058
+78   herb        PH             tropics    121   17.2 to 28.4  0.005217 -0.001279  0.011737  0.130876
+79   herb        PH  south extratropics     26    6.2 to 22.7 -0.004776 -0.017031  0.005403 -0.211648
+80   herb        PH              Africa     63   11.7 to 28.4  0.000604 -0.002556  0.004220  0.032517
+81   herb        PH      Asia-Temperate     50  -12.1 to 27.7  0.002116 -0.000599  0.004667  0.219670
+82   herb        PH       Asia-Tropical     36    4.0 to 26.8  0.004558 -0.000613  0.014814  0.200310
+83   herb        PH         Australasia     12    6.9 to 25.1  0.008741  0.005263  0.012540  0.837669
+84   herb        PH              Europe     41   -8.2 to 16.3  0.000880 -0.004334  0.006017  0.077767
+85   herb        PH    Northern America     72  -17.9 to 25.1 -0.004358 -0.006621 -0.001340 -0.275311
+86   herb        PH    Southern America     44    6.2 to 28.0 -0.008944 -0.012364 -0.004083 -0.601165
+   growth estimator                                     covariates  units  south_units    offset        lo        hi  perm_p  first_slope       degC
+0   woody         F                                            MAT    170           12  0.188727  0.153434  0.231690     0.0     0.004670  40.416882
+1   woody         F                                 MAT + log rain    170           12  0.177849  0.134448  0.224120     0.0     0.006027  29.506601
+2   woody         F  MAT + log rain + cold-month min + seasonality    170           12  0.123953  0.070908  0.189715     0.0     0.003178  38.998241
+3   woody         F                            cold-month min only    170           12  0.183546  0.147367  0.225602     0.0     0.003455        NaN
+4   woody         F              MAT, without southern Australasia    168           10  0.182789  0.146710  0.220680     NaN     0.004649  39.316711
+5   woody         F                   MAT, without southern Africa    164            6  0.170874  0.126807  0.255636     NaN     0.004638  36.841765
+6   woody         F         MAT, without southern Southern America    166            8  0.209600  0.175151  0.252170     NaN     0.004645  45.127340
+7   woody         F                     MAT, southern Africa alone    164            6  0.201240  0.163458  0.240303     NaN     0.004631  43.457638
+8   woody         F           MAT, southern Southern America alone    162            4  0.153104  0.107758  0.194584     NaN     0.004609  33.215137
+9   woody         C                                            MAT    192           24  0.204485  0.148179  0.257567     0.0     0.011279  18.129392
+10  woody         C                                 MAT + log rain    192           24  0.211887  0.158580  0.264707     0.0     0.010725  19.755766
+11  woody         C  MAT + log rain + cold-month min + seasonality    192           24  0.151233  0.087288  0.217236     0.0    -0.001947 -77.684289
+12  woody         C                            cold-month min only    192           24  0.180956  0.122383  0.235763     0.0     0.007909        NaN
+13  woody         C              MAT, without southern Australasia    183           15  0.154255  0.105626  0.210179     NaN     0.011157  13.825575
+14  woody         C                   MAT, without southern Africa    186           18  0.220584  0.159354  0.289345     NaN     0.011460  19.248246
+15  woody         C         MAT, without southern Southern America    183           15  0.238490  0.179372  0.296308     NaN     0.011265  21.170191
+16  woody         C                MAT, southern Australasia alone    177            9  0.300376  0.238392  0.354924     NaN     0.011468  26.192335
+17  woody         C                     MAT, southern Africa alone    174            6  0.161824  0.111171  0.213803     NaN     0.011277  14.350041
+18  woody         C           MAT, southern Southern America alone    177            9  0.147748  0.080495  0.218513     NaN     0.011221  13.166700
+19  woody        PH                                            MAT    192           24  0.224800  0.163511  0.282568     0.0     0.012747  17.635636
+20  woody        PH                                 MAT + log rain    192           24  0.232941  0.171021  0.290725     0.0     0.012114  19.229434
+21  woody        PH  MAT + log rain + cold-month min + seasonality    192           24  0.164962  0.093930  0.237487     0.0    -0.002258 -73.071206
+22  woody        PH                            cold-month min only    192           24  0.198146  0.134527  0.258167     0.0     0.008948        NaN
+23  woody        PH              MAT, without southern Australasia    183           15  0.169401  0.115133  0.231021     NaN     0.012652  13.389165
+24  woody        PH                   MAT, without southern Africa    186           18  0.243174  0.176674  0.313014     NaN     0.012960  18.763441
+25  woody        PH         MAT, without southern Southern America    183           15  0.261038  0.194243  0.323660     NaN     0.012787  20.414636
+26  woody        PH                MAT, southern Australasia alone    177            9  0.329874  0.266595  0.386010     NaN     0.013022  25.331410
+27  woody        PH                     MAT, southern Africa alone    174            6  0.175380  0.113433  0.235171     NaN     0.012843  13.655246
+28  woody        PH           MAT, southern Southern America alone    177            9  0.163684  0.087581  0.244138     NaN     0.012739  12.849526
+29   tree         F                                            MAT    125           11  0.249566  0.205764  0.288970     0.0     0.014516  17.192245
+30   tree         F                                 MAT + log rain    125           11  0.240959  0.202856  0.276808     0.0     0.015237  15.814138
+31   tree         F  MAT + log rain + cold-month min + seasonality    125           11  0.111329  0.071007  0.168789     0.0     0.016253   6.849931
+32   tree         F                            cold-month min only    125           11  0.229926  0.179535  0.270734     0.0     0.011215        NaN
+33   tree         F              MAT, without southern Australasia    124           10  0.248371  0.206127  0.290621     NaN     0.014496  17.133382
+34   tree         F                   MAT, without southern Africa    119            5  0.220403  0.179329  0.296815     NaN     0.014521  15.178402
+35   tree         F         MAT, without southern Southern America    121            7  0.261131  0.219206  0.304075     NaN     0.014520  17.983880
+36   tree         F                     MAT, southern Africa alone    120            6  0.259808  0.214919  0.300358     NaN     0.014505  17.912185
+37   tree         F           MAT, southern Southern America alone    118            4  0.212733  0.163966  0.277657     NaN     0.014489  14.682819
+38   tree         C                                            MAT    171           22  0.279923  0.225650  0.342943     0.0     0.019913  14.057071
+39   tree         C                                 MAT + log rain    171           22  0.269649  0.214195  0.328243     0.0     0.020496  13.155970
+40   tree         C  MAT + log rain + cold-month min + seasonality    171           22  0.143502  0.059648  0.233758     0.0     0.028510   5.033348
+41   tree         C                            cold-month min only    171           22  0.250031  0.186603  0.312488     0.0     0.014042        NaN
+42   tree         C              MAT, without southern Australasia    163           14  0.226970  0.173833  0.278441     NaN     0.019832  11.444432
+43   tree         C                   MAT, without southern Africa    165           16  0.316099  0.246569  0.385721     NaN     0.020178  15.665473
+44   tree         C         MAT, without southern Southern America    163           14  0.295964  0.218800  0.375318     NaN     0.019476  15.196284
+45   tree         C                MAT, southern Australasia alone    157            8  0.378224  0.272244  0.449962     NaN     0.019706  19.193470
+46   tree         C                     MAT, southern Africa alone    155            6  0.205017  0.151877  0.251883     NaN     0.019551  10.486071
+47   tree         C           MAT, southern Southern America alone    157            8  0.250545  0.152369  0.308502     NaN     0.019972  12.544732
+48   tree        PH                                            MAT    171           22  0.294961  0.233212  0.366232     0.0     0.024490  12.044233
+49   tree        PH                                 MAT + log rain    171           22  0.284223  0.222509  0.348320     0.0     0.025083  11.331087
+50   tree        PH  MAT + log rain + cold-month min + seasonality    171           22  0.150329  0.056195  0.254397     0.0     0.030545   4.921593
+51   tree        PH                            cold-month min only    171           22  0.257723  0.188379  0.329707     0.0     0.017356        NaN
+52   tree        PH              MAT, without southern Australasia    163           14  0.228845  0.165421  0.284489     NaN     0.024546   9.322954
+53   tree        PH                   MAT, without southern Africa    165           16  0.344455  0.274322  0.417139     NaN     0.024839  13.867492
+54   tree        PH         MAT, without southern Southern America    163           14  0.308956  0.217713  0.399177     NaN     0.024123  12.807337
+55   tree        PH                MAT, southern Australasia alone    157            8  0.415433  0.315583  0.493349     NaN     0.024412  17.017577
+56   tree        PH                     MAT, southern Africa alone    155            6  0.190240  0.120172  0.243170     NaN     0.024395   7.798188
+57   tree        PH           MAT, southern Southern America alone    157            8  0.268390  0.178478  0.327158     NaN     0.024752  10.843233
+  growth  units  species  coverage   P_min   P_max  mat_min  mat_max  slope_per_C
+0  woody      7     8113  0.484358  0.7694  0.8374  10.3471  25.1238    -0.002552
+1   tree      7     2990  0.574889  0.7273  0.9490  10.3471  25.1238     0.000439
+2   herb      7     6106  0.606958  0.6503  0.7072  10.3471  25.1238     0.001517

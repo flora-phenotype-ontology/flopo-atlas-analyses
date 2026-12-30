@@ -1,0 +1,65 @@
+species 147480 with family 145205 growth {nan: 118878, 'woody': 15052, 'herb': 11387, 'climber': 1559, 'mixed': 604}
+atlas statements on timing species 3262619 64613
+presence values {'': 3260733, 'variable': 1886}
+bulb species 814
+corm species 465
+tuber species 857
+rhizome species 7917
+stolon species 1037
+corolla_tube species 3729
+corolla species 38273
+spikelet species 2672
+catkin species 161
+underground species 16285
+symmetry statements {1.0: 331, 0.0: 293}
+sp                         147480
+taxon                      147480
+genus                      147480
+family                     145205
+growth                      28602
+annual                      15515
+pale_flower                 23763
+height                      37717
+petal_length                17281
+flower_diameter              5822
+seed_length                 13255
+f_corolla_shape              6816
+f_tubular                    6409
+f_tubular_strict             2762
+f_colour                    34864
+f_beecolour                 24966
+f_redbluepurple             19144
+f_green                     31561
+f_deciduous                  3213
+f_annual_lab                15389
+f_habit                     30219
+f_petals_absent             23828
+n_statements               147480
+a_bulb                     147480
+a_corm                     147480
+a_tuber                    147480
+a_rhizome                  147480
+a_stolon                   147480
+a_corolla_tube             147480
+a_corolla                  147480
+a_spikelet                 147480
+a_catkin                   147480
+a_underground              147480
+a_zygo                        624
+a_tube_len                   2972
+wind_family                145205
+wind_group                 147480
+wind_form                   56171
+woody                       26439
+geophyte                   147480
+zygo_family                 58988
+p_corolla_shape             27438
+p_corolla_shape_conf        27438
+p_flower_colour             21860
+p_flower_colour_conf        21860
+p_leaf_persistence          33733
+p_leaf_persistence_conf     33733
+p_life_span                 31526
+p_life_span_conf            31526
+p_habit                     29849
+p_habit_conf                29849

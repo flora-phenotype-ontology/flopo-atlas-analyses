@@ -1,0 +1,10 @@
+units 51788 cells 997 sd trend part 0.271 sd rest 0.553 sd within [0.154 0.426]
+  index              term     est      lo      hi       z
+    mat        trend part  0.0429  0.0059  0.0799  2.2742
+    mat year-to-year part  0.0463  0.0327  0.0600  6.6530
+    fti        trend part -0.0541 -0.0875 -0.0207 -3.1777
+    fti year-to-year part  0.0126  0.0016  0.0236  2.2532
+fti_res        trend part -0.0657 -0.0997 -0.0318 -3.7970
+fti_res year-to-year part  0.0001 -0.0109  0.0111  0.0211
+    fri        trend part -0.0032 -0.0046 -0.0017 -4.1622
+    fri year-to-year part -0.0004 -0.0010  0.0001 -1.6968

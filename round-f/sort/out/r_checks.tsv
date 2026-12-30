@@ -1,0 +1,74 @@
+check	contrast	est	lo	hi	z	rows	species_with	species_without
+E2 as run	woody axes	0.029402	0.0097555	0.049049	2.9332	2.6382e+05	926	3771
+R1 model B	woody axes	0.011696	-0.010246	0.033638	1.0448	2.6382e+05	926	3771
+R2 following year	woody axes	-0.01231	-0.032777	0.0081573	-1.1788	2.3882e+05	926	3771
+R4 D < -1	woody axes	0.0266	0.009818	0.043382	3.1067	3.5161e+05	1141	4527
+R4 D < -2	woody axes	0.029402	0.0097555	0.049049	2.9332	2.6382e+05	926	3771
+R4 D < -3	woody axes	0.030072	0.0060862	0.054057	2.4573	1.8775e+05	703	2923
+R4 D < -4	woody axes	0.041086	0.011993	0.07018	2.7679	1.2807e+05	502	2221
+R5 flowering photographs	woody axes	-0.062319	-0.090348	-0.03429	-4.3578	2.6382e+05	926	3771
+R5 other photographs	woody axes	0.12758	0.088995	0.16616	6.4811	2.6382e+05	926	3771
+R6 WCVP life form	woody axes	0.035424	0.0058988	0.064949	2.3516	2.5542e+05	1573	3585
+R6 WCVP life form, model B	woody axes	-0.01495	-0.042685	0.012786	-1.0564	2.5542e+05	1573	3585
+R6 WCVP life form, cold edge	woody axes	0.0064407	-0.011285	0.024167	0.71217	2.4024e+05	1656	3239
+R6 photograph habit	woody axes	0.027393	-0.0018257	0.056612	1.8375	2.7934e+05	1952	3798
+R6 photograph habit, model B	woody axes	-0.004532	-0.029262	0.020198	-0.35919	2.7934e+05	1952	3798
+R6 photograph habit, cold edge	woody axes	0.0096353	-0.0067897	0.02606	1.1498	2.5084e+05	1921	3311
+R7 same family, cell and year	woody axes	0.014159	-0.01277	0.041088	1.0306	2.6382e+05	926	3771
+R7 same family, model B	woody axes	0.022199	-0.014991	0.05939	1.1699	2.6382e+05	926	3771
+R9 dry years (rain below normal)	woody axes	0.011272	-0.016255	0.0388	0.80259	1.2856e+05	916	3747
+R9 wet years	woody axes	0.042527	0.015253	0.0698	3.0562	1.3526e+05	923	3763
+R10 one year left out: range	woody axes	0.029566	0.022943	0.04611	2.1689			
+E2 as run	hairy leaves	0.015943	0.0043715	0.027514	2.7005	2.6462e+05	1116	3617
+R1 model B	hairy leaves	-0.0043366	-0.021905	0.013231	-0.48382	2.6462e+05	1116	3617
+R2 following year	hairy leaves	0.011069	-0.00050767	0.022645	1.874	2.3958e+05	1116	3617
+R4 D < -1	hairy leaves	0.015228	0.0052344	0.025221	2.9866	3.5289e+05	1351	4370
+R4 D < -2	hairy leaves	0.015943	0.0043715	0.027514	2.7005	2.6462e+05	1116	3617
+R4 D < -3	hairy leaves	0.015662	0.0026538	0.02867	2.3599	1.8818e+05	887	2755
+R4 D < -4	hairy leaves	0.0097242	-0.0061954	0.025644	1.1972	1.2821e+05	668	2058
+R5 flowering photographs	hairy leaves	0.066854	0.047419	0.086289	6.7421	2.6462e+05	1116	3617
+R5 other photographs	hairy leaves	0.010535	-0.0050753	0.026145	1.3228	2.6462e+05	1116	3617
+R7 same family, cell and year	hairy leaves	0.013601	-7.467e-05	0.027278	1.9493	2.6462e+05	1116	3617
+R7 same family, model B	hairy leaves	-0.0067	-0.034405	0.021005	-0.47399	2.6462e+05	1116	3617
+R9 dry years (rain below normal)	hairy leaves	0.014876	-0.0039487	0.0337	1.5489	1.2874e+05	1104	3595
+R9 wet years	hairy leaves	0.020504	0.0064243	0.034584	2.8543	1.3588e+05	1114	3608
+R10 one year left out: range	hairy leaves	0.015966	0.012275	0.018686	2.0685			
+E2 as run	thorns	0.033291	0.0034806	0.063102	2.1888	2.4899e+05	277	4039
+R1 model B	thorns	0.018397	-0.025481	0.062275	0.82178	2.4899e+05	277	4039
+R2 following year	thorns	0.0063238	-0.022049	0.034696	0.43685	2.2542e+05	277	4039
+R4 D < -1	thorns	0.033076	0.0076805	0.058471	2.5528	3.3029e+05	336	4852
+R4 D < -2	thorns	0.033291	0.0034806	0.063102	2.1888	2.4899e+05	277	4039
+R4 D < -3	thorns	0.030118	-0.0047732	0.065009	1.6919	1.7809e+05	224	3131
+R4 D < -4	thorns	0.052783	0.011886	0.09368	2.5296	1.2182e+05	178	2348
+R5 flowering photographs	thorns	0.0097712	-0.025705	0.045247	0.53984	2.4899e+05	277	4039
+R5 other photographs	thorns	0.10652	0.065381	0.14766	5.0748	2.4899e+05	277	4039
+R6 photograph spines	thorns	-0.007826	-0.02474	0.0090878	-0.90689	2.9964e+05	1035	5209
+R6 photograph spines, model B	thorns	0.021348	-0.0018779	0.044575	1.8015	2.9964e+05	1035	5209
+R6 photograph spines, cold edge	thorns	0.0084675	-0.0027928	0.019728	1.4739	2.692e+05	845	4799
+R7 same family, cell and year	thorns	0.021902	-0.011	0.054803	1.3047	2.4899e+05	277	4039
+R7 same family, model B	thorns	0.0060351	-0.04807	0.06014	0.21863	2.4899e+05	277	4039
+R9 dry years (rain below normal)	thorns	0.018531	-0.017717	0.054779	1.002	1.2105e+05	272	4010
+R9 wet years	thorns	0.047056	-0.001369	0.095481	1.9046	1.2794e+05	274	4031
+R10 one year left out: range	thorns	0.033305	0.023919	0.045033	1.5506			
+E2 as run	coriaceous leaves	0.023232	-0.0025207	0.048984	1.7682	2.6462e+05	281	4452
+R1 model B	coriaceous leaves	0.020731	-0.020131	0.061593	0.99438	2.6462e+05	281	4452
+R2 following year	coriaceous leaves	0.0018345	-0.025716	0.029385	0.13051	2.3958e+05	281	4452
+R4 D < -1	coriaceous leaves	0.030705	0.0086657	0.052745	2.7307	3.5289e+05	339	5382
+R4 D < -2	coriaceous leaves	0.023232	-0.0025207	0.048984	1.7682	2.6462e+05	281	4452
+R4 D < -3	coriaceous leaves	0.019445	-0.012094	0.050983	1.2084	1.8818e+05	203	3439
+R4 D < -4	coriaceous leaves	-0.0084636	-0.051632	0.034704	-0.38428	1.2821e+05	151	2575
+R5 flowering photographs	coriaceous leaves	-0.1159	-0.1561	-0.075705	-5.6514	2.6462e+05	281	4452
+R5 other photographs	coriaceous leaves	0.11848	0.073415	0.16355	5.1528	2.6462e+05	281	4452
+R7 same family, cell and year	coriaceous leaves	-0.0031061	-0.034584	0.028372	-0.19341	2.6462e+05	281	4452
+R7 same family, model B	coriaceous leaves	-0.054658	-0.11078	0.0014689	-1.9087	2.6462e+05	281	4452
+R9 dry years (rain below normal)	coriaceous leaves	-0.00853	-0.046813	0.029753	-0.43672	1.2874e+05	277	4422
+R9 wet years	coriaceous leaves	0.041513	0.0060201	0.077005	2.2924	1.3588e+05	280	4442
+R10 one year left out: range	coriaceous leaves	0.023223	0.016458	0.030106	1.1656			
+R8 four classes in one model	woody axes	0.025534	0.0064011	0.044667	2.6157	2.4628e+05		
+R8 four classes in one model	hairy leaves	0.012361	0.00075339	0.023968	2.0872	2.4628e+05		
+R8 four classes in one model	thorns	0.028663	0.00087677	0.05645	2.0218	2.4628e+05		
+R8 four classes in one model	coriaceous leaves	0.019211	-0.0063782	0.0448	1.4715	2.4628e+05		
+R3 permuted years (200): sd of z, share |z| >= observed	woody axes	-0.1904	1.1159	0.005	2.9332			
+R3 permuted years (200): sd of z, share |z| >= observed	hairy leaves	0.058769	1.0426	0.01	2.7005			
+R3 permuted years (200): sd of z, share |z| >= observed	thorns	-0.14735	1.1103	0.05	2.1888			
+R3 permuted years (200): sd of z, share |z| >= observed	coriaceous leaves	-0.082072	1.0306	0.11	1.7682			

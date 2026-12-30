@@ -1,0 +1,20 @@
+results/annot_errors.tsv: 6 rows, 90 numbers, 0 moved, 0 by more than 5%
+results/annot_models.tsv: 25 rows, 246 numbers, 0 moved, 0 by more than 5%
+results/calendar.tsv: shape (90, 17) -> (91, 17)
+results/calendar.tsv: paired 90 of 90/91 rows by text columns
+results/calendar.tsv: 90 rows, 1162 numbers, 54 moved, 15 by more than 5%
+results/calendar_extra.tsv: 20 rows, 191 numbers, 0 moved, 0 by more than 5%
+results/cost.tsv: 20 rows, 132 numbers, 0 moved, 0 by more than 5%
+results/levels.tsv: 11 rows, 54 numbers, 0 moved, 0 by more than 5%
+results/models.tsv: 132 rows, 2210 numbers, 91 moved, 23 by more than 5%
+results/profile.tsv: 114 rows, 684 numbers, 0 moved, 0 by more than 5%
+results_sp/annot_errors.tsv: 6 rows, 90 numbers, 0 moved, 0 by more than 5%
+results_sp/annot_models.tsv: 25 rows, 246 numbers, 0 moved, 0 by more than 5%
+results_sp/calendar.tsv: shape (90, 17) -> (91, 17)
+results_sp/calendar.tsv: paired 90 of 90/91 rows by text columns
+results_sp/calendar.tsv: 90 rows, 1162 numbers, 53 moved, 15 by more than 5%
+results_sp/calendar_extra.tsv: 20 rows, 191 numbers, 0 moved, 0 by more than 5%
+results_sp/cost.tsv: 20 rows, 132 numbers, 0 moved, 0 by more than 5%
+results_sp/levels.tsv: 11 rows, 54 numbers, 0 moved, 0 by more than 5%
+results_sp/models.tsv: 132 rows, 2210 numbers, 90 moved, 24 by more than 5%
+results_sp/profile.tsv: 114 rows, 684 numbers, 0 moved, 0 by more than 5%

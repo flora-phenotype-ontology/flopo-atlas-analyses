@@ -1,0 +1,22 @@
+measure	model	diff	lo	hi	interval	n_traits
+noise ceiling r_S	raw	0.0624	0.0013	0.1340	families and traits resampled	256
+noise ceiling r_S	equal quality type	0.0579	0.0018	0.1156	families and traits resampled	256
+signal between genera r_G/r_S	raw	0.0444	-0.0519	0.0995	families and traits resampled	256
+signal between genera r_G/r_S	equal quality type	0.0325	-0.0840	0.0857	families and traits resampled	256
+signal between families r_F/r_S	raw	0.0069	-0.0681	0.0535	families and traits resampled	256
+signal between families r_F/r_S	equal quality type	0.0038	-0.0668	0.0460	families and traits resampled	256
+uncorrected r_G	raw	0.0584	0.0120	0.1118	families and traits resampled	256
+uncorrected r_G	equal quality type	0.0472	0.0091	0.0818	families and traits resampled	256
+uncorrected r_F	raw	0.0224	-0.0111	0.0504	families and traits resampled	256
+uncorrected r_F	equal quality type	0.0184	-0.0136	0.0444	families and traits resampled	256
+r_G/r_S, pooled ratio over all traits with 300+ species in two floras	equal quality type	0.0255	-0.0399	0.0775	families and traits resampled	506
+r_F/r_S, pooled ratio over all traits with 300+ species in two floras	equal quality type	-0.0113	-0.0758	0.0349	families and traits resampled	506
+r_F/r_G, pooled ratio over all traits with 300+ species in two floras	equal quality type	-0.0408	-0.1654	0.0488	families and traits resampled	506
+r_G/r_S, traits with r_S>=0.3	raw	0.0569	-0.0157	0.1321	families and traits resampled	159
+r_G/r_S, traits with r_S>=0.3	equal quality type	0.0515	-0.0250	0.1126	families and traits resampled	159
+r_F/r_S, traits with r_S>=0.3	raw	0.0138	-0.0632	0.0676	families and traits resampled	159
+r_F/r_S, traits with r_S>=0.3	equal quality type	0.0204	-0.0655	0.0813	families and traits resampled	159
+share of the between-genus signal that lies between families r_F/r_G (traits with r_G>=0.05)	raw	-0.0118	-0.2111	0.2880	families and traits resampled	243
+share of the between-genus signal that lies between families r_F/r_G (traits with r_G>=0.05)	equal quality type	-0.0078	-0.2858	0.3305	families and traits resampled	243
+between orders r_O/r_S	raw	-0.0462	-0.0707	-0.0205	traits resampled	256
+between orders r_O/r_S	equal quality type	-0.0474	-0.0758	-0.0246	traits resampled	256

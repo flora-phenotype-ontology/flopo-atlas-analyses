@@ -1,0 +1,44 @@
+annotated observations in the analysed species x cells 2131877 species 5791 by phase {0: 1574988, 1: 320537, 2: 236352}
+                                   0          1                             2                             3                               4                               5
+period                     in season  in season  after the season (late half)  after the season (late half)  before the season (early half)  before the season (early half)
+threshold                        0.5        0.9                           0.5                           0.9                             0.5                             0.9
+annotated                    1574988    1574988                        320537                        320537                          236352                          236352
+human_flowering_share          0.887      0.887                          0.32                          0.32                            0.29                            0.29
+detector_share                  0.86      0.494                         0.305                         0.156                           0.293                           0.161
+recall                         0.937       0.55                         0.882                         0.481                           0.916                           0.542
+false_positive_rate            0.255      0.047                         0.033                         0.004                            0.04                           0.006
+precision                      0.967      0.989                         0.926                         0.985                           0.904                           0.975
+fpr: no flowers or fruits       0.04      0.005                         0.008                         0.001                           0.007                           0.001
+n: no flowers or fruits        52276      52276                         76943                         76943                          108179                          108179
+fpr: fruits only               0.261      0.042                         0.042                         0.004                           0.012                           0.002
+n: fruits only                 54735      54735                        137661                        137661                           27419                           27419
+fpr: buds only                  0.41      0.083                         0.248                         0.052                           0.173                           0.026
+n: buds only                   68976      68976                          2956                          2956                           31878                           31878
+fpr: buds and fruits           0.387      0.102                         0.255                         0.058                           0.115                           0.027
+n: buds and fruits              1651       1651                           396                           396                             451                             451
+                                                                                        test  observations  species  mean  points_per_C  points_lo  points_hi   units  ratio_per_C  ratio_lo  ratio_hi  trend_per_year  trend_se
+                   false-positive rate (score >= 0.5 among human not flowering), late period        194797     2155 0.028         0.033     -0.116      0.182     NaN          NaN       NaN       NaN             NaN       NaN
+                                             false-positive rate (score >= 0.9), late period        194797     2155 0.002        -0.046     -0.093      0.002     NaN          NaN       NaN       NaN             NaN       NaN
+                               false-positive rate among "no flowers or fruits", late period         64287     1016 0.006         0.058     -0.075      0.191     NaN          NaN       NaN       NaN             NaN       NaN
+                                        false-positive rate among "fruits only", late period        119878     1627 0.035         0.067     -0.127      0.261     NaN          NaN       NaN       NaN             NaN       NaN
+                                          false-positive rate among "buds only", late period           703       66 0.166        -0.786     -4.352      2.780     NaN          NaN       NaN       NaN             NaN       NaN
+                                    recall (score >= 0.5 among human flowering), late period         71867     2601 0.882        -0.249     -0.805      0.307     NaN          NaN       NaN       NaN             NaN       NaN
+                                                          recall (score >= 0.9), late period         71867     2601 0.480        -0.341     -0.881      0.200     NaN          NaN       NaN       NaN             NaN       NaN
+                                                   false-positive rate, late period, N 30-65        177881     1617 0.027         0.061     -0.095      0.216     NaN          NaN       NaN       NaN             NaN       NaN
+                                                   false-positive rate, late period, S 23-60         11194      403 0.038        -0.144     -0.968      0.679     NaN          NaN       NaN       NaN             NaN       NaN
+      human labels only: annotated flowering share, late period (>= 5 annotated, >= 5 years)        123666      383 0.118        -0.396     -0.995      0.204  6352.0        0.983     0.935     1.034          -0.058     0.010
+                              detector on the same annotated observations (>= 5, >= 5 years)        123666      383 0.105        -0.600     -1.162     -0.039  6352.0        0.962     0.915     1.012          -0.049     0.010
+      human labels only: annotated flowering share, late period (>= 3 annotated, >= 4 years)        176688      945 0.166        -0.776     -1.259     -0.292 14953.0        0.969     0.943     0.996          -0.051     0.007
+                              detector on the same annotated observations (>= 3, >= 4 years)        176688      945 0.153        -0.945     -1.448     -0.442 14953.0        0.956     0.928     0.985          -0.042     0.006
+     human labels only: annotated flowering share, late period (>= 10 annotated, >= 5 years)         79862      165 0.083        -0.339     -1.086      0.409  2411.0        0.990     0.902     1.087          -0.076     0.017
+                             detector on the same annotated observations (>= 10, >= 5 years)         79862      165 0.069        -0.282     -0.899      0.335  2411.0        0.991     0.902     1.089          -0.061     0.016
+                                                                  human labels only, N 30-65        116263      338 0.119        -0.582     -1.170      0.006  5993.0        0.967     0.921     1.016          -0.057     0.010
+                                        detector on the same annotated observations, N 30-65        116263      338 0.107        -0.733     -1.294     -0.171  5993.0        0.950     0.904     0.998          -0.048     0.010
+                                                                  human labels only, S 23-60          4732       37 0.117         1.898     -4.691      8.486   237.0        1.187     0.708     1.990          -0.109     0.120
+                                        detector on the same annotated observations, S 23-60          4732       37 0.095         0.505     -4.090      5.100   237.0        1.090     0.691     1.720          -0.090     0.104
+human labels only: flowers against "no flowers or fruits" (fruit-only and bud-only left out)         38723      179 0.213        -0.564     -2.142      1.013  2272.0        0.995     0.929     1.066          -0.047     0.015
+                                           human labels only, 1-30 days after the season end         42965      443 0.351        -1.272     -2.482     -0.062  5417.0        0.969     0.937     1.003          -0.047     0.009
+                                                               human labels only, 31-60 days         19106      195 0.045         0.062     -0.692      0.815  2395.0        1.017     0.884     1.170          -0.016     0.021
+                                                               human labels only, 61-90 days         14768      147 0.020        -0.036     -0.709      0.637  1590.0        0.994     0.754     1.311          -0.029     0.036
+                                                          human labels only, 91 or more days         32861      184 0.010         0.418      0.078      0.757  2766.0        1.540     1.084     2.189           0.051     0.047
+                           detector on photographs without any human annotation, late period       1663441     2506 0.142        -0.336     -0.549     -0.123 60872.0        0.990     0.978     1.002          -0.038     0.003

@@ -1,0 +1,47 @@
+/mnt/data1/leechuck/paper-f/community/scripts/clib.py:21: RuntimeWarning: Mean of empty slice
+  G = np.load(SENS + 'cru2_tmp.npy'); clim = np.nanmean(G[12:372].reshape(30, 12, 90, 180), 0); i = (g.cy.values.astype(int) + 45).clip(0, 89); j = (g.cx.values.astype(int) + 90).clip(0, 179)
+N on half Tc () {'est': np.float64(-0.742), 'lo': np.float64(-1.123), 'hi': np.float64(-0.362)}
+   placebo [-0.006  0.104 -0.196  0.204]
+N +observer onset on half Tc ('effon',) {'est': np.float64(-0.717), 'lo': np.float64(-1.1), 'hi': np.float64(-0.334)}
+N equal numbers on10 half Tc () {'est': np.float64(-0.598), 'lo': np.float64(-0.959), 'hi': np.float64(-0.238)}
+S on half Tc () {'est': np.float64(0.884), 'lo': np.float64(-0.324), 'hi': np.float64(2.093)}
+   placebo [ 0.03   0.813 -1.445  1.384]
+N on half Tcal () {'est': np.float64(-0.194), 'lo': np.float64(-0.546), 'hi': np.float64(0.158)}
+   placebo [-0.005  0.098 -0.194  0.201]
+N +observer onset on half Tcal ('effon',) {'est': np.float64(-0.185), 'lo': np.float64(-0.537), 'hi': np.float64(0.166)}
+N equal numbers on10 half Tcal () {'est': np.float64(-0.095), 'lo': np.float64(-0.425), 'hi': np.float64(0.235)}
+S on half Tcal () {'est': np.float64(0.9), 'lo': np.float64(0.359), 'hi': np.float64(1.441)}
+N on all Tc () {'est': np.float64(-0.542), 'lo': np.float64(-0.863), 'hi': np.float64(-0.221)}
+N +observer onset on all Tc ('effon',) {'est': np.float64(-0.552), 'lo': np.float64(-0.873), 'hi': np.float64(-0.231)}
+N equal numbers on10 all Tc () {'est': np.float64(-0.455), 'lo': np.float64(-0.772), 'hi': np.float64(-0.137)}
+S on all Tc () {'est': np.float64(1.097), 'lo': np.float64(-0.421), 'hi': np.float64(2.614)}
+N on all Tcal () {'est': np.float64(-0.123), 'lo': np.float64(-0.437), 'hi': np.float64(0.191)}
+N +observer onset on all Tcal ('effon',) {'est': np.float64(-0.14), 'lo': np.float64(-0.453), 'hi': np.float64(0.173)}
+N equal numbers on10 all Tcal () {'est': np.float64(-0.063), 'lo': np.float64(-0.367), 'hi': np.float64(0.241)}
+S on all Tcal () {'est': np.float64(0.862), 'lo': np.float64(0.085), 'hi': np.float64(1.638)}
+N on other Tc () {'est': np.float64(-0.435), 'lo': np.float64(-0.703), 'hi': np.float64(-0.167)}
+N +observer onset on other Tc ('effon',) {'est': np.float64(-0.46), 'lo': np.float64(-0.726), 'hi': np.float64(-0.194)}
+N equal numbers on10 other Tc () {'est': np.float64(-0.378), 'lo': np.float64(-0.65), 'hi': np.float64(-0.106)}
+S on other Tc () {'est': np.float64(1.121), 'lo': np.float64(-0.562), 'hi': np.float64(2.804)}
+N on other Tcal () {'est': np.float64(0.025), 'lo': np.float64(-0.222), 'hi': np.float64(0.273)}
+N +observer onset on other Tcal ('effon',) {'est': np.float64(0.0), 'lo': np.float64(-0.247), 'hi': np.float64(0.248)}
+N equal numbers on10 other Tcal () {'est': np.float64(0.055), 'lo': np.float64(-0.19), 'hi': np.float64(0.301)}
+S on other Tcal () {'est': np.float64(0.639), 'lo': np.float64(-0.3), 'hi': np.float64(1.578)}
+NAm on half Tc () {'est': np.float64(-0.761), 'lo': np.float64(-1.28), 'hi': np.float64(-0.241)}
+Eur on half Tc () {'est': np.float64(-0.796), 'lo': np.float64(-1.169), 'hi': np.float64(-0.423)}
+Asia on half Tc () {'est': np.float64(0.147), 'lo': np.float64(-0.382), 'hi': np.float64(0.676)}
+N 2008-2019 on all Tc () {'est': np.float64(-0.758), 'lo': np.float64(-1.389), 'hi': np.float64(-0.127)}
+N 2020-2025 on all Tc () {'est': np.float64(-0.455), 'lo': np.float64(-0.823), 'hi': np.float64(-0.088)}
+N 2020-2022 on all Tc () {'est': np.float64(-0.501), 'lo': np.float64(-0.819), 'hi': np.float64(-0.183)}
+N 2023-2025 on all Tc () {'est': np.float64(-0.091), 'lo': np.float64(-0.555), 'hi': np.float64(0.373)}
+N md half Tc () {'est': np.float64(0.283), 'lo': np.float64(0.054), 'hi': np.float64(0.511)}
+N md half Tcal () {'est': np.float64(0.413), 'lo': np.float64(0.233), 'hi': np.float64(0.592)}
+N en half Tc () {'est': np.float64(0.596), 'lo': np.float64(0.405), 'hi': np.float64(0.787)}
+N en half Tcal () {'est': np.float64(0.583), 'lo': np.float64(0.435), 'hi': np.float64(0.732)}
+{'test': 'N thirds (against early third)', 'term': 'Txlate', 'est': np.float64(-2.0699007901066455), 'lo': np.float64(-3.2419678203729196), 'hi': np.float64(-0.8978337598403712), 'n': 260723, 'species': 5442, 'clusters': 846, 'outcome': 'on', 'Edef': 'half', 'T': 'Tc'}
+{'test': 'N thirds (against early third)', 'term': 'Txmid', 'est': np.float64(-1.8082671798728607), 'lo': np.float64(-2.551537662709077), 'hi': np.float64(-1.0649966970366442), 'n': 260723, 'species': 5442, 'clusters': 846, 'outcome': 'on', 'Edef': 'half', 'T': 'Tc'}
+mean E by third {(0.0, 0.0): 96.2, (0.0, 1.0): 139.9, (1.0, 0.0): 186.3}
+{'test': 'N thirds (against early third)', 'term': 'Txlate', 'est': np.float64(-0.3263850578651586), 'lo': np.float64(-1.2710849640612993), 'hi': np.float64(0.6183148483309823), 'n': 260723, 'species': 5442, 'clusters': 846, 'outcome': 'on', 'Edef': 'half', 'T': 'Tcal'}
+{'test': 'N thirds (against early third)', 'term': 'Txmid', 'est': np.float64(-0.2865943509365249), 'lo': np.float64(-0.9460571141394729), 'hi': np.float64(0.37286841226642314), 'n': 260723, 'species': 5442, 'clusters': 846, 'outcome': 'on', 'Edef': 'half', 'T': 'Tcal'}
+mean E by third {(0.0, 0.0): 96.2, (0.0, 1.0): 139.9, (1.0, 0.0): 186.3}
+{'test': 'N own window, no cell-year FE', 'term': 'AxE', 'est': np.float64(-0.09940719639101878), 'lo': np.float64(-0.33673312387379684), 'hi': np.float64(0.1379187310917593), 'n': 260723, 'species': 5442, 'clusters': 846, 'outcome': 'on', 'Edef': 'half', 'T': 'anomT'} {'test': 'N own window, no cell-year FE', 'term': 'anomT', 'est': np.float64(-3.1662847016937548), 'lo': np.float64(-3.4688172538922504), 'hi': np.float64(-2.863752149495259), 'n': 260723, 'species': 5442, 'clusters': 846, 'outcome': 'on', 'Edef': 'half', 'T': 'anomT'}

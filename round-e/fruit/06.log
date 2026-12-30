@@ -1,0 +1,62 @@
+observations 30-64 N 41247002
+{'test': 'flower: reference, score >= 0.50', 'units': 273443, 'species': 5701, 'aT': np.float64(-3.33), 'aT_lo': np.float64(-3.61), 'aT_hi': np.float64(-3.04), 'within_sd': np.float64(12.74)}
+{'test': 'flower: reference, score >= 0.50 [med]', 'units': 273443, 'species': 5701, 'aT': np.float64(-2.82), 'aT_lo': np.float64(-3.08), 'aT_hi': np.float64(-2.56), 'within_sd': np.float64(11.7)}
+{'test': 'flower: reference, score >= 0.50 [q90]', 'units': 273443, 'species': 5701, 'aT': np.float64(-2.03), 'aT_lo': np.float64(-2.4), 'aT_hi': np.float64(-1.65), 'within_sd': np.float64(17.22)}
+{'test': 'fruit: reference, score >= 0.55', 'units': 95762, 'species': 2451, 'aT': np.float64(-1.7), 'aT_lo': np.float64(-2.3), 'aT_hi': np.float64(-1.11), 'within_sd': np.float64(27.52)}
+{'test': 'fruit: reference, score >= 0.55 [med]', 'units': 95762, 'species': 2451, 'aT': np.float64(-0.9), 'aT_lo': np.float64(-1.47), 'aT_hi': np.float64(-0.33), 'within_sd': np.float64(25.42)}
+{'test': 'fruit: reference, score >= 0.55 [q90]', 'units': 95762, 'species': 2451, 'aT': np.float64(0.05), 'aT_lo': np.float64(-0.7), 'aT_hi': np.float64(0.79), 'within_sd': np.float64(29.4)}
+{'test': 'flower: score >= 0.35', 'units': 273443, 'species': 5701, 'aT': np.float64(-3.3), 'aT_lo': np.float64(-3.59), 'aT_hi': np.float64(-3.02), 'within_sd': np.float64(12.81)}
+{'test': 'flower: score >= 0.65', 'units': 247787, 'species': 5371, 'aT': np.float64(-3.37), 'aT_lo': np.float64(-3.66), 'aT_hi': np.float64(-3.09), 'within_sd': np.float64(12.53)}
+{'test': 'flower: score >= 0.80', 'units': 203815, 'species': 4936, 'aT': np.float64(-3.37), 'aT_lo': np.float64(-3.67), 'aT_hi': np.float64(-3.06), 'within_sd': np.float64(12.52)}
+{'test': 'flower: score >= 0.90', 'units': 147285, 'species': 4274, 'aT': np.float64(-3.38), 'aT_lo': np.float64(-3.72), 'aT_hi': np.float64(-3.03), 'within_sd': np.float64(12.89)}
+{'test': 'fruit: score >= 0.35', 'units': 95762, 'species': 2451, 'aT': np.float64(-1.55), 'aT_lo': np.float64(-2.06), 'aT_hi': np.float64(-1.04), 'within_sd': np.float64(23.63)}
+{'test': 'fruit: score >= 0.45', 'units': 95762, 'species': 2451, 'aT': np.float64(-1.63), 'aT_lo': np.float64(-2.17), 'aT_hi': np.float64(-1.08), 'within_sd': np.float64(25.15)}
+{'test': 'fruit: score >= 0.65', 'units': 59287, 'species': 1807, 'aT': np.float64(-1.79), 'aT_lo': np.float64(-2.53), 'aT_hi': np.float64(-1.05), 'within_sd': np.float64(28.87)}
+{'test': 'fruit: score >= 0.75', 'units': 33051, 'species': 1244, 'aT': np.float64(-1.87), 'aT_lo': np.float64(-2.73), 'aT_hi': np.float64(-1.01), 'within_sd': np.float64(30.67)}
+{'test': 'fruit: score >= 0.85', 'units': 14343, 'species': 659, 'aT': np.float64(-2.08), 'aT_lo': np.float64(-3.16), 'aT_hi': np.float64(-1.0), 'within_sd': np.float64(32.25)}
+{'test': 'fruit: score >= 0.90', 'units': 7397, 'species': 415, 'aT': np.float64(-2.59), 'aT_lo': np.float64(-3.97), 'aT_hi': np.float64(-1.2), 'within_sd': np.float64(33.78)}
+{'test': 'fruit: score >= 0.95', 'units': 2193, 'species': 173, 'aT': np.float64(-3.34), 'aT_lo': np.float64(-5.87), 'aT_hi': np.float64(-0.8), 'within_sd': np.float64(37.35)}
+{'test': 'fruit: score >= 0.55 and no open flower (flower score < 0.5)', 'units': 78401, 'species': 2011, 'aT': np.float64(-1.6), 'aT_lo': np.float64(-2.24), 'aT_hi': np.float64(-0.96), 'within_sd': np.float64(29.29)}
+{'test': 'fruit: score >= 0.55 and open flowers in the same observation', 'units': 10036, 'species': 461, 'aT': np.float64(-2.53), 'aT_lo': np.float64(-3.24), 'aT_hi': np.float64(-1.81), 'within_sd': np.float64(17.19)}
+{'test': 'fruit: score >= 0.85 and flower score < 0.2', 'units': 12457, 'species': 564, 'aT': np.float64(-1.83), 'aT_lo': np.float64(-2.99), 'aT_hi': np.float64(-0.67), 'within_sd': np.float64(33.11)}
+{'test': 'flower: at least 20 observations per unit', 'units': 128241, 'species': 3610, 'aT': np.float64(-3.25), 'aT_lo': np.float64(-3.6), 'aT_hi': np.float64(-2.9), 'within_sd': np.float64(11.69)}
+{'test': 'fruit: at least 20 observations per unit', 'units': 40501, 'species': 1413, 'aT': np.float64(-1.87), 'aT_lo': np.float64(-2.56), 'aT_hi': np.float64(-1.19), 'within_sd': np.float64(24.23)}
+{'test': 'flower: at least 40 observations per unit', 'units': 52077, 'species': 2027, 'aT': np.float64(-3.21), 'aT_lo': np.float64(-3.65), 'aT_hi': np.float64(-2.78), 'within_sd': np.float64(11.07)}
+{'test': 'fruit: at least 40 observations per unit', 'units': 14966, 'species': 747, 'aT': np.float64(-1.75), 'aT_lo': np.float64(-2.62), 'aT_hi': np.float64(-0.89), 'within_sd': np.float64(21.12)}
+{'test': 'fruit: fruiting days concentrated (>= 0.5)', 'units': 57753, 'species': 1684, 'aT': np.float64(-2.46), 'aT_lo': np.float64(-2.97), 'aT_hi': np.float64(-1.95), 'within_sd': np.float64(21.81)}
+{'test': 'flower: flowering days concentrated (>= 0.5)', 'units': 265356, 'species': 5524, 'aT': np.float64(-3.36), 'aT_lo': np.float64(-3.64), 'aT_hi': np.float64(-3.08), 'within_sd': np.float64(11.59)}
+{'test': 'fruit: fruiting days concentrated (>= 0.7)', 'units': 34142, 'species': 1126, 'aT': np.float64(-2.64), 'aT_lo': np.float64(-3.17), 'aT_hi': np.float64(-2.12), 'within_sd': np.float64(16.58)}
+{'test': 'flower: flowering days concentrated (>= 0.7)', 'units': 244022, 'species': 5237, 'aT': np.float64(-3.38), 'aT_lo': np.float64(-3.65), 'aT_hi': np.float64(-3.11), 'within_sd': np.float64(10.0)}
+flowering obs 20448010 non-flowering obs of the same species x cells 6179944
+{'test': 'flower: degraded: 19% of flowering photographs dropped (recall 0.73)', 'units': 221354, 'species': 5003, 'aT': np.float64(-3.29), 'aT_lo': np.float64(-3.6), 'aT_hi': np.float64(-2.99), 'within_sd': np.float64(12.84)}
+{'test': 'flower: degraded: recall 0.73 and 38.5% off-phase photographs of the same species (precision 0.615)', 'units': 249485, 'species': 5393, 'aT': np.float64(-2.68), 'aT_lo': np.float64(-3.03), 'aT_hi': np.float64(-2.34), 'within_sd': np.float64(18.54)}
+{'test': 'flower: degraded: recall 0.73 and 38.5% off-phase photographs of the same species (precision 0.615) [med]', 'units': 249485, 'species': 5393, 'aT': np.float64(-2.39), 'aT_lo': np.float64(-2.68), 'aT_hi': np.float64(-2.09), 'within_sd': np.float64(13.84)}
+{'test': 'flower: degraded: recall 0.73 and 60% off-phase photographs', 'units': 249818, 'species': 5393, 'aT': np.float64(-2.68), 'aT_lo': np.float64(-3.03), 'aT_hi': np.float64(-2.33), 'within_sd': np.float64(18.53)}
+{'test': 'flower: degraded: recall 0.73 and 60% off-phase photographs [med]', 'units': 249818, 'species': 5393, 'aT': np.float64(-2.37), 'aT_lo': np.float64(-2.68), 'aT_hi': np.float64(-2.07), 'within_sd': np.float64(13.82)}
+{'test': 'flower: degraded: recall 0.45 and 38.5% off-phase photographs', 'units': 191400, 'species': 4595, 'aT': np.float64(-2.39), 'aT_lo': np.float64(-2.78), 'aT_hi': np.float64(-2.0), 'within_sd': np.float64(20.75)}
+{'test': 'flower: degraded: Gaussian noise (SD 2) on the logit of the score', 'units': 245898, 'species': 5461, 'aT': np.float64(-3.22), 'aT_lo': np.float64(-3.52), 'aT_hi': np.float64(-2.92), 'within_sd': np.float64(13.99)}
+{'test': 'flower: degraded: Gaussian noise (SD 4) on the logit of the score', 'units': 221110, 'species': 5109, 'aT': np.float64(-2.99), 'aT_lo': np.float64(-3.3), 'aT_hi': np.float64(-2.67), 'within_sd': np.float64(16.01)}
+{'test': 'flower: subsampled to the number of fruiting observations of the same unit', 'units': 33858, 'species': 1357, 'aT': np.float64(-3.14), 'aT_lo': np.float64(-3.69), 'aT_hi': np.float64(-2.58), 'within_sd': np.float64(14.86)}
+/mnt/data1/leechuck/paper-e/fruit/flib.py:63: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  m0 = sm.OLS(x[y], x[xs]); m = m0.fit(cov_type='cluster', cov_kwds={'groups': by}); ci = m.conf_int(); cs = m0.fit(cov_type='cluster', cov_kwds={'groups': pd.factorize(z.sp)[0]}).conf_int()
+/mnt/data1/leechuck/paper-e/fruit/flib.py:63: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  m0 = sm.OLS(x[y], x[xs]); m = m0.fit(cov_type='cluster', cov_kwds={'groups': by}); ci = m.conf_int(); cs = m0.fit(cov_type='cluster', cov_kwds={'groups': pd.factorize(z.sp)[0]}).conf_int()
+{'test': 'flower: subsampled to 10 observations per unit (units that also have fruiting)', 'units': 33858, 'species': 1357, 'aT': np.float64(-3.08), 'aT_lo': np.float64(-3.64), 'aT_hi': np.float64(-2.52), 'within_sd': np.float64(17.32)}
+{'test': 'flower: units that also have a fruiting unit, all observations', 'units': 33858, 'species': 1357, 'aT': np.float64(-3.33), 'aT_lo': np.float64(-3.88), 'aT_hi': np.float64(-2.78), 'within_sd': np.float64(13.7)}
+{'test': 'flower: with onset of all plant observations in the cell and year (10th pct) as covariate', 'units': 273443, 'species': 5701, 'aT': np.float64(-3.04), 'aT_lo': np.float64(-3.29), 'aT_hi': np.float64(-2.79), 'within_sd': np.float64(12.74)}
+{'test': 'flower: with median day of all plant observations as covariate', 'units': 273443, 'species': 5701, 'aT': np.float64(-3.16), 'aT_lo': np.float64(-3.42), 'aT_hi': np.float64(-2.91), 'within_sd': np.float64(12.74)}
+{'test': 'fruit: with onset of all plant observations in the cell and year (10th pct) as covariate', 'units': 95762, 'species': 2451, 'aT': np.float64(-1.23), 'aT_lo': np.float64(-1.76), 'aT_hi': np.float64(-0.69), 'within_sd': np.float64(27.52)}
+{'test': 'fruit: with median day of all plant observations as covariate', 'units': 95762, 'species': 2451, 'aT': np.float64(-1.32), 'aT_lo': np.float64(-1.87), 'aT_hi': np.float64(-0.77), 'within_sd': np.float64(27.52)}
+species x cell x year with >= 30 observations 276347
+{'test': 'flower: share-based onset, share of flowering photographs crosses 0.5', 'units': 31829, 'species': 1251, 'aT': np.float64(-3.3), 'aT_lo': np.float64(-3.69), 'aT_hi': np.float64(-2.91)}
+{'test': 'flower: share-based onset, share crosses 0.25', 'units': 28789, 'species': 1158, 'aT': np.float64(-3.53), 'aT_lo': np.float64(-3.89), 'aT_hi': np.float64(-3.16)}
+{'test': 'fruit: share-based onset, share of fruiting photographs crosses 0.5', 'units': 25374, 'species': 1132, 'aT': np.float64(-2.14), 'aT_lo': np.float64(-3.13), 'aT_hi': np.float64(-1.15)}
+{'test': 'fruit: share-based onset, share crosses 0.25', 'units': 25318, 'species': 1195, 'aT': np.float64(-3.26), 'aT_lo': np.float64(-4.13), 'aT_hi': np.float64(-2.4)}
+{'test': 'fruit: share-based onset, share crosses 0.15', 'units': 22165, 'species': 1114, 'aT': np.float64(-2.88), 'aT_lo': np.float64(-3.63), 'aT_hi': np.float64(-2.12)}
+{'test': 'fruit: share-based onset, score >= 0.85, share crosses 0.25', 'units': 9856, 'species': 585, 'aT': np.float64(-2.61), 'aT_lo': np.float64(-4.32), 'aT_hi': np.float64(-0.89)}
+{'test': 'paired share-based onsets (fruit share 0.5), T before flowering: onset', 'units': 5030, 'species': 319, 'aT': np.float64(-3.95), 'aT_lo': np.float64(-4.65), 'aT_hi': np.float64(-3.25)}
+{'test': 'paired share-based onsets (fruit share 0.5), T before flowering: onset_fr', 'units': 5030, 'species': 319, 'aT': np.float64(-2.76), 'aT_lo': np.float64(-4.58), 'aT_hi': np.float64(-0.94)}
+{'test': 'paired share-based onsets (fruit share 0.5), T before flowering: gap', 'units': 5030, 'species': 319, 'aT': np.float64(1.19), 'aT_lo': np.float64(-0.55), 'aT_hi': np.float64(2.93)}
+{'test': 'paired share-based onsets (fruit share 0.25), T before flowering: onset', 'units': 5685, 'species': 367, 'aT': np.float64(-3.76), 'aT_lo': np.float64(-4.33), 'aT_hi': np.float64(-3.2)}
+{'test': 'paired share-based onsets (fruit share 0.25), T before flowering: onset_fr', 'units': 5685, 'species': 367, 'aT': np.float64(-2.73), 'aT_lo': np.float64(-4.26), 'aT_hi': np.float64(-1.2)}
+{'test': 'paired share-based onsets (fruit share 0.25), T before flowering: gap', 'units': 5685, 'species': 367, 'aT': np.float64(1.03), 'aT_lo': np.float64(-0.59), 'aT_hi': np.float64(2.65)}

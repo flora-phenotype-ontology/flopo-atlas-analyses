@@ -1,0 +1,38 @@
+{'outcome': 'cw_spiny', 'term': 'pn10_union', 'n': 64598, 'change_in_share_per_14_species': -0.005271149043720256, 'null_mean': np.float64(-0.0007156439093554734), 'null_lo': np.float64(-0.006297181724614827), 'null_hi': np.float64(0.004516409113999436), 'p': np.float64(0.0989010989010989)}
+{'outcome': 'cw_spiny', 'term': 'cur10_union', 'n': 64598, 'change_in_share_per_14_species': -0.003800435841508151, 'null_mean': np.float64(0.0006458810959123954), 'null_lo': np.float64(-0.00607053545128496), 'null_hi': np.float64(0.0071080644647891125), 'p': np.float64(0.21078921078921078)}
+{'outcome': 'cw_spiny', 'term': 'lost10_union', 'n': 64598, 'change_in_share_per_14_species': -0.005044443636230938, 'null_mean': np.float64(-0.0019310022995199236), 'null_lo': np.float64(-0.008440155314129973), 'null_hi': np.float64(0.00501990345871416), 'p': np.float64(0.36863136863136864)}
+{'outcome': 'ph_spiny', 'term': 'pn10_union', 'n': 141125, 'change_in_share_per_14_species': 0.011692791759795753, 'null_mean': np.float64(0.0013632992183551299), 'null_lo': np.float64(-0.021112000088747508), 'null_hi': np.float64(0.026980179599239217), 'p': np.float64(0.5124875124875125)}
+{'outcome': 'ph_spiny', 'term': 'cur10_union', 'n': 141125, 'change_in_share_per_14_species': -0.0026739589281176072, 'null_mean': np.float64(-0.010986661025716134), 'null_lo': np.float64(-0.03597828731215963), 'null_hi': np.float64(0.03037263946659919), 'p': np.float64(0.8631368631368631)}
+{'outcome': 'ph_spiny', 'term': 'lost10_union', 'n': 141125, 'change_in_share_per_14_species': 0.024649413999876822, 'null_mean': np.float64(0.017036142181011148), 'null_lo': np.float64(-0.010395055421864375), 'null_hi': np.float64(0.03554983414016962), 'p': np.float64(0.5064935064935064)}
+{'outcome': 'cu_spiny', 'term': 'pn10_union', 'n': 8512, 'change_in_share_per_14_species': 0.04128411360318936, 'null_mean': np.float64(0.0036001301329003045), 'null_lo': np.float64(-0.04533431213332259), 'null_hi': np.float64(0.0640257883799257), 'p': np.float64(0.1848151848151848)}
+{'outcome': 'cu_spiny', 'term': 'cur10_union', 'n': 8512, 'change_in_share_per_14_species': 0.1484966372585094, 'null_mean': np.float64(0.036059669257427984), 'null_lo': np.float64(-0.06272844864055346), 'null_hi': np.float64(0.16732839843635025), 'p': np.float64(0.058941058941058944)}
+{'outcome': 'cu_spiny', 'term': 'lost10_union', 'n': 8512, 'change_in_share_per_14_species': -0.030714195397324194, 'null_mean': np.float64(-0.0206416430955692), 'null_lo': np.float64(-0.0810747673719786), 'null_hi': np.float64(0.03200857677299208), 'p': np.float64(0.7242757242757243)}
+   layer  countries                                             predictor  spearman  p_naive   coef     lo    hi
+cw_spiny        297                                            pn10_union    -0.112    0.053    NaN    NaN   NaN
+cw_spiny        297                                           cur10_union    -0.051    0.378    NaN    NaN   NaN
+cw_spiny        297                                          lost10_union    -0.205    0.000    NaN    NaN   NaN
+cw_spiny        297                                          pn1000_union    -0.230    0.000    NaN    NaN   NaN
+cw_spiny        297                                             pn10_mean    -0.159    0.006    NaN    NaN   NaN
+cw_spiny        297                                                logmap    -0.055    0.347    NaN    NaN   NaN
+cw_spiny        297                                                   mat     0.435    0.000    NaN    NaN   NaN
+cw_spiny        297 regression: herbivores per 14 species (with rainfall)       NaN      NaN  0.006 -0.057 0.098
+cw_spiny        297          regression: log10 rainfall (with herbivores)       NaN      NaN  0.026 -0.139 0.399
+ph_spiny        303                                            pn10_union     0.218    0.000    NaN    NaN   NaN
+ph_spiny        303                                           cur10_union     0.427    0.000    NaN    NaN   NaN
+ph_spiny        303                                          lost10_union    -0.179    0.002    NaN    NaN   NaN
+ph_spiny        303                                          pn1000_union    -0.125    0.029    NaN    NaN   NaN
+ph_spiny        303                                             pn10_mean    -0.057    0.323    NaN    NaN   NaN
+ph_spiny        303                                                logmap    -0.163    0.004    NaN    NaN   NaN
+ph_spiny        303                                                   mat     0.629    0.000    NaN    NaN   NaN
+ph_spiny        303 regression: herbivores per 14 species (with rainfall)       NaN      NaN  0.061 -0.013 0.122
+ph_spiny        303          regression: log10 rainfall (with herbivores)       NaN      NaN -0.157 -0.388 0.140
+cu_spiny        147                                            pn10_union     0.295    0.000    NaN    NaN   NaN
+cu_spiny        147                                           cur10_union     0.447    0.000    NaN    NaN   NaN
+cu_spiny        147                                          lost10_union    -0.296    0.000    NaN    NaN   NaN
+cu_spiny        147                                          pn1000_union    -0.032    0.697    NaN    NaN   NaN
+cu_spiny        147                                             pn10_mean     0.086    0.300    NaN    NaN   NaN
+cu_spiny        147                                                logmap     0.399    0.000    NaN    NaN   NaN
+cu_spiny        147                                                   mat     0.546    0.000    NaN    NaN   NaN
+cu_spiny        147 regression: herbivores per 14 species (with rainfall)       NaN      NaN  0.257  0.066 0.456
+cu_spiny        147          regression: log10 rainfall (with herbivores)       NaN      NaN  0.627  0.190 1.165
+exit 0

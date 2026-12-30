@@ -1,0 +1,89 @@
+field embeddings (57963, 768) 57963 norm [1.0000025  1.0000032  1.0000031  0.99999547 0.99998456]
+               trait      organ                                   group  observations  accuracy     lo     hi
+0      flower_colour  flowering                         score below 0.1           222     0.428  0.360  0.491
+1      flower_colour  flowering                                 0.1-0.3           322     0.553  0.500  0.606
+2      flower_colour  flowering                                 0.3-0.5           466     0.599  0.549  0.639
+3      flower_colour  flowering                             0.5 or more         11152     0.767  0.760  0.775
+4      flower_colour  flowering                            lowest third          4054     0.714  0.699  0.729
+5      flower_colour  flowering                           highest third          4054     0.762  0.749  0.774
+6      flower_colour  flowering                                     all         12162     0.749  0.741  0.756
+7      flower_colour  flowering  difference (0.5 or more) - (below 0.1)         11374     0.339  0.272  0.403
+8       fruit_colour   fruiting                         score below 0.1             0       NaN    NaN    NaN
+9       fruit_colour   fruiting                                 0.1-0.3             7     0.286  0.000  0.571
+10      fruit_colour   fruiting                                 0.3-0.5             9     0.667  0.333  1.000
+11      fruit_colour   fruiting                             0.5 or more           181     0.580  0.508  0.647
+12      fruit_colour   fruiting                            lowest third            66     0.424  0.303  0.545
+13      fruit_colour   fruiting                           highest third            66     0.727  0.621  0.833
+14      fruit_colour   fruiting                                     all           197     0.574  0.503  0.645
+15       leaf_margin       leaf                         score below 0.1            52     0.635  0.519  0.769
+16       leaf_margin       leaf                                 0.1-0.3            75     0.720  0.613  0.813
+17       leaf_margin       leaf                                 0.3-0.5            73     0.630  0.507  0.740
+18       leaf_margin       leaf                             0.5 or more           176     0.716  0.642  0.778
+19       leaf_margin       leaf                            lowest third           125     0.680  0.592  0.768
+20       leaf_margin       leaf                           highest third           126     0.698  0.619  0.778
+21       leaf_margin       leaf                                     all           376     0.689  0.641  0.729
+22       leaf_margin       leaf  difference (0.5 or more) - (below 0.1)           228     0.081 -0.054  0.217
+23  leaf_arrangement       leaf                         score below 0.1           117     0.675  0.598  0.761
+24  leaf_arrangement       leaf                                 0.1-0.3           112     0.634  0.554  0.723
+25  leaf_arrangement       leaf                                 0.3-0.5            89     0.674  0.573  0.764
+26  leaf_arrangement       leaf                             0.5 or more           408     0.625  0.576  0.674
+27  leaf_arrangement       leaf                            lowest third           242     0.653  0.591  0.707
+28  leaf_arrangement       leaf                           highest third           242     0.661  0.607  0.723
+29  leaf_arrangement       leaf                                     all           726     0.640  0.605  0.674
+30  leaf_arrangement       leaf  difference (0.5 or more) - (below 0.1)           525    -0.050 -0.149  0.050
+31   leaf_complexity       leaf                         score below 0.1             4     0.500  0.000  1.000
+32   leaf_complexity       leaf                                 0.1-0.3            13     0.923  0.769  1.000
+33   leaf_complexity       leaf                                 0.3-0.5            17     0.588  0.353  0.824
+34   leaf_complexity       leaf                             0.5 or more           102     0.824  0.745  0.892
+35   leaf_complexity       leaf                            lowest third            45     0.756  0.622  0.867
+36   leaf_complexity       leaf                           highest third            46     0.804  0.696  0.913
+37   leaf_complexity       leaf                                     all           136     0.794  0.728  0.860
+38             habit      habit                         score below 0.1          1231     0.663  0.636  0.689
+39             habit      habit                                 0.1-0.3          1625     0.718  0.697  0.739
+40             habit      habit                                 0.3-0.5           924     0.702  0.675  0.731
+41             habit      habit                             0.5 or more           910     0.721  0.693  0.749
+42             habit      habit                            lowest third          1563     0.664  0.642  0.687
+43             habit      habit                           highest third          1564     0.711  0.690  0.731
+44             habit      habit                                     all          4690     0.701  0.688  0.713
+45             habit      habit  difference (0.5 or more) - (below 0.1)          2141     0.058  0.017  0.095
+46            spines       bark                         score below 0.1            50     0.720  0.600  0.840
+47            spines       bark                                 0.1-0.3            25     0.560  0.360  0.760
+48            spines       bark                                 0.3-0.5            16     0.562  0.312  0.812
+49            spines       bark                             0.5 or more           139     0.928  0.878  0.971
+50            spines       bark                            lowest third            77     0.675  0.571  0.779
+51            spines       bark                           highest third            77     0.922  0.857  0.974
+52            spines       bark                                     all           230     0.817  0.770  0.865
+53            spines       bark  difference (0.5 or more) - (below 0.1)           189     0.208  0.088  0.362
+gated traits ['absent_petals', 'corolla_shape', 'flower_colour', 'flower_position', 'fruit_colour', 'fruit_shape', 'fruit_type', 'inflorescence']
+           set            trait  species  changed  all_photographs  organ_in_view_only  difference     lo     hi
+0        flora    corolla_shape     6954    0.056            0.532               0.535       0.004 -0.001  0.008
+1        flora    flower_colour    35536    0.035            0.592               0.595       0.003  0.001  0.005
+2        flora  flower_position    11649    0.055            0.831               0.824      -0.007 -0.010 -0.002
+3        flora     fruit_colour    12082    0.179            0.376               0.389       0.013  0.006  0.019
+4        flora      fruit_shape    23387    0.143            0.583               0.584       0.001 -0.005  0.007
+5        flora       fruit_type    16198    0.131            0.648               0.648      -0.000 -0.007  0.007
+6        flora    inflorescence    19807    0.073            0.601               0.595      -0.006 -0.009 -0.002
+7        indep    corolla_shape      111    0.090            0.570               0.562      -0.008 -0.037  0.023
+8        indep    flower_colour     1078    0.036            0.790               0.795       0.004 -0.013  0.019
+9        indep  flower_position      460    0.067            0.824               0.823      -0.001 -0.027  0.023
+10       indep     fruit_colour      327    0.180            0.466               0.438      -0.029 -0.079  0.013
+11       indep      fruit_shape      951    0.150            0.578               0.601       0.023  0.006  0.044
+12       indep       fruit_type     1174    0.162            0.677               0.665      -0.013 -0.036  0.058
+13       indep    inflorescence      823    0.087            0.682               0.689       0.006 -0.037  0.055
+14        gift    flower_colour     1666    0.048            0.532               0.528      -0.004 -0.012  0.004
+15        gift     fruit_colour     1230    0.233            0.234               0.272       0.039  0.012  0.070
+16        gift       fruit_type     5813    0.148            0.536               0.540       0.004 -0.003  0.011
+17         try       fruit_type      123    0.260            0.422               0.421      -0.001 -0.067  0.067
+18  westafrica    flower_colour      272    0.132            0.620               0.668       0.048  0.010  0.088
+19  westafrica  flower_position      273    0.128            0.788               0.788       0.000 -0.037  0.037
+20  westafrica       fruit_type      250    0.128            0.584               0.591       0.007 -0.017  0.052
+21  westafrica    inflorescence      220    0.164            0.433               0.452       0.020 -0.012  0.061
+             trait  species  none_in_view  median_share  mean_share
+0    absent_petals   147666         0.142         0.538       0.501
+1    corolla_shape   147666         0.142         0.538       0.501
+2    flower_colour   147666         0.142         0.538       0.501
+3  flower_position   147666         0.142         0.538       0.501
+4     fruit_colour   147666         0.432         0.011       0.097
+5      fruit_shape   147666         0.432         0.011       0.097
+6       fruit_type   147666         0.432         0.011       0.097
+7    inflorescence   147666         0.142         0.538       0.501

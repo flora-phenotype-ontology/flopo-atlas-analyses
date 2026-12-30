@@ -1,0 +1,45 @@
+data/area-coverage.tsv: 368 rows, 1104 numbers, 148 moved, 0 by more than 5%
+results/calibration-bins.tsv: 2849 rows, 8547 numbers, 1020 moved, 5 by more than 5%
+results/calibration-summary.tsv: 363 rows, 2904 numbers, 1111 moved, 123 by more than 5%
+   zero: photo | flora | trait | spines gap [0.0015, 0.0268] -> [-0.0002, 0.0269]
+   zero: photo | indep | trait | flower_position gap [-0.0028, 0.0656] -> [0.0004, 0.066]
+   zero: sheet | gift | continent | PACIFIC gap [-0.0079, 0.0917] -> [0.0037, 0.0879]
+   zero: sheet, posterior | gift | continent | PACIFIC gap [-0.0018, 0.0971] -> [0.0008, 0.0965]
+results/factors-levels.tsv: 41 rows, 123 numbers, 121 moved, 5 by more than 5%
+results/factors-model.tsv: 9 rows, 72 numbers, 61 moved, 6 by more than 5%
+results/factors-per-trait.tsv: 26 rows, 267 numbers, 108 moved, 4 by more than 5%
+results/family-bias-binary.tsv: 88 rows, 1408 numbers, 1057 moved, 86 by more than 5%
+   zero: flora | sheet | substrate over [0.0046, 0.0319] -> [-0.0026, 0.0282]
+   zero: indep | photo | branching over [-0.0944, 0] -> [-0.0985, -0.004]
+   zero: indep | photo, no rare-class shift | branching over [0.0039, 0.0902] -> [-0.0001, 0.0779]
+   zero: indep | sheet | flower_position over [0, 0.0743] -> [0.0047, 0.0694]
+   zero: indep | sheet, no rare-class shift | spines over [0, 0.0556] -> [0.0042, 0.0513]
+results/gate-field-test.tsv: 54 rows, 213 numbers, 0 moved, 0 by more than 5%
+results/gate-inview-share.tsv: shape (8, 4) -> (8, 5)
+results/gate-inview-share.tsv: 8 rows, 24 numbers, 24 moved, 0 by more than 5%
+results/gate-species-level.tsv: 22 rows, 154 numbers, 21 moved, 8 by more than 5%
+results/learning-controlled.tsv: 6 rows, 54 numbers, 35 moved, 4 by more than 5%
+results/learning-curve.tsv: 40 rows, 702 numbers, 161 moved, 0 by more than 5%
+results/lineage-image.tsv: 175 rows, 2000 numbers, 765 moved, 94 by more than 5%
+   zero: flora | photo | fruit_type gain [-0.0022, 0.0312] -> [0.0014, 0.0344]
+results/pair-test.tsv: 243 rows, 1215 numbers, 890 moved, 3 by more than 5%
+results/photo-sheet-agreement-traits.tsv: 26 rows, 130 numbers, 61 moved, 0 by more than 5%
+results/photo-sheet-agreement.tsv: 6 rows, 78 numbers, 13 moved, 0 by more than 5%
+results/photo-sheet-plants.tsv: 135 rows, 945 numbers, 570 moved, 115 by more than 5%
+   zero: flora | continent | NORTHERN AMERICA  [0.0004, 0.007] -> [-0.0002, 0.0068]
+   zero: austraits | kind | plant  [-0, 0.0147] -> [0.0005, 0.0153]
+   zero: austraits | photos_class | 100+  [-0, 0.0119] -> [0.0009, 0.0125]
+results/photo-sheet-sizes.tsv: 37 rows, 370 numbers, 105 moved, 34 by more than 5%
+results/photo-sheet-traits.tsv: 87 rows, 696 numbers, 133 moved, 27 by more than 5%
+results/photo-sheet-why.tsv: paired 0 of 11/11 rows by text columns
+results/photo-sheet-why.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%
+results/predicted-layer-calibration.tsv: 150 rows, 1050 numbers, 283 moved, 71 by more than 5%
+   zero: austraits | NORTHERN AMERICA gap [-0.0556, -0.0026] -> [-0.0521, 0.0028]
+   zero: westafrica | expected accuracy 0.9-1.0 gap [-0.0003, 0.0423] -> [0.0034, 0.0405]
+results/sanity.tsv: 72 rows, 288 numbers, 36 moved, 0 by more than 5%
+results/size-slopes-iv.tsv: 31 rows, 496 numbers, 185 moved, 6 by more than 5%
+results/size-slopes.tsv: 76 rows, 1672 numbers, 1020 moved, 63 by more than 5%
+   zero: photo | try | fruit_width pred_on_ref_within_genus [0.0052, 0.287] -> [-0.0008, 0.27]
+   zero: sheet | try | fruit_width pred_on_ref_within_genus [-0.012, 0.238] -> [0.0131, 0.241]
+results/where.tsv: paired 706 of 709/709 rows by text columns
+results/where.tsv: 706 rows, 8472 numbers, 1586 moved, 110 by more than 5%

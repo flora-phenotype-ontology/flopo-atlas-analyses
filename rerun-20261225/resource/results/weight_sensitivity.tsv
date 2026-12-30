@@ -1,0 +1,19 @@
+trait	sample	scheme	slope	lo	hi	n	ess	change	change_lo	change_hi
+height	curated	unweighted	-0.3306	-0.3498	-0.3127	69804	69804	0.0	0.0	0.0
+height	curated	main	-0.2267	-0.2485	-0.2036	69804	3161	0.1039	0.0801	0.1233
+height	curated	cap50	-0.2543	-0.2738	-0.233	69804	18313	0.0763	0.0609	0.0939
+height	curated	min5	-0.2295	-0.2524	-0.2073	69804	4175	0.1011	0.0797	0.1195
+height	curated	coarse	-0.2222	-0.2435	-0.1998	69804	3398	0.1084	0.0862	0.1272
+height	curated	trim99	-0.2492	-0.2707	-0.2269	69804	15033	0.0814	0.0669	0.098
+height	curated	unweighted, life form known	-0.3323	-0.351	-0.3107	60084	60084	-0.0017	-0.0049	0.002
+height	curated	bandlf	-0.1914	-0.2161	-0.1645	60084	27451	0.1409	0.1234	0.1604
+height	curated	contlf	-0.2189	-0.2439	-0.19	60084	3977	0.1135	0.0893	0.14
+height	flora only	unweighted	-0.2099	-0.2305	-0.1885	66388	66388	0.0	0.0	0.0
+height	flora only	main	-0.16	-0.188	-0.139	66388	3194	0.0499	0.0292	0.0731
+height	flora only	cap50	-0.1697	-0.1981	-0.1409	66388	16570	0.0402	0.0162	0.065
+height	flora only	min5	-0.1642	-0.1892	-0.1415	66388	6733	0.0457	0.0271	0.0654
+height	flora only	coarse	-0.1597	-0.1865	-0.1377	66388	3891	0.0501	0.0291	0.0736
+height	flora only	trim99	-0.1941	-0.2161	-0.1747	66388	18971	0.0157	0.0022	0.029
+height	flora only	unweighted, life form known	-0.2171	-0.2395	-0.195	58737	58737	-0.0072	-0.0115	-0.0025
+height	flora only	bandlf	-0.1812	-0.2039	-0.1596	58737	42094	0.0359	0.0258	0.0469
+height	flora only	contlf	-0.1968	-0.2274	-0.1631	58737	3649	0.0203	0.0009	0.0392

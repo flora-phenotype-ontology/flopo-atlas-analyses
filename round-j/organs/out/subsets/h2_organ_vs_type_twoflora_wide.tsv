@@ -1,0 +1,4 @@
+measure	R2_organ_alone	R2_type_alone	R2_both	organ_after_type	type_after_organ	organ_after_type_chance95	type_after_organ_chance95	df_organ	df_type
+sG	0.150	0.319	0.420	0.101	0.270	0.054	0.048	10	7
+sF	0.110	0.267	0.341	0.075	0.232	0.056	0.052	10	7
+r_S	0.126	0.563	0.615	0.052	0.489	0.033	0.046	10	7

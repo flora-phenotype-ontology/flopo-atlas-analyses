@@ -1,0 +1,28 @@
+quality_type	reproductive	vegetative	n_repro	n_veg	measure
+colour	0.500	0.371	38	23	r_G/r_S
+habit	0.434	0.542	11	13	r_G/r_S
+other	0.586	0.452	14	16	r_G/r_S
+position	0.499	0.561	23	37	r_G/r_S
+shape	0.566	0.590	104	74	r_G/r_S
+size	0.672	0.655	23	13	r_G/r_S
+size word	0.558	0.589	16	13	r_G/r_S
+structure	0.627	0.468	26	14	r_G/r_S
+surface	0.494	0.502	59	47	r_G/r_S
+colour	0.226	0.176	38	23	r_F/r_S
+habit	0.207	0.255	11	13	r_F/r_S
+other	0.246	0.134	14	16	r_F/r_S
+position	0.216	0.275	23	37	r_F/r_S
+shape	0.256	0.287	104	74	r_F/r_S
+size	0.275	0.265	23	13	r_F/r_S
+size word	0.206	0.259	16	13	r_F/r_S
+structure	0.232	0.172	26	14	r_F/r_S
+surface	0.218	0.252	59	47	r_F/r_S
+colour	0.453	0.474	38	23	r_F/r_G
+habit	0.477	0.471	11	13	r_F/r_G
+other	0.420	0.295	14	16	r_F/r_G
+position	0.432	0.490	23	37	r_F/r_G
+shape	0.452	0.486	104	74	r_F/r_G
+size	0.409	0.405	23	13	r_F/r_G
+size word	0.369	0.439	16	13	r_F/r_G
+structure	0.370	0.367	26	14	r_F/r_G
+surface	0.441	0.502	59	47	r_F/r_G

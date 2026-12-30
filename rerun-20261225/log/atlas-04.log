@@ -1,0 +1,40 @@
+trait
+habit               101721
+life_span            41515
+fruit_type           19223
+leaf_arrangement     16843
+leaf_complexity      12838
+leaf_persistence      8037
+substrate             5540
+sex                   4983
+woody_word            2827
+Name: count, dtype: int64
+trait
+leaf_length     121280
+height          106801
+leaf_width      103570
+fruit_length     57557
+petal_length     53457
+fruit_width      31743
+seed_length      26911
+Name: count, dtype: int64
+trait
+fruit_type          16483
+habit               60422
+leaf_arrangement    13239
+leaf_complexity      9927
+leaf_persistence     6350
+life_span           27442
+sex                  3945
+substrate            4400
+woody_word           2466
+Name: species, dtype: int64
+trait
+fruit_length    40810
+fruit_width     24145
+height          71325
+leaf_length     78351
+leaf_width      70717
+petal_length    32277
+seed_length     19854
+Name: species, dtype: int64

@@ -1,0 +1,8 @@
+results/main.tsv: shape (84, 12) -> (86, 12)
+results/main.tsv: paired 84 of 84/86 rows by text columns
+results/main.tsv: 84 rows, 672 numbers, 48 moved, 19 by more than 5%
+results/placebo.tsv: 220 rows, 1980 numbers, 0 moved, 0 by more than 5%
+results/posthoc.tsv: 37 rows, 260 numbers, 16 moved, 2 by more than 5%
+results/posthoc2.tsv: 24 rows, 144 numbers, 0 moved, 0 by more than 5%
+results/rep.tsv: 88 rows, 704 numbers, 2 moved, 0 by more than 5%
+results/species_trends.tsv: 128905 rows, 328815 numbers, 0 moved, 0 by more than 5%

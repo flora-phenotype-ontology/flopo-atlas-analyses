@@ -1,0 +1,354 @@
+lep 634860 units 6241 species
+own   Lepidoptera, N 30-65                          q10                          q10        -5.11 (-5.45, -4.78) [by species -5.24, -4.98]  3655 sp, 543302 units
+own   Lepidoptera, N 30-65                          median                       med        -4.52 (-4.82, -4.23) [by species -4.67, -4.38]  3655 sp, 543302 units
+own   Lepidoptera, N 30-65                          q10, equal numbers (10)      q10fix     -5.05 (-5.38, -4.71) [by species -5.18, -4.92]  3655 sp, 543302 units
+own   Lepidoptera, N 30-65                          q10 + effort onset           q10        -3.41 (-3.61, -3.21) [by species -3.55, -3.27]  3655 sp, 543302 units
+own   Lepidoptera, N 30-65                          effort onset itself          i_effq10   -4.14 (-4.91, -3.37) [by species -4.26, -4.02]  3655 sp, 543302 units
+own   butterflies, N 30-65                          q10                          q10        -4.58 (-4.92, -4.24) [by species -4.80, -4.35]  661 sp, 166322 units
+own   butterflies, N 30-65                          median                       med        -4.18 (-4.54, -3.83) [by species -4.49, -3.88]  661 sp, 166322 units
+own   moths, N 30-65                                q10                          q10        -5.38 (-5.75, -5.01) [by species -5.53, -5.23]  2994 sp, 376980 units
+own   moths, N 30-65                                median                       med        -4.70 (-5.02, -4.37) [by species -4.83, -4.56]  2994 sp, 376980 units
+own   butterflies overwintering as egg, N 30-65     q10                          q10        -5.10 (-5.61, -4.59) [by species -5.60, -4.60]  21 sp, 8162 units
+own   butterflies overwintering as egg, N 30-65     median                       med        -5.50 (-5.87, -5.14) [by species -5.98, -5.03]  21 sp, 8162 units
+own   butterflies overwintering as larva, N 30-65   q10                          q10        -5.00 (-5.36, -4.64) [by species -5.26, -4.74]  193 sp, 56690 units
+own   butterflies overwintering as larva, N 30-65   median                       med        -4.57 (-4.99, -4.14) [by species -4.99, -4.14]  193 sp, 56690 units
+own   butterflies overwintering as pupa, N 30-65    q10                          q10        -4.43 (-4.92, -3.94) [by species -4.73, -4.14]  81 sp, 29645 units
+own   butterflies overwintering as pupa, N 30-65    median                       med        -3.99 (-4.45, -3.52) [by species -4.32, -3.66]  81 sp, 29645 units
+own   butterflies overwintering as adult, N 30-65   q10                          q10        -3.68 (-4.21, -3.15) [by species -4.42, -2.94]  25 sp, 19704 units
+own   butterflies overwintering as adult, N 30-65   median                       med        -3.38 (-4.08, -2.67) [by species -4.58, -2.17]  25 sp, 19704 units
+own   butterflies overwintering as larva (European table only), N 30-65 q10                          q10        -4.89 (-5.28, -4.50) [by species -5.16, -4.62]  122 sp, 46194 units
+own   butterflies overwintering as larva (European table only), N 30-65 median                       med        -4.49 (-4.96, -4.02) [by species -4.94, -4.03]  122 sp, 46194 units
+own   butterflies overwintering as pupa (European table only), N 30-65 q10                          q10        -4.35 (-4.88, -3.81) [by species -4.65, -4.04]  47 sp, 24488 units
+own   butterflies overwintering as pupa (European table only), N 30-65 median                       med        -3.91 (-4.42, -3.39) [by species -4.26, -3.55]  47 sp, 24488 units
+own   butterflies, one generation, N 30-65          q10                          q10        -4.93 (-5.22, -4.64) [by species -5.26, -4.61]  188 sp, 46674 units
+own   butterflies, one generation, N 30-65          median                       med        -5.01 (-5.32, -4.70) [by species -5.50, -4.52]  188 sp, 46674 units
+own   butterflies, two or more generations, N 30-65 q10                          q10        -4.34 (-4.78, -3.91) [by species -4.68, -4.01]  266 sp, 89447 units
+own   butterflies, two or more generations, N 30-65 median                       med        -3.73 (-4.19, -3.27) [by species -4.17, -3.29]  266 sp, 89447 units
+own   butterflies, host one species or genus (European table), N 30-65 q10                          q10        -4.58 (-5.00, -4.17) [by species -5.35, -3.81]  82 sp, 25738 units
+own   butterflies, host one species or genus (European table), N 30-65 median                       med        -4.23 (-4.68, -3.78) [by species -5.31, -3.15]  82 sp, 25738 units
+own   butterflies, host family or polyphagous (European table), N 30-65 q10                          q10        -4.51 (-4.88, -4.14) [by species -4.79, -4.22]  149 sp, 86212 units
+own   butterflies, host family or polyphagous (European table), N 30-65 median                       med        -4.18 (-4.58, -3.77) [by species -4.57, -3.78]  149 sp, 86212 units
+own   butterflies, one host family (LepTraits), N 30-65 q10                          q10        -5.01 (-5.42, -4.59) [by species -5.37, -4.64]  255 sp, 41767 units
+own   butterflies, one host family (LepTraits), N 30-65 median                       med        -4.31 (-4.75, -3.87) [by species -4.78, -3.84]  255 sp, 41767 units
+own   butterflies, two or more host families (LepTraits), N 30-65 q10                          q10        -4.36 (-4.73, -3.99) [by species -4.67, -4.04]  179 sp, 90027 units
+own   butterflies, two or more host families (LepTraits), N 30-65 median                       med        -4.06 (-4.45, -3.67) [by species -4.52, -3.61]  179 sp, 90027 units
+own   onset before day 120 (species x cell mean), N 30-65 q10                          q10        -4.02 (-4.36, -3.68) [by species -4.29, -3.76]  788 sp, 61714 units
+own   onset before day 120 (species x cell mean), N 30-65 median                       med        -3.50 (-3.97, -3.04) [by species -3.83, -3.18]  788 sp, 61714 units
+own   onset day 120-180, N 30-65                    q10                          q10        -5.79 (-6.23, -5.35) [by species -5.93, -5.65]  2568 sp, 330769 units
+own   onset day 120-180, N 30-65                    median                       med        -4.99 (-5.36, -4.63) [by species -5.15, -4.84]  2568 sp, 330769 units
+own   onset day 180 or later, N 30-65               q10                          q10        -4.15 (-4.47, -3.83) [by species -4.35, -3.95]  1790 sp, 150819 units
+own   onset day 180 or later, N 30-65               median                       med        -4.08 (-4.38, -3.77) [by species -4.28, -3.87]  1790 sp, 150819 units
+own   all, N 23-30                                  q10                          q10        -2.13 (-5.14, 0.89) [by species -3.45, -0.80]  550 sp, 7623 units
+own   all, N 23-30                                  median                       med         0.13 (-2.67, 2.94) [by species -1.10, 1.36]  550 sp, 7623 units
+own   all, S 23-60                                  q10                          q10        -1.30 (-4.72, 2.12) [by species -2.87, 0.27]  558 sp, 7249 units
+own   all, S 23-60                                  median                       med        -1.00 (-3.66, 1.67) [by species -2.42, 0.42]  558 sp, 7249 units
+own   all, N 30-65, all species                     q10                          q10        -5.09 (-5.43, -4.76) [by species -5.23, -4.96]  3824 sp, 571770 units
+own   all, N 30-65, all species                     median                       med        -4.51 (-4.82, -4.19) [by species -4.65, -4.36]  3824 sp, 571770 units
+own   butterflies with two peaks, whole season      q10                          q10        -4.00 (-4.41, -3.59) [by species -4.38, -3.62]  227 sp, 27046 units
+own   butterflies with two peaks, whole season      median                       med        -3.35 (-4.01, -2.70) [by species -3.97, -2.73]  227 sp, 27046 units
+own   butterflies with two peaks, first generation  median of first generation   med1       -3.15 (-3.42, -2.87) [by species -3.53, -2.76]  227 sp, 27046 units
+own   Lepidoptera with two peaks, whole season      q10                          q10        -4.91 (-5.37, -4.45) [by species -5.23, -4.58]  965 sp, 61343 units
+own   Lepidoptera with two peaks, whole season      median                       med        -4.33 (-4.95, -3.70) [by species -4.79, -3.86]  965 sp, 61343 units
+own   Lepidoptera with two peaks, first generation  median of first generation   med1       -4.14 (-4.45, -3.83) [by species -4.47, -3.80]  965 sp, 61343 units
+pairs 2438521 1516 2722
+pair  Lepidoptera, flower visit                     base                         gap         0.25 (-0.20, 0.69) [by species -0.10, 0.59]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     base                         i_rel      -3.35 (-3.90, -2.79) [by species -3.69, -3.01]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     base                         p_rel      -3.45 (-3.73, -3.18) [by species -3.51, -3.40]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     effort onsets of both sides  gap         1.62 (1.33, 1.91) [by species 1.27, 1.97]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     effort onsets of both sides  i_rel      -1.23 (-1.51, -0.96) [by species -1.58, -0.89]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     effort onsets of both sides  p_rel      -2.89 (-3.17, -2.60) [by species -2.96, -2.81]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     insect equal numbers (10)    gap_fix     0.17 (-0.30, 0.64) [by species -0.20, 0.55]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     insect median day            gap_med     0.40 (-0.16, 0.95) [by species 0.02, 0.77]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     plant share onset (0.5)      gap_share   0.05 (-0.60, 0.69) [by species -0.34, 0.44]  1024 sp, 567917 units
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-e/insects/e_main.py", line 118, in <module>
+    pairs(z, f'Lepidoptera, {e}', True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-e/insects/e_main.py", line 102, in pairs
+    add('pair', subset, 'plant share onset (0.5)', 'p_share_rel', z, ['p_anom', 'yr', 'logn', 'logeff', 'p_logeff'], z.pair, z.species, 'species', 'plant')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-e/insects/e_main.py", line 28, in add
+    z = z.dropna(subset=[y] + xs)
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/frame.py", line 8752, in dropna
+    result = self.loc(axis=axis)[mask]
+             ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/indexing.py", line 1916, in _getitem_axis
+    return self._getbool_axis(key, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/indexing.py", line 1362, in _getbool_axis
+    return self.obj.take(inds, axis=axis)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 4139, in take
+    new_data = self._mgr.take(
+        indices,
+        axis=self._get_block_manager_axis(axis),
+        verify=True,
+    )
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 1094, in take
+    return self.reindex_indexer(
+           ~~~~~~~~~~~~~~~~~~~~^
+        new_axis=new_labels,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        allow_dups=True,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/internals/managers.py", line 883, in reindex_indexer
+    blk.take_nd(
+    ~~~~~~~~~~~^
+        indexer,
+        ^^^^^^^^
+    ...<3 lines>...
+        ),
+        ^^
+    )
+    ^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/internals/blocks.py", line 1074, in take_nd
+    new_values = algos.take_nd(
+        values, indexer, axis=axis, allow_fill=allow_fill, fill_value=fill_value
+    )
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/array_algos/take.py", line 127, in take_nd
+    return _take_nd_ndarray(arr, indexer, axis, fill_value, allow_fill)
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/array_algos/take.py", line 167, in _take_nd_ndarray
+    out = np.empty(out_shape, dtype=dtype)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 4.33 MiB for an array with shape (567917, 1) and data type float64
+lep 634860 units 6241 species
+pairs 2438521 1516 2722
+pair  Lepidoptera, flower visit                     plant share onset (0.5)      p_share_rel  -3.81 (-4.20, -3.43) [by species -3.92, -3.71]  1024 sp, 567917 units
+pair  Lepidoptera, flower visit                     plant share onset (0.5) + insect effort onset gap_share   1.72 (1.23, 2.22) [by species 1.36, 2.08]  1024 sp, 567917 units
+pair  Lepidoptera, flower visit                     plant share onset (0.25)     gap_share25   0.21 (-0.51, 0.92) [by species -0.20, 0.61]  967 sp, 448916 units
+pair  Lepidoptera, flower visit                     no covariates                gap         0.20 (-0.23, 0.63) [by species -0.15, 0.55]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     insect window temperature    gap        -1.32 (-1.81, -0.83) [by species -1.64, -1.00]  1108 sp, 2083590 units
+pair  Lepidoptera, flower visit                     both partners seasonal       gap         0.42 (0.03, 0.82) [by species 0.11, 0.74]  1070 sp, 1913700 units
+pair  Lepidoptera, flower visit                     mean interval within 30 d    gap        -0.59 (-1.05, -0.14) [by species -0.88, -0.31]  997 sp, 1046579 units
+pair  Lepidoptera, flower visit                     mean interval within 30 d    i_rel      -4.46 (-5.00, -3.92) [by species -4.76, -4.16]  997 sp, 1046579 units
+pair  Lepidoptera, flower visit                     mean interval within 30 d    p_rel      -3.78 (-4.07, -3.50) [by species -3.85, -3.72]  997 sp, 1046579 units
+pair  Lepidoptera, flower visit                     insect earlier (mean interval < 0) gap         0.84 (0.26, 1.42) [by species 0.30, 1.38]  931 sp, 1093198 units
+pair  Lepidoptera, flower visit                     insect earlier (mean interval < 0) i_rel      -2.70 (-3.40, -2.00) [by species -3.24, -2.16]  931 sp, 1093198 units
+pair  Lepidoptera, flower visit                     insect earlier (mean interval < 0) p_rel      -3.57 (-3.91, -3.22) [by species -3.68, -3.45]  931 sp, 1093198 units
+pair  Lepidoptera, flower visit                     insect earlier by 0-30 d     gap        -0.31 (-0.82, 0.20) [by species -0.67, 0.05]  843 sp, 533614 units
+pair  Lepidoptera, flower visit                     insect earlier by 0-30 d     i_rel      -4.16 (-4.76, -3.56) [by species -4.54, -3.78]  843 sp, 533614 units
+pair  Lepidoptera, flower visit                     insect earlier by 0-30 d     p_rel      -3.83 (-4.12, -3.54) [by species -3.92, -3.74]  843 sp, 533614 units
+pair  Lepidoptera, flower visit                     insect earlier by > 30 d     gap         2.10 (1.37, 2.84) [by species 1.40, 2.80]  717 sp, 559584 units
+pair  Lepidoptera, flower visit                     insect earlier by > 30 d     i_rel      -1.12 (-1.99, -0.26) [by species -1.76, -0.49]  717 sp, 559584 units
+pair  Lepidoptera, flower visit                     insect earlier by > 30 d     p_rel      -3.30 (-3.72, -2.88) [by species -3.49, -3.11]  717 sp, 559584 units
+pair  Lepidoptera, flower visit                     insect later (mean interval > 0) gap        -0.27 (-0.75, 0.22) [by species -0.60, 0.06]  978 sp, 990392 units
+pair  Lepidoptera, flower visit                     insect later (mean interval > 0) i_rel      -3.87 (-4.46, -3.29) [by species -4.18, -3.57]  978 sp, 990392 units
+pair  Lepidoptera, flower visit                     insect later (mean interval > 0) p_rel      -3.36 (-3.66, -3.06) [by species -3.42, -3.29]  978 sp, 990392 units
+pair  Lepidoptera, flower visit                     insect later by 0-30 d       gap        -0.87 (-1.34, -0.40) [by species -1.15, -0.58]  897 sp, 512965 units
+pair  Lepidoptera, flower visit                     insect later by 0-30 d       i_rel      -4.74 (-5.28, -4.21) [by species -5.02, -4.46]  897 sp, 512965 units
+pair  Lepidoptera, flower visit                     insect later by 0-30 d       p_rel      -3.74 (-4.04, -3.44) [by species -3.82, -3.66]  897 sp, 512965 units
+pair  Lepidoptera, flower visit                     insect later by > 30 d       gap         0.26 (-0.33, 0.84) [by species -0.18, 0.69]  757 sp, 477427 units
+pair  Lepidoptera, flower visit                     insect later by > 30 d       i_rel      -3.12 (-3.82, -2.42) [by species -3.52, -2.72]  757 sp, 477427 units
+pair  Lepidoptera, flower visit                     insect later by > 30 d       p_rel      -3.04 (-3.41, -2.67) [by species -3.14, -2.94]  757 sp, 477427 units
+pair  butterflies, flower visit                     base                         gap         0.21 (-0.33, 0.74) [by species -0.22, 0.63]  438 sp, 1491177 units
+pair  butterflies, flower visit                     base                         i_rel      -3.33 (-3.98, -2.68) [by species -3.75, -2.90]  438 sp, 1491177 units
+pair  butterflies, flower visit                     base                         p_rel      -3.42 (-3.69, -3.16) [by species -3.50, -3.35]  438 sp, 1491177 units
+pair  butterflies, flower visit                     effort onsets of both sides  gap         1.68 (1.32, 2.04) [by species 1.26, 2.10]  438 sp, 1491177 units
+pair  moths, flower visit                           base                         gap         0.42 (0.04, 0.81) [by species -0.09, 0.94]  670 sp, 592413 units
+pair  moths, flower visit                           base                         i_rel      -3.32 (-3.87, -2.77) [by species -3.83, -2.82]  670 sp, 592413 units
+pair  moths, flower visit                           base                         p_rel      -3.55 (-3.89, -3.21) [by species -3.64, -3.46]  670 sp, 592413 units
+pair  moths, flower visit                           effort onsets of both sides  gap         1.43 (1.13, 1.73) [by species 0.86, 2.00]  670 sp, 592413 units
+pair  butterflies overwintering as egg, flower visit base                         gap         0.68 (0.11, 1.24) [by species -0.02, 1.38]  19 sp, 53581 units
+pair  butterflies overwintering as egg, flower visit base                         i_rel      -3.34 (-3.92, -2.77) [by species -4.02, -2.66]  19 sp, 53581 units
+pair  butterflies overwintering as egg, flower visit base                         p_rel      -3.80 (-4.23, -3.36) [by species -3.93, -3.66]  19 sp, 53581 units
+pair  butterflies overwintering as egg, flower visit effort onsets of both sides  gap         1.22 (0.63, 1.80) [by species 0.46, 1.98]  19 sp, 53581 units
+pair  butterflies overwintering as larva, flower visit base                         gap         0.23 (-0.20, 0.66) [by species -0.05, 0.51]  135 sp, 433961 units
+pair  butterflies overwintering as larva, flower visit base                         i_rel      -3.52 (-4.09, -2.96) [by species -3.82, -3.23]  135 sp, 433961 units
+pair  butterflies overwintering as larva, flower visit base                         p_rel      -3.55 (-3.86, -3.23) [by species -3.66, -3.43]  135 sp, 433961 units
+pair  butterflies overwintering as larva, flower visit effort onsets of both sides  gap         1.29 (0.93, 1.65) [by species 0.93, 1.65]  135 sp, 433961 units
+pair  butterflies overwintering as pupa, flower visit base                         gap         0.06 (-0.67, 0.78) [by species -0.51, 0.62]  56 sp, 393626 units
+pair  butterflies overwintering as pupa, flower visit base                         i_rel      -3.62 (-4.46, -2.78) [by species -4.27, -2.97]  56 sp, 393626 units
+pair  butterflies overwintering as pupa, flower visit base                         p_rel      -3.43 (-3.68, -3.17) [by species -3.56, -3.29]  56 sp, 393626 units
+pair  butterflies overwintering as pupa, flower visit effort onsets of both sides  gap         1.95 (1.42, 2.48) [by species 1.51, 2.38]  56 sp, 393626 units
+pair  butterflies overwintering as adult, flower visit base                         gap         1.19 (0.20, 2.18) [by species -0.71, 3.09]  24 sp, 232984 units
+pair  butterflies overwintering as adult, flower visit base                         i_rel      -1.90 (-2.82, -0.98) [by species -3.57, -0.22]  24 sp, 232984 units
+pair  butterflies overwintering as adult, flower visit base                         p_rel      -3.42 (-3.67, -3.18) [by species -3.56, -3.29]  24 sp, 232984 units
+pair  butterflies overwintering as adult, flower visit effort onsets of both sides  gap         2.67 (1.75, 3.58) [by species 0.62, 4.71]  24 sp, 232984 units
+pair  butterflies overwintering as larva (European table only), flower visit base                         gap         0.24 (-0.24, 0.72) [by species -0.10, 0.58]  80 sp, 295024 units
+pair  butterflies overwintering as larva (European table only), flower visit base                         i_rel      -3.49 (-4.12, -2.86) [by species -3.83, -3.15]  80 sp, 295024 units
+pair  butterflies overwintering as larva (European table only), flower visit base                         p_rel      -3.57 (-3.94, -3.20) [by species -3.67, -3.47]  80 sp, 295024 units
+pair  butterflies overwintering as larva (European table only), flower visit effort onsets of both sides  gap         1.24 (0.83, 1.65) [by species 0.91, 1.56]  80 sp, 295024 units
+pair  butterflies overwintering as pupa (European table only), flower visit base                         gap         0.30 (-0.48, 1.08) [by species -0.49, 1.10]  33 sp, 268748 units
+pair  butterflies overwintering as pupa (European table only), flower visit base                         i_rel      -3.38 (-4.25, -2.50) [by species -4.30, -2.45]  33 sp, 268748 units
+pair  butterflies overwintering as pupa (European table only), flower visit base                         p_rel      -3.54 (-3.80, -3.27) [by species -3.61, -3.46]  33 sp, 268748 units
+pair  butterflies overwintering as pupa (European table only), flower visit effort onsets of both sides  gap         2.23 (1.62, 2.84) [by species 1.74, 2.73]  33 sp, 268748 units
+pair  butterflies, one generation, flower visit     base                         gap         1.00 (0.52, 1.48) [by species 0.09, 1.92]  124 sp, 257934 units
+pair  butterflies, one generation, flower visit     base                         i_rel      -2.81 (-3.26, -2.35) [by species -3.82, -1.80]  124 sp, 257934 units
+pair  butterflies, one generation, flower visit     base                         p_rel      -3.71 (-4.05, -3.37) [by species -3.80, -3.61]  124 sp, 257934 units
+pair  butterflies, one generation, flower visit     effort onsets of both sides  gap         1.52 (1.00, 2.05) [by species 0.48, 2.57]  124 sp, 257934 units
+pair  butterflies, two or more generations, flower visit base                         gap         0.10 (-0.50, 0.70) [by species -0.40, 0.59]  216 sp, 1064926 units
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-e/insects/e_main.py", line 122, in <module>
+    for name, zz, _ in strata(z)[1:]: pairs(zz, f'{name}, {e}')
+                                      ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-e/insects/e_main.py", line 97, in pairs
+    for y, lab in [('gap', 'interval'), ('i_rel', 'insect'), ('p_rel', 'plant')]: add('pair', subset, 'base', y, z, X0, z.pair, z.species, 'species', 'plant', extra=ex)
+                                                                                  ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-e/insects/e_main.py", line 33, in add
+    term = term or xs[0]; o = fe2(z, y, xs, grp.loc[z.index], [blockyear(z), cl.loc[z.index]])[term]
+                                                               ~~~~~~~~~^^^
+  File "/mnt/data1/leechuck/paper-e/insects/lib.py", line 50, in blockyear
+    return (np.floor(z.cy / 3).astype(int) * 1000 + np.floor(z.cx / 3).astype(int)).astype(str) + '_' + z[year].astype(str)
+            ~~~~~~~~^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/generic.py", line 2006, in __array_ufunc__
+    return arraylike.array_ufunc(self, ufunc, method, *inputs, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py", line 438, in array_ufunc
+    result = getattr(ufunc, method)(*inputs, **kwargs)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 8.12 MiB for an array with shape (1064926,) and data type float64
+lep 634860 units 6241 species
+pairs 2438521 1516 2722
+pair  butterflies, two or more generations, flower visit base                         i_rel      -3.36 (-4.09, -2.63) [by species -3.85, -2.88]  216 sp, 1064926 units
+pair  butterflies, two or more generations, flower visit base                         p_rel      -3.38 (-3.65, -3.12) [by species -3.47, -3.30]  216 sp, 1064926 units
+pair  butterflies, two or more generations, flower visit effort onsets of both sides  gap         1.72 (1.32, 2.13) [by species 1.24, 2.21]  216 sp, 1064926 units
+pair  butterflies, host one species or genus (European table), flower visit base                         gap         1.26 (0.53, 1.98) [by species -0.34, 2.86]  50 sp, 120612 units
+pair  butterflies, host one species or genus (European table), flower visit base                         i_rel      -2.29 (-3.12, -1.46) [by species -3.89, -0.69]  50 sp, 120612 units
+pair  butterflies, host one species or genus (European table), flower visit base                         p_rel      -3.55 (-3.91, -3.19) [by species -3.65, -3.45]  50 sp, 120612 units
+pair  butterflies, host one species or genus (European table), flower visit effort onsets of both sides  gap         2.58 (1.98, 3.19) [by species 0.88, 4.29]  50 sp, 120612 units
+pair  butterflies, host family or polyphagous (European table), flower visit base                         gap         0.46 (-0.05, 0.97) [by species -0.15, 1.07]  118 sp, 796999 units
+pair  butterflies, host family or polyphagous (European table), flower visit base                         i_rel      -3.16 (-3.78, -2.54) [by species -3.75, -2.56]  118 sp, 796999 units
+pair  butterflies, host family or polyphagous (European table), flower visit base                         p_rel      -3.54 (-3.82, -3.25) [by species -3.61, -3.47]  118 sp, 796999 units
+pair  butterflies, host family or polyphagous (European table), flower visit effort onsets of both sides  gap         1.91 (1.54, 2.28) [by species 1.31, 2.51]  118 sp, 796999 units
+pair  butterflies, one host family (LepTraits), flower visit base                         gap        -0.19 (-0.73, 0.35) [by species -0.73, 0.35]  180 sp, 344175 units
+pair  butterflies, one host family (LepTraits), flower visit base                         i_rel      -3.67 (-4.37, -2.97) [by species -4.13, -3.21]  180 sp, 344175 units
+pair  butterflies, one host family (LepTraits), flower visit base                         p_rel      -3.44 (-3.75, -3.14) [by species -3.63, -3.26]  180 sp, 344175 units
+pair  butterflies, one host family (LepTraits), flower visit effort onsets of both sides  gap         1.23 (0.84, 1.61) [by species 0.80, 1.65]  180 sp, 344175 units
+pair  butterflies, two or more host families (LepTraits), flower visit base                         gap         0.42 (-0.15, 0.99) [by species -0.18, 1.01]  148 sp, 970396 units
+pair  butterflies, two or more host families (LepTraits), flower visit base                         i_rel      -3.12 (-3.78, -2.46) [by species -3.71, -2.54]  148 sp, 970396 units
+pair  butterflies, two or more host families (LepTraits), flower visit base                         p_rel      -3.45 (-3.71, -3.18) [by species -3.52, -3.37]  148 sp, 970396 units
+pair  butterflies, two or more host families (LepTraits), flower visit effort onsets of both sides  gap         1.87 (1.44, 2.30) [by species 1.28, 2.45]  148 sp, 970396 units
+pair  onset before day 120 (species x cell mean), flower visit base                         gap         1.21 (0.33, 2.09) [by species 0.29, 2.13]  368 sp, 370421 units
+pair  onset before day 120 (species x cell mean), flower visit base                         i_rel      -2.64 (-3.62, -1.65) [by species -3.65, -1.63]  368 sp, 370421 units
+pair  onset before day 120 (species x cell mean), flower visit base                         p_rel      -3.54 (-3.87, -3.22) [by species -3.64, -3.44]  368 sp, 370421 units
+pair  onset before day 120 (species x cell mean), flower visit effort onsets of both sides  gap         2.60 (1.92, 3.28) [by species 1.71, 3.49]  368 sp, 370421 units
+pair  onset day 120-180, flower visit               base                         gap        -0.07 (-0.54, 0.40) [by species -0.35, 0.21]  847 sp, 1344576 units
+pair  onset day 120-180, flower visit               base                         i_rel      -3.82 (-4.44, -3.20) [by species -4.12, -3.52]  847 sp, 1344576 units
+pair  onset day 120-180, flower visit               base                         p_rel      -3.47 (-3.75, -3.20) [by species -3.54, -3.41]  847 sp, 1344576 units
+pair  onset day 120-180, flower visit               effort onsets of both sides  gap         1.58 (1.31, 1.86) [by species 1.26, 1.91]  847 sp, 1344576 units
+pair  onset day 180 or later, flower visit          base                         gap         0.54 (-0.16, 1.24) [by species -0.04, 1.11]  541 sp, 368593 units
+pair  onset day 180 or later, flower visit          base                         i_rel      -2.13 (-2.72, -1.55) [by species -2.57, -1.70]  541 sp, 368593 units
+pair  onset day 180 or later, flower visit          base                         p_rel      -3.32 (-3.63, -3.00) [by species -3.48, -3.16]  541 sp, 368593 units
+pair  onset day 180 or later, flower visit          effort onsets of both sides  gap         1.20 (0.52, 1.87) [by species 0.64, 1.75]  541 sp, 368593 units
+pair  Lepidoptera with two peaks, flower visit      median of first generation   gap1        0.76 (0.34, 1.18) [by species 0.27, 1.25]  455 sp, 485517 units
+pair  Lepidoptera with two peaks, flower visit      insect median day            gap_med     0.37 (-0.53, 1.28) [by species -0.38, 1.12]  455 sp, 485517 units
+pair  Lepidoptera with two peaks, flower visit      base                         gap         0.34 (-0.23, 0.91) [by species -0.30, 0.99]  455 sp, 485517 units
+pair  Lepidoptera, host plant                       base                         gap         0.26 (-0.23, 0.74) [by species -0.19, 0.71]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       base                         i_rel      -3.56 (-4.21, -2.90) [by species -4.03, -3.09]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       base                         p_rel      -3.73 (-4.05, -3.42) [by species -3.81, -3.65]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       effort onsets of both sides  gap         1.47 (1.16, 1.77) [by species 0.98, 1.95]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       effort onsets of both sides  i_rel      -1.44 (-1.82, -1.06) [by species -1.93, -0.96]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       effort onsets of both sides  p_rel      -3.07 (-3.43, -2.71) [by species -3.18, -2.97]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       insect equal numbers (10)    gap_fix     0.26 (-0.28, 0.80) [by species -0.17, 0.69]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       insect median day            gap_med     0.14 (-0.41, 0.69) [by species -0.28, 0.56]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       plant share onset (0.5)      gap_share  -0.38 (-1.15, 0.40) [by species -1.09, 0.33]  825 sp, 86714 units
+pair  Lepidoptera, host plant                       plant share onset (0.5)      p_share_rel  -3.34 (-3.92, -2.76) [by species -3.58, -3.10]  825 sp, 86714 units
+pair  Lepidoptera, host plant                       plant share onset (0.5) + insect effort onset gap_share   1.54 (0.88, 2.19) [by species 0.92, 2.15]  825 sp, 86714 units
+pair  Lepidoptera, host plant                       plant share onset (0.25)     gap_share25  -0.05 (-0.95, 0.84) [by species -0.70, 0.59]  771 sp, 68413 units
+pair  Lepidoptera, host plant                       no covariates                gap         0.14 (-0.30, 0.59) [by species -0.32, 0.60]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       insect window temperature    gap        -1.50 (-2.03, -0.96) [by species -1.92, -1.08]  970 sp, 354931 units
+pair  Lepidoptera, host plant                       both partners seasonal       gap         0.42 (0.05, 0.80) [by species -0.00, 0.85]  925 sp, 325827 units
+pair  Lepidoptera, host plant                       mean interval within 30 d    gap        -0.63 (-1.04, -0.22) [by species -0.96, -0.30]  749 sp, 176618 units
+pair  Lepidoptera, host plant                       mean interval within 30 d    i_rel      -4.66 (-5.27, -4.04) [by species -5.00, -4.31]  749 sp, 176618 units
+pair  Lepidoptera, host plant                       mean interval within 30 d    p_rel      -4.00 (-4.35, -3.65) [by species -4.11, -3.88]  749 sp, 176618 units
+pair  Lepidoptera, host plant                       insect earlier (mean interval < 0) gap         0.56 (0.05, 1.07) [by species -0.19, 1.31]  697 sp, 174705 units
+pair  Lepidoptera, host plant                       insect earlier (mean interval < 0) i_rel      -3.22 (-3.96, -2.47) [by species -4.00, -2.43]  697 sp, 174705 units
+pair  Lepidoptera, host plant                       insect earlier (mean interval < 0) p_rel      -3.85 (-4.24, -3.46) [by species -3.98, -3.71]  697 sp, 174705 units
+pair  Lepidoptera, host plant                       insect earlier by 0-30 d     gap        -0.53 (-0.95, -0.12) [by species -0.94, -0.12]  574 sp, 87004 units
+pair  Lepidoptera, host plant                       insect earlier by 0-30 d     i_rel      -4.57 (-5.19, -3.95) [by species -4.98, -4.16]  574 sp, 87004 units
+pair  Lepidoptera, host plant                       insect earlier by 0-30 d     p_rel      -4.02 (-4.39, -3.65) [by species -4.18, -3.86]  574 sp, 87004 units
+pair  Lepidoptera, host plant                       insect earlier by > 30 d     gap         1.82 (1.11, 2.53) [by species 0.77, 2.87]  475 sp, 87701 units
+pair  Lepidoptera, host plant                       insect earlier by > 30 d     i_rel      -1.66 (-2.60, -0.72) [by species -2.69, -0.62]  475 sp, 87701 units
+pair  Lepidoptera, host plant                       insect earlier by > 30 d     p_rel      -3.66 (-4.13, -3.18) [by species -3.85, -3.46]  475 sp, 87701 units
+pair  Lepidoptera, host plant                       insect later (mean interval > 0) gap         0.03 (-0.59, 0.65) [by species -0.40, 0.46]  783 sp, 180226 units
+pair  Lepidoptera, host plant                       insect later (mean interval > 0) i_rel      -3.79 (-4.52, -3.07) [by species -4.25, -3.34]  783 sp, 180226 units
+pair  Lepidoptera, host plant                       insect later (mean interval > 0) p_rel      -3.66 (-4.04, -3.28) [by species -3.76, -3.56]  783 sp, 180226 units
+pair  Lepidoptera, host plant                       insect later by 0-30 d       gap        -0.72 (-1.20, -0.24) [by species -1.07, -0.37]  619 sp, 89614 units
+pair  Lepidoptera, host plant                       insect later by 0-30 d       i_rel      -4.73 (-5.39, -4.07) [by species -5.10, -4.37]  619 sp, 89614 units
+pair  Lepidoptera, host plant                       insect later by 0-30 d       p_rel      -3.97 (-4.34, -3.60) [by species -4.11, -3.84]  619 sp, 89614 units
+pair  Lepidoptera, host plant                       insect later by > 30 d       gap         0.75 (-0.07, 1.58) [by species 0.16, 1.35]  629 sp, 90612 units
+pair  Lepidoptera, host plant                       insect later by > 30 d       i_rel      -2.94 (-3.79, -2.09) [by species -3.55, -2.33]  629 sp, 90612 units
+pair  Lepidoptera, host plant                       insect later by > 30 d       p_rel      -3.40 (-3.92, -2.88) [by species -3.56, -3.24]  629 sp, 90612 units
+pair  butterflies, host plant                       base                         gap         0.34 (-0.32, 1.00) [by species -0.38, 1.06]  267 sp, 174335 units
+pair  butterflies, host plant                       base                         i_rel      -3.44 (-4.30, -2.58) [by species -4.19, -2.68]  267 sp, 174335 units
+pair  butterflies, host plant                       base                         p_rel      -3.68 (-4.01, -3.35) [by species -3.81, -3.55]  267 sp, 174335 units
+pair  butterflies, host plant                       effort onsets of both sides  gap         1.88 (1.50, 2.26) [by species 1.18, 2.58]  267 sp, 174335 units
+pair  moths, host plant                             base                         gap         0.30 (-0.25, 0.84) [by species -0.15, 0.75]  703 sp, 180596 units
+pair  moths, host plant                             base                         i_rel      -3.55 (-4.21, -2.88) [by species -4.01, -3.08]  703 sp, 180596 units
+pair  moths, host plant                             base                         p_rel      -3.82 (-4.18, -3.45) [by species -3.92, -3.71]  703 sp, 180596 units
+pair  moths, host plant                             effort onsets of both sides  gap         1.09 (0.60, 1.58) [by species 0.55, 1.63]  703 sp, 180596 units
+pair  butterflies overwintering as larva, host plant base                         gap         0.04 (-0.58, 0.67) [by species -0.59, 0.68]  76 sp, 52810 units
+pair  butterflies overwintering as larva, host plant base                         i_rel      -3.77 (-4.56, -2.98) [by species -4.36, -3.17]  76 sp, 52810 units
+pair  butterflies overwintering as larva, host plant base                         p_rel      -3.64 (-4.04, -3.25) [by species -3.85, -3.44]  76 sp, 52810 units
+pair  butterflies overwintering as larva, host plant effort onsets of both sides  gap         1.20 (0.74, 1.66) [by species 0.69, 1.72]  76 sp, 52810 units
+pair  butterflies overwintering as pupa, host plant base                         gap        -0.23 (-0.90, 0.45) [by species -1.03, 0.58]  43 sp, 35296 units
+pair  butterflies overwintering as pupa, host plant base                         i_rel      -4.05 (-4.80, -3.31) [by species -4.76, -3.35]  43 sp, 35296 units
+pair  butterflies overwintering as pupa, host plant base                         p_rel      -3.57 (-3.93, -3.21) [by species -3.83, -3.32]  43 sp, 35296 units
+pair  butterflies overwintering as pupa, host plant effort onsets of both sides  gap         1.34 (0.71, 1.97) [by species 0.44, 2.24]  43 sp, 35296 units
+pair  butterflies overwintering as larva (European table only), host plant base                         gap        -0.08 (-0.75, 0.60) [by species -0.71, 0.56]  58 sp, 47649 units
+pair  butterflies overwintering as larva (European table only), host plant base                         i_rel      -3.93 (-4.76, -3.10) [by species -4.52, -3.35]  58 sp, 47649 units
+pair  butterflies overwintering as larva (European table only), host plant base                         p_rel      -3.77 (-4.18, -3.36) [by species -3.94, -3.60]  58 sp, 47649 units
+pair  butterflies overwintering as larva (European table only), host plant effort onsets of both sides  gap         1.05 (0.57, 1.54) [by species 0.57, 1.53]  58 sp, 47649 units
+pair  butterflies overwintering as pupa (European table only), host plant base                         gap        -0.01 (-0.74, 0.72) [by species -0.94, 0.92]  28 sp, 26977 units
+pair  butterflies overwintering as pupa (European table only), host plant base                         i_rel      -3.86 (-4.63, -3.09) [by species -4.64, -3.08]  28 sp, 26977 units
+pair  butterflies overwintering as pupa (European table only), host plant base                         p_rel      -3.56 (-3.95, -3.18) [by species -3.84, -3.29]  28 sp, 26977 units
+pair  butterflies overwintering as pupa (European table only), host plant effort onsets of both sides  gap         1.37 (0.74, 2.01) [by species 0.41, 2.33]  28 sp, 26977 units
+pair  butterflies, one generation, host plant       base                         gap         1.33 (0.75, 1.91) [by species -0.25, 2.91]  74 sp, 41751 units
+pair  butterflies, one generation, host plant       base                         i_rel      -2.60 (-3.21, -1.98) [by species -4.36, -0.83]  74 sp, 41751 units
+pair  butterflies, one generation, host plant       base                         p_rel      -3.88 (-4.25, -3.51) [by species -4.12, -3.63]  74 sp, 41751 units
+pair  butterflies, one generation, host plant       effort onsets of both sides  gap         1.85 (1.24, 2.46) [by species 0.22, 3.47]  74 sp, 41751 units
+pair  butterflies, two or more generations, host plant base                         gap         0.40 (-0.32, 1.11) [by species -0.40, 1.19]  124 sp, 105185 units
+pair  butterflies, two or more generations, host plant base                         i_rel      -3.25 (-4.16, -2.34) [by species -4.02, -2.48]  124 sp, 105185 units
+pair  butterflies, two or more generations, host plant base                         p_rel      -3.54 (-3.86, -3.22) [by species -3.69, -3.39]  124 sp, 105185 units
+pair  butterflies, two or more generations, host plant effort onsets of both sides  gap         2.20 (1.77, 2.63) [by species 1.43, 2.97]  124 sp, 105185 units
+pair  butterflies, host one species or genus (European table), host plant base                         gap         1.63 (0.83, 2.43) [by species -0.24, 3.50]  31 sp, 17583 units
+pair  butterflies, host one species or genus (European table), host plant base                         i_rel      -1.93 (-2.79, -1.08) [by species -3.93, 0.06]  31 sp, 17583 units
+pair  butterflies, host one species or genus (European table), host plant base                         p_rel      -3.56 (-3.97, -3.15) [by species -3.72, -3.40]  31 sp, 17583 units
+pair  butterflies, host one species or genus (European table), host plant effort onsets of both sides  gap         3.05 (2.29, 3.80) [by species 1.32, 4.77]  31 sp, 17583 units
+pair  butterflies, host family or polyphagous (European table), host plant base                         gap         0.71 (0.18, 1.24) [by species -0.18, 1.61]  95 sp, 111003 units
+pair  butterflies, host family or polyphagous (European table), host plant base                         i_rel      -3.06 (-3.73, -2.38) [by species -3.96, -2.16]  95 sp, 111003 units
+pair  butterflies, host family or polyphagous (European table), host plant base                         p_rel      -3.71 (-4.04, -3.38) [by species -3.83, -3.59]  95 sp, 111003 units
+pair  butterflies, host family or polyphagous (European table), host plant effort onsets of both sides  gap         1.98 (1.59, 2.38) [by species 1.07, 2.89]  95 sp, 111003 units
+pair  butterflies, one host family (LepTraits), host plant base                         gap         0.00 (-0.53, 0.53) [by species -0.60, 0.60]  94 sp, 41268 units
+pair  butterflies, one host family (LepTraits), host plant base                         i_rel      -3.85 (-4.57, -3.13) [by species -4.51, -3.19]  94 sp, 41268 units
+pair  butterflies, one host family (LepTraits), host plant base                         p_rel      -3.63 (-4.03, -3.24) [by species -3.92, -3.35]  94 sp, 41268 units
+pair  butterflies, one host family (LepTraits), host plant effort onsets of both sides  gap         1.14 (0.64, 1.63) [by species 0.43, 1.84]  94 sp, 41268 units
+pair  butterflies, two or more host families (LepTraits), host plant base                         gap         0.92 (0.25, 1.58) [by species -0.10, 1.94]  98 sp, 105164 units
+pair  butterflies, two or more host families (LepTraits), host plant base                         i_rel      -2.74 (-3.53, -1.95) [by species -3.75, -1.73]  98 sp, 105164 units
+pair  butterflies, two or more host families (LepTraits), host plant base                         p_rel      -3.62 (-3.94, -3.31) [by species -3.75, -3.50]  98 sp, 105164 units
+pair  butterflies, two or more host families (LepTraits), host plant effort onsets of both sides  gap         2.51 (2.05, 2.96) [by species 1.56, 3.46]  98 sp, 105164 units
+pair  onset before day 120 (species x cell mean), host plant base                         gap         1.44 (0.25, 2.63) [by species 0.26, 2.62]  264 sp, 69065 units
+pair  onset before day 120 (species x cell mean), host plant base                         i_rel      -2.51 (-3.91, -1.12) [by species -3.81, -1.22]  264 sp, 69065 units
+pair  onset before day 120 (species x cell mean), host plant base                         p_rel      -3.81 (-4.22, -3.40) [by species -4.02, -3.61]  264 sp, 69065 units
+pair  onset before day 120 (species x cell mean), host plant effort onsets of both sides  gap         2.94 (2.14, 3.74) [by species 1.93, 3.95]  264 sp, 69065 units
+pair  onset day 120-180, host plant                 base                         gap        -0.22 (-0.73, 0.30) [by species -0.57, 0.14]  718 sp, 234128 units
+pair  onset day 120-180, host plant                 base                         i_rel      -4.11 (-4.84, -3.39) [by species -4.49, -3.73]  718 sp, 234128 units
+pair  onset day 120-180, host plant                 base                         p_rel      -3.78 (-4.12, -3.44) [by species -3.87, -3.69]  718 sp, 234128 units
+pair  onset day 120-180, host plant                 effort onsets of both sides  gap         1.13 (0.77, 1.49) [by species 0.69, 1.56]  718 sp, 234128 units
+pair  onset day 180 or later, host plant            base                         gap         1.17 (0.42, 1.92) [by species 0.49, 1.86]  416 sp, 51738 units
+pair  onset day 180 or later, host plant            base                         i_rel      -2.06 (-2.65, -1.47) [by species -2.62, -1.50]  416 sp, 51738 units
+pair  onset day 180 or later, host plant            base                         p_rel      -3.46 (-3.81, -3.10) [by species -3.64, -3.28]  416 sp, 51738 units
+pair  onset day 180 or later, host plant            effort onsets of both sides  gap         1.74 (1.00, 2.49) [by species 1.06, 2.42]  416 sp, 51738 units
+pair  one host species in GloBI, host plant         base                         gap        -2.17 (-4.13, -0.21) [by species -6.01, 1.68]  77 sp, 2473 units
+pair  one host species in GloBI, host plant         base                         i_rel      -3.79 (-4.92, -2.67) [by species -5.20, -2.39]  77 sp, 2473 units
+pair  one host species in GloBI, host plant         base                         p_rel      -2.79 (-3.75, -1.82) [by species -3.62, -1.96]  77 sp, 2473 units
+pair  one host species in GloBI, host plant         effort onsets of both sides  gap        -2.19 (-4.51, 0.12) [by species -6.46, 2.07]  77 sp, 2473 units
+pair  one host genus in GloBI, host plant           base                         gap        -0.95 (-2.12, 0.22) [by species -3.15, 1.24]  134 sp, 4117 units
+pair  one host genus in GloBI, host plant           base                         i_rel      -3.68 (-4.51, -2.85) [by species -4.61, -2.76]  134 sp, 4117 units
+pair  one host genus in GloBI, host plant           base                         p_rel      -3.51 (-4.23, -2.80) [by species -4.10, -2.93]  134 sp, 4117 units
+pair  one host genus in GloBI, host plant           effort onsets of both sides  gap        -0.81 (-2.25, 0.63) [by species -3.27, 1.65]  134 sp, 4117 units
+pair  2-4 host genera in GloBI, host plant          base                         gap         0.35 (-0.32, 1.02) [by species -0.31, 1.01]  278 sp, 16962 units
+pair  2-4 host genera in GloBI, host plant          base                         i_rel      -3.43 (-4.01, -2.84) [by species -3.89, -2.96]  278 sp, 16962 units
+pair  2-4 host genera in GloBI, host plant          base                         p_rel      -3.88 (-4.36, -3.41) [by species -4.16, -3.61]  278 sp, 16962 units
+pair  2-4 host genera in GloBI, host plant          effort onsets of both sides  gap         1.15 (0.35, 1.95) [by species 0.33, 1.98]  278 sp, 16962 units
+pair  5+ host genera in GloBI, host plant           base                         gap         0.27 (-0.23, 0.77) [by species -0.20, 0.74]  558 sp, 333852 units
+pair  5+ host genera in GloBI, host plant           base                         i_rel      -3.56 (-4.23, -2.89) [by species -4.05, -3.07]  558 sp, 333852 units
+pair  5+ host genera in GloBI, host plant           base                         p_rel      -3.73 (-4.04, -3.42) [by species -3.81, -3.64]  558 sp, 333852 units
+pair  5+ host genera in GloBI, host plant           effort onsets of both sides  gap         1.51 (1.20, 1.82) [by species 1.00, 2.02]  558 sp, 333852 units
+pair  Lepidoptera with two peaks, host plant        median of first generation   gap1        1.02 (0.62, 1.41) [by species 0.38, 1.66]  354 sp, 84603 units
+pair  Lepidoptera with two peaks, host plant        insect median day            gap_med     0.02 (-0.88, 0.92) [by species -0.82, 0.85]  354 sp, 84603 units
+pair  Lepidoptera with two peaks, host plant        base                         gap         0.85 (0.25, 1.45) [by species 0.06, 1.64]  354 sp, 84603 units

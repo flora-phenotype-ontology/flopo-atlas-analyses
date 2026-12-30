@@ -1,0 +1,45 @@
+data/country_continent.tsv: 368 rows, 0 numbers, 0 moved, 0 by more than 5%
+data/phylo_input.tsv: shape (18074, 7) -> (18122, 7)
+data/phylo_input.tsv: paired 18056 of 18074/18122 rows by text columns
+data/phylo_input.tsv: 18056 rows, 90280 numbers, 35 moved, 35 by more than 5%
+out/H2_H3_composition_same_species.tsv: paired 3 of 45/45 rows by text columns
+out/H2_H3_composition_same_species.tsv: 3 rows, 0 numbers, 0 moved, 0 by more than 5%
+out/H2_composition.tsv: paired 0 of 24/24 rows by text columns
+out/H2_composition.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%
+out/H3_phyloglm.tsv: 3 rows, 24 numbers, 21 moved, 4 by more than 5%
+out/H6_trait_information.tsv: 156 rows, 624 numbers, 543 moved, 99 by more than 5%
+   zero: logmap | woody | five traits, same species | hairy  [1e-05, 0.0137] -> [0, 0.0136]
+   zero: logmap | herb | five traits, same species | hairy (unique, given the others)  [0, 0.031] -> [1e-05, 0.0309]
+   zero: tmin | herb | five traits, same species | log leaf area  [1e-05, 0.0278] -> [0, 0.0273]
+out/H7_rules_by_region.tsv: 82 rows, 504 numbers, 321 moved, 33 by more than 5%
+out/check_australia_units.tsv: 3 rows, 24 numbers, 8 moved, 1 by more than 5%
+out/check_hemisphere_extratropics.tsv: 58 rows, 424 numbers, 264 moved, 1 by more than 5%
+out/check_slopes_by_region.tsv: 87 rows, 435 numbers, 230 moved, 34 by more than 5%
+   zero: herb | F | Asia-Tropical | 4.0 to 26.8  [0.0002, 0.0157] -> [0, 0.0156]
+out/composition_benchmark.tsv: paired 0 of 8/8 rows by text columns
+out/composition_benchmark.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%
+out/composition_dependence.tsv: paired 0 of 14/14 rows by text columns
+out/composition_dependence.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%
+out/composition_dependence_reference.tsv: paired 0 of 12/12 rows by text columns
+out/composition_dependence_reference.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%
+out/composition_units_tree_fa_family.tsv: 321 rows, 8346 numbers, 536 moved, 3 by more than 5%
+out/composition_units_tree_fa_family_cross.tsv: 321 rows, 8346 numbers, 550 moved, 12 by more than 5%
+out/composition_units_woody_fa_family.tsv: 325 rows, 8450 numbers, 641 moved, 1 by more than 5%
+out/country_P.tsv: 985 rows, 37350 numbers, 8794 moved, 121 by more than 5%
+out/error_rates.tsv: 20 rows, 100 numbers, 72 moved, 0 by more than 5%
+out/feas_country_coverage.tsv: 361 rows, 1805 numbers, 717 moved, 23 by more than 5%
+out/feas_reporting.tsv: 10 rows, 32 numbers, 21 moved, 0 by more than 5%
+out/feas_sources.tsv: 39 rows, 304 numbers, 92 moved, 6 by more than 5%
+out/regional_H1_H4_slopes.tsv: 90 rows, 885 numbers, 615 moved, 91 by more than 5%
+out/regional_H2_austraits.tsv: 14 rows, 112 numbers, 35 moved, 1 by more than 5%
+out/regional_H2_offsets.tsv: 104 rows, 624 numbers, 452 moved, 21 by more than 5%
+out/regional_H4_ratio.tsv: paired 0 of 4/4 rows by text columns
+out/regional_H4_ratio.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%
+out/regional_H5_calibration.tsv: paired 17 of 328/328 rows by text columns
+out/regional_H5_calibration.tsv: 17 rows, 108 numbers, 43 moved, 0 by more than 5%
+out/south_landmass.tsv: 4 rows, 32 numbers, 17 moved, 1 by more than 5%
+out/south_tropical_reach.tsv: 2 rows, 14 numbers, 9 moved, 0 by more than 5%
+out/south_units.tsv: 11 rows, 66 numbers, 22 moved, 0 by more than 5%
+out/species_H2_south.tsv: 24 rows, 117 numbers, 101 moved, 29 by more than 5%
+out/species_H3_H4.tsv: 138 rows, 690 numbers, 600 moved, 68 by more than 5%
+out/weights_uncapped.tsv: 12 rows, 96 numbers, 73 moved, 5 by more than 5%

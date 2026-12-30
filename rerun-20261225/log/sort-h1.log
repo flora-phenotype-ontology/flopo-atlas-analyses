@@ -1,0 +1,67 @@
+rows with form index 900132 species 9554
+A plain iterations 2 largest mean left (sd) 1.5e-14
+A trend iterations 2 largest mean left (sd) 1.4e-14
+B plain iterations 151 largest mean left (sd) 9.5e-06
+B trend iterations 527 largest mean left (sd) 9.9e-06
+model  trend   outcome        spec  term   pct5     lo     hi  z_block  z_species  z_two   rows  species
+    A  False       all range alone range  2.397  1.327  3.466    4.836      7.130  4.393 900132     9554
+    A  False       all  form alone  form -0.266 -1.016  0.485   -0.854     -0.929 -0.694 900132     9554
+    A  False       all        both range  2.506  1.442  3.571    5.088      7.400  4.614 900132     9554
+    A  False       all        both  form -0.537 -1.269  0.195   -1.775     -1.886 -1.437 900132     9554
+    A  False     other range alone range  0.851 -0.795  2.497    1.458      1.201  1.013 900132     9554
+    A  False     other  form alone  form  1.736  0.274  3.198    3.590      2.762  2.327 900132     9554
+    A  False     other        both range  0.508 -1.081  2.098    0.945      0.713  0.627 900132     9554
+    A  False     other        both  form  1.681  0.258  3.104    3.712      2.676  2.316 900132     9554
+    A  False flowering range alone range  2.115  0.222  4.008    4.192      2.285  2.189 900132     9554
+    A  False flowering  form alone  form -5.296 -7.170 -3.422   -8.658     -6.631 -5.538 900132     9554
+    A  False flowering        both range  3.266  1.340  5.192    6.154      3.519  3.324 900132     9554
+    A  False flowering        both  form -5.649 -7.560 -3.738   -8.981     -6.989 -5.795 900132     9554
+    A   True       all range alone range  0.469 -0.430  1.369    1.068      1.714  1.022 900132     9554
+    A   True       all  form alone  form -0.459 -1.072  0.155   -1.554     -2.321 -1.464 900132     9554
+    A   True       all        both range  0.569 -0.320  1.458    1.318      2.045  1.255 900132     9554
+    A   True       all        both  form -0.517 -1.123  0.090   -1.783     -2.570 -1.669 900132     9554
+    A   True     other range alone range -0.067 -0.863  0.728   -0.176     -0.231 -0.166 900132     9554
+    A   True     other  form alone  form -0.697 -1.270 -0.124   -2.676     -3.074 -2.384 900132     9554
+    A   True     other        both range  0.069 -0.714  0.852    0.184      0.234  0.172 900132     9554
+    A   True     other        both  form -0.704 -1.272 -0.136   -2.744     -3.065 -2.429 900132     9554
+    A   True flowering range alone range  0.959  0.065  1.854    2.182      3.464  2.102 900132     9554
+    A   True flowering  form alone  form -0.063 -0.750  0.624   -0.196     -0.274 -0.180 900132     9554
+    A   True flowering        both range  0.991  0.096  1.886    2.262      3.512  2.170 900132     9554
+    A   True flowering        both  form -0.164 -0.855  0.528   -0.510     -0.701 -0.464 900132     9554
+    B  False       all range alone range  1.674  0.627  2.722    3.416      4.180  3.134 900132     9554
+    B  False       all  form alone  form -0.472 -1.156  0.212   -1.508     -1.683 -1.353 900132     9554
+    B  False       all        both range  1.849  0.816  2.882    3.814      4.611  3.509 900132     9554
+    B  False       all        both  form -0.721 -1.385 -0.058   -2.421     -2.518 -2.131 900132     9554
+    B  False     other range alone range  0.750 -0.383  1.883    1.412      1.696  1.298 900132     9554
+    B  False     other  form alone  form -0.705 -1.432  0.021   -2.068     -2.301 -1.903 900132     9554
+    B  False     other        both range  0.952 -0.171  2.075    1.790      2.171  1.662 900132     9554
+    B  False     other        both  form -0.834 -1.542 -0.126   -2.491     -2.735 -2.309 900132     9554
+    B  False flowering range alone range  1.975  0.985  2.965    4.420      4.590  3.909 900132     9554
+    B  False flowering  form alone  form -0.292 -0.975  0.391   -1.005     -0.909 -0.839 900132     9554
+    B  False flowering        both range  2.115  1.127  3.103    4.727      4.892  4.194 900132     9554
+    B  False flowering        both  form -0.577 -1.264  0.110   -2.041     -1.730 -1.647 900132     9554
+    B   True       all range alone range  1.793  0.708  2.878    3.522      4.462  3.239 900132     9554
+    B   True       all  form alone  form -0.392 -1.066  0.282   -1.300     -1.368 -1.140 900132     9554
+    B   True       all        both range  1.943  0.853  3.033    3.806      4.781  3.494 900132     9554
+    B   True       all        both  form -0.640 -1.304  0.024   -2.207     -2.174 -1.888 900132     9554
+    B   True     other range alone range  0.751 -0.405  1.906    1.398      1.702  1.273 900132     9554
+    B   True     other  form alone  form -0.563 -1.269  0.143   -1.669     -1.945 -1.562 900132     9554
+    B   True     other        both range  0.910 -0.233  2.054    1.699      2.078  1.560 900132     9554
+    B   True     other        both  form -0.679 -1.363  0.005   -2.070     -2.351 -1.946 900132     9554
+    B   True flowering range alone range  1.990  0.966  3.013    4.228      4.713  3.810 900132     9554
+    B   True flowering  form alone  form -0.211 -0.933  0.512   -0.667     -0.656 -0.572 900132     9554
+    B   True flowering        both range  2.102  1.070  3.134    4.457      4.877  3.992 900132     9554
+    B   True flowering        both  form -0.479 -1.211  0.253   -1.548     -1.426 -1.283 900132     9554
+                                    model                      quantity     est      lo      hi
+                                    plain                range, C per C  0.0456  0.0285  0.0664
+                                    plain                 form, C per C -0.0013 -0.0148  0.0123
+                                    plain        residual form, C per C -0.0136 -0.0274 -0.0003
+                                    plain range, % of slope among cells  6.3864  3.9712  9.3456
+                                    plain  form, % of slope among cells -0.5782 -6.5391  5.5410
+                                    plain            difference, points  6.9647  0.9481 13.2836
+trend per cell and calendar month removed                range, C per C  0.0457  0.0289  0.0661
+trend per cell and calendar month removed                 form, C per C  0.0085 -0.0037  0.0212
+trend per cell and calendar month removed        residual form, C per C -0.0039 -0.0162  0.0081
+trend per cell and calendar month removed range, % of slope among cells  6.3935  4.0225  9.2702
+trend per cell and calendar month removed  form, % of slope among cells  3.7997 -1.6229  9.5299
+trend per cell and calendar month removed            difference, points  2.5938 -2.8925  8.1237

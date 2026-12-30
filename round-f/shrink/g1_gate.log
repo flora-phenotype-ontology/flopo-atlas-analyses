@@ -1,0 +1,123 @@
+LM3 sheets with predictions 15375 species 4505
+                      set                  within                 pred          lm3  r_within     lo     hi  sheets  groups  r_species_means  r_all_sheets  slope_within  sd_pred_within  sd_lm3_within
+0       ruler, >=3 leaves                 species  A_ridge_leaf_length      med_len     0.457  0.425  0.486    5348    1350            0.734         0.692         0.385           0.114          0.135
+1       ruler, >=3 leaves     species x herbarium  A_ridge_leaf_length      med_len     0.455  0.393  0.513    1892     802            0.700         0.683         0.382           0.094          0.112
+2       ruler, >=3 leaves  species x image source  A_ridge_leaf_length      med_len     0.458  0.430  0.487    6514    1933            0.740         0.700         0.390           0.112          0.132
+3       ruler, >=3 leaves                 species    A_mlp_leaf_length      med_len     0.464  0.430  0.497    5348    1350            0.722         0.684         0.353           0.103          0.135
+4       ruler, >=3 leaves     species x herbarium    A_mlp_leaf_length      med_len     0.432  0.373  0.496    1892     802            0.697         0.682         0.333           0.086          0.112
+5       ruler, >=3 leaves  species x image source    A_mlp_leaf_length      med_len     0.462  0.431  0.492    6514    1933            0.729         0.692         0.355           0.101          0.132
+6       ruler, >=3 leaves                 species          B_ridge_len      med_len     0.663  0.632  0.690    5348    1350            0.961         0.921         0.562           0.115          0.135
+7       ruler, >=3 leaves     species x herbarium          B_ridge_len      med_len     0.671  0.626  0.713    1892     802            0.956         0.931         0.563           0.094          0.112
+8       ruler, >=3 leaves  species x image source          B_ridge_len      med_len     0.662  0.635  0.686    6514    1933            0.956         0.922         0.558           0.111          0.132
+9       ruler, >=3 leaves                 species    A_mlp_leaf_length      p90_len     0.522  0.488  0.551    5348    1350            0.742         0.710         0.439           0.103          0.122
+10      ruler, >=3 leaves     species x herbarium    A_mlp_leaf_length      p90_len     0.491  0.426  0.558    1892     802            0.716         0.706         0.424           0.086          0.100
+11      ruler, >=3 leaves  species x image source    A_mlp_leaf_length      p90_len     0.521  0.493  0.550    6514    1933            0.747         0.718         0.444           0.101          0.119
+12      ruler, >=3 leaves                 species          B_ridge_len      p90_len     0.693  0.659  0.722    5348    1350            0.965         0.930         0.648           0.115          0.122
+13      ruler, >=3 leaves     species x herbarium          B_ridge_len      p90_len     0.698  0.646  0.744    1892     802            0.959         0.939         0.659           0.094          0.100
+14      ruler, >=3 leaves  species x image source          B_ridge_len      p90_len     0.689  0.659  0.715    6514    1933            0.959         0.931         0.642           0.111          0.119
+15      ruler, >=3 leaves                 species   A_ridge_leaf_width      med_wid     0.489  0.455  0.519    5348    1350            0.837         0.791         0.411           0.126          0.150
+16      ruler, >=3 leaves     species x herbarium   A_ridge_leaf_width      med_wid     0.470  0.412  0.525    1892     802            0.824         0.789         0.410           0.104          0.119
+17      ruler, >=3 leaves  species x image source   A_ridge_leaf_width      med_wid     0.485  0.454  0.514    6514    1933            0.842         0.799         0.411           0.124          0.146
+18      ruler, >=3 leaves                 species     A_mlp_leaf_width      med_wid     0.532  0.501  0.560    5348    1350            0.835         0.797         0.401           0.113          0.150
+19      ruler, >=3 leaves     species x herbarium     A_mlp_leaf_width      med_wid     0.509  0.442  0.568    1892     802            0.826         0.798         0.396           0.093          0.119
+20      ruler, >=3 leaves  species x image source     A_mlp_leaf_width      med_wid     0.524  0.495  0.553    6514    1933            0.835         0.801         0.400           0.111          0.146
+21      ruler, >=3 leaves                 species          B_ridge_wid      med_wid     0.666  0.639  0.691    5348    1350            0.967         0.929         0.578           0.130          0.150
+22      ruler, >=3 leaves     species x herbarium          B_ridge_wid      med_wid     0.668  0.626  0.712    1892     802            0.961         0.934         0.599           0.107          0.119
+23      ruler, >=3 leaves  species x image source          B_ridge_wid      med_wid     0.662  0.639  0.687    6514    1933            0.961         0.930         0.573           0.126          0.146
+24      ruler, >=3 leaves                 species    A_ridge_leaf_area     med_area     0.496  0.467  0.526    5348    1350            0.811         0.769         0.398           0.218          0.272
+25      ruler, >=3 leaves     species x herbarium    A_ridge_leaf_area     med_area     0.491  0.436  0.547    1892     802            0.800         0.774         0.402           0.179          0.219
+26      ruler, >=3 leaves  species x image source    A_ridge_leaf_area     med_area     0.493  0.464  0.521    6514    1933            0.816         0.776         0.399           0.214          0.264
+27      ruler, >=3 leaves                 species      A_mlp_leaf_area     med_area     0.516  0.485  0.545    5348    1350            0.800         0.763         0.376           0.198          0.272
+28      ruler, >=3 leaves     species x herbarium      A_mlp_leaf_area     med_area     0.495  0.432  0.556    1892     802            0.793         0.771         0.373           0.165          0.219
+29      ruler, >=3 leaves  species x image source      A_mlp_leaf_area     med_area     0.510  0.482  0.537    6514    1933            0.801         0.768         0.375           0.194          0.264
+30      ruler, >=3 leaves                 species         B_ridge_area     med_area     0.674  0.646  0.698    5348    1350            0.966         0.929         0.576           0.233          0.272
+31      ruler, >=3 leaves     species x herbarium         B_ridge_area     med_area     0.683  0.641  0.722    1892     802            0.961         0.937         0.596           0.191          0.219
+32      ruler, >=3 leaves  species x image source         B_ridge_area     med_area     0.671  0.647  0.694    6514    1933            0.962         0.931         0.571           0.225          0.264
+33      ruler, >=3 leaves                 species             A_mlp_lw       med_lw     0.495  0.456  0.535    5348    1350            0.849         0.794         0.491           0.087          0.088
+34      ruler, >=3 leaves     species x herbarium             A_mlp_lw       med_lw     0.462  0.401  0.525    1892     802            0.820         0.778         0.449           0.068          0.069
+35      ruler, >=3 leaves  species x image source             A_mlp_lw       med_lw     0.499  0.460  0.536    6514    1933            0.855         0.804         0.484           0.085          0.088
+36      ruler, >=3 leaves                 species           B_ridge_lw       med_lw     0.663  0.636  0.691    5348    1350            0.956         0.912         0.630           0.083          0.088
+37      ruler, >=3 leaves     species x herbarium           B_ridge_lw       med_lw     0.626  0.568  0.677    1892     802            0.939         0.901         0.608           0.067          0.069
+38      ruler, >=3 leaves  species x image source           B_ridge_lw       med_lw     0.661  0.635  0.686    6514    1933            0.943         0.909         0.615           0.082          0.088
+39      ruler, >=3 leaves                 species    B_lw_from_len_wid       med_lw     0.658  0.631  0.686    5348    1350            0.956         0.911         0.640           0.085          0.088
+40      ruler, >=3 leaves     species x herbarium    B_lw_from_len_wid       med_lw     0.619  0.565  0.673    1892     802            0.938         0.898         0.617           0.069          0.069
+41      ruler, >=3 leaves  species x image source    B_lw_from_len_wid       med_lw     0.655  0.628  0.678    6514    1933            0.944         0.908         0.626           0.084          0.088
+42      ruler, >=3 leaves                 species    A_mlp_leaf_length      rel_len     0.460  0.425  0.490    5348    1350            0.720         0.681         0.351           0.103          0.135
+43      ruler, >=3 leaves     species x herbarium    A_mlp_leaf_length      rel_len     0.438  0.376  0.495    1892     802            0.695         0.681         0.339           0.086          0.111
+44      ruler, >=3 leaves  species x image source    A_mlp_leaf_length      rel_len     0.456  0.424  0.486    6514    1933            0.726         0.689         0.351           0.101          0.132
+45      ruler, >=3 leaves                 species          B_ridge_len      rel_len     0.663  0.631  0.689    5348    1350            0.960         0.920         0.562           0.115          0.135
+46      ruler, >=3 leaves     species x herbarium          B_ridge_len      rel_len     0.671  0.626  0.715    1892     802            0.954         0.929         0.568           0.094          0.111
+47      ruler, >=3 leaves  species x image source          B_ridge_len      rel_len     0.659  0.633  0.682    6514    1933            0.953         0.920         0.554           0.111          0.132
+48      ruler, >=3 leaves                 species      B_ridge_blen_px  med_blen_px     0.682  0.654  0.708    5348    1350            0.960         0.920         0.579           0.119          0.140
+49      ruler, >=3 leaves     species x herbarium      B_ridge_blen_px  med_blen_px     0.675  0.626  0.718    1892     802            0.956         0.931         0.578           0.095          0.111
+50      ruler, >=3 leaves  species x image source      B_ridge_blen_px  med_blen_px     0.681  0.655  0.706    6514    1933            0.956         0.921         0.574           0.116          0.137
+51      ruler, >=3 leaves                 species         A_mlp_height      med_len     0.219  0.181  0.254    5348    1350            0.594         0.557         0.235           0.145          0.135
+52      ruler, >=3 leaves     species x herbarium         A_mlp_height      med_len     0.214  0.143  0.284    1892     802            0.540         0.527         0.235           0.123          0.112
+53      ruler, >=3 leaves  species x image source         A_mlp_height      med_len     0.226  0.192  0.258    6514    1933            0.588         0.557         0.243           0.142          0.132
+54      ruler, >=3 leaves                 species    A_mlp_seed_length      med_len     0.146  0.110  0.182    5348    1350            0.488         0.444         0.132           0.122          0.135
+55      ruler, >=3 leaves     species x herbarium    A_mlp_seed_length      med_len     0.113  0.046  0.174    1892     802            0.394         0.368         0.104           0.104          0.112
+56      ruler, >=3 leaves  species x image source    A_mlp_seed_length      med_len     0.145  0.115  0.178    6514    1933            0.507         0.458         0.130           0.118          0.132
+57      ruler, >=3 leaves                 species   A_mlp_petal_length      med_len     0.053  0.018  0.085    5348    1350            0.136         0.110         0.054           0.140          0.135
+58      ruler, >=3 leaves     species x herbarium   A_mlp_petal_length      med_len     0.035 -0.031  0.098    1892     802            0.087         0.062         0.036           0.116          0.112
+59      ruler, >=3 leaves  species x image source   A_mlp_petal_length      med_len     0.060  0.026  0.091    6514    1933            0.170         0.131         0.061           0.135          0.132
+60  any scale, >=3 leaves                 species  A_ridge_leaf_length      med_len     0.450  0.424  0.477    6575    1567            0.732         0.685         0.375           0.117          0.140
+61  any scale, >=3 leaves                 species    A_mlp_leaf_length      med_len     0.463  0.433  0.492    6575    1567            0.718         0.676         0.349           0.106          0.140
+62  any scale, >=3 leaves                 species          B_ridge_len      med_len     0.662  0.639  0.684    6575    1567            0.962         0.919         0.551           0.117          0.140
+63  any scale, >=3 leaves                 species    A_mlp_leaf_length      p90_len     0.516  0.487  0.545    6575    1567            0.735         0.700         0.427           0.106          0.128
+64  any scale, >=3 leaves                 species          B_ridge_len      p90_len     0.688  0.661  0.715    6575    1567            0.964         0.926         0.629           0.117          0.128
+65  any scale, >=3 leaves                 species   A_ridge_leaf_width      med_wid     0.481  0.453  0.511    6575    1567            0.841         0.791         0.403           0.129          0.155
+66  any scale, >=3 leaves                 species     A_mlp_leaf_width      med_wid     0.528  0.500  0.555    6575    1567            0.837         0.797         0.398           0.116          0.155
+67  any scale, >=3 leaves                 species          B_ridge_wid      med_wid     0.664  0.641  0.688    6575    1567            0.969         0.929         0.570           0.133          0.155
+68  any scale, >=3 leaves                 species    A_ridge_leaf_area     med_area     0.486  0.457  0.515    6575    1567            0.813         0.766         0.387           0.224          0.281
+69  any scale, >=3 leaves                 species      A_mlp_leaf_area     med_area     0.512  0.485  0.539    6575    1567            0.799         0.759         0.371           0.204          0.281
+70  any scale, >=3 leaves                 species         B_ridge_area     med_area     0.673  0.648  0.695    6575    1567            0.968         0.928         0.566           0.237          0.281
+71  any scale, >=3 leaves                 species             A_mlp_lw       med_lw     0.496  0.461  0.532    6575    1567            0.856         0.800         0.489           0.089          0.090
+72  any scale, >=3 leaves                 species           B_ridge_lw       med_lw     0.663  0.638  0.686    6575    1567            0.958         0.914         0.624           0.085          0.090
+73  any scale, >=3 leaves                 species    B_lw_from_len_wid       med_lw     0.657  0.632  0.683    6575    1567            0.957         0.913         0.634           0.087          0.090
+74  any scale, >=3 leaves                 species    A_mlp_leaf_length      rel_len     0.457  0.425  0.486    6575    1567            0.714         0.672         0.345           0.106          0.140
+75  any scale, >=3 leaves                 species          B_ridge_len      rel_len     0.659  0.634  0.682    6575    1567            0.960         0.916         0.549           0.117          0.140
+76  any scale, >=3 leaves                 species      B_ridge_blen_px  med_blen_px     0.736  0.714  0.757    6575    1567            0.962         0.921         0.626           0.135          0.159
+77  any scale, >=3 leaves                 species         A_mlp_height      med_len     0.226  0.193  0.259    6575    1567            0.593         0.551         0.240           0.149          0.140
+78  any scale, >=3 leaves                 species    A_mlp_seed_length      med_len     0.154  0.123  0.183    6575    1567            0.492         0.443         0.137           0.125          0.140
+79  any scale, >=3 leaves                 species   A_mlp_petal_length      med_len     0.066  0.038  0.095    6575    1567            0.150         0.123         0.067           0.142          0.140
+80      ruler, >=5 leaves                 species  A_ridge_leaf_length      med_len     0.451  0.417  0.485    3951    1025            0.672         0.634         0.387           0.112          0.131
+81      ruler, >=5 leaves                 species    A_mlp_leaf_length      med_len     0.465  0.421  0.506    3951    1025            0.658         0.625         0.363           0.102          0.131
+82      ruler, >=5 leaves                 species          B_ridge_len      med_len     0.668  0.635  0.702    3951    1025            0.957         0.914         0.580           0.114          0.131
+83      ruler, >=5 leaves                 species    A_mlp_leaf_length      p90_len     0.525  0.484  0.559    3951    1025            0.679         0.652         0.445           0.102          0.120
+84      ruler, >=5 leaves                 species          B_ridge_len      p90_len     0.692  0.652  0.733    3951    1025            0.959         0.922         0.653           0.114          0.120
+85      ruler, >=5 leaves                 species   A_ridge_leaf_width      med_wid     0.486  0.448  0.524    3951    1025            0.801         0.753         0.424           0.124          0.142
+86      ruler, >=5 leaves                 species     A_mlp_leaf_width      med_wid     0.532  0.494  0.566    3951    1025            0.799         0.759         0.413           0.111          0.142
+87      ruler, >=5 leaves                 species          B_ridge_wid      med_wid     0.677  0.646  0.704    3951    1025            0.965         0.925         0.608           0.128          0.142
+88      ruler, >=5 leaves                 species    A_ridge_leaf_area     med_area     0.483  0.450  0.516    3951    1025            0.768         0.724         0.399           0.214          0.259
+89      ruler, >=5 leaves                 species      A_mlp_leaf_area     med_area     0.508  0.471  0.542    3951    1025            0.756         0.717         0.381           0.194          0.259
+90      ruler, >=5 leaves                 species         B_ridge_area     med_area     0.675  0.641  0.705    3951    1025            0.963         0.923         0.595           0.228          0.259
+91      ruler, >=5 leaves                 species             A_mlp_lw       med_lw     0.517  0.470  0.565    3951    1025            0.813         0.762         0.526           0.086          0.085
+92      ruler, >=5 leaves                 species           B_ridge_lw       med_lw     0.701  0.671  0.728    3951    1025            0.957         0.916         0.692           0.084          0.085
+93      ruler, >=5 leaves                 species    B_lw_from_len_wid       med_lw     0.698  0.668  0.726    3951    1025            0.955         0.914         0.708           0.086          0.085
+94      ruler, >=5 leaves                 species    A_mlp_leaf_length      rel_len     0.461  0.421  0.499    3951    1025            0.656         0.622         0.360           0.102          0.131
+95      ruler, >=5 leaves                 species          B_ridge_len      rel_len     0.667  0.630  0.700    3951    1025            0.957         0.914         0.580           0.114          0.131
+96      ruler, >=5 leaves                 species      B_ridge_blen_px  med_blen_px     0.685  0.647  0.717    3951    1025            0.955         0.912         0.596           0.118          0.135
+97      ruler, >=5 leaves                 species         A_mlp_height      med_len     0.220  0.180  0.263    3951    1025            0.601         0.557         0.243           0.144          0.131
+98      ruler, >=5 leaves                 species    A_mlp_seed_length      med_len     0.138  0.094  0.180    3951    1025            0.453         0.413         0.125           0.118          0.131
+99      ruler, >=5 leaves                 species   A_mlp_petal_length      med_len     0.054  0.015  0.096    3951    1025            0.078         0.073         0.056           0.136          0.131
+LM3 ruler sheets 7554 species 2973 median leaves per sheet 9.0
+{
+ "A_mlp_leaf_length": {
+  "sheets": 1389508,
+  "sd_within_species_log10": 0.15300145745277405,
+  "sd_total": 0.42698636651039124,
+  "share_herbarium": 0.7089496850967407,
+  "share_image_source": 0.06608009338378906,
+  "r_flower_score": -0.0518102494506047,
+  "r_log_image_height": -0.004459951991049641
+ },
+ "B_ridge_len": {
+  "sheets": 1389508,
+  "sd_within_species_log10": 0.14096228778362274,
+  "sd_total": 0.3504674732685089,
+  "share_herbarium": 0.7074980735778809,
+  "share_image_source": 0.06885021924972534,
+  "r_flower_score": -0.0715306605613085,
+  "r_log_image_height": -0.07968459843619444
+ }
+}

@@ -1,0 +1,609 @@
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'main', 'species': 109222, 'species_8plus': 36638, 'states': 100, 'traits': 22, 'axes_above_null': 31, 'participation_ratio': np.float64(67.56781863216128), 'participation_ratio_null': np.float64(98.6307923222347), 'share_first2': 0.08637566071766056, 'share_first5': 0.1579150626048482, 'share_reproductive_states': 0.47}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'within_family', 'species': 109222, 'species_8plus': 36638, 'states': 100, 'traits': 22, 'axes_above_null': 36, 'participation_ratio': np.float64(82.46153963018618), 'participation_ratio_null': np.float64(98.60176350147538), 'share_first2': 0.059101539415917774, 'share_first5': 0.11892225856281848, 'share_reproductive_states': 0.47}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'with_biased', 'species': 110474, 'species_8plus': 40056, 'states': 108, 'traits': 26, 'axes_above_null': 35, 'participation_ratio': np.float64(70.30521419984674), 'participation_ratio_null': np.float64(105.30716942208369), 'share_first2': 0.08186473526934117, 'share_first5': 0.15547738525702887, 'share_reproductive_states': 0.4351851851851852}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'single_state', 'species': 107488, 'species_8plus': 17982, 'states': 94, 'traits': 22, 'axes_above_null': 27, 'participation_ratio': np.float64(61.16907792488904), 'participation_ratio_null': np.float64(92.13879665832411), 'share_first2': 0.09433928534638274, 'share_first5': 0.17184141351050483, 'share_reproductive_states': 0.4574468085106383}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'foc', 'species': 27865, 'species_8plus': 10651, 'states': 86, 'traits': 22, 'axes_above_null': 26, 'participation_ratio': np.float64(51.34542897333811), 'participation_ratio_null': np.float64(82.53601149497304), 'share_first2': 0.10792202107741392, 'share_first5': 0.2028553733069457, 'share_reproductive_states': 0.4069767441860465}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'fna', 'species': 15367, 'species_8plus': 4032, 'states': 75, 'traits': 22, 'axes_above_null': 28, 'participation_ratio': np.float64(47.476949425559916), 'participation_ratio_null': np.float64(70.03675845597695), 'share_first2': 0.10137243940999788, 'share_first5': 0.20533932830343915, 'share_reproductive_states': 0.38666666666666666}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'wfo_only', 'species': 55451, 'species_8plus': 9150, 'states': 92, 'traits': 22, 'axes_above_null': 32, 'participation_ratio': np.float64(60.831305823867844), 'participation_ratio_null': np.float64(87.85780032627221), 'share_first2': 0.08849134183041371, 'share_first5': 0.16949250802771829, 'share_reproductive_states': 0.45652173913043476}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'afr', 'species': 14350, 'species_8plus': 6449, 'states': 85, 'traits': 22, 'axes_above_null': 21, 'participation_ratio': np.float64(47.782444218137414), 'participation_ratio_null': np.float64(80.81881789450259), 'share_first2': 0.11970410720988002, 'share_first5': 0.21292986432104402, 'share_reproductive_states': 0.4235294117647059}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+{'set': 'veg_only', 'species': 104729, 'species_8plus': 11358, 'states': 53, 'traits': 15, 'axes_above_null': 18, 'participation_ratio': np.float64(36.96763457805141), 'participation_ratio_null': np.float64(52.57343251653509), 'share_first2': 0.1298260338499842, 'share_first5': 0.23847745624026118, 'share_reproductive_states': 0.0}
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:63: RuntimeWarning: invalid value encountered in scalar divide
+  d = pd.DataFrame({'s': s[good], 'f': fam[good]}); gm = d.groupby('f').s.transform('mean'); r['between_family_share'] = float(((gm - d.s.mean()) ** 2).sum() / ((d.s - d.s.mean()) ** 2).sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:66: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area', 'seed_length']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:68: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf_seed'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2'] = int(ok.sum())
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:69: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ok = good & m[['height', 'leaf_area']].notna().all(1).values
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: Mean of empty slice
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/data2/leechuck/paper-g/f/morphospace/02_axes.py:71: RuntimeWarning: invalid value encountered in scalar divide
+  r['R2_height_leaf'] = float(1 - ((s[ok] - A @ b) ** 2).sum() / ((s[ok] - s[ok].mean()) ** 2).sum()); r['n_R2hl'] = int(ok.sum())
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:588: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3029: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2902: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+{'set': 'rep_only', 'species': 88681, 'species_8plus': 0, 'states': 47, 'traits': 7, 'axes_above_null': 18, 'participation_ratio': np.float64(39.105311195577436), 'participation_ratio_null': np.float64(46.75576876071945), 'share_first2': 0.1047741977203344, 'share_first5': 0.2036714109099166, 'share_reproductive_states': 1.0}
+              height  leaf_area  seed_length  fruit_length  petal_length
+height          1.00       0.51         0.66          0.45         -0.01
+leaf_area       0.51       1.00         0.51          0.38          0.29
+seed_length     0.66       0.51         1.00          0.62          0.22
+fruit_length    0.45       0.38         0.62          1.00          0.41
+petal_length   -0.01       0.29         0.22          0.41          1.00
+[0.53916481 0.21286133 0.12491994 0.06642578 0.05662813]

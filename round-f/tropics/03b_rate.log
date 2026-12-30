@@ -1,0 +1,17 @@
+/mnt/data1/leechuck/paper-f/tropics/03b_rate.py:10: Pandas4Warning: Starting with pandas version 4.0 all arguments of all will be keyword-only.
+  ec = e.groupby(['cy', 'cx', 'month']).N.sum().unstack(fill_value=0).reindex(columns=range(1, 13), fill_value=0); ec = ec[(ec >= 50).all(1)]; print('cells with effort in all months', len(ec))
+cells with effort in all months 854
+units 139972
+0
+50000
+100000
+                 n     sp  cells  ...    excess       sig      phsd
+cy                                ...                              
+(-60, -30]   16105   6624      0  ...  0.614066  0.930829  0.191756
+(-30, -22]    3830   1968      0  ...  0.492740  0.867885  0.269266
+(-22, 0]      1266    786      0  ...  0.150952  0.555292  0.755032
+(0, 22]       5962   2119      0  ...  0.215921  0.656491  0.535148
+(22, 30]      8853   3593      0  ...  0.480227  0.888738  0.236628
+(30, 66]    103956  11265      0  ...  0.676592  0.967255  0.120450
+
+[6 rows x 8 columns]

@@ -1,0 +1,131 @@
+flora pairs with a photograph prediction 403631 species 61775 single-valued 309027
+rows before merges 309027
+          set photographs  species   pairs  traits        ba        lo        hi       hit
+0       flora           1     1998   12473      26  0.626605  0.612462  0.638307  0.588471
+1       flora           2     2003   12479      26  0.643505  0.631020  0.652487  0.613030
+2       flora         3-4     3726   23125      26  0.649413  0.640350  0.660786  0.630573
+3       flora         5-8     4837   29694      26  0.673391  0.663253  0.680739  0.656294
+4       flora        9-16     5817   35199      26  0.693063  0.684534  0.702885  0.679224
+5       flora       17-32     6333   38251      26  0.701531  0.695434  0.710292  0.686701
+6       flora       33-64     6527   39698      26  0.717025  0.710599  0.724246  0.700312
+7       flora      65-128     6271   38525      26  0.726848  0.720913  0.735942  0.712550
+8       flora     129-512    10288   66803      26  0.743799  0.738062  0.749337  0.728859
+9       flora        513+    13975  107384      26  0.756686  0.752525  0.761070  0.740837
+10       gift           1     2828    4984       7  0.615289  0.571197  0.662181  0.728933
+11       gift           2     2843    5077       7  0.632765  0.575693  0.664673  0.759504
+12       gift         3-4     5330    9564       7  0.647536  0.623654  0.676286  0.775303
+13       gift         5-8     7422   13282       8  0.679380  0.658523  0.726756  0.788210
+14       gift        9-16     8477   15449       8  0.654181  0.629994  0.681572  0.805165
+15       gift       17-32     9090   16775       8  0.656523  0.622420  0.676566  0.810134
+16       gift       33-64     8837   16471       8  0.675203  0.645343  0.696411  0.821808
+17       gift      65-128     7740   14521       8  0.677093  0.648075  0.703031  0.815164
+18       gift     129-512    11197   21132       8  0.676747  0.656920  0.697489  0.812938
+19       gift        513+    10886   20991       8  0.665553  0.644950  0.683727  0.744510
+20  austraits           1      318     928       4  0.746682  0.676887  0.808125  0.788793
+21  austraits           2      316     927       4  0.737231  0.687408  0.798676  0.809061
+22  austraits         3-4      813    2412       4  0.818905  0.771901  0.843073  0.830431
+23  austraits         5-8     1255    3781       4  0.811624  0.785139  0.849079  0.843428
+24  austraits        9-16     1527    4723       5  0.784316  0.748226  0.845094  0.856024
+25  austraits       17-32     1820    5802       5  0.830566  0.801908  0.862482  0.871424
+26  austraits       33-64     1951    6506       5  0.849386  0.822669  0.872054  0.883492
+27  austraits      65-128     1960    6897       5  0.819849  0.789915  0.858666  0.874728
+28  austraits     129-512     3194   11802       5  0.846035  0.824279  0.866703  0.878665
+29  austraits        513+     4877   18550       5  0.847574  0.836344  0.860064  0.880809
+30        try           1      479     645       2  0.738950  0.625225  0.781472  0.778295
+31        try           2      517     659       2  0.718220  0.653404  0.770125  0.760243
+32        try         3-4     1161    1514       3  0.774650  0.721519  0.827157  0.789960
+33        try         5-8     1548    2015       3  0.729215  0.672497  0.781248  0.795037
+34        try        9-16     1917    2459       3  0.729042  0.668570  0.792565  0.800325
+35        try       17-32     2073    2754       3  0.807393  0.783264  0.831258  0.823893
+36        try       33-64     2277    3133       3  0.795509  0.769115  0.814826  0.813597
+37        try      65-128     2366    3351       3  0.803483  0.778855  0.824818  0.824828
+38        try     129-512     4190    6405       3  0.815126  0.665828  0.827672  0.832787
+39        try        513+     9226   16127       4  0.750945  0.719342  0.782544  0.847399
+     ratio   pairs  species  median_pilot  median_all  acc_pilot   acc_all      gain   gain_lo   gain_hi
+0     same   80579    25663           8.0         8.0   0.624418  0.624344 -0.000074 -0.000787  0.000560
+1     1-2x  102497    31197          30.0        34.0   0.661034  0.661746  0.000712 -0.000170  0.001651
+2     2-5x   34025     6966          60.0       207.0   0.691756  0.695312  0.003556  0.001160  0.006025
+3    5-20x   41168     8108          60.0       615.0   0.690196  0.698309  0.008113  0.005867  0.010453
+4  20-100x   29450     5466          60.0      2401.0   0.690968  0.699253  0.008285  0.005395  0.010903
+5    >100x   21288     3261          52.0     14029.0   0.700019  0.710353  0.010334  0.007183  0.013615
+n 308388 species 60666 genera 7517 accuracy 0.6675065177633371
+full llf -171086.47951325396 trait-only llf -181697.3386374077 AUC full 0.7378546859847507 AUC trait only 0.6828908547838886
+                                                            factor           term  odds_ratio_per_sd        lo        hi        sd       lr_drop  share_of_explained_drop  share_alone  auc_drop
+0                                              photographs (log10)          lphot           1.157580  1.142459  1.172901  1.107857   1139.973332                 0.053717     0.069271  0.002661
+1    organ in view (share of photographs; flower and fruit traits)      inview_ff           1.146114  1.125189  1.167428  0.344686    762.430089                 0.035927     0.027081  0.001725
+2                               label noise (sources, reliability)   multi_source           1.044365  1.022995  1.066182  0.383482    440.394144                 0.020752     0.048734  0.000980
+3                               label noise (sources, reliability)            rel           1.090674  1.056258  1.126212  0.088441    440.394144                 0.020752     0.048734  0.000980
+4                               label noise (sources, reliability)       wfo_only           1.047654  1.020164  1.075885  0.483472    440.394144                 0.020752     0.048734  0.000980
+5                            rarity of the class (log10 frequency)          lfreq           0.677208  0.655047  0.700118  0.331183   4438.150298                 0.209132     0.000922  0.009499
+6                                 organ size (log10, within organ)   organ_size_z           0.988564  0.972396  1.005001  1.000007      7.083365                 0.000334     0.000075  0.000033
+7                                    trait varies within the genus      genus_var           0.770757  0.753721  0.788178  0.196037   3127.945473                 0.147394     0.296461  0.007263
+8  value is the usual one of the family (share among other genera)  fam_share_own           1.834349  1.753895  1.918493  0.294410  11839.602078                 0.557900     0.542925  0.028193
+                                                             factor                  level   pairs  species  accuracy
+0                        value is the most common one of the family                     no  110421    47488  0.553844
+1                        value is the most common one of the family                    yes  175288    53316  0.743947
+2               share of the value among other genera of the family           (-0.01, 0.1]   25524    19911  0.423170
+3               share of the value among other genera of the family             (0.1, 0.3]   55420    34587  0.550108
+4               share of the value among other genera of the family             (0.3, 0.5]   55109    33558  0.635196
+5               share of the value among other genera of the family             (0.5, 0.7]   53078    32160  0.711877
+6               share of the value among other genera of the family             (0.7, 0.9]   59942    34407  0.770144
+7               share of the value among other genera of the family             (0.9, 1.0]   36636    28088  0.854870
+8                                      class frequency in the trait            (0.0, 0.02]    1990     1961  0.564322
+9                                      class frequency in the trait           (0.02, 0.05]    5786     5557  0.546664
+10                                     class frequency in the trait            (0.05, 0.1]   23609    19799  0.525605
+11                                     class frequency in the trait             (0.1, 0.2]   33417    25045  0.690188
+12                                     class frequency in the trait             (0.2, 0.4]   89257    46375  0.621453
+13                                     class frequency in the trait             (0.4, 1.0]  154329    53379  0.716800
+14  trait varies within the genus (share of congeners off the mode)           (-0.01, 0.0]   62798    33852  0.801252
+15  trait varies within the genus (share of congeners off the mode)             (0.0, 0.1]   31308    19992  0.753322
+16  trait varies within the genus (share of congeners off the mode)            (0.1, 0.25]   53307    30963  0.670118
+17  trait varies within the genus (share of congeners off the mode)            (0.25, 0.5]   70208    35465  0.588808
+18  trait varies within the genus (share of congeners off the mode)             (0.5, 1.0]   17955    14298  0.440323
+19                                                      photographs             (0.0, 2.0]   19961     3950  0.569911
+20                                                      photographs             (2.0, 9.0]   46013     9317  0.618282
+21                                                      photographs            (9.0, 29.0]   49019    10164  0.654073
+22                                                      photographs           (29.0, 99.0]   54509    11251  0.674806
+23                                                      photographs          (99.0, 999.0]   81876    16175  0.696578
+24                                                      photographs  (999.0, 1000000000.0]   57010     9809  0.704227
+25    organ in view, share of photographs (flower and fruit traits)           (-0.01, 0.0]   16853    11031  0.464131
+26    organ in view, share of photographs (flower and fruit traits)             (0.0, 0.1]   19833    13035  0.551253
+27    organ in view, share of photographs (flower and fruit traits)             (0.1, 0.3]   16500    10133  0.572727
+28    organ in view, share of photographs (flower and fruit traits)             (0.3, 0.6]   16721    10640  0.626458
+29    organ in view, share of photographs (flower and fruit traits)             (0.6, 1.0]   27385    18473  0.647325
+30                                      organ size within organ (z)           (-9.0, -1.0]   46314    18323  0.645269
+31                                      organ size within organ (z)           (-1.0, -0.3]   74792    28510  0.694553
+32                                      organ size within organ (z)            (-0.3, 0.3]   77741    30104  0.675114
+33                                      organ size within organ (z)             (0.3, 1.0]   63723    26521  0.646721
+34                                      organ size within organ (z)             (1.0, 9.0]   45818    21584  0.661836
+35                                                          sources                      1  253139    58702  0.652894
+36                                                          sources                      2   45482    16133  0.719230
+37                                                          sources                      3    7077     4102  0.789600
+38                                                          sources                      4    2690     1443  0.846840
+39                                               only source is WFO                    0.0  193513    36548  0.681189
+40                                               only source is WFO                    1.0  114875    31855  0.644457
+               trait      n  accuracy  lphot  multi_source   rel  wfo_only  lfreq  organ_size_z  genus_var  fam_share_own  inview_ff
+0          branching   7696      0.72   1.12          0.87  1.24      1.09   0.49          0.82       0.80           2.30        NaN
+1      corolla_shape   6074      0.40   1.08          1.05  1.14      1.09   0.49          1.19       0.91           1.84       1.24
+2      flower_colour  20917      0.63   1.33          1.07  1.30      1.26   0.93          0.97       0.68           1.65       1.70
+3    flower_position   9712      0.80   1.23          0.99  1.06      1.04   0.95          0.82       0.79           1.87       1.34
+4       fruit_colour   8637      0.42   1.26          1.06  0.98      0.92   1.10          0.87       0.93           1.97       1.25
+5        fruit_shape  18090      0.48   1.05          0.94  1.06      0.97   0.63          0.88       0.83           1.87       1.23
+6         fruit_type  15850      0.63   1.13          1.04  0.86      0.93   0.58          0.95       0.78           1.93       0.89
+7              habit  25327      0.88   1.46          1.09  1.24      1.15   0.75          0.84       0.67           1.65        NaN
+8      inflorescence  18012      0.59   1.21          1.05  1.09      1.04   0.76          0.93       0.76           2.01       1.05
+9          leaf_apex  13350      0.49   1.05          1.04  1.09      0.99   0.80          1.46       0.82           1.64        NaN
+10  leaf_arrangement   6721      0.69   1.39          0.90  1.36      1.24   0.90          1.06       0.79           1.50        NaN
+11   leaf_attachment   6524      0.76   1.12          1.06  1.05      1.04   0.92          0.87       0.74           1.63        NaN
+12         leaf_base  13536      0.43   1.09          1.09  1.06      1.04   0.52          0.94       0.84           1.27        NaN
+13   leaf_complexity  11421      0.86   1.07          1.08  1.16      0.97   0.40          1.46       0.75           2.07        NaN
+14         leaf_hair  20636      0.78   1.12          1.06  1.28      1.19   0.69          0.84       0.75           1.78        NaN
+15       leaf_margin  14834      0.70   1.03          1.00  1.24      1.16   0.78          0.93       0.78           1.34        NaN
+16  leaf_persistence   3294      0.77   1.31          1.00  1.15      0.87   0.98          1.02       1.15           1.43        NaN
+17     leaf_position   2919      0.81   1.00          1.13  1.15      1.07   0.78          1.13       0.77           1.65        NaN
+18        leaf_shape  14483      0.54   1.17          0.99  1.29      1.18   0.98          0.98       0.78           1.94        NaN
+19      leaf_texture  13816      0.55   1.14          1.02  1.18      1.14   0.55          1.07       0.81           2.02        NaN
+20         life_span  15916      0.79   1.05          1.20  0.84      1.05   0.78          0.92       0.89           1.31        NaN
+21           posture  16311      0.73   1.16          0.97  1.16      1.04   0.64          1.52       0.72           1.75        NaN
+22            spines   3466      0.77   1.41          1.10  0.87      0.99   0.64          0.94       0.86           1.68        NaN
+23         stem_hair  13217      0.79   1.18          1.17  1.12      1.15   0.57          0.84       0.74           1.86        NaN
+24        stem_shape   5313      0.65   1.15          0.91  1.25      1.16   0.58          1.10       0.80           2.14        NaN
+25         substrate   2316      0.91   1.08          1.21  0.97      1.05   1.15          0.63       0.56           1.37        NaN

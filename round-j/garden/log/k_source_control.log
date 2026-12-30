@@ -1,0 +1,43 @@
+  m = e.join(l, lsuffix="e", rsuffix="l").dropna()
+  m = e.join(l, lsuffix="e", rsuffix="l").dropna()
+  m = e.join(l, lsuffix="e", rsuffix="l").dropna()
+  m = e.join(l, lsuffix="e", rsuffix="l").dropna()
+  m = e.join(l, lsuffix="e", rsuffix="l").dropna()
+=== A. REBUILD SOURCE-CONTROLLED FTI DIRECTLY FROM CLIMLINK TC.PARQUET ===
+Rebuilt source-controlled FTI (alpha=1000): corr(fti_ctrl, Th)=0.3993 (vs raw 0.5015)
+Within-family corr(fti_ctrl, Th)=0.2605 (vs raw 0.3689)
+corr(fti_ctrl, fti)=0.8183
+Max |within-family source shift| in fti_ctrl: 1.365 C (vs 2.607 C in raw FTI)
+
+=== B. FIG 3a (OTHER-CONTINENT INTRODUCTIONS) ===
+  Baseline (raw FTI)                            : n=266 nat=+0.2094 int=+0.1732 ratio=0.827
+  Source-controlled FTI (rebuilt with src FE)   : n=266 nat=+0.1069 int=+0.0792 ratio=0.741
+  FTI minus source-bias (post-hoc)              : n=266 nat=+0.1314 int=+0.1102 ratio=0.838
+  PURE FLORA-SOURCE BIAS component of FTI!      : n=266 nat=+0.0780 int=+0.0631 ratio=0.809
+  WFO-only species (min_int=20, min_nat=50)     : n= 49 nat=+0.1006 int=+0.1179 ratio=1.172
+
+=== C. FIG 3d (FIRST RECORDS BEFORE 1900 vs AFTER 1950) ===
+  raw FTI                  (n_loc=60): <1900=+0.2137, >=1950=+0.1365, diff=+0.0772, ratio=1.57
+  source-controlled FTI    (n_loc=60): <1900=+0.1059, >=1950=+0.0731, diff=+0.0328, ratio=1.45
+  FTI minus source-bias    (n_loc=60): <1900=+0.1392, >=1950=+0.0996, diff=+0.0396, ratio=1.40
+  PURE FLORA-SOURCE BIAS   (n_loc=60): <1900=+0.0744, >=1950=+0.0369, diff=+0.0376, ratio=2.02
+  native Th                (n_loc=60): <1900=+0.5160, >=1950=+0.4728, diff=+0.0432, ratio=1.09
+
+=== D. FIG 4a-b (GARDEN SLOPES) WITH SOURCE-CONTROLLED FTI ===
+  raw FTI                  (n=187): grown_only=+0.1379, recorded=+0.2275, native=+0.2134, gap=+0.0896, ratio=0.606
+  source-controlled FTI    (n=187): grown_only=+0.0687, recorded=+0.1047, native=+0.1081, gap=+0.0360, ratio=0.656
+  FTI minus source-bias    (n=187): grown_only=+0.0966, recorded=+0.1531, native=+0.1348, gap=+0.0564, ratio=0.631
+  PURE FLORA-SOURCE BIAS   (n=187): grown_only=+0.0413, recorded=+0.0745, native=+0.0786, gap=+0.0332, ratio=0.554
+
+=== E. FIG 4d (WITHIN-SPECIES) WITH SOURCE-CONTROLLED FTI + PLACEBO ===
+  raw FTI                 : form=-3.42 pts/5C, home=-10.45 pts/5C
+  source-controlled FTI   : form=-4.05 pts/5C, home=-10.93 pts/5C
+  FTI minus source-bias   : form=-2.80 pts/5C, home=-10.91 pts/5C
+  PURE FLORA-SOURCE T_hat : form=-1.33 pts/5C, home=-10.97 pts/5C
+  Joint (raw FTI + src T) : fti=-3.21, src_T=-0.71, home=-10.28 pts/5C
+  Placebo (50 perms) raw FTI : mean=-2.07 (range -2.91 to -1.48)
+  Placebo (50 perms) ctrl FTI: mean=-2.88 (range -4.11 to -1.89)
+
+real	4m6.123s
+user	64m1.153s
+sys	0m9.082s

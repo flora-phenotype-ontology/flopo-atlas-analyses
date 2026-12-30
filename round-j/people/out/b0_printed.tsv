@@ -1,0 +1,57 @@
+test	trait	outcome	n	genera	b	se	z
+species value, pilot model	petal_length	log2 countries	28687	2317	-0.08475	0.0183	-4.632
+species value	petal_length	log2 countries	28687	2317	-0.06554	0.01508	-4.347
+printed low value	petal_length	log2 countries	28687	2317	-0.1198	0.01773	-6.754
+printed high value	petal_length	log2 countries	28687	2317	-0.00439	0.01208	-0.3633
+species value, statements and sources in model	petal_length	log2 countries	28687	2317	-0.0596	0.01481	-4.026
+species with one statement	petal_length	log2 countries	18566	1804	-0.04583	0.01572	-2.915
+printed span (high-low, doublings) on range; x = log2 countries	petal_length	span	28687	2317	0.0485	0.003849	12.6
+number of statements on range; x = log2 countries	petal_length	statements	28687	2317	0.01898	0.01374	1.382
+species value, pilot model	flower_diameter	log2 countries	8586	850	-0.06151	0.02937	-2.094
+species value	flower_diameter	log2 countries	8586	850	-0.02977	0.02228	-1.336
+printed low value	flower_diameter	log2 countries	8586	850	-0.07248	0.02304	-3.146
+printed high value	flower_diameter	log2 countries	8586	850	0.01533	0.02079	0.7373
+species value, statements and sources in model	flower_diameter	log2 countries	8586	850	-0.02967	0.02223	-1.334
+species with one statement	flower_diameter	log2 countries	6889	717	-0.04075	0.02705	-1.506
+printed span (high-low, doublings) on range; x = log2 countries	flower_diameter	span	8586	850	0.03768	0.004481	8.408
+number of statements on range; x = log2 countries	flower_diameter	statements	8586	850	0.009922	0.009254	1.072
+species value, pilot model	leaf_length	log2 countries	69679	4478	0.09994	0.009803	10.2
+species value	leaf_length	log2 countries	69679	4478	0.08634	0.009078	9.512
+printed low value	leaf_length	log2 countries	69679	4478	0.02288	0.007945	2.88
+printed high value	leaf_length	log2 countries	69679	4478	0.1457	0.009705	15.01
+species value, statements and sources in model	leaf_length	log2 countries	69679	4478	0.09493	0.009049	10.49
+species with one statement	leaf_length	log2 countries	46300	3510	0.08516	0.009292	9.164
+printed span (high-low, doublings) on range; x = log2 countries	leaf_length	span	69679	4478	0.08326	0.004535	18.36
+number of statements on range; x = log2 countries	leaf_length	statements	69679	4478	0.02574	0.003899	6.601
+species value, pilot model	height	log2 countries	60905	4177	0.1756	0.01113	15.78
+species value	height	log2 countries	60905	4177	0.1662	0.009731	17.08
+printed low value	height	log2 countries	60905	4177	0.1662	0.009731	17.08
+printed high value	height	log2 countries	60905	4177	0.1662	0.009731	17.08
+species value, statements and sources in model	height	log2 countries	60905	4177	0.1664	0.009896	16.82
+species with one statement	height	log2 countries	42557	3344	0.1602	0.01002	15.98
+printed span (high-low, doublings) on range; x = log2 countries	height	span	60905	4177	0	0	
+number of statements on range; x = log2 countries	height	statements	60905	4177	0.03047	0.004407	6.913
+species value, pilot model	n_flowers	log2 countries	26942	2156	0.09352	0.01227	7.621
+species value	n_flowers	log2 countries	26942	2156	0.08784	0.01189	7.388
+printed low value	n_flowers	log2 countries	26942	2156	0.02593	0.01075	2.412
+printed high value	n_flowers	log2 countries	26942	2156	0.1008	0.01103	9.141
+species value, statements and sources in model	n_flowers	log2 countries	26942	2156	0.08804	0.01189	7.407
+species with one statement	n_flowers	log2 countries	20444	1846	0.07842	0.01232	6.365
+printed span (high-low, doublings) on range; x = log2 countries	n_flowers	span	26942	2156	0.06998	0.005978	11.71
+number of statements on range; x = log2 countries	n_flowers	statements	26942	2156	0.01629	0.005737	2.84
+species value, pilot model	seed_length	log2 countries	19975	1852	-0.09803	0.02629	-3.729
+species value	seed_length	log2 countries	19975	1852	-0.07098	0.02366	-3
+printed low value	seed_length	log2 countries	19975	1852	-0.1195	0.02535	-4.712
+printed high value	seed_length	log2 countries	19975	1852	-0.01497	0.02061	-0.7263
+species value, statements and sources in model	seed_length	log2 countries	19975	1852	-0.06813	0.02332	-2.921
+species with one statement	seed_length	log2 countries	13972	1450	-0.03897	0.02225	-1.752
+printed span (high-low, doublings) on range; x = log2 countries	seed_length	span	19975	1852	0.02537	0.00225	11.28
+number of statements on range; x = log2 countries	seed_length	statements	19975	1852	-0.005522	0.004186	-1.319
+species value, pilot model	fruit_length	log2 countries	36228	3071	0.002186	0.01495	0.1462
+species value	fruit_length	log2 countries	36228	3071	0.00222	0.01306	0.1701
+printed low value	fruit_length	log2 countries	36228	3071	-0.0508	0.0119	-4.268
+printed high value	fruit_length	log2 countries	36228	3071	0.05535	0.01392	3.976
+species value, statements and sources in model	fruit_length	log2 countries	36228	3071	0.01517	0.01299	1.168
+species with one statement	fruit_length	log2 countries	26003	2531	0.01168	0.01569	0.7449
+printed span (high-low, doublings) on range; x = log2 countries	fruit_length	span	36228	3071	0.04392	0.002663	16.5
+number of statements on range; x = log2 countries	fruit_length	statements	36228	3071	0.008021	0.004599	1.744

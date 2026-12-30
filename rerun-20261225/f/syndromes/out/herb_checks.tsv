@@ -1,0 +1,15 @@
+model	term	n	n_pos	converged	max_abs_score	lbfgs_300_coef	coef	se_region	OR	OR_lo	OR_hi
+family and flora-source effects, converged	z_pn	55968	3452	False	0.0000		-0.1214	0.0620	0.8857	0.7844	1.0001
+family and flora-source effects, converged	logmap	55968	3452	False	0.0000		-1.1795	0.2323	0.3074	0.1950	0.4847
+family and flora-source effects, converged	mat	55968	3452	False	0.0000		0.0546	0.0106	1.0562	1.0345	1.0783
+family and flora-source effects, converged	lognveg	55968	3452	False	0.0000		1.4726	0.2392	4.3607	2.7287	6.9688
+family effects, no flora-source effects	z_pn	55968	3452	True	0.0000		-0.1304	0.0611	0.8777	0.7787	0.9894
+family effects, no flora-source effects	logmap	55968	3452	True	0.0000		-1.2422	0.1958	0.2887	0.1967	0.4238
+family effects, no flora-source effects	mat	55968	3452	True	0.0000		0.0612	0.0072	1.0631	1.0481	1.0783
+family effects, no flora-source effects	lognveg	55968	3452	True	0.0000		1.4783	0.2439	4.3854	2.7188	7.0736
+no family or source effects	z_pn	64598	3471	True	0.0000		-0.0328	0.0817	0.9677	0.8246	1.1358
+no family or source effects	logmap	64598	3471	True	0.0000		-1.0464	0.1647	0.3512	0.2543	0.4850
+no family or source effects	mat	64598	3471	True	0.0000		0.0413	0.0075	1.0422	1.0270	1.0576
+no family or source effects	lognveg	64598	3471	True	0.0000		1.2709	0.2795	3.5640	2.0606	6.1643
+family and flora-source effects, no climate	z_pn	55992	3454	False	0.0000		-0.0968	0.0721	0.9077	0.7881	1.0455
+family effects, no source effects, no climate	z_pn	55992	3454	True	0.0000		-0.1317	0.0761	0.8766	0.7552	1.0175

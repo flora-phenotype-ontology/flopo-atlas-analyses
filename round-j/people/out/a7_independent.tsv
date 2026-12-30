@@ -1,0 +1,71 @@
+test	trait	outcome	n	genera	b	rel	z	rate
+Duke medicinal, all species	height	Duke	60905	4177	0.005601	0.07664	5.435	0.07308
+Duke medicinal, all + attention	height	Duke	60905	4177	0.001991	0.02725	2.052	0.07308
+Duke, species not medicinal in WCUP	height	Duke	48742	3469	0.0006351	0.06305	1.159	0.01007
+Duke, species with no WCUP use at all	height	Duke	44987	3245	0.0007232	0.09513	1.41	0.007602
+Duke number of records (log2), listed species	height	records	3589	824	0.08905		2.613	2.143
+food 2026 new, against species in neither list	height	food26 new	44987	3245	0.006257	0.1108	4.939	0.05646
+food 2026 new + attention	height	food26 new	44987	3245	0.00342	0.06057	2.598	0.05646
+food 2026 (all)	height	food26	60905	4177	0.01378	0.0811	6.268	0.1699
+number of use categories, used species	height	n categories	14539	2143	0.1352		7.907	2.212
+number of use categories, used species + attention	height	n categories	14539	2143	0.09859		6.477	2.212
+Duke medicinal, all species	fruit_length	Duke	36228	3071	0.008377	0.09355	4.043	0.08954
+Duke medicinal, all + attention	fruit_length	Duke	36227	3071	0.004687	0.05236	2.455	0.08952
+Duke, species not medicinal in WCUP	fruit_length	Duke	27423	2424	-0.0003291	-0.02743	-0.3098	0.012
+Duke, species with no WCUP use at all	fruit_length	Duke	25249	2270	0.0003468	0.03619	0.38	0.009585
+Duke number of records (log2), listed species	fruit_length	records	2559	645	0.1907		4.224	2.188
+food 2026 new, against species in neither list	fruit_length	food26 new	25249	2270	0.007191	0.1177	4.014	0.06107
+food 2026 new + attention	fruit_length	food26 new	25249	2270	0.005682	0.09304	3.026	0.06107
+food 2026 (all)	fruit_length	food26	36228	3071	0.01943	0.1012	7.652	0.192
+number of use categories, used species	fruit_length	n categories	9872	1620	0.1904		7.068	2.304
+number of use categories, used species + attention	fruit_length	n categories	9871	1620	0.1642		7.19	2.304
+Duke medicinal, all species	petal_length	Duke	28687	2317	0.01035	0.1473	3.783	0.07028
+Duke medicinal, all + attention	petal_length	Duke	28687	2317	0.005094	0.07249	2.382	0.07028
+Duke, species not medicinal in WCUP	petal_length	Duke	23013	1884	0.001057	0.111	0.9314	0.009516
+Duke, species with no WCUP use at all	petal_length	Duke	21532	1793	0.0001038	0.01355	0.1303	0.007663
+Duke number of records (log2), listed species	petal_length	records	1545	393	0.1925		3.025	2.155
+food 2026 new, against species in neither list	petal_length	food26 new	21532	1793	0.00872	0.1623	3.841	0.05373
+food 2026 new + attention	petal_length	food26 new	21532	1793	0.006741	0.1254	3.205	0.05373
+food 2026 (all)	petal_length	food26	28687	2317	0.02079	0.1279	5.042	0.1625
+number of use categories, used species	petal_length	n categories	6345	1096	0.1803		6.075	2.272
+number of use categories, used species + attention	petal_length	n categories	6345	1096	0.1221		4.979	2.272
+Duke medicinal, all species	flower_diameter	Duke	8586	850	0.0146	0.1434	3.098	0.1018
+Duke medicinal, all + attention	flower_diameter	Duke	8586	850	0.00701	0.06886	1.855	0.1018
+Duke, species not medicinal in WCUP	flower_diameter	Duke	6506	626	0.002952	0.2208	1.281	0.01337
+Duke, species with no WCUP use at all	flower_diameter	Duke	5902	586	0.0005409	0.057	0.2792	0.009488
+Duke number of records (log2), listed species	flower_diameter	records	678	171	0.0913		1.134	2.466
+food 2026 new, against species in neither list	flower_diameter	food26 new	5902	586	0.01687	0.2247	2.562	0.07506
+food 2026 new + attention	flower_diameter	food26 new	5902	586	0.01595	0.2125	2.68	0.07506
+food 2026 (all)	flower_diameter	food26	8586	850	0.03511	0.1544	3.373	0.2275
+number of use categories, used species	flower_diameter	n categories	2339	421	0.1531		2.693	2.197
+number of use categories, used species + attention	flower_diameter	n categories	2339	421	0.09405		2.044	2.197
+Duke medicinal, all species	leaf_length	Duke	69679	4478	0.002767	0.04126	2.953	0.06708
+Duke medicinal, all + attention	leaf_length	Duke	69677	4478	0.001768	0.02636	2.084	0.06707
+Duke, species not medicinal in WCUP	leaf_length	Duke	56943	3802	-0.0001222	-0.01284	-0.3071	0.009518
+Duke, species with no WCUP use at all	leaf_length	Duke	53041	3603	0.0001877	0.02573	0.6142	0.007296
+Duke number of records (log2), listed species	leaf_length	records	3779	861	0.1087		3.129	2.124
+food 2026 new, against species in neither list	leaf_length	food26 new	53041	3603	0.003059	0.05878	3.748	0.05204
+food 2026 new + attention	leaf_length	food26 new	53040	3603	0.002416	0.04643	3.147	0.05204
+food 2026 (all)	leaf_length	food26	69679	4478	0.007272	0.04748	3.834	0.1531
+number of use categories, used species	leaf_length	n categories	15223	2205	0.07304		5.049	2.126
+number of use categories, used species + attention	leaf_length	n categories	15222	2205	0.07159		5.28	2.126
+Duke medicinal, all species	seed_length	Duke	19975	1852	0.00967	0.09525	1.796	0.1015
+Duke medicinal, all + attention	seed_length	Duke	19975	1852	0.005933	0.05844	1.225	0.1015
+Duke, species not medicinal in WCUP	seed_length	Duke	14597	1409	-0.001795	-0.1317	-1.063	0.01363
+Duke, species with no WCUP use at all	seed_length	Duke	13268	1301	-0.002691	-0.2644	-1.819	0.01017
+Duke number of records (log2), listed species	seed_length	records	1614	379	0.1289		1.759	2.23
+food 2026 new, against species in neither list	seed_length	food26 new	13268	1301	0.007996	0.1149	1.634	0.06957
+food 2026 new + attention	seed_length	food26 new	13268	1301	0.006111	0.08785	1.259	0.06957
+food 2026 (all)	seed_length	food26	19975	1852	0.01707	0.07744	2.112	0.2205
+number of use categories, used species	seed_length	n categories	6010	1003	0.2449		4.387	2.45
+number of use categories, used species + attention	seed_length	n categories	6010	1003	0.2105		4.73	2.45
+Duke medicinal, all species	n_flowers	Duke	26942	2156	0.001983	0.03316	1.334	0.0598
+Duke medicinal, all + attention	n_flowers	Duke	26941	2156	0.0002051	0.003433	0.1351	0.05976
+Duke, species not medicinal in WCUP	n_flowers	Duke	22289	1821	1.759e-05	0.002096	0.02962	0.00839
+Duke, species with no WCUP use at all	n_flowers	Duke	20854	1729	0.0001814	0.02956	0.309	0.006138
+Duke number of records (log2), listed species	n_flowers	records	1206	304	0.1201		2.891	2.053
+food 2026 new, against species in neither list	n_flowers	food26 new	20854	1729	0.002431	0.04576	1.588	0.05313
+food 2026 new + attention	n_flowers	food26 new	20854	1729	0.00122	0.02296	0.7687	0.05313
+food 2026 (all)	n_flowers	food26	26942	2156	0.007212	0.04891	2.889	0.1475
+number of use categories, used species	n_flowers	n categories	5331	899	0.03805		1.839	2.036
+number of use categories, used species + attention	n_flowers	n categories	5330	899	0.01998		1.015	2.036

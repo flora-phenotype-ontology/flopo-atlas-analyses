@@ -1,0 +1,61 @@
+ genera  n_island  n_mainland  coef_island     lo     hi island_class          trait                        controls
+    483      1805       16583       -0.068 -0.113 -0.020      contisl  fl_bluepurple                            none
+    483      1805       16583       -0.041 -0.083  0.002      contisl  fl_bluepurple rainfall, temperature, latitude
+    483      1805       16583        0.045  0.003  0.085      contisl   fl_redorange                            none
+    483      1805       16583        0.047  0.006  0.080      contisl   fl_redorange rainfall, temperature, latitude
+    483      1805       16583       -0.008 -0.048  0.034      contisl  fl_whitegreen                            none
+    483      1805       16583       -0.031 -0.070  0.017      contisl  fl_whitegreen rainfall, temperature, latitude
+    483      1805       16583       -0.017 -0.042  0.014      contisl      fl_yellow                            none
+    483      1805       16583       -0.001 -0.030  0.030      contisl      fl_yellow rainfall, temperature, latitude
+    486      2346       14777        0.025  0.010  0.047      contisl       fl_woody                            none
+    486      2345       14777        0.017  0.001  0.036      contisl       fl_woody rainfall, temperature, latitude
+    583      2097       22393        0.007 -0.010  0.030      contisl       cw_spiny                            none
+    583      2096       22392        0.011 -0.010  0.036      contisl       cw_spiny rainfall, temperature, latitude
+    240       867        6307       -0.036 -0.063 -0.011      contisl fl_seed_length                            none
+    240       867        6307       -0.036 -0.065 -0.012      contisl fl_seed_length rainfall, temperature, latitude
+    407      1180       11832       -0.019 -0.053  0.012      contisl fl_flower_size                            none
+    407      1180       11832       -0.002 -0.035  0.032      contisl fl_flower_size rainfall, temperature, latitude
+    276       613        7247        0.007 -0.003  0.021      contisl      fl_fleshy                            none
+    276       613        7247        0.008 -0.004  0.022      contisl      fl_fleshy rainfall, temperature, latitude
+    107       343        2283        0.085  0.022  0.147      contisl    fl_opposite                            none
+    107       343        2283        0.063  0.010  0.125      contisl    fl_opposite rainfall, temperature, latitude
+     34        59        2885        0.015 -0.098  0.115      oceanic  fl_bluepurple                            none
+     27        40        1828       -0.015 -0.154  0.105      oceanic  fl_bluepurple rainfall, temperature, latitude
+     34        59        2885       -0.059 -0.114  0.002      oceanic   fl_redorange                            none
+     27        40        1828       -0.032 -0.095  0.044      oceanic   fl_redorange rainfall, temperature, latitude
+     34        59        2885       -0.036 -0.184  0.162      oceanic  fl_whitegreen                            none
+     27        40        1828       -0.019 -0.223  0.229      oceanic  fl_whitegreen rainfall, temperature, latitude
+     34        59        2885        0.022 -0.094  0.130      oceanic      fl_yellow                            none
+     27        40        1828       -0.007 -0.155  0.122      oceanic      fl_yellow rainfall, temperature, latitude
+     52       112        3537        0.092  0.036  0.166      oceanic       fl_woody                            none
+     37        74        2421        0.106  0.037  0.179      oceanic       fl_woody rainfall, temperature, latitude
+     40        76        4482       -0.026 -0.078  0.008      oceanic       cw_spiny                            none
+     26        52        2493       -0.036 -0.105  0.008      oceanic       cw_spiny rainfall, temperature, latitude
+     14        22        1151        0.069 -0.027  0.132      oceanic fl_seed_length                            none
+     11        16        1140        0.102  0.009  0.178      oceanic fl_seed_length rainfall, temperature, latitude
+     25        50        1712       -0.007 -0.124  0.069      oceanic fl_flower_size                            none
+     18        32        1325        0.017 -0.122  0.098      oceanic fl_flower_size rainfall, temperature, latitude
+     15        31        1504        0.000  0.000  0.000      oceanic      fl_fleshy                            none
+      8        18         565        0.000  0.000  0.000      oceanic      fl_fleshy rainfall, temperature, latitude
+      6        11         446        0.013 -0.152  0.264      oceanic    fl_opposite                            none
+      5         5         386        0.118 -0.276  0.672      oceanic    fl_opposite rainfall, temperature, latitude
+     31        78        1873        0.070 -0.075  0.167     fragment  fl_bluepurple                            none
+     31        76        1873        0.144 -0.044  0.260     fragment  fl_bluepurple rainfall, temperature, latitude
+     31        78        1873        0.075  0.001  0.179     fragment   fl_redorange                            none
+     31        76        1873        0.086  0.018  0.197     fragment   fl_redorange rainfall, temperature, latitude
+     31        78        1873       -0.199 -0.386 -0.066     fragment  fl_whitegreen                            none
+     31        76        1873       -0.251 -0.397 -0.118     fragment  fl_whitegreen rainfall, temperature, latitude
+     31        78        1873       -0.013 -0.128  0.150     fragment      fl_yellow                            none
+     31        76        1873        0.060 -0.084  0.280     fragment      fl_yellow rainfall, temperature, latitude
+     45       105        2464        0.096  0.009  0.180     fragment       fl_woody                            none
+     45       101        2464        0.067 -0.046  0.175     fragment       fl_woody rainfall, temperature, latitude
+     18        59        1673        0.163 -0.020  0.234     fragment       cw_spiny                            none
+     17        58        1626        0.183 -0.027  0.248     fragment       cw_spiny rainfall, temperature, latitude
+     16        31        1369        0.010 -0.046  0.064     fragment fl_seed_length                            none
+     16        30        1369        0.047 -0.051  0.148     fragment fl_seed_length rainfall, temperature, latitude
+     25        71        1551       -0.061 -0.169  0.027     fragment fl_flower_size                            none
+     25        67        1551       -0.028 -0.184  0.088     fragment fl_flower_size rainfall, temperature, latitude
+     13        24        1433        0.087  0.000  0.330     fragment      fl_fleshy                            none
+     13        24        1433        0.087  0.000  0.312     fragment      fl_fleshy rainfall, temperature, latitude
+      7        18         235       -0.079 -0.241  0.000     fragment    fl_opposite                            none
+      7        18         235       -0.228 -0.363  0.000     fragment    fl_opposite rainfall, temperature, latitude

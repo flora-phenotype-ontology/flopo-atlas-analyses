@@ -1,0 +1,43 @@
+/mnt/data2/leechuck/paper-g/f/morphospace/02b_axes_calib.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sp = W.index; Z = np.nan_to_num((X - np.nanmean(X, 0)) / np.nanstd(X, 0)); ntr = W.notna().sum(1).values; m = meta.reindex(sp); out = []
+                                                                           set  variables  participation_ratio  relative_dimension  share_first  share_first2  share_first5  mean_abs_cross_r
+0                                          categorical, 22 traits, as observed         94               67.604               0.719        0.049         0.082         0.154             0.044
+1   categorical, corrected for reliability (kappa between floras, median 0.70)         94               57.283               0.609        0.061         0.102         0.186             0.060
+2              categorical, bound: every correlation doubled (reliability 0.5)         94               45.059               0.479        0.080         0.130         0.233             0.087
+3                                 five size traits in quartiles, same pipeline         20               14.467               0.723        0.159         0.240         0.422             0.116
+4                   height, leaf area, seed length in quartiles, same pipeline         12                9.036               0.753        0.209         0.332         0.594             0.162
+5                                                 five size traits, continuous          5                2.784               0.557        0.539         0.752         1.000             0.406
+6                                   height, leaf area, seed length, continuous          3                1.828               0.609        0.709         0.888         1.000             0.562
+7                   categorical, one indicator per trait (most frequent state)         22               18.852               0.857        0.095         0.172         0.363             0.062
+8                                         five size traits, above/below median          5                3.372               0.674        0.461         0.685         1.000             0.312
+9                                                 categorical, within families         94               81.196               0.864        0.029         0.055         0.115             0.026
+10                               five size traits, continuous, within families          5                3.108               0.622        0.502         0.693         1.000             0.369
+          target                predictors      n  R2_families_held_out
+0         height    all categorical states  27545                 0.583
+1         height         vegetative states  27545                 0.575
+2         height       reproductive states  27545                 0.085
+3         height  habit and life span only  27545                 0.479
+4      leaf_area    all categorical states  30104                 0.281
+5      leaf_area         vegetative states  30104                 0.269
+6      leaf_area       reproductive states  30104                 0.034
+7      leaf_area  habit and life span only  30104                 0.119
+8    seed_length    all categorical states  12061                 0.376
+9    seed_length         vegetative states  12061                 0.369
+10   seed_length       reproductive states  12061                 0.046
+11   seed_length  habit and life span only  12061                 0.274
+12  fruit_length    all categorical states  19702                 0.328
+13  fruit_length         vegetative states  19702                 0.186
+14  fruit_length       reproductive states  19702                 0.166
+15  fruit_length  habit and life span only  19702                 0.131
+16  petal_length    all categorical states  13381                 0.037
+17  petal_length         vegetative states  13381                -0.005
+18  petal_length       reproductive states  13381                 0.035
+19  petal_length  habit and life span only  13381                 0.001
+20           mat    all categorical states  35768                 0.069
+21           mat         vegetative states  35768                 0.090
+22           mat       reproductive states  35768                -0.016
+23           mat  habit and life span only  35768                 0.052
+24        logmap    all categorical states  35768                 0.170
+25        logmap         vegetative states  35768                 0.169
+26        logmap       reproductive states  35768                 0.023
+27        logmap  habit and life span only  35768                 0.098

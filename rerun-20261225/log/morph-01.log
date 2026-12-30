@@ -1,0 +1,72 @@
+                                         0       1
+0   species with a categorical flora value  110474
+1      matched to an accepted WCVP species  109849
+2                        with climate zone  101802
+3                    with description year  109847
+4                        with native range  109650
+5                                 families     636
+6                                   genera    8895
+7                                   labels  704643
+8                       species with habit   57079
+9                   species with life_span   26495
+10                    species with posture   35446
+11                  species with branching   13506
+12                 species with stem_shape   10435
+13                  species with stem_hair   26955
+14                 species with leaf_shape   63353
+15                  species with leaf_hair   50729
+16                  species with leaf_apex   41401
+17                  species with leaf_base   37781
+18               species with leaf_texture   32488
+19                species with leaf_margin   28714
+20           species with leaf_arrangement   12368
+21            species with leaf_attachment   11848
+22           species with leaf_persistence    5288
+23              species with inflorescence   35563
+24            species with flower_position   22366
+25              species with flower_colour   57846
+26              species with corolla_shape   12364
+27                species with fruit_shape   40636
+28                 species with fruit_type   26596
+29               species with fruit_colour   19351
+30            species with leaf_complexity   21261
+31                     species with spines    5587
+32                  species with substrate    4057
+33              species with leaf_position    5130
+34                         labels from foc  190913
+35                         labels from fna   94144
+36                         labels from wfo  340857
+37                         labels from afr  110962
+38                     species with height   65824
+39                  species with leaf_area   65399
+40                species with seed_length   22229
+41               species with fruit_length   39614
+42               species with petal_length   31185
+zone
+wet tropical               32111
+temperate                  22596
+subtropical                18896
+seasonally dry tropical    18442
+                            8047
+desert or dry shrubland     4985
+subalpine or subarctic      4019
+montane tropical             736
+NaN                          625
+subtropical or tropical       17
+Name: count, dtype: int64
+nstates
+1    555404
+2    125603
+3     18638
+4      3995
+5       832
+Name: count, dtype: int64
+count    110474.000000
+mean          6.378361
+std           3.554421
+min           1.000000
+25%           4.000000
+50%           6.000000
+75%           9.000000
+max          22.000000
+Name: n_traits, dtype: float64

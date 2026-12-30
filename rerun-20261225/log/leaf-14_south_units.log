@@ -1,0 +1,21 @@
+                                                   0                       1
+units                         southern extratropical  northern extratropical
+n_units                                           11                     114
+species                                          647                    2394
+reach_tropics                                    570                    1266
+share_reach                                 0.880989                0.528822
+untoothed_reach                             0.639474                 0.49842
+untoothed_extratropical_only                0.577922                0.301862
+n_extratropical_only                              77                    1128
+    country             group      mat  n_fl     P_F
+329     AGE  Southern America  17.7885    88  0.5511
+331     AGW  Southern America  14.7667    61  0.5984
+369     BZS  Southern America  18.4855   181  0.5856
+398     CPP            Africa  17.2036   211  0.6351
+481     LES            Africa  11.6599    40  0.5375
+516     NAT            Africa  18.0395   300  0.6650
+547     OFS            Africa  15.8045    56  0.5179
+602     SWZ            Africa  20.3768   235  0.6404
+620     TVL            Africa  18.8232   298  0.6527
+624     URU  Southern America  17.5018    37  0.6216
+635     WAU       Australasia  22.7210    31  0.7581

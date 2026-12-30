@@ -1,0 +1,67 @@
+test	model	outcome	term	est	lo	hi	z	rows	species	cells
+Z1	sc+cyr	y	D x aT	0.0048139	0.0032808	0.0063469	6.1546	1.096e+06	16207	790
+Z1	sc+cyr	y	rangeP x aP	-0.18756	-0.32256	-0.052566	-2.7232	1.096e+06	16207	790
+Z1 joint with following year	sc+cyr	y	D x aT	0.0045722	0.0029766	0.0061678	5.6164	9.8808e+05	16207	790
+Z1 joint with following year	sc+cyr	y	D x aT next	0.00093887	-0.00076263	0.0026404	1.0815	9.8808e+05	16207	790
+Z1 NAm	sc+cyr	y	D x aT	0.0015549	-0.00039782	0.0035077	1.5607	5.6956e+05	7125	335
+Z1 Eur	sc+cyr	y	D x aT	0.0094816	0.0068097	0.012153	6.9554	3.2116e+05	2942	256
+Z1 rest	sc+cyr	y	D x aT	0.010611	0.0064053	0.014817	4.945	2.0524e+05	8239	199
+Z4 other photographs	sc+cyr	yo	D x aT	0.0022864	0.00059655	0.0039763	2.6519	1.096e+06	16207	790
+Z4 flowering photographs	sc+cyr	yf	D x aT	0.0044653	0.0029891	0.0059415	5.9287	1.096e+06	16207	790
+Z4 flowering share as covariate	sc+cyr	y	D x aT	0.0048462	0.0033121	0.0063804	6.1914	1.096e+06	16207	790
+Z4 flowering share as covariate	sc+cyr	y	flowering share	0.056959	0.02062	0.093299	3.0722	1.096e+06	16207	790
+Z3 form residual	sc+cyr	y	D x aT	0.0047647	0.0032279	0.0063015	6.0768	9.0013e+05	9554	787
+Z3 form residual	sc+cyr	y	form residual x aT	-0.0010713	-0.0019252	-0.00021748	-2.4592	9.0013e+05	9554	787
+Z2 by life span	sc+cyr	y	D x aT annual	0.0040587	0.00057375	0.0075437	2.2827	8.8349e+05	11756	790
+Z2 by life span	sc+cyr	y	D x aT perennial herb	0.0063836	0.0047056	0.0080616	7.4564	8.8349e+05	11756	790
+Z2 by life span	sc+cyr	y	D x aT woody	0.002888	-0.00016479	0.0059409	1.8542	8.8349e+05	11756	790
+Z2 by life span	sc+cyr	y	annual x aT	0.00070429	-0.01926	0.020668	0.069145	8.8349e+05	11756	790
+Z2 by life span	sc+cyr	y	woody x aT	0.018761	0.0037419	0.03378	2.4483	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr	y	D x aT	0.002888	-0.00016479	0.0059409	1.8542	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr	y	D x aT x annual	0.0011707	-0.0037022	0.0060435	0.47088	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr	y	D x aT x perennial herb	0.0034956	0.00026809	0.0067231	2.1228	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr	y	annual x aT	0.00070429	-0.01926	0.020668	0.069145	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr	y	woody x aT	0.018761	0.0037419	0.03378	2.4483	8.8349e+05	11756	790
+Z2 NAm	sc+cyr	y	D x aT annual	0.0010429	-0.0036421	0.0057279	0.43629	4.5686e+05	5232	335
+Z2 NAm	sc+cyr	y	D x aT perennial herb	0.0025585	0.00034401	0.004773	2.2645	4.5686e+05	5232	335
+Z2 NAm	sc+cyr	y	D x aT woody	0.00082139	-0.0029701	0.0046129	0.42462	4.5686e+05	5232	335
+Z2 Eur	sc+cyr	y	D x aT annual	0.0062496	0.0012682	0.011231	2.459	2.7527e+05	2338	256
+Z2 Eur	sc+cyr	y	D x aT perennial herb	0.012617	0.0096087	0.015626	8.2199	2.7527e+05	2338	256
+Z2 Eur	sc+cyr	y	D x aT woody	0.0068957	0.0014753	0.012316	2.4935	2.7527e+05	2338	256
+Z2 rest	sc+cyr	y	D x aT annual	0.01072	0.004232	0.017208	3.2385	1.5136e+05	5914	199
+Z2 rest	sc+cyr	y	D x aT perennial herb	0.010668	0.0059154	0.015421	4.3994	1.5136e+05	5914	199
+Z2 rest	sc+cyr	y	D x aT woody	0.0082086	0.0011204	0.015297	2.2698	1.5136e+05	5914	199
+Z1 years shuffled within cells, 10 draws: mean z, sd, max |z|	sc+cyr		D x aT	0.046938	0.60044	1.1355				
+Z1	sc+cyr+sy	y	D x aT	0.0037399	0.0017812	0.0056987	3.7423	1.096e+06	16207	790
+Z1	sc+cyr+sy	y	rangeP x aP	-0.11466	-0.22548	-0.0038275	-2.0277	1.096e+06	16207	790
+Z1 joint with following year	sc+cyr+sy	y	D x aT	0.0043345	0.0022709	0.006398	4.117	9.8808e+05	16207	790
+Z1 joint with following year	sc+cyr+sy	y	D x aT next	-0.001195	-0.0032259	0.00083588	-1.1533	9.8808e+05	16207	790
+Z1 NAm	sc+cyr+sy	y	D x aT	0.003571	0.00082569	0.0063162	2.5495	5.6956e+05	7125	335
+Z1 Eur	sc+cyr+sy	y	D x aT	0.0048035	9.2263e-05	0.0095148	1.9984	3.2116e+05	2942	256
+Z1 rest	sc+cyr+sy	y	D x aT	0.0097138	0.0047299	0.014698	3.8201	2.0524e+05	8239	199
+Z4 other photographs	sc+cyr+sy	yo	D x aT	0.0015486	-0.00047013	0.0035673	1.5035	1.096e+06	16207	790
+Z4 flowering photographs	sc+cyr+sy	yf	D x aT	0.0042584	0.0025742	0.0059426	4.9557	1.096e+06	16207	790
+Z4 flowering share as covariate	sc+cyr+sy	y	D x aT	0.0037498	0.001788	0.0057115	3.7464	1.096e+06	16207	790
+Z4 flowering share as covariate	sc+cyr+sy	y	flowering share	0.064711	0.027237	0.10218	3.3846	1.096e+06	16207	790
+Z3 form residual	sc+cyr+sy	y	D x aT	0.0033389	0.0013795	0.0052983	3.34	9.0013e+05	9554	787
+Z3 form residual	sc+cyr+sy	y	form residual x aT	-0.0014453	-0.0026018	-0.0002887	-2.4492	9.0013e+05	9554	787
+Z2 by life span	sc+cyr+sy	y	D x aT annual	0.0041881	0.0010786	0.0072976	2.6399	8.8349e+05	11756	790
+Z2 by life span	sc+cyr+sy	y	D x aT perennial herb	0.0053811	0.0032719	0.0074904	5.0004	8.8349e+05	11756	790
+Z2 by life span	sc+cyr+sy	y	D x aT woody	0.0059201	0.0028474	0.0089929	3.7762	8.8349e+05	11756	790
+Z2 by life span	sc+cyr+sy	y	annual x aT	-0.032086	-0.051009	-0.013163	-3.3233	8.8349e+05	11756	790
+Z2 by life span	sc+cyr+sy	y	woody x aT	-0.0017091	-0.018284	0.014866	-0.2021	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr+sy	y	D x aT	0.0059201	0.0028474	0.0089929	3.7762	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr+sy	y	D x aT x annual	-0.001732	-0.0054079	0.0019439	-0.92351	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr+sy	y	D x aT x perennial herb	-0.000539	-0.0034707	0.0023927	-0.36035	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr+sy	y	annual x aT	-0.032086	-0.051009	-0.013163	-3.3233	8.8349e+05	11756	790
+Z2 difference annual minus woody	sc+cyr+sy	y	woody x aT	-0.0017091	-0.018284	0.014866	-0.2021	8.8349e+05	11756	790
+Z2 NAm	sc+cyr+sy	y	D x aT annual	0.0002828	-0.0039543	0.0045199	0.13082	4.5686e+05	5232	335
+Z2 NAm	sc+cyr+sy	y	D x aT perennial herb	0.0045982	0.0014489	0.0077474	2.8618	4.5686e+05	5232	335
+Z2 NAm	sc+cyr+sy	y	D x aT woody	0.0085566	0.0044074	0.012706	4.042	4.5686e+05	5232	335
+Z2 Eur	sc+cyr+sy	y	D x aT annual	0.0067716	-0.0003335	0.013877	1.868	2.7527e+05	2338	256
+Z2 Eur	sc+cyr+sy	y	D x aT perennial herb	0.0051101	5.3925e-05	0.010166	1.9809	2.7527e+05	2338	256
+Z2 Eur	sc+cyr+sy	y	D x aT woody	-0.0057825	-0.013427	0.0018617	-1.4826	2.7527e+05	2338	256
+Z2 rest	sc+cyr+sy	y	D x aT annual	0.009291	0.0010881	0.017494	2.22	1.5136e+05	5914	199
+Z2 rest	sc+cyr+sy	y	D x aT perennial herb	0.010481	0.0045244	0.016438	3.4487	1.5136e+05	5914	199
+Z2 rest	sc+cyr+sy	y	D x aT woody	0.0023875	-0.005823	0.010598	0.56994	1.5136e+05	5914	199
+Z1 years shuffled within cells, 10 draws: mean z, sd, max |z|	sc+cyr+sy		D x aT	-0.10699	1.0299	1.8722				

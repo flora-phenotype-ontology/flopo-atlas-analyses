@@ -1,0 +1,4 @@
+countries 288 classes 3418 records nat/int 663373 113901
+G3 distance native 0.02807 with introduced 0.02604 change % -7.23 share of pairs closer 0.863
+G4 slope of mean form index on temperature: native 0.1833 introduced 0.1524 r 0.843 0.875
+by continent (native, introduced) [('NORTHERN AMERICA', 69, np.float64(0.101), np.float64(0.099)), ('ASIA-TEMPERATE', 49, np.float64(0.09), np.float64(0.094)), ('SOUTHERN AMERICA', 39, np.float64(0.146), np.float64(0.219)), ('EUROPE', 39, np.float64(0.089), np.float64(0.122)), ('AFRICA', 57, np.float64(0.241), np.float64(0.23)), ('ASIA-TROPICAL', 25, np.float64(0.13), np.float64(0.091))]

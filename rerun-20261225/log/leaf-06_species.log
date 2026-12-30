@@ -1,0 +1,164 @@
+                                                                  test           outcome predictor                         effects      n  genera  families     slope         lo         hi
+0                                        H3 woody dicots, flora values      fl_untoothed       mat                            none  12366  2066.0     207.0  0.021512   0.013738   0.030136
+1                                        H3 woody dicots, flora values      fl_untoothed       mat                          family  12333  2033.0     174.0  0.010784   0.003551   0.019202
+2                                        H3 woody dicots, flora values      fl_untoothed       mat                           genus  11394  1094.0     162.0  0.007183   0.002345   0.011887
+3                                        H3 woody dicots, flora values      fl_untoothed       mat               ratio family/none  12333     NaN       NaN  0.501272   0.213058   0.881661
+4                                        H3 woody dicots, flora values      fl_untoothed       mat                ratio genus/none  11394     NaN       NaN  0.333901   0.128463   0.595124
+5                                        H3 woody dicots, flora values      fl_untoothed       mat  ratio genus/none, same species  11394     NaN       NaN  0.331663   0.127507   0.594667
+6                                               H3 trees, flora values      fl_untoothed       mat                            none   6210  1272.0     173.0  0.031243   0.022812   0.039081
+7                                               H3 trees, flora values      fl_untoothed       mat                          family   6185  1247.0     148.0  0.017951   0.009979   0.027019
+8                                               H3 trees, flora values      fl_untoothed       mat                           genus   5567   629.0     133.0  0.013604   0.007644   0.020905
+9                                               H3 trees, flora values      fl_untoothed       mat               ratio family/none   6185     NaN       NaN  0.574551   0.366125   0.866922
+10                                              H3 trees, flora values      fl_untoothed       mat                ratio genus/none   5567     NaN       NaN  0.435422   0.253692   0.686738
+11                                              H3 trees, flora values      fl_untoothed       mat  ratio genus/none, same species   5567     NaN       NaN  0.433189   0.255736   0.679411
+12                   H3 woody dicots, flora values, cold-month minimum      fl_untoothed      tmin                            none  12366  2066.0     207.0  0.012995   0.008423   0.017555
+13                   H3 woody dicots, flora values, cold-month minimum      fl_untoothed      tmin                          family  12333  2033.0     174.0  0.006812   0.002697   0.011484
+14                   H3 woody dicots, flora values, cold-month minimum      fl_untoothed      tmin                           genus  11394  1094.0     162.0  0.004737   0.001927   0.007456
+15                   H3 woody dicots, flora values, cold-month minimum      fl_untoothed      tmin               ratio family/none  12333     NaN       NaN  0.524224   0.260484   0.885967
+16                   H3 woody dicots, flora values, cold-month minimum      fl_untoothed      tmin                ratio genus/none  11394     NaN       NaN  0.364539   0.153192   0.652181
+17                   H3 woody dicots, flora values, cold-month minimum      fl_untoothed      tmin  ratio genus/none, same species  11394     NaN       NaN  0.359208   0.148437   0.651627
+18                  H3 woody dicots, strict entire (lobed not counted)  fl_entire_strict       mat                            none  12366  2066.0     207.0  0.022351   0.014295   0.030881
+19                  H3 woody dicots, strict entire (lobed not counted)  fl_entire_strict       mat                          family  12333  2033.0     174.0  0.012016   0.004591   0.020246
+20                  H3 woody dicots, strict entire (lobed not counted)  fl_entire_strict       mat                           genus  11394  1094.0     162.0  0.008012   0.003172   0.012640
+21                  H3 woody dicots, strict entire (lobed not counted)  fl_entire_strict       mat               ratio family/none  12333     NaN       NaN  0.537602   0.260968   0.909053
+22                  H3 woody dicots, strict entire (lobed not counted)  fl_entire_strict       mat                ratio genus/none  11394     NaN       NaN  0.358475   0.153519   0.598634
+23                  H3 woody dicots, strict entire (lobed not counted)  fl_entire_strict       mat  ratio genus/none, same species  11394     NaN       NaN  0.356008   0.154530   0.598644
+24            H3 woody dicots, flora values, single-state species only      fl_untoothed       mat                            none  11695  2012.0     203.0  0.022625   0.014521   0.031496
+25            H3 woody dicots, flora values, single-state species only      fl_untoothed       mat                          family  11665  1982.0     173.0  0.011210   0.003543   0.019909
+26            H3 woody dicots, flora values, single-state species only      fl_untoothed       mat                           genus  10738  1055.0     161.0  0.007469   0.002598   0.012299
+27            H3 woody dicots, flora values, single-state species only      fl_untoothed       mat               ratio family/none  11665     NaN       NaN  0.495463   0.203372   0.872291
+28            H3 woody dicots, flora values, single-state species only      fl_untoothed       mat                ratio genus/none  10738     NaN       NaN  0.330141   0.133929   0.582200
+29            H3 woody dicots, flora values, single-state species only      fl_untoothed       mat  ratio genus/none, same species  10738     NaN       NaN  0.328146   0.130474   0.587362
+30                             H3 woody dicots, genera spanning >= 5 C      fl_untoothed       mat                            none   8337   404.0     110.0  0.019950   0.010918   0.029010
+31                             H3 woody dicots, genera spanning >= 5 C      fl_untoothed       mat                          family   8337   404.0     110.0  0.009112   0.001570   0.017454
+32                             H3 woody dicots, genera spanning >= 5 C      fl_untoothed       mat                           genus   8337   404.0     110.0  0.006796   0.001697   0.011712
+33                             H3 woody dicots, genera spanning >= 5 C      fl_untoothed       mat               ratio family/none   8337     NaN       NaN  0.456730   0.106685   0.886219
+34                             H3 woody dicots, genera spanning >= 5 C      fl_untoothed       mat                ratio genus/none   8337     NaN       NaN  0.340661   0.096608   0.674486
+35                             H3 woody dicots, genera spanning >= 5 C      fl_untoothed       mat  ratio genus/none, same species   8337     NaN       NaN  0.340661   0.096608   0.674486
+36                      H3 woody dicots, one country with MAT SD < 3 C      fl_untoothed       mat                            none   2480   702.0     127.0  0.030187   0.016832   0.044023
+37                      H3 woody dicots, one country with MAT SD < 3 C      fl_untoothed       mat                          family   2452   674.0      99.0  0.012638   0.003094   0.025278
+38                      H3 woody dicots, one country with MAT SD < 3 C      fl_untoothed       mat                           genus   2100   322.0      92.0  0.005845  -0.009326   0.021852
+39                      H3 woody dicots, one country with MAT SD < 3 C      fl_untoothed       mat               ratio family/none   2452     NaN       NaN  0.418656   0.151379   0.766465
+40                      H3 woody dicots, one country with MAT SD < 3 C      fl_untoothed       mat                ratio genus/none   2100     NaN       NaN  0.193615  -0.393600   0.744107
+41                      H3 woody dicots, one country with MAT SD < 3 C      fl_untoothed       mat  ratio genus/none, same species   2100     NaN       NaN  0.204514  -0.420661   0.794583
+42                               H3 woody dicots, range <= 3 countries      fl_untoothed       mat                            none   7045  1326.0     166.0  0.022332   0.014181   0.030978
+43                               H3 woody dicots, range <= 3 countries      fl_untoothed       mat                          family   7019  1300.0     140.0  0.011929   0.004532   0.019825
+44                               H3 woody dicots, range <= 3 countries      fl_untoothed       mat                           genus   6403   684.0     129.0  0.007645   0.001012   0.013974
+45                               H3 woody dicots, range <= 3 countries      fl_untoothed       mat               ratio family/none   7019     NaN       NaN  0.534198   0.252464   0.892655
+46                               H3 woody dicots, range <= 3 countries      fl_untoothed       mat                ratio genus/none   6403     NaN       NaN  0.342342   0.047740   0.659149
+47                               H3 woody dicots, range <= 3 countries      fl_untoothed       mat  ratio genus/none, same species   6403     NaN       NaN  0.332411   0.045406   0.643190
+48           H3 woody dicots, flora values, occurrence MAT (>= 10 obs)      fl_untoothed   occ_mat                            none   2731   935.0     170.0  0.019030   0.009850   0.028744
+49           H3 woody dicots, flora values, occurrence MAT (>= 10 obs)      fl_untoothed   occ_mat                          family   2677   881.0     116.0  0.007281   0.000211   0.015914
+50           H3 woody dicots, flora values, occurrence MAT (>= 10 obs)      fl_untoothed   occ_mat                           genus   2156   360.0     101.0  0.002123  -0.003820   0.009279
+51           H3 woody dicots, flora values, occurrence MAT (>= 10 obs)      fl_untoothed   occ_mat               ratio family/none   2677     NaN       NaN  0.382631   0.017120   0.958627
+52           H3 woody dicots, flora values, occurrence MAT (>= 10 obs)      fl_untoothed   occ_mat                ratio genus/none   2156     NaN       NaN  0.111578  -0.287233   0.480367
+53           H3 woody dicots, flora values, occurrence MAT (>= 10 obs)      fl_untoothed   occ_mat  ratio genus/none, same species   2156     NaN       NaN  0.116852  -0.335190   0.503187
+54   H3 woody dicots, flora values, range MAT on the occurrence subset      fl_untoothed       mat                            none   2731   935.0     170.0  0.020736   0.011055   0.030585
+55   H3 woody dicots, flora values, range MAT on the occurrence subset      fl_untoothed       mat                          family   2677   881.0     116.0  0.008341   0.001477   0.016514
+56   H3 woody dicots, flora values, range MAT on the occurrence subset      fl_untoothed       mat                           genus   2156   360.0     101.0  0.003414  -0.000883   0.008908
+57   H3 woody dicots, flora values, range MAT on the occurrence subset      fl_untoothed       mat               ratio family/none   2677     NaN       NaN  0.402258   0.089381   0.850121
+58   H3 woody dicots, flora values, range MAT on the occurrence subset      fl_untoothed       mat                ratio genus/none   2156     NaN       NaN  0.164631  -0.063499   0.446984
+59   H3 woody dicots, flora values, range MAT on the occurrence subset      fl_untoothed       mat  ratio genus/none, same species   2156     NaN       NaN  0.172828  -0.072464   0.487170
+60   H3 replication: photograph head, woody dicots without flora value           ph_hard       mat                            none  42130  5103.0     282.0  0.009859   0.004584   0.016295
+61   H3 replication: photograph head, woody dicots without flora value           ph_hard       mat                          family  42094  5067.0     246.0  0.000722  -0.002864   0.004413
+62   H3 replication: photograph head, woody dicots without flora value           ph_hard       mat                           genus  40186  3159.0     240.0  0.002086   0.000646   0.003940
+63   H3 replication: photograph head, woody dicots without flora value           ph_hard       mat               ratio family/none  42094     NaN       NaN  0.073207  -0.473831   0.445938
+64   H3 replication: photograph head, woody dicots without flora value           ph_hard       mat                ratio genus/none  40186     NaN       NaN  0.211622   0.063399   0.596770
+65   H3 replication: photograph head, woody dicots without flora value           ph_hard       mat  ratio genus/none, same species  40186     NaN       NaN  0.212624   0.063421   0.605329
+66       H3 replication: DINOv3 head, woody dicots without flora value           d3_hard       mat                            none  42130  5103.0     282.0  0.010159   0.003395   0.018778
+67       H3 replication: DINOv3 head, woody dicots without flora value           d3_hard       mat                          family  42094  5067.0     246.0 -0.000703  -0.004739   0.003690
+68       H3 replication: DINOv3 head, woody dicots without flora value           d3_hard       mat                           genus  40186  3159.0     240.0  0.001529  -0.000608   0.004227
+69       H3 replication: DINOv3 head, woody dicots without flora value           d3_hard       mat               ratio family/none  42094     NaN       NaN -0.069210  -1.011318   0.279167
+70       H3 replication: DINOv3 head, woody dicots without flora value           d3_hard       mat                ratio genus/none  40186     NaN       NaN  0.150466  -0.110767   0.358159
+71       H3 replication: DINOv3 head, woody dicots without flora value           d3_hard       mat  ratio genus/none, same species  40186     NaN       NaN  0.150473  -0.113533   0.361792
+72               H3 check: photograph head on species with flora value           ph_hard       mat                            none   6623  1652.0     201.0  0.017959   0.007327   0.027658
+73               H3 check: photograph head on species with flora value           ph_hard       mat                          family   6582  1611.0     160.0  0.005348  -0.001349   0.014089
+74               H3 check: photograph head on species with flora value           ph_hard       mat                           genus   5734   763.0     147.0  0.004113   0.000731   0.008714
+75               H3 check: photograph head on species with flora value           ph_hard       mat               ratio family/none   6582     NaN       NaN  0.297779  -0.136031   0.846233
+76               H3 check: photograph head on species with flora value           ph_hard       mat                ratio genus/none   5734     NaN       NaN  0.229036   0.051064   0.604510
+77               H3 check: photograph head on species with flora value           ph_hard       mat  ratio genus/none, same species   5734     NaN       NaN  0.227382   0.048019   0.620671
+78                             H3 replication: AusTraits, woody dicots      au_untoothed       mat                            none   4762   840.0     144.0  0.001093  -0.011532   0.016191
+79                             H3 replication: AusTraits, woody dicots      au_untoothed       mat                          family   4732   810.0     114.0 -0.004139  -0.012429   0.004318
+80                             H3 replication: AusTraits, woody dicots      au_untoothed       mat                           genus   4361   439.0     103.0 -0.002431  -0.010025   0.006930
+81                             H3 replication: AusTraits, woody dicots      au_untoothed       mat               ratio family/none   4732     NaN       NaN -3.786924  -9.884572  11.824442
+82                             H3 replication: AusTraits, woody dicots      au_untoothed       mat                ratio genus/none   4361     NaN       NaN -2.224195  -7.378008   9.187940
+83                             H3 replication: AusTraits, woody dicots      au_untoothed       mat  ratio genus/none, same species   4361     NaN       NaN  8.138594  -4.315789   4.852147
+84                        H3 woody dicots, flora values, north of 23.5      fl_untoothed       mat                            none   3287   578.0     122.0  0.008417  -0.001725   0.018557
+85                        H3 woody dicots, flora values, north of 23.5      fl_untoothed       mat                          family   3262   553.0      97.0  0.005043  -0.003234   0.013913
+86                        H3 woody dicots, flora values, north of 23.5      fl_untoothed       mat                           genus   3001   292.0      88.0  0.002682  -0.002800   0.008706
+87                        H3 woody dicots, flora values, north of 23.5      fl_untoothed       mat               ratio family/none   3262     NaN       NaN  0.599148  -0.690321   2.172030
+88                        H3 woody dicots, flora values, north of 23.5      fl_untoothed       mat                ratio genus/none   3001     NaN       NaN  0.318668  -1.152759   1.716001
+89                        H3 woody dicots, flora values, north of 23.5      fl_untoothed       mat  ratio genus/none, same species   3001     NaN       NaN  0.392777  -1.448989   2.478161
+90                              H3 woody dicots, flora values, tropics      fl_untoothed       mat                            none   8049  1601.0     186.0  0.037509   0.025173   0.050197
+91                              H3 woody dicots, flora values, tropics      fl_untoothed       mat                          family   8016  1568.0     153.0  0.031993   0.023033   0.041669
+92                              H3 woody dicots, flora values, tropics      fl_untoothed       mat                           genus   7247   799.0     136.0  0.016719   0.008601   0.026711
+93                              H3 woody dicots, flora values, tropics      fl_untoothed       mat               ratio family/none   8016     NaN       NaN  0.852940   0.630719   1.194120
+94                              H3 woody dicots, flora values, tropics      fl_untoothed       mat                ratio genus/none   7247     NaN       NaN  0.445718   0.234575   0.725088
+95                              H3 woody dicots, flora values, tropics      fl_untoothed       mat  ratio genus/none, same species   7247     NaN       NaN  0.418062   0.218219   0.667177
+96                       H3 woody dicots, flora values, south of -23.5      fl_untoothed       mat                            none   1030   328.0      79.0  0.005595  -0.019005   0.033189
+97                       H3 woody dicots, flora values, south of -23.5      fl_untoothed       mat                          family   1010   308.0      59.0 -0.000715  -0.014465   0.015729
+98                       H3 woody dicots, flora values, south of -23.5      fl_untoothed       mat                           genus    858   156.0      50.0 -0.006262  -0.023032   0.017321
+99                       H3 woody dicots, flora values, south of -23.5      fl_untoothed       mat               ratio family/none   1010     NaN       NaN -0.127786  -6.260757   5.964747
+100                      H3 woody dicots, flora values, south of -23.5      fl_untoothed       mat                ratio genus/none    858     NaN       NaN -1.119136 -15.467457  11.613705
+101                      H3 woody dicots, flora values, south of -23.5      fl_untoothed       mat  ratio genus/none, same species    858     NaN       NaN -0.799377  -7.904199  10.900406
+102           control: leaf area on log rainfall, dicots, flora values      fl_leaf_area    logmap                            none  48275  5079.0     273.0  1.249342   1.068764   1.445762
+103           control: leaf area on log rainfall, dicots, flora values      fl_leaf_area    logmap                          family  48240  5044.0     238.0  0.987527   0.842351   1.126219
+104           control: leaf area on log rainfall, dicots, flora values      fl_leaf_area    logmap                           genus  46303  3107.0     230.0  0.471623   0.376466   0.555096
+105           control: leaf area on log rainfall, dicots, flora values      fl_leaf_area    logmap               ratio family/none  48240     NaN       NaN  0.790438   0.665611   0.902276
+106           control: leaf area on log rainfall, dicots, flora values      fl_leaf_area    logmap                ratio genus/none  46303     NaN       NaN  0.377498   0.298847   0.453806
+107           control: leaf area on log rainfall, dicots, flora values      fl_leaf_area    logmap  ratio genus/none, same species  46303     NaN       NaN  0.377791   0.299177   0.453765
+108                       control: height on MAT, dicots, flora values         fl_height       mat                            none  50613  5486.0     275.0  0.022889   0.018476   0.027739
+109                       control: height on MAT, dicots, flora values         fl_height       mat                          family  50586  5459.0     248.0  0.018608   0.014062   0.023522
+110                       control: height on MAT, dicots, flora values         fl_height       mat                           genus  48490  3363.0     233.0  0.007507   0.005717   0.008965
+111                       control: height on MAT, dicots, flora values         fl_height       mat               ratio family/none  50586     NaN       NaN  0.812958   0.617089   0.990955
+112                       control: height on MAT, dicots, flora values         fl_height       mat                ratio genus/none  48490     NaN       NaN  0.327983   0.242070   0.424783
+113                       control: height on MAT, dicots, flora values         fl_height       mat  ratio genus/none, same species  48490     NaN       NaN  0.333551   0.245470   0.431131
+114              control: leaf area on MAT, woody dicots, flora values      fl_leaf_area       mat                            none  26385  3110.0     234.0  0.042562   0.034284   0.053426
+115              control: leaf area on MAT, woody dicots, flora values      fl_leaf_area       mat                          family  26354  3079.0     203.0  0.029672   0.021430   0.039562
+116              control: leaf area on MAT, woody dicots, flora values      fl_leaf_area       mat                           genus  25115  1840.0     195.0  0.007436   0.003982   0.012533
+117              control: leaf area on MAT, woody dicots, flora values      fl_leaf_area       mat               ratio family/none  26354     NaN       NaN  0.697138   0.536790   0.890666
+118              control: leaf area on MAT, woody dicots, flora values      fl_leaf_area       mat                ratio genus/none  25115     NaN       NaN  0.174714   0.098072   0.270981
+119              control: leaf area on MAT, woody dicots, flora values      fl_leaf_area       mat  ratio genus/none, same species  25115     NaN       NaN  0.178661   0.100621   0.276762
+120                                       H4 herb dicots, flora values      fl_untoothed       mat                            none  11883  1841.0     134.0 -0.003521  -0.008798   0.004255
+121                                       H4 herb dicots, flora values      fl_untoothed       mat                          family  11862  1820.0     113.0 -0.002899  -0.006645   0.004159
+122                                       H4 herb dicots, flora values      fl_untoothed       mat                           genus  11098  1056.0     105.0 -0.001892  -0.004129   0.001157
+123                                       H4 herb dicots, flora values      fl_untoothed       mat               ratio family/none  11862     NaN       NaN  0.823282  -4.960555   4.689510
+124                                       H4 herb dicots, flora values      fl_untoothed       mat                ratio genus/none  11098     NaN       NaN  0.537235  -2.845916   3.129475
+125                                       H4 herb dicots, flora values      fl_untoothed       mat  ratio genus/none, same species  11098     NaN       NaN  0.504126  -3.111416   2.860913
+126   H4 replication: photograph head, herb dicots without flora value           ph_hard       mat                            none  37362  4000.0     186.0 -0.000827  -0.003961   0.002460
+127   H4 replication: photograph head, herb dicots without flora value           ph_hard       mat                          family  37332  3970.0     156.0 -0.001529  -0.002894  -0.000153
+128   H4 replication: photograph head, herb dicots without flora value           ph_hard       mat                           genus  35777  2415.0     151.0 -0.001335  -0.002901   0.000025
+129   H4 replication: photograph head, herb dicots without flora value           ph_hard       mat               ratio family/none  37332     NaN       NaN  1.847604 -11.479759  11.806026
+130   H4 replication: photograph head, herb dicots without flora value           ph_hard       mat                ratio genus/none  35777     NaN       NaN  1.613633  -9.803355  11.643852
+131   H4 replication: photograph head, herb dicots without flora value           ph_hard       mat  ratio genus/none, same species  35777     NaN       NaN  1.735685 -11.029672  15.802125
+132                             H4 replication: AusTraits, herb dicots      au_untoothed       mat                            none   2966   744.0     106.0  0.006367  -0.004472   0.021160
+133                             H4 replication: AusTraits, herb dicots      au_untoothed       mat                          family   2939   717.0      79.0  0.004342  -0.001479   0.014333
+134                             H4 replication: AusTraits, herb dicots      au_untoothed       mat                           genus   2587   365.0      73.0 -0.002083  -0.007387   0.002298
+135                             H4 replication: AusTraits, herb dicots      au_untoothed       mat               ratio family/none   2939     NaN       NaN  0.681917  -2.473609   3.837599
+136                             H4 replication: AusTraits, herb dicots      au_untoothed       mat                ratio genus/none   2587     NaN       NaN -0.327113  -3.520258   2.485445
+137                             H4 replication: AusTraits, herb dicots      au_untoothed       mat  ratio genus/none, same species   2587     NaN       NaN -0.589666  -6.079021   4.389399
+                              layer                                     effects        n  south_n  south_offset         lo         hi  mat_slope
+0                      flora values                                        none  12366.0   1034.0      0.013496  -0.079133   0.086687   0.021588
+1                      flora values                                      family  12333.0   1034.0      0.034060  -0.040496   0.079252   0.011116
+2                      flora values                                       genus  11394.0   1034.0      0.007183  -0.058370   0.045365   0.007259
+3                      flora values    none + rain, cold-month min, seasonality  12366.0   1034.0      0.005409  -0.092688   0.068624  -0.010144
+4                      flora values  family + rain, cold-month min, seasonality  12333.0   1034.0      0.039000  -0.035254   0.082858  -0.013392
+5                      flora values            share of offset left with family      NaN      NaN      2.523631  -7.213308   9.442774        NaN
+6                      flora values             share of offset left with genus      NaN      NaN      0.532181  -3.966418   8.369064        NaN
+7                      flora values           share of offset left with climate      NaN      NaN      0.400745  -5.855658   5.110555        NaN
+8   photograph head, no flora value                                        none  42130.0  13223.0      0.073478   0.018061   0.119419   0.012141
+9   photograph head, no flora value                                      family  42094.0  13223.0      0.026799  -0.002937   0.065076   0.001512
+10  photograph head, no flora value                                       genus  40186.0  13223.0     -0.019460  -0.042898  -0.004488   0.001491
+11  photograph head, no flora value    none + rain, cold-month min, seasonality  42130.0  13223.0      0.047657  -0.002388   0.089509   0.004940
+12  photograph head, no flora value  family + rain, cold-month min, seasonality  42094.0  13223.0      0.012187  -0.010540   0.045876  -0.010159
+13  photograph head, no flora value            share of offset left with family      NaN      NaN      0.364726  -0.099097   1.232426        NaN
+14  photograph head, no flora value             share of offset left with genus      NaN      NaN     -0.264839  -1.423794  -0.039428        NaN
+15  photograph head, no flora value           share of offset left with climate      NaN      NaN      0.648589   0.004174   0.964023        NaN
+16              trees, flora values                                        none   6210.0    195.0      0.035271  -0.055902   0.110132   0.031341
+17              trees, flora values                                      family   6185.0    195.0     -0.031660  -0.097227   0.041471   0.017788
+18              trees, flora values                                       genus   5567.0    195.0     -0.064205  -0.120514  -0.003364   0.013127
+19              trees, flora values    none + rain, cold-month min, seasonality   6210.0    195.0      0.007828  -0.080187   0.086305   0.004029
+20              trees, flora values  family + rain, cold-month min, seasonality   6185.0    195.0     -0.022086  -0.086547   0.053706  -0.010416
+21              trees, flora values            share of offset left with family      NaN      NaN     -0.897607 -12.686503  13.570519        NaN
+22              trees, flora values             share of offset left with genus      NaN      NaN     -1.820320 -19.138652  20.718405        NaN
+23              trees, flora values           share of offset left with climate      NaN      NaN      0.221926  -6.844321   6.174902        NaN

@@ -1,0 +1,21 @@
+{'flowering_peak_DBP': 5264, 'flowering_peak_IBP': 5226, 'fruiting_start_DBP': 2963, 'fruiting_start_IBP': 1826, 'fruiting_peak_IBP': 1523, 'flowering_start_IBP': 1452, 'fruiting_peak_DBP': 1407, 'flowering_start_DBP': 1245}
+lambir flw codes {'P0': 12171, 'P4': 1476, 'Pp': 1138, 'P1': 1066, 'P3': 851, 'P2': 843}
+                           n      conc
+site                                  
+Bwindi                    17  0.509879
+Cerrado, Itirapina        10  0.705006
+Lambir Hills             181  0.308923
+Ngogo, Kibale             40  0.324088
+Pakke                     52  0.806280
+Wet Tropics, Queensland   72  0.885000
+matched to a photographed taxon {'Bwindi': 0.88, 'Cerrado, Itirapina': 0.8, 'Lambir Hills': 0.2, 'Ngogo, Kibale': 0.4, 'Pakke': 0.73, 'Wet Tropics, Queensland': 0.83}
+                                      set photo_phase  species  mean_abs_diff_months    lo    hi  within_1_month  within_2_months  mean_signed_diff  circ_corr  null_abs_diff  p_perm  chance_abs_diff
+0                               all sites      p_rate       14                  1.32  0.72  2.00            0.64             0.71             -0.53       0.65           1.87    0.02              3.0
+1  all sites, ground concentration >= 0.5      p_rate       12                  1.28  0.68  2.06            0.67             0.75             -0.41       0.72           1.87    0.02              3.0
+2                 Wet Tropics, Queensland      p_rate        9                  1.06  0.53  1.67            0.67             0.78             -0.48       0.78           1.85    0.01              3.0
+3                               all sites     p_dates       14                  1.35  0.74  2.11            0.64             0.71             -0.70       0.69           1.91    0.02              3.0
+4  all sites, ground concentration >= 0.5     p_dates       12                  1.34  0.71  2.09            0.67             0.75             -0.56       0.74           1.88    0.03              3.0
+5                 Wet Tropics, Queensland     p_dates        9                  1.10  0.57  1.66            0.67             0.78             -0.61       0.76           1.86    0.01              3.0
+concentration, ground against photographs c_rate 14 SignificanceResult(statistic=np.float64(0.3168318748900016), pvalue=np.float64(0.269725365160129))
+concentration, ground against photographs c_dates 14 SignificanceResult(statistic=np.float64(0.42464272120673824), pvalue=np.float64(0.13016908250010434))
+concentration, ground against photographs c_share 7 SignificanceResult(statistic=np.float64(0.3571428571428572), pvalue=np.float64(0.431611352038328))

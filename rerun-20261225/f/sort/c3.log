@@ -1,0 +1,65 @@
+species 9553 weighted mean slope 0.0058 weighted sd 0.155
+classes 2453 discoveries 284 confirmed 200 sd z 2.45 sd z within family 809564018947053.8
+permuted years: discoveries [94, 101, 132] sd z [np.float64(1.75), np.float64(2.11), np.float64(1.83)]
+permuted labels: discoveries [42, 54, 59, 62, 56] sd z [np.float64(1.39), np.float64(1.42), np.float64(1.37), np.float64(1.51), np.float64(1.5)]
+                                 label      b       z         z_fam  b_NAm  b_Eur  b_rest  n_with     bT
+                     glume keel-shaped  0.051  48.937  4.799300e+01  0.039  0.089   0.011      43  0.012
+           spikelet attachment quality  0.038  27.114  1.910200e+01  0.020  0.069   0.125      64  0.017
+       spikelet sessile (sensu botany)  0.059  25.993  1.982100e+01  0.036  0.172   0.148      46  0.020
+                           lemma rough  0.047  22.953  6.470069e+15  0.084 -0.030   0.044      40 -0.019
+                        glume scabrous -0.042 -18.164 -1.557000e+01 -0.039 -0.045  -0.044      55 -0.031
+                           glume rough -0.045 -14.474 -1.831000e+01 -0.039 -0.052  -0.044      58 -0.031
+                           glume hairy  0.024  13.069  7.211300e+01 -0.018  0.091   0.029      46  0.016
+                         glume pointed  0.016  13.042  5.311000e+00  0.011  0.009   0.067      69  0.011
+                    pappus shedability  0.052  12.634  7.252271e+15  0.065  0.031   0.012      49  0.005
+                   corolla star shaped  0.069  12.384  2.556400e+01  0.101    NaN   0.118      43  0.001
+                             awn shape -0.035 -12.182 -3.418600e+01 -0.038 -0.027   0.024      47 -0.022
+           raceme inflorescence length -0.051 -11.182 -1.000600e+01 -0.033 -0.089  -0.116      71  0.007
+                     spikelet pilosity  0.031  11.074  7.100000e+00  0.046 -0.027   0.072      53  0.035
+                         awn phenotype  0.028  10.845  2.322100e+01  0.016  0.096  -0.087     190 -0.038
+                    spikelet structure  0.022  10.741  8.125000e+00  0.012  0.023   0.094      97  0.041
+                      glume lanceolate  0.027  10.699  1.447400e+01  0.021  0.058  -0.029      91 -0.031
+                        awn morphology  0.030  10.490  1.775900e+01  0.016  0.094  -0.069     163 -0.033
+                   leaf sheath texture -0.044 -10.464 -4.261000e+00 -0.043 -0.075   0.020     190 -0.011
+                     ligule membranous -0.045 -10.108 -1.155900e+01 -0.047 -0.084   0.070      57  0.000
+                  leaf sheath glabrous -0.042  -9.842 -8.718000e+00 -0.042 -0.066   0.009     129 -0.007
+                    legume fruit width  0.034   9.622  2.015964e+15  0.040    NaN   0.061      54  0.010
+                        glume elliptic  0.044   9.263  8.163000e+00  0.061  0.057  -0.048      46  0.006
+             inflorescence bract ovate -0.061  -9.024 -4.928000e+00 -0.064 -0.141   0.097      63  0.004
+                           bract rough -0.040  -8.906 -5.422000e+00 -0.024 -0.082  -0.010      95 -0.005
+               involucral bract length  0.031   8.888  4.572200e+01  0.020  0.084   0.029     188  0.008
+                            awn length  0.032   8.577  1.108000e+01  0.020  0.094  -0.066     156 -0.032
+                      bract glistening -0.087  -8.565 -6.875000e+00 -0.092 -0.118  -0.014      44  0.002
+                    bract reflectivity -0.087  -8.565 -6.875000e+00 -0.092 -0.118  -0.014      44  0.002
+                  leaf sheath pilosity -0.040  -8.164 -5.469000e+00 -0.041 -0.066   0.024     163 -0.008
+                       lemma sharpness  0.017   8.131  2.425658e+16  0.003  0.000   0.121      84 -0.026
+                disk flower morphology -0.029  -8.040 -1.115235e+15 -0.042 -0.030   0.064      41  0.000
+                        lemma glabrous -0.039  -7.858 -3.280837e+15 -0.007 -0.089  -0.083      42  0.005
+                         palea texture -0.094  -7.096 -4.454814e+15 -0.119 -0.077  -0.040      44 -0.031
+                      spikelet texture  0.030   7.094  4.919000e+00  0.045 -0.027   0.072      54  0.036
+                         stem creeping  0.060   7.072  6.654000e+00  0.047  0.067   0.112      99  0.000
+            glume acute (sensu botany) -0.020  -7.069 -1.328000e+01 -0.015 -0.060   0.069      63  0.008
+                           lemma sharp  0.016   6.629  1.268907e+15  0.004  0.000   0.105      82 -0.025
+                  flower actinomorphic  0.064   6.609  6.706000e+00  0.085    NaN   0.080      51  0.001
+                   leaf base attenuate  0.060   6.468  6.333000e+00  0.029    NaN   0.186      41  0.002
+           involucral bract lanceolate  0.022   6.370  7.415300e+01  0.007  0.025   0.061     103 -0.001
+                    leaf sheath smooth -0.115  -6.029 -4.770000e+00 -0.123 -0.118  -0.093      42 -0.003
+                 involucre cylindrical  0.052   5.913  6.891000e+00  0.054    NaN   0.085      67 -0.000
+            involucre convex 3-D shape  0.025   5.891  1.026500e+01  0.019  0.032   0.041     234 -0.007
+ involucral bract acute (sensu botany)  0.020   5.845  1.048051e+16  0.000    NaN   0.107      60  0.001
+                       calyx pubescent  0.035   5.800  2.459000e+00  0.034  0.034   0.054     423  0.004
+                        valve pilosity  0.039   5.690  3.633000e+00  0.066  0.009   0.013      46 -0.003
+               shoot system lanceolate -0.034  -5.631 -2.872000e+00 -0.041 -0.060   0.031      75  0.003
+                   petiole glabrescent  0.065   5.622  4.707000e+00  0.043    NaN   0.107      58  0.001
+                 whole plant prostrate  0.041   5.473  4.172000e+00  0.043  0.039   0.020     290  0.009
+                           calyx white  0.062   5.374  7.021000e+00  0.053    NaN   0.113      48 -0.001
+                       spikelet oblong -0.022  -5.356 -1.151300e+01 -0.032 -0.010  -0.017      40  0.027
+                       leaf auriculate  0.035   5.239  3.440000e+00  0.035  0.022   0.065      76  0.002
+                    spikelet sharpness  0.005   5.201  3.293000e+00 -0.007  0.005   0.056      64  0.041
+                          lamina brown  0.086   5.110  3.692000e+00  0.070    NaN   0.138      46 -0.001
+                         thorn present  0.042   5.073  3.959000e+00  0.040  0.027   0.076     135  0.004
+        corymb inflorescence phenotype  0.027   5.061  6.471000e+00  0.016  0.043   0.022     277  0.007
+          corymb inflorescence present  0.027   5.061  6.471000e+00  0.016  0.043   0.022     277  0.007
+collective phyllome structure pilosity  0.029   5.057  2.999000e+00  0.023  0.042   0.035    1659  0.013
+ collective phyllome structure texture  0.030   5.040  2.917000e+00  0.024  0.042   0.035    1729  0.014
+                     lamina coriaceous  0.041   4.952  4.296000e+00  0.049  0.026   0.028     406 -0.001

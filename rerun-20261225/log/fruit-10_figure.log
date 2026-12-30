@@ -1,0 +1,38 @@
+Matplotlib is building the font cache; this may take a moment.
+panel                   source                                quantity  estimate    lo    hi  species  units
+    a Photo- graphs, any fruit                               flowering     -3.33 -3.88 -2.77     1350  33635
+    a Photo- graphs, any fruit                                fruiting     -2.19 -2.79 -1.60     1350  33635
+    b Photo- graphs, any fruit          interval, 1 C before flowering      1.17  0.57  1.77     1350  33620
+    b Photo- graphs, any fruit interval, 1 C after the flowering month     -0.31 -0.69  0.07     1350  33620
+    b Photo- graphs, any fruit                   interval, 1 C in both      0.86  0.06  1.65     1350  33620
+    - Photo- graphs, any fruit       interval, T before flowering only      1.11  0.48  1.74     1350  33635
+    a     USA-NPN, first fruit                               flowering     -3.86 -4.48 -3.23      433   9889
+    a     USA-NPN, first fruit                                fruiting     -2.99 -3.90 -2.08      433   9889
+    b     USA-NPN, first fruit          interval, 1 C before flowering      0.93  0.35  1.50      433   9889
+    b     USA-NPN, first fruit interval, 1 C after the flowering month     -0.72 -1.30 -0.13      433   9889
+    b     USA-NPN, first fruit                   interval, 1 C in both      0.21 -0.69  1.11      433   9889
+    -     USA-NPN, first fruit       interval, T before flowering only      0.87  0.28  1.46      433   9889
+    a      USA-NPN, ripe fruit                               flowering     -3.89 -4.67 -3.12      395   7483
+    a      USA-NPN, ripe fruit                                fruiting     -2.47 -3.58 -1.37      395   7483
+    b      USA-NPN, ripe fruit          interval, 1 C before flowering      1.61  0.83  2.39      395   7483
+    b      USA-NPN, ripe fruit interval, 1 C after the flowering month     -2.25 -3.42 -1.08      395   7483
+    b      USA-NPN, ripe fruit                   interval, 1 C in both     -0.64 -2.12  0.85      395   7483
+    -      USA-NPN, ripe fruit       interval, T before flowering only      1.42  0.59  2.25      395   7483
+    a   Reserves, unripe fruit                               flowering     -2.56 -2.89 -2.24      224  11713
+    a   Reserves, unripe fruit                                fruiting     -2.11 -2.73 -1.49      224  11713
+    b   Reserves, unripe fruit          interval, 1 C before flowering      0.44  0.02  0.86      224  11713
+    b   Reserves, unripe fruit interval, 1 C after the flowering month     -0.12 -0.42  0.18      224  11713
+    b   Reserves, unripe fruit                   interval, 1 C in both      0.32 -0.30  0.94      224  11713
+    -   Reserves, unripe fruit       interval, T before flowering only      0.45  0.04  0.86      224  11713
+    a     Reserves, ripe fruit                               flowering     -3.00 -3.24 -2.77      412  22449
+    a     Reserves, ripe fruit                                fruiting     -2.60 -3.06 -2.15      412  22449
+    b     Reserves, ripe fruit          interval, 1 C before flowering      0.47  0.20  0.73      412  22449
+    b     Reserves, ripe fruit interval, 1 C after the flowering month     -1.49 -1.76 -1.23      412  22449
+    b     Reserves, ripe fruit                   interval, 1 C in both     -1.03 -1.41 -0.64      412  22449
+    -     Reserves, ripe fruit       interval, T before flowering only      0.40  0.05  0.75      412  22449
+    a Reserves, seed dispersal                               flowering     -2.51 -2.82 -2.20      250   9845
+    a Reserves, seed dispersal                                fruiting     -1.64 -2.36 -0.91      250   9845
+    b Reserves, seed dispersal          interval, 1 C before flowering      0.78  0.34  1.23      250   9845
+    b Reserves, seed dispersal interval, 1 C after the flowering month     -1.43 -1.93 -0.93      250   9845
+    b Reserves, seed dispersal                   interval, 1 C in both     -0.65 -1.43  0.14      250   9845
+    - Reserves, seed dispersal       interval, T before flowering only      0.87  0.29  1.46      250   9845

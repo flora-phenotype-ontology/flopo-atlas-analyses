@@ -1,0 +1,345 @@
+test	trait	outcome	n	genera	b	rel	z	rate
+all species	height	any use	60905	4177	0.02022	0.08011	10.13	0.2524
+all species + attention	height	any use	60905	4177	0.01113	0.04407	6.099	0.2524
+all species	height	medicine	60905	4177	0.01585	0.08257	9.067	0.192
+all species + attention	height	medicine	60905	4177	0.008959	0.04666	5.626	0.192
+all species	height	human food	60905	4177	0.005663	0.1015	4.516	0.05579
+all species + attention	height	human food	60905	4177	0.003905	0.06998	3.29	0.05579
+all species	height	materials	60905	4177	0.01283	0.1447	7.938	0.08863
+all species + attention	height	materials	60905	4177	0.01008	0.1138	6.445	0.08863
+all species	height	environmental	60905	4177	0.008021	0.1128	7.627	0.07108
+all species + attention	height	environmental	60905	4177	0.004404	0.06196	4.128	0.07108
+all species	height	poison	60905	4177	0.003031	0.1135	3.907	0.0267
+all species + attention	height	poison	60905	4177	0.001848	0.06924	2.348	0.0267
+all species	height	animal food	60905	4177	0.002749	0.07593	4.075	0.0362
+all species + attention	height	animal food	60905	4177	0.001579	0.04362	2.514	0.0362
+all species	height	social	60905	4177	0.00145	0.07664	2.46	0.01891
+all species + attention	height	social	60905	4177	0.0008764	0.04633	1.56	0.01891
+all species	height	fuel	60905	4177	0.002509	0.123	3.435	0.02039
+all species + attention	height	fuel	60905	4177	0.001989	0.09754	2.886	0.02039
+all species	height	gene source	60905	4177	0.000559	0.01475	0.5251	0.03791
+all species + attention	height	gene source	60905	4177	-0.0005747	-0.01516	-0.5207	0.03791
+all species	height	invertebrate food	60905	4177	0.001061	0.1279	2.602	0.008292
+all species + attention	height	invertebrate food	60905	4177	0.0006579	0.07934	1.769	0.008292
+all species	fruit_length	any use	36228	3071	0.02305	0.07942	7.466	0.2902
+all species + attention	fruit_length	any use	36227	3071	0.01521	0.05241	5.188	0.2902
+all species	fruit_length	medicine	36228	3071	0.02097	0.09063	7.478	0.2314
+all species + attention	fruit_length	medicine	36227	3071	0.01444	0.06242	5.5	0.2313
+all species	fruit_length	human food	36228	3071	0.01461	0.2153	7.081	0.06785
+all species + attention	fruit_length	human food	36227	3071	0.01194	0.1759	6.477	0.06785
+all species	fruit_length	materials	36228	3071	0.01076	0.1008	4.474	0.1067
+all species + attention	fruit_length	materials	36227	3071	0.006747	0.06323	2.704	0.1067
+all species	fruit_length	environmental	36228	3071	0.01341	0.1655	6.909	0.08101
+all species + attention	fruit_length	environmental	36227	3071	0.009502	0.1173	4.933	0.08102
+all species	fruit_length	poison	36228	3071	0.008785	0.2548	5.481	0.03448
+all species + attention	fruit_length	poison	36227	3071	0.007597	0.2203	4.604	0.03448
+all species	fruit_length	animal food	36228	3071	0.00371	0.09224	1.859	0.04022
+all species + attention	fruit_length	animal food	36227	3071	0.002312	0.05749	1.157	0.04022
+all species	fruit_length	social	36228	3071	0.00457	0.195	3.096	0.02343
+all species + attention	fruit_length	social	36227	3071	0.003637	0.1552	2.498	0.02344
+all species	fruit_length	fuel	36228	3071	0.00598	0.2288	4.487	0.02614
+all species + attention	fruit_length	fuel	36227	3071	0.004985	0.1907	3.9	0.02614
+all species	fruit_length	gene source	36228	3071	0.009845	0.2368	4.947	0.04157
+all species + attention	fruit_length	gene source	36227	3071	0.008656	0.2082	4.557	0.04157
+all species	fruit_length	invertebrate food	36228	3071	0.0005725	0.05096	0.751	0.01123
+all species + attention	fruit_length	invertebrate food	36227	3071	0.000132	0.01175	0.1767	0.01123
+all species	petal_length	any use	28687	2317	0.02544	0.1066	5.482	0.2385
+all species + attention	petal_length	any use	28687	2317	0.01603	0.06721	4.148	0.2385
+all species	petal_length	medicine	28687	2317	0.01629	0.0867	5.27	0.1879
+all species + attention	petal_length	medicine	28687	2317	0.008447	0.04496	3.519	0.1879
+all species	petal_length	human food	28687	2317	0.009948	0.1749	3.372	0.05689
+all species + attention	petal_length	human food	28687	2317	0.006853	0.1205	2.624	0.05689
+all species	petal_length	materials	28687	2317	0.009234	0.113	3.668	0.08171
+all species + attention	petal_length	materials	28687	2317	0.004983	0.06098	2.419	0.08171
+all species	petal_length	environmental	28687	2317	0.01822	0.2641	5.673	0.06899
+all species + attention	petal_length	environmental	28687	2317	0.01209	0.1753	4.732	0.06899
+all species	petal_length	poison	28687	2317	0.004517	0.1703	3.685	0.02653
+all species + attention	petal_length	poison	28687	2317	0.002728	0.1028	2.34	0.02653
+all species	petal_length	animal food	28687	2317	0.001605	0.0558	1.146	0.02876
+all species + attention	petal_length	animal food	28687	2317	7.189e-06	0.00025	0.004906	0.02876
+all species	petal_length	social	28687	2317	0.001495	0.08123	1.171	0.01841
+all species + attention	petal_length	social	28687	2317	0.000391	0.02124	0.3057	0.01841
+all species	petal_length	fuel	28687	2317	0.002124	0.1045	1.629	0.02032
+all species + attention	petal_length	fuel	28687	2317	0.0007796	0.03836	0.6089	0.02032
+all species	petal_length	gene source	28687	2317	0.01142	0.284	4.077	0.04019
+all species + attention	petal_length	gene source	28687	2317	0.009622	0.2394	3.728	0.04019
+all species	petal_length	invertebrate food	28687	2317	0.001335	0.1644	1.843	0.008122
+all species + attention	petal_length	invertebrate food	28687	2317	0.000586	0.07215	0.8411	0.008122
+all species	flower_diameter	any use	8586	850	0.04559	0.1547	5.193	0.2947
+all species + attention	flower_diameter	any use	8586	850	0.03472	0.1178	4.226	0.2947
+all species	flower_diameter	medicine	8586	850	0.02761	0.1219	4.504	0.2264
+all species + attention	flower_diameter	medicine	8586	850	0.01789	0.07903	3.16	0.2264
+all species	flower_diameter	human food	8586	850	0.01032	0.1582	2.37	0.06522
+all species + attention	flower_diameter	human food	8586	850	0.005622	0.0862	1.491	0.06522
+all species	flower_diameter	materials	8586	850	0.01236	0.1375	3.337	0.08991
+all species + attention	flower_diameter	materials	8586	850	0.006987	0.0777	1.975	0.08991
+all species	flower_diameter	environmental	8586	850	0.02599	0.3032	5.506	0.08572
+all species + attention	flower_diameter	environmental	8586	850	0.01874	0.2186	4.536	0.08572
+all species	flower_diameter	poison	8586	850	0.004167	0.1181	1.365	0.03529
+all species + attention	flower_diameter	poison	8586	850	0.00212	0.06007	0.7488	0.03529
+all species	flower_diameter	animal food	8586	850	0.0004925	0.01931	0.2017	0.02551
+all species + attention	flower_diameter	animal food	8586	850	-0.0005388	-0.02112	-0.219	0.02551
+all species	flower_diameter	social	8586	850	-0.001943	-0.09757	-0.9408	0.01992
+all species + attention	flower_diameter	social	8586	850	-0.003196	-0.1605	-1.491	0.01992
+all species	flower_diameter	fuel	8586	850	0.002897	0.1856	1.67	0.01561
+all species + attention	flower_diameter	fuel	8586	850	0.00182	0.1166	1.127	0.01561
+all species	flower_diameter	gene source	8586	850	0.02229	0.3266	2.845	0.06825
+all species + attention	flower_diameter	gene source	8586	850	0.01972	0.2889	2.477	0.06825
+all species	flower_diameter	invertebrate food	8586	850	0.001303	0.1554	1.279	0.008386
+all species + attention	flower_diameter	invertebrate food	8586	850	0.0008858	0.1056	0.8996	0.008386
+all species	leaf_length	any use	69679	4478	0.01058	0.0457	5.122	0.2315
+all species + attention	leaf_length	any use	69677	4478	0.00817	0.03529	4.283	0.2315
+all species	leaf_length	medicine	69679	4478	0.007469	0.04233	4.875	0.1764
+all species + attention	leaf_length	medicine	69677	4478	0.005669	0.03213	4.074	0.1764
+all species	leaf_length	human food	69679	4478	0.002694	0.05569	3.076	0.04838
+all species + attention	leaf_length	human food	69677	4478	0.002133	0.0441	2.525	0.04838
+all species	leaf_length	materials	69679	4478	0.002586	0.03381	2.85	0.07651
+all species + attention	leaf_length	materials	69677	4478	0.001781	0.02327	1.961	0.07651
+all species	leaf_length	environmental	69679	4478	0.004669	0.07503	5.252	0.06223
+all species + attention	leaf_length	environmental	69677	4478	0.003645	0.05857	4.185	0.06223
+all species	leaf_length	poison	69679	4478	0.002163	0.09484	3.711	0.0228
+all species + attention	leaf_length	poison	69677	4478	0.001847	0.081	3.053	0.02281
+all species	leaf_length	animal food	69679	4478	0.0006788	0.02308	1.242	0.02941
+all species + attention	leaf_length	animal food	69677	4478	0.0004393	0.01494	0.7629	0.02941
+all species	leaf_length	social	69679	4478	0.0008341	0.04934	1.8	0.01691
+all species + attention	leaf_length	social	69677	4478	0.0006569	0.03885	1.425	0.01691
+all species	leaf_length	fuel	69679	4478	0.0004294	0.02655	0.9868	0.01617
+all species + attention	leaf_length	fuel	69677	4478	0.0003026	0.01871	0.69	0.01617
+all species	leaf_length	gene source	69679	4478	0.002208	0.06494	1.7	0.034
+all species + attention	leaf_length	gene source	69677	4478	0.001899	0.05585	1.476	0.034
+all species	leaf_length	invertebrate food	69679	4478	0.0001944	0.02938	0.6423	0.006616
+all species + attention	leaf_length	invertebrate food	69677	4478	9.645e-05	0.01458	0.3306	0.006616
+all species	seed_length	any use	19975	1852	0.01578	0.04918	2.283	0.3208
+all species + attention	seed_length	any use	19975	1852	0.009216	0.02873	1.578	0.3208
+all species	seed_length	medicine	19975	1852	0.02071	0.08117	3.662	0.2552
+all species + attention	seed_length	medicine	19975	1852	0.01491	0.05843	3.094	0.2552
+all species	seed_length	human food	19975	1852	0.01872	0.2182	3.889	0.08581
+all species + attention	seed_length	human food	19975	1852	0.01593	0.1857	3.586	0.08581
+all species	seed_length	materials	19975	1852	0.009633	0.07624	2.092	0.1264
+all species + attention	seed_length	materials	19975	1852	0.006161	0.04876	1.502	0.1264
+all species	seed_length	environmental	19975	1852	0.01467	0.1615	3.621	0.09081
+all species + attention	seed_length	environmental	19975	1852	0.01059	0.1166	2.937	0.09081
+all species	seed_length	poison	19975	1852	0.01249	0.2727	3.601	0.04581
+all species + attention	seed_length	poison	19975	1852	0.01111	0.2425	3.429	0.04581
+all species	seed_length	animal food	19975	1852	0.001929	0.04148	0.6329	0.04651
+all species + attention	seed_length	animal food	19975	1852	0.0006139	0.0132	0.2167	0.04651
+all species	seed_length	social	19975	1852	0.003823	0.1305	1.794	0.02929
+all species + attention	seed_length	social	19975	1852	0.002936	0.1003	1.411	0.02929
+all species	seed_length	fuel	19975	1852	0.003645	0.1152	1.823	0.03164
+all species + attention	seed_length	fuel	19975	1852	0.00237	0.07491	1.213	0.03164
+all species	seed_length	gene source	19975	1852	0.004781	0.08437	1.292	0.05667
+all species + attention	seed_length	gene source	19975	1852	0.00338	0.05964	0.9662	0.05667
+all species	seed_length	invertebrate food	19975	1852	-0.0009339	-0.08111	-1.016	0.01151
+all species + attention	seed_length	invertebrate food	19975	1852	-0.001398	-0.1214	-1.606	0.01151
+all species	n_flowers	any use	26942	2156	0.01142	0.05296	3.206	0.2156
+all species + attention	n_flowers	any use	26941	2156	0.007011	0.03253	2.226	0.2155
+all species	n_flowers	medicine	26942	2156	0.006899	0.04217	3.045	0.1636
+all species + attention	n_flowers	medicine	26941	2156	0.003446	0.02107	1.548	0.1636
+all species	n_flowers	human food	26942	2156	0.0006495	0.01483	0.4028	0.0438
+all species + attention	n_flowers	human food	26941	2156	-3.63e-05	-0.0008289	-0.02331	0.0438
+all species	n_flowers	materials	26942	2156	0.002557	0.04463	1.705	0.05731
+all species + attention	n_flowers	materials	26941	2156	0.001622	0.02831	1.122	0.05731
+all species	n_flowers	environmental	26942	2156	0.00446	0.07762	3.213	0.05746
+all species + attention	n_flowers	environmental	26941	2156	0.002777	0.04833	2.14	0.05746
+all species	n_flowers	poison	26942	2156	0.001784	0.07304	1.397	0.02442
+all species + attention	n_flowers	poison	26941	2156	0.001153	0.04722	0.9348	0.02442
+all species	n_flowers	animal food	26942	2156	0.0007651	0.02839	0.7072	0.02695
+all species + attention	n_flowers	animal food	26941	2156	0.0002676	0.00993	0.2625	0.02695
+all species	n_flowers	social	26942	2156	0.0007362	0.06048	0.9616	0.01217
+all species + attention	n_flowers	social	26941	2156	0.0006359	0.05223	0.8369	0.01217
+all species	n_flowers	fuel	26942	2156	0.001079	0.1093	1.72	0.009873
+all species + attention	n_flowers	fuel	26941	2156	0.001013	0.1026	1.606	0.009873
+all species	n_flowers	gene source	26942	2156	0.0005675	0.01588	0.2524	0.03574
+all species + attention	n_flowers	gene source	26941	2156	-6.79e-05	-0.0019	-0.03169	0.03574
+all species	n_flowers	invertebrate food	26942	2156	0.001222	0.2097	1.619	0.005827
+all species + attention	n_flowers	invertebrate food	26941	2156	0.001022	0.1754	1.435	0.005828
+continent: AFRICA	height	any use	13612	1305	0.02162	0.08652	7.737	0.2499
+continent: AFRICA	height	medicine	13612	1305	0.01497	0.07838	5.228	0.1909
+continent: AFRICA	fruit_length	any use	7030	829	0.01865	0.05866	3.102	0.3179
+continent: AFRICA	fruit_length	medicine	7030	829	0.01815	0.0704	3.003	0.2578
+continent: AFRICA	petal_length	any use	6508	696	0.02344	0.08842	3.595	0.2651
+continent: AFRICA	petal_length	medicine	6508	696	0.01102	0.05252	2.133	0.2099
+continent: AFRICA	flower_diameter	any use	1455	209	0.01635	0.07367	1.491	0.222
+continent: AFRICA	flower_diameter	medicine	1455	209	0.01553	0.09337	1.169	0.1663
+continent: AFRICA	leaf_length	any use	13647	1341	0.01029	0.04107	3.234	0.2505
+continent: AFRICA	leaf_length	medicine	13647	1341	0.008062	0.04214	2.995	0.1913
+continent: ASIA-TEMPERATE	height	any use	11152	857	0.01693	0.1511	3.867	0.112
+continent: ASIA-TEMPERATE	height	medicine	11152	857	0.0131	0.1819	3.363	0.07201
+continent: ASIA-TEMPERATE	fruit_length	any use	5830	585	0.0159	0.1282	2.767	0.124
+continent: ASIA-TEMPERATE	fruit_length	medicine	5830	585	0.01226	0.1377	2.471	0.08902
+continent: ASIA-TEMPERATE	petal_length	any use	4298	395	0.02147	0.1898	3.494	0.1131
+continent: ASIA-TEMPERATE	petal_length	medicine	4298	395	0.009301	0.1355	1.736	0.06864
+continent: ASIA-TEMPERATE	flower_diameter	any use	1701	162	0.03355	0.2178	2.784	0.154
+continent: ASIA-TEMPERATE	flower_diameter	medicine	1701	162	0.01019	0.1212	1.014	0.08407
+continent: ASIA-TEMPERATE	leaf_length	any use	12383	923	0.007998	0.07713	2.979	0.1037
+continent: ASIA-TEMPERATE	leaf_length	medicine	12383	923	0.004806	0.07438	1.995	0.0646
+continent: ASIA-TROPICAL	height	any use	2133	255	0.03686	0.1139	3.406	0.3235
+continent: ASIA-TROPICAL	height	medicine	2133	255	0.02456	0.1382	3.208	0.1777
+continent: ASIA-TROPICAL	fruit_length	any use	1772	234	0.0007234	0.002158	0.1025	0.3352
+continent: ASIA-TROPICAL	fruit_length	medicine	1772	234	0.003413	0.0163	0.72	0.2094
+continent: ASIA-TROPICAL	petal_length	any use	896	163	0.01999	0.07107	1.098	0.2812
+continent: ASIA-TROPICAL	petal_length	medicine	896	163	0.005282	0.02851	0.4514	0.1853
+continent: ASIA-TROPICAL	flower_diameter	any use	249	44	-0.008127	-0.02438	-0.406	0.3333
+continent: ASIA-TROPICAL	flower_diameter	medicine	249	44	0.007922	0.03522	0.2838	0.2249
+continent: ASIA-TROPICAL	leaf_length	any use	3260	353	0.01688	0.06276	2.829	0.269
+continent: ASIA-TROPICAL	leaf_length	medicine	3260	353	0.01181	0.07639	1.838	0.1546
+continent: AUSTRALASIA	height	any use	179	14				0.1546
+continent: AUSTRALASIA	height	medicine	179	14				0.1546
+continent: AUSTRALASIA	fruit_length	any use	118	10				0.1546
+continent: AUSTRALASIA	fruit_length	medicine	118	10				0.1546
+continent: AUSTRALASIA	petal_length	any use	37	3				0.1546
+continent: AUSTRALASIA	petal_length	medicine	37	3				0.1546
+continent: AUSTRALASIA	flower_diameter	any use	71	4				0.1546
+continent: AUSTRALASIA	flower_diameter	medicine	71	4				0.1546
+continent: AUSTRALASIA	leaf_length	any use	203	15				0.1546
+continent: AUSTRALASIA	leaf_length	medicine	203	15				0.1546
+continent: EUROPE	height	any use	275	76	0.05323	0.1978	2.062	0.2691
+continent: EUROPE	height	medicine	275	76	0.04558	0.2667	1.899	0.1709
+continent: EUROPE	fruit_length	any use	35	14				0.1709
+continent: EUROPE	fruit_length	medicine	35	14				0.1709
+continent: EUROPE	petal_length	any use	40	16				0.1709
+continent: EUROPE	petal_length	medicine	40	16				0.1709
+continent: EUROPE	flower_diameter	any use	13	5				0.1709
+continent: EUROPE	flower_diameter	medicine	13	5				0.1709
+continent: EUROPE	leaf_length	any use	132	43				0.1709
+continent: EUROPE	leaf_length	medicine	132	43				0.1709
+continent: NORTHERN AMERICA	height	any use	8460	785	0.0209	0.08346	4.595	0.2505
+continent: NORTHERN AMERICA	height	medicine	8460	785	0.01817	0.09219	3.61	0.197
+continent: NORTHERN AMERICA	fruit_length	any use	6300	619	0.01536	0.06237	2.038	0.2463
+continent: NORTHERN AMERICA	fruit_length	medicine	6300	619	0.01403	0.07151	2.223	0.1962
+continent: NORTHERN AMERICA	petal_length	any use	3954	392	0.0295	0.1303	3.688	0.2264
+continent: NORTHERN AMERICA	petal_length	medicine	3954	392	0.01392	0.07827	1.725	0.1778
+continent: NORTHERN AMERICA	flower_diameter	any use	999	128	0.0479	0.1622	2.059	0.2953
+continent: NORTHERN AMERICA	flower_diameter	medicine	999	128	0.04511	0.187	2.631	0.2412
+continent: NORTHERN AMERICA	leaf_length	any use	9314	841	0.01223	0.05259	2.396	0.2326
+continent: NORTHERN AMERICA	leaf_length	medicine	9314	841	0.007058	0.03865	1.485	0.1826
+continent: PACIFIC	height	any use	61	16				0.1826
+continent: PACIFIC	height	medicine	61	16				0.1826
+continent: PACIFIC	fruit_length	any use	30	9				0.1826
+continent: PACIFIC	fruit_length	medicine	30	9				0.1826
+continent: PACIFIC	petal_length	any use	8	3				0.1826
+continent: PACIFIC	petal_length	medicine	8	3				0.1826
+continent: PACIFIC	flower_diameter	any use	5	2				0.1826
+continent: PACIFIC	flower_diameter	medicine	5	2				0.1826
+continent: PACIFIC	leaf_length	any use	72	15				0.1826
+continent: PACIFIC	leaf_length	medicine	72	15				0.1826
+continent: SOUTHERN AMERICA	height	any use	9119	804	0.005785	0.04963	2.396	0.1166
+continent: SOUTHERN AMERICA	height	medicine	9119	804	0.002951	0.04348	1.493	0.06788
+continent: SOUTHERN AMERICA	fruit_length	any use	5203	605	0.01794	0.1189	2.438	0.1509
+continent: SOUTHERN AMERICA	fruit_length	medicine	5203	605	0.006799	0.07309	1.715	0.09302
+continent: SOUTHERN AMERICA	petal_length	any use	5864	547	0.005161	0.04913	0.6959	0.105
+continent: SOUTHERN AMERICA	petal_length	medicine	5864	547	0.001187	0.01857	0.2637	0.06395
+continent: SOUTHERN AMERICA	flower_diameter	any use	1502	136	0.06097	0.3342	2.094	0.1824
+continent: SOUTHERN AMERICA	flower_diameter	medicine	1502	136	0.01427	0.1743	1.637	0.08189
+continent: SOUTHERN AMERICA	leaf_length	any use	12806	1015	0.004212	0.04288	1.206	0.09824
+continent: SOUTHERN AMERICA	leaf_length	medicine	12806	1015	0.00142	0.02358	0.7564	0.06021
+placebo	leaf_apex=acuminate	any use	37964	3036	-0.01651	-0.06861	-3.151	0.2406
+placebo	leaf_apex=acuminate	medicine	37964	3036	-0.01644	-0.08707	-3.546	0.1888
+placebo	leaf_apex=acuminate	human food	37964	3036	-0.005298	-0.09434	-1.836	0.05616
+placebo	leaf_apex=acuminate	materials	37964	3036	-0.006199	-0.07123	-1.541	0.08703
+placebo	leaf_apex=acuminate	environmental	37964	3036	0.001249	0.01935	0.3615	0.06453
+placebo	leaf_apex=acuminate	poison	37964	3036	-0.003745	-0.1511	-2.037	0.02479
+placebo	leaf_apex=acuminate	animal food	37964	3036	-0.001944	-0.06764	-0.9514	0.02874
+placebo	leaf_apex=acuminate	social	37964	3036	-0.0007962	-0.03851	-0.4183	0.02068
+placebo	leaf_apex=acuminate	fuel	37964	3036	-0.0008631	-0.04501	-0.4031	0.01918
+placebo	leaf_apex=acuminate	gene source	37964	3036	-0.003815	-0.1059	-1.596	0.03603
+placebo	leaf_apex=acuminate	invertebrate food	37964	3036	0.000525	0.07092	0.372	0.007402
+placebo	leaf_apex=acute	any use	37964	3036	0.005347	0.02222	1.076	0.2406
+placebo	leaf_apex=acute	medicine	37964	3036	0.01019	0.05395	2.628	0.1888
+placebo	leaf_apex=acute	human food	37964	3036	-0.002208	-0.03931	-0.9755	0.05616
+placebo	leaf_apex=acute	materials	37964	3036	0.0001692	0.001944	0.05668	0.08703
+placebo	leaf_apex=acute	environmental	37964	3036	-0.002242	-0.03475	-0.8554	0.06453
+placebo	leaf_apex=acute	poison	37964	3036	0.001088	0.04388	0.7707	0.02479
+placebo	leaf_apex=acute	animal food	37964	3036	-0.002763	-0.09615	-1.437	0.02874
+placebo	leaf_apex=acute	social	37964	3036	-0.0008775	-0.04244	-0.5682	0.02068
+placebo	leaf_apex=acute	fuel	37964	3036	-5.669e-05	-0.002956	-0.04181	0.01918
+placebo	leaf_apex=acute	gene source	37964	3036	0.001208	0.03353	0.5326	0.03603
+placebo	leaf_apex=acute	invertebrate food	37964	3036	-0.0007379	-0.09969	-0.7549	0.007402
+placebo	leaf_apex=mucronate	any use	37964	3036	-0.003341	-0.01388	-0.2371	0.2406
+placebo	leaf_apex=mucronate	medicine	37964	3036	0.0001686	0.0008931	0.01219	0.1888
+placebo	leaf_apex=mucronate	human food	37964	3036	-0.002313	-0.04119	-0.2768	0.05616
+placebo	leaf_apex=mucronate	materials	37964	3036	-0.002575	-0.02959	-0.3069	0.08703
+placebo	leaf_apex=mucronate	environmental	37964	3036	-0.001385	-0.02147	-0.1508	0.06453
+placebo	leaf_apex=mucronate	poison	37964	3036	-0.002759	-0.1113	-0.4465	0.02479
+placebo	leaf_apex=mucronate	animal food	37964	3036	-0.003594	-0.125	-0.523	0.02874
+placebo	leaf_apex=mucronate	social	37964	3036	-0.005717	-0.2765	-1.605	0.02068
+placebo	leaf_apex=mucronate	fuel	37964	3036	0.0009736	0.05077	0.1725	0.01918
+placebo	leaf_apex=mucronate	gene source	37964	3036	-0.01004	-0.2785	-1.902	0.03603
+placebo	leaf_apex=mucronate	invertebrate food	37964	3036	-0.003632	-0.4907	-1.217	0.007402
+placebo	leaf_apex=obtuse	any use	37964	3036	0.008344	0.03468	1.479	0.2406
+placebo	leaf_apex=obtuse	medicine	37964	3036	0.003671	0.01944	0.7148	0.1888
+placebo	leaf_apex=obtuse	human food	37964	3036	0.00622	0.1108	2.048	0.05616
+placebo	leaf_apex=obtuse	materials	37964	3036	0.006209	0.07134	1.876	0.08703
+placebo	leaf_apex=obtuse	environmental	37964	3036	-0.0008428	-0.01306	-0.2527	0.06453
+placebo	leaf_apex=obtuse	poison	37964	3036	0.003038	0.1226	1.623	0.02479
+placebo	leaf_apex=obtuse	animal food	37964	3036	0.005476	0.1906	2.737	0.02874
+placebo	leaf_apex=obtuse	social	37964	3036	0.003405	0.1647	1.696	0.02068
+placebo	leaf_apex=obtuse	fuel	37964	3036	-0.0003908	-0.02038	-0.2029	0.01918
+placebo	leaf_apex=obtuse	gene source	37964	3036	0.002721	0.07552	1.077	0.03603
+placebo	leaf_apex=obtuse	invertebrate food	37964	3036	-0.0002108	-0.02848	-0.217	0.007402
+placebo	leaf_base=clasping	any use	34753	2949	-0.000185	-0.0007017	-0.01384	0.2637
+placebo	leaf_base=clasping	medicine	34753	2949	0.008985	0.04338	0.5583	0.2071
+placebo	leaf_base=clasping	human food	34753	2949	-0.00452	-0.06815	-0.589	0.06633
+placebo	leaf_base=clasping	materials	34753	2949	0.001676	0.01677	0.2522	0.09996
+placebo	leaf_base=clasping	environmental	34753	2949	0.002721	0.03853	0.3237	0.07061
+placebo	leaf_base=clasping	poison	34753	2949	0.003961	0.132	0.9239	0.03001
+placebo	leaf_base=clasping	animal food	34753	2949	0.0008113	0.02394	0.128	0.0339
+placebo	leaf_base=clasping	social	34753	2949	0.004928	0.2068	1.39	0.02383
+placebo	leaf_base=clasping	fuel	34753	2949	0.005159	0.2137	1.479	0.02414
+placebo	leaf_base=clasping	gene source	34753	2949	-0.0007952	-0.01907	-0.2117	0.04169
+placebo	leaf_base=clasping	invertebrate food	34753	2949	0.0009275	0.09106	0.1936	0.01019
+placebo	leaf_base=cordate	any use	34753	2949	0.02502	0.09491	3.041	0.2637
+placebo	leaf_base=cordate	medicine	34753	2949	0.02143	0.1035	2.65	0.2071
+placebo	leaf_base=cordate	human food	34753	2949	0.01714	0.2584	3.189	0.06633
+placebo	leaf_base=cordate	materials	34753	2949	0.01655	0.1656	3.363	0.09996
+placebo	leaf_base=cordate	environmental	34753	2949	0.01679	0.2377	2.799	0.07061
+placebo	leaf_base=cordate	poison	34753	2949	0.007858	0.2618	2.053	0.03001
+placebo	leaf_base=cordate	animal food	34753	2949	0.001881	0.05548	0.6105	0.0339
+placebo	leaf_base=cordate	social	34753	2949	0.004037	0.1694	1.23	0.02383
+placebo	leaf_base=cordate	fuel	34753	2949	0.003004	0.1244	0.9682	0.02414
+placebo	leaf_base=cordate	gene source	34753	2949	0.01221	0.2929	2.248	0.04169
+placebo	leaf_base=cordate	invertebrate food	34753	2949	0.003201	0.3143	1.429	0.01019
+placebo	leaf_base=cuneate	any use	34753	2949	-0.007473	-0.02834	-1.399	0.2637
+placebo	leaf_base=cuneate	medicine	34753	2949	-0.01223	-0.05904	-2.27	0.2071
+placebo	leaf_base=cuneate	human food	34753	2949	-0.0007416	-0.01118	-0.2824	0.06633
+placebo	leaf_base=cuneate	materials	34753	2949	-0.002616	-0.02617	-0.766	0.09996
+placebo	leaf_base=cuneate	environmental	34753	2949	-0.001488	-0.02107	-0.4474	0.07061
+placebo	leaf_base=cuneate	poison	34753	2949	-0.002357	-0.07855	-1.172	0.03001
+placebo	leaf_base=cuneate	animal food	34753	2949	0.0009941	0.02933	0.4443	0.0339
+placebo	leaf_base=cuneate	social	34753	2949	-0.001454	-0.06103	-0.8279	0.02383
+placebo	leaf_base=cuneate	fuel	34753	2949	0.000664	0.0275	0.3942	0.02414
+placebo	leaf_base=cuneate	gene source	34753	2949	-0.0009635	-0.02311	-0.3485	0.04169
+placebo	leaf_base=cuneate	invertebrate food	34753	2949	-0.000753	-0.07393	-0.457	0.01019
+placebo	leaf_base=decurrent	any use	34753	2949	-0.005725	-0.02171	-0.5182	0.2637
+placebo	leaf_base=decurrent	medicine	34753	2949	0.009943	0.048	0.8748	0.2071
+placebo	leaf_base=decurrent	human food	34753	2949	-0.005065	-0.07637	-0.7837	0.06633
+placebo	leaf_base=decurrent	materials	34753	2949	-0.01393	-0.1394	-1.854	0.09996
+placebo	leaf_base=decurrent	environmental	34753	2949	-0.01282	-0.1816	-1.821	0.07061
+placebo	leaf_base=decurrent	poison	34753	2949	-0.001962	-0.06536	-0.4879	0.03001
+placebo	leaf_base=decurrent	animal food	34753	2949	0.003887	0.1147	0.9821	0.0339
+placebo	leaf_base=decurrent	social	34753	2949	-0.007289	-0.3059	-1.831	0.02383
+placebo	leaf_base=decurrent	fuel	34753	2949	-0.003888	-0.161	-1.371	0.02414
+placebo	leaf_base=decurrent	gene source	34753	2949	-8.534e-05	-0.002047	-0.01721	0.04169
+placebo	leaf_base=decurrent	invertebrate food	34753	2949	-0.00402	-0.3946	-1.485	0.01019
+placebo	leaf_base=rounded	any use	34753	2949	-0.004218	-0.016	-0.6169	0.2637
+placebo	leaf_base=rounded	medicine	34753	2949	-0.0008992	-0.004341	-0.1584	0.2071
+placebo	leaf_base=rounded	human food	34753	2949	-0.007136	-0.1076	-2.09	0.06633
+placebo	leaf_base=rounded	materials	34753	2949	0.00148	0.01481	0.3236	0.09996
+placebo	leaf_base=rounded	environmental	34753	2949	-0.004565	-0.06465	-1.013	0.07061
+placebo	leaf_base=rounded	poison	34753	2949	0.0001246	0.004152	0.06076	0.03001
+placebo	leaf_base=rounded	animal food	34753	2949	-0.001691	-0.04988	-0.776	0.0339
+placebo	leaf_base=rounded	social	34753	2949	0.001278	0.05364	0.4571	0.02383
+placebo	leaf_base=rounded	fuel	34753	2949	-0.002064	-0.08549	-0.8493	0.02414
+placebo	leaf_base=rounded	gene source	34753	2949	-0.005971	-0.1432	-1.478	0.04169
+placebo	leaf_base=rounded	invertebrate food	34753	2949	0.001922	0.1887	1.154	0.01019
+placebo	leaf_base=truncate	any use	34753	2949	0.005098	0.01933	0.4227	0.2637
+placebo	leaf_base=truncate	medicine	34753	2949	0.005214	0.02517	0.5463	0.2071
+placebo	leaf_base=truncate	human food	34753	2949	1.475e-05	0.0002223	0.002363	0.06633
+placebo	leaf_base=truncate	materials	34753	2949	-0.01065	-0.1066	-1.432	0.09996
+placebo	leaf_base=truncate	environmental	34753	2949	-0.0006735	-0.009538	-0.098	0.07061
+placebo	leaf_base=truncate	poison	34753	2949	-0.003975	-0.1325	-0.8686	0.03001
+placebo	leaf_base=truncate	animal food	34753	2949	-0.005933	-0.175	-1.107	0.0339
+placebo	leaf_base=truncate	social	34753	2949	-0.000837	-0.03513	-0.1978	0.02383
+placebo	leaf_base=truncate	fuel	34753	2949	-0.00147	-0.06089	-0.4033	0.02414
+placebo	leaf_base=truncate	gene source	34753	2949	0.0003518	0.008438	0.07482	0.04169
+placebo	leaf_base=truncate	invertebrate food	34753	2949	-0.004721	-0.4635	-1.731	0.01019

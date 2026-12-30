@@ -1,0 +1,35 @@
+Columns of release predicted-traits.tsv.gz: ['taxon', 'ipni_id', 'family', 'trait', 'value', 'evidence', 'expected_accuracy', 'calibration_pairs', 'confidence', 'photo_value', 'photo_p', 'sheet_value', 'sheet_p', 'photographs', 'sheets', 'flora_value', 'flora_agrees']
+Total rows=3832467, no-flora rows=3189983, no-flora species=186186
+No-flora evidence counts:
+ evidence
+photos    1727054
+agree      679082
+sheets     596165
+differ     187682
+
+NO-FLORA RELEASE merged with curated refs: pairs=166763, species=85078
+OVERALL: expected=0.8688, observed=0.8346, gap=-0.0342
+  evidence=agree   : pairs= 36033, species= 23142, expected=0.9215, observed=0.8741, gap=-0.0473
+  evidence=differ  : pairs=  5361, species=  4387, expected=0.6519, observed=0.5719, gap=-0.0800
+  evidence=photos  : pairs=105805, species= 46487, expected=0.8639, observed=0.8396, gap=-0.0243
+  evidence=sheets  : pairs= 19564, species= 13557, expected=0.8574, observed=0.8064, gap=-0.0510
+  ref=austraits  : pairs= 39215, expected=0.8588, observed=0.8664, gap=+0.0076
+  ref=gift       : pairs= 99601, expected=0.8748, observed=0.8179, gap=-0.0569
+  ref=try        : pairs= 26181, expected=0.8685, observed=0.8549, gap=-0.0136
+  ref=westafrica : pairs=  1766, expected=0.7522, observed=0.7678, gap=+0.0156
+
+By trait (no-flora release, sorted by gap):
+  spines            : n=  3438, exp=0.861, obs=0.383, gap=-0.478
+  substrate         : n=  5202, exp=0.886, obs=0.608, gap=-0.278
+  flower_colour     : n=   946, exp=0.719, obs=0.567, gap=-0.153
+  fruit_colour      : n=  1024, exp=0.517, obs=0.407, gap=-0.110
+  fruit_type        : n=  4572, exp=0.796, obs=0.689, gap=-0.107
+  leaf_complexity   : n=  6321, exp=0.789, obs=0.689, gap=-0.100
+  habit             : n= 78370, exp=0.888, obs=0.843, gap=-0.044
+  leaf_persistence  : n= 10179, exp=0.755, obs=0.753, gap=-0.002
+  life_span         : n= 48297, exp=0.905, obs=0.933, gap=+0.029
+  leaf_arrangement  : n=  7351, exp=0.780, obs=0.890, gap=+0.111
+  stem_shape        : n=   202, exp=0.797, obs=0.985, gap=+0.189
+
+Columns of release predicted-sizes.tsv.gz: ['taxon', 'ipni_id', 'family', 'trait', 'log10_value', 'evidence', 'typical_error_factor', 'calibration_pairs', 'photo_log10', 'sheet_log10', 'photographs', 'sheets', 'flora_log10']
+predicted-sizes: total=2391922, species=186594

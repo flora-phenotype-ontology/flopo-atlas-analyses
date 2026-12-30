@@ -1,0 +1,13 @@
+set	species	curated_spiny	flora_states_spines_of_curated_spiny	flora_states_spines_of_curated_unarmed	curated_spiny_among_flora_without	flora_without
+all	1055	113	0.4867	0.04883	0.0608	954
+lowest third of herbivore richness	352	26	0.5	0.03681	0.03976	327
+middle third	351	28	0.6429	0.04954	0.03155	317
+highest third	352	59	0.4068	0.06143	0.1129	310
+AFRICA	96	19	0.7368	0.05195	0.0641	78
+ASIA-TEMPERATE	361	34	0.2059	0.06116	0.08084	334
+ASIA-TROPICAL	232	23	0.3913	0.02871	0.06452	217
+AUSTRALASIA	122	11	0.4545	0.04505	0.05357	112
+EUROPE	61	1	0	0.08333	0.01786	56
+NORTHERN AMERICA	41	2	0	0.1026	0.05405	37
+PACIFIC	2	0		0	0	2
+SOUTHERN AMERICA	140	23	0.8696	0.01709	0.02542	118

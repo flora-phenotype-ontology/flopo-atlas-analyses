@@ -1,0 +1,37 @@
+image rows 1744903 with flora value 17849 traits 26
+branching 0
+corolla_shape 1
+flower_colour 2
+flower_position 9
+fruit_colour 9
+fruit_shape 12
+fruit_type 14
+habit 17
+inflorescence 20
+leaf_apex 23
+leaf_arrangement 26
+leaf_attachment 27
+leaf_base 27
+leaf_complexity 30
+leaf_hair 31
+leaf_margin 32
+leaf_persistence 34
+leaf_position 34
+leaf_shape 34
+leaf_texture 41
+life_span 43
+posture 44
+spines 46
+stem_hair 46
+stem_shape 47
+substrate 48
+                measure  vegetative  reproductive   diff     lo     hi  states
+0                text_G       0.380         0.483  0.103  0.023  0.186     102
+1                text_F       0.136         0.209  0.073  0.010  0.145     102
+2           image_new_G       0.404         0.386 -0.017 -0.074  0.043     102
+3           image_new_F       0.163         0.200  0.037 -0.018  0.094     102
+4   text_same_species_G       0.380         0.469  0.089  0.007  0.172     102
+5  image_same_species_G       0.375         0.379  0.004 -0.071  0.083     101
+6   text_same_species_F       0.124         0.235  0.110  0.035  0.206     102
+7  image_same_species_F       0.162         0.254  0.092  0.021  0.177     101
+uncorrected; intervals: trait states resampled; raw organ contrast, quality type not held equal (too few states)

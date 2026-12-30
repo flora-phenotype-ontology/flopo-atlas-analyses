@@ -1,0 +1,147 @@
+A noclimate pn10_union all cw_spiny 52963 z_pn10_union=0.92(0.80,1.06)
+B pn10_union all cw_spiny 52942 z_pn10_union=0.89(0.79,1.00) logmap=0.29(0.18,0.46) mat=1.06(1.03,1.08) lognveg=4.29(2.68,6.87)
+C cur10_union all cw_spiny 52942 z_cur10_union=0.93(0.82,1.05) logmap=0.30(0.18,0.49) mat=1.06(1.03,1.08) lognveg=4.29(2.68,6.87)
+D legacy 10_union all cw_spiny 52942 z_cur10_union=0.92(0.80,1.04) z_lost10_union=0.86(0.74,1.01) logmap=0.30(0.19,0.47) mat=1.05(1.03,1.08) lognveg=4.34(2.74,6.87)
+E with woody pn10_union all cw_spiny 47797 z_pn10_union=0.89(0.80,0.98) logmap=0.28(0.19,0.41) mat=1.03(1.01,1.06) lognveg=4.07(2.41,6.90) woody=3.23(2.68,3.89)
+A noclimate pn10_union old world cw_spiny 27268 z_pn10_union=0.96(0.89,1.04)
+B pn10_union old world cw_spiny 27261 z_pn10_union=0.94(0.84,1.05) logmap=0.20(0.13,0.31) mat=1.06(1.03,1.08) lognveg=5.10(2.65,9.79)
+C cur10_union old world cw_spiny 27261 z_cur10_union=0.92(0.79,1.07) logmap=0.21(0.13,0.31) mat=1.06(1.03,1.08) lognveg=5.06(2.63,9.72)
+D legacy 10_union old world cw_spiny 27261 z_cur10_union=0.90(0.76,1.06) z_lost10_union=1.28(0.79,2.08) logmap=0.22(0.14,0.32) mat=1.06(1.03,1.08) lognveg=5.02(2.60,9.68)
+A noclimate pn10_union new world and australasia cw_spiny 21148 z_pn10_union=0.88(0.69,1.11)
+B pn10_union new world and australasia cw_spiny 21137 z_pn10_union=0.88(0.72,1.08) logmap=0.60(0.30,1.21) mat=1.05(1.01,1.10) lognveg=3.58(2.18,5.87)
+C cur10_union new world and australasia cw_spiny 21137 z_cur10_union=0.53(0.30,0.94) logmap=0.65(0.32,1.30) mat=1.05(1.01,1.09) lognveg=3.39(2.10,5.48)
+D legacy 10_union new world and australasia cw_spiny 21137 z_cur10_union=0.41(0.19,0.87) z_lost10_union=1.16(0.89,1.52) logmap=0.74(0.31,1.74) mat=1.05(1.00,1.09) lognveg=3.46(2.16,5.56)
+A noclimate pn10_union woody cw_spiny 22737 z_pn10_union=0.93(0.78,1.10)
+B pn10_union woody cw_spiny 22728 z_pn10_union=0.86(0.76,0.98) logmap=0.26(0.15,0.43) mat=1.02(0.99,1.06) lognveg=4.00(2.17,7.38)
+C cur10_union woody cw_spiny 22728 z_cur10_union=0.90(0.77,1.06) logmap=0.25(0.15,0.44) mat=1.03(0.99,1.06) lognveg=4.10(2.22,7.58)
+D legacy 10_union woody cw_spiny 22728 z_cur10_union=0.87(0.75,1.00) z_lost10_union=0.84(0.71,0.99) logmap=0.26(0.15,0.46) mat=1.02(0.99,1.06) lognveg=4.00(2.17,7.39)
+A noclimate pn10_union herbaceous cw_spiny 22294 z_pn10_union=0.94(0.82,1.07)
+B pn10_union herbaceous cw_spiny 22285 z_pn10_union=0.93(0.82,1.05) logmap=0.30(0.18,0.50) mat=1.04(1.02,1.06) lognveg=4.79(2.79,8.23)
+C cur10_union herbaceous cw_spiny 22285 z_cur10_union=0.83(0.74,0.94) logmap=0.29(0.18,0.47) mat=1.04(1.02,1.06) lognveg=4.94(2.89,8.44)
+D legacy 10_union herbaceous cw_spiny 22285 z_cur10_union=0.84(0.74,0.95) z_lost10_union=1.08(0.90,1.29) logmap=0.30(0.18,0.48) mat=1.04(1.02,1.07) lognveg=5.00(2.95,8.50)
+A noclimate pn10_union mainland only cw_spiny 41591 z_pn10_union=0.99(0.86,1.15)
+B pn10_union mainland only cw_spiny 41591 z_pn10_union=0.95(0.86,1.05) logmap=0.27(0.16,0.46) mat=1.05(1.02,1.08) lognveg=4.30(2.37,7.83)
+C cur10_union mainland only cw_spiny 41591 z_cur10_union=0.98(0.88,1.10) logmap=0.27(0.15,0.46) mat=1.05(1.02,1.08) lognveg=4.51(2.53,8.06)
+D legacy 10_union mainland only cw_spiny 41591 z_cur10_union=0.97(0.87,1.07) z_lost10_union=0.94(0.80,1.11) logmap=0.28(0.16,0.47) mat=1.05(1.02,1.08) lognveg=4.20(2.32,7.59)
+A noclimate pn10_union all cw_spiny_stem 49953 z_pn10_union=0.91(0.79,1.05)
+B pn10_union all cw_spiny_stem 49935 z_pn10_union=0.91(0.81,1.03) logmap=0.39(0.26,0.60) mat=1.06(1.03,1.08) lognveg=2.92(1.67,5.13)
+C cur10_union all cw_spiny_stem 49935 z_cur10_union=0.93(0.82,1.06) logmap=0.38(0.24,0.60) mat=1.06(1.03,1.09) lognveg=2.96(1.69,5.18)
+D legacy 10_union all cw_spiny_stem 49935 z_cur10_union=0.89(0.78,1.02) z_lost10_union=0.90(0.77,1.05) logmap=0.39(0.25,0.60) mat=1.06(1.03,1.09) lognveg=3.01(1.72,5.26)
+A noclimate pn10_union old world cw_spiny_stem 23872 z_pn10_union=1.00(0.92,1.07)
+B pn10_union old world cw_spiny_stem 23866 z_pn10_union=1.00(0.93,1.07) logmap=0.27(0.18,0.41) mat=1.06(1.04,1.09) lognveg=3.42(1.46,7.98)
+C cur10_union old world cw_spiny_stem 23866 z_cur10_union=1.00(0.89,1.12) logmap=0.27(0.18,0.41) mat=1.06(1.04,1.09) lognveg=3.34(1.44,7.74)
+D legacy 10_union old world cw_spiny_stem 23866 z_cur10_union=1.00(0.86,1.16) z_lost10_union=1.00(0.54,1.86) logmap=0.27(0.18,0.39) mat=1.06(1.03,1.10) lognveg=3.50(1.51,8.16)
+A noclimate pn10_union new world and australasia cw_spiny_stem 20168 z_pn10_union=0.87(0.69,1.11)
+B pn10_union new world and australasia cw_spiny_stem 20158 z_pn10_union=0.88(0.72,1.07) logmap=0.59(0.28,1.22) mat=1.05(1.01,1.10) lognveg=2.35(1.33,4.15)
+C cur10_union new world and australasia cw_spiny_stem 20158 z_cur10_union=0.49(0.29,0.83) logmap=0.67(0.32,1.41) mat=1.05(1.00,1.09) lognveg=2.28(1.30,4.00)
+D legacy 10_union new world and australasia cw_spiny_stem 20158 z_cur10_union=0.34(0.16,0.74) z_lost10_union=1.23(0.92,1.64) logmap=0.83(0.34,2.05) mat=1.04(1.00,1.09) lognveg=2.34(1.34,4.09)
+A noclimate pn10_union woody cw_spiny_stem 20120 z_pn10_union=0.91(0.78,1.07)
+B pn10_union woody cw_spiny_stem 20113 z_pn10_union=0.86(0.76,0.98) logmap=0.36(0.20,0.64) mat=1.02(0.99,1.06) lognveg=3.53(1.84,6.75)
+C cur10_union woody cw_spiny_stem 20113 z_cur10_union=0.89(0.75,1.05) logmap=0.35(0.19,0.63) mat=1.02(0.99,1.06) lognveg=3.61(1.87,6.95)
+D legacy 10_union woody cw_spiny_stem 20113 z_cur10_union=0.86(0.73,1.01) z_lost10_union=0.87(0.74,1.04) logmap=0.36(0.19,0.66) mat=1.02(0.99,1.06) lognveg=3.47(1.81,6.65)
+A noclimate pn10_union herbaceous cw_spiny_stem 21260 z_pn10_union=0.96(0.83,1.11)
+B pn10_union herbaceous cw_spiny_stem 21251 z_pn10_union=0.95(0.83,1.09) logmap=0.32(0.16,0.63) mat=1.05(1.02,1.08) lognveg=1.65(0.92,2.95)
+C cur10_union herbaceous cw_spiny_stem 21251 z_cur10_union=0.83(0.74,0.93) logmap=0.31(0.17,0.58) mat=1.05(1.02,1.08) lognveg=1.65(0.92,2.95)
+D legacy 10_union herbaceous cw_spiny_stem 21251 z_cur10_union=0.84(0.74,0.96) z_lost10_union=1.11(0.89,1.38) logmap=0.31(0.16,0.58) mat=1.05(1.02,1.09) lognveg=1.69(0.93,3.07)
+A noclimate pn10_union mainland only cw_spiny_stem 39203 z_pn10_union=1.01(0.89,1.15)
+B pn10_union mainland only cw_spiny_stem 39203 z_pn10_union=0.98(0.88,1.09) logmap=0.37(0.23,0.60) mat=1.05(1.02,1.08) lognveg=2.65(1.30,5.39)
+C cur10_union mainland only cw_spiny_stem 39203 z_cur10_union=0.98(0.86,1.10) logmap=0.37(0.22,0.61) mat=1.05(1.02,1.08) lognveg=2.56(1.26,5.21)
+D legacy 10_union mainland only cw_spiny_stem 39203 z_cur10_union=0.98(0.88,1.09) z_lost10_union=1.00(0.84,1.19) logmap=0.37(0.23,0.61) mat=1.05(1.02,1.08) lognveg=2.52(1.24,5.12)
+A noclimate pn10_union all cu_spiny 6897 z_pn10_union=1.21(0.81,1.79)
+B pn10_union all cu_spiny 6868 z_pn10_union=1.38(0.98,1.94) logmap=3.17(0.75,13.35) mat=1.06(0.98,1.15)
+C cur10_union all cu_spiny 6868 z_cur10_union=2.68(1.69,4.26) logmap=2.20(0.59,8.13) mat=1.06(0.98,1.16)
+D legacy 10_union all cu_spiny 6868 z_cur10_union=2.88(1.76,4.70) z_lost10_union=0.72(0.47,1.08) logmap=1.62(0.72,3.65) mat=1.05(0.98,1.14)
+A noclimate pn10_union old world cu_spiny 1736 z_pn10_union=1.41(0.94,2.12)
+B pn10_union old world cu_spiny 1723 z_pn10_union=1.93(1.06,3.52) logmap=4.91(0.05,464.24) mat=1.10(0.99,1.23)
+C cur10_union old world cu_spiny 1723 z_cur10_union=3.16(1.42,7.05) logmap=4.33(0.14,136.81) mat=1.09(0.99,1.20)
+D legacy 10_union old world cu_spiny 1723 z_cur10_union=4.08(2.16,7.73) z_lost10_union=0.07(0.02,0.30) logmap=0.41(0.09,1.79) mat=1.03(0.98,1.10)
+A noclimate pn10_union new world and australasia cu_spiny 4422 z_pn10_union=1.56(1.27,1.93)
+B pn10_union new world and australasia cu_spiny 4406 z_pn10_union=1.57(1.20,2.04) logmap=1.38(0.42,4.59) mat=0.99(0.92,1.07)
+C cur10_union new world and australasia cu_spiny 4406 z_cur10_union=3.29(1.67,6.51) logmap=0.91(0.39,2.10) mat=0.97(0.90,1.05)
+D legacy 10_union new world and australasia cu_spiny 4406 z_cur10_union=1.62(0.60,4.37) z_lost10_union=1.55(0.84,2.86) logmap=1.34(0.32,5.60) mat=0.99(0.90,1.09)
+A noclimate pn10_union woody cu_spiny 4145 z_pn10_union=1.30(0.92,1.84)
+B pn10_union woody cu_spiny 4116 z_pn10_union=1.48(1.07,2.04) logmap=3.03(0.82,11.26) mat=1.06(0.97,1.17)
+C cur10_union woody cu_spiny 4116 z_cur10_union=2.78(1.77,4.36) logmap=2.05(0.66,6.36) mat=1.06(0.96,1.18)
+D legacy 10_union woody cu_spiny 4116 z_cur10_union=2.92(1.81,4.71) z_lost10_union=0.75(0.50,1.12) logmap=1.49(0.65,3.42) mat=1.05(0.95,1.16)
+A noclimate pn10_union herbaceous cu_spiny 2092 z_pn10_union=0.60(0.26,1.36)
+B pn10_union herbaceous cu_spiny 2092 z_pn10_union=0.72(0.33,1.57) logmap=8.83(0.50,156.50) mat=1.00(0.90,1.12)
+C cur10_union herbaceous cu_spiny 2092 z_cur10_union=2.21(0.90,5.45) logmap=13.63(0.53,347.17) mat=1.01(0.90,1.13)
+D legacy 10_union herbaceous cu_spiny 2092 z_cur10_union=2.68(1.02,7.05) z_lost10_union=0.33(0.16,0.70) logmap=1.22(0.23,6.43) mat=1.01(0.95,1.07)
+A noclimate pn10_union mainland only cu_spiny 3865 z_pn10_union=1.18(0.68,2.04)
+B pn10_union mainland only cu_spiny 3865 z_pn10_union=1.19(0.68,2.10) logmap=1.41(0.44,4.49) mat=1.00(0.95,1.06)
+C cur10_union mainland only cu_spiny 3865 z_cur10_union=2.28(1.44,3.63) logmap=1.13(0.38,3.41) mat=1.02(0.95,1.10)
+D legacy 10_union mainland only cu_spiny 3865 z_cur10_union=2.14(1.23,3.72) z_lost10_union=0.80(0.49,1.29) logmap=1.04(0.41,2.65) mat=1.01(0.94,1.09)
+A noclimate pn10_union all ph_spiny 139642 z_pn10_union=1.12(1.02,1.22)
+B pn10_union all ph_spiny 138700 z_pn10_union=1.07(0.98,1.18) logmap=0.71(0.47,1.09) mat=1.03(1.01,1.04)
+C cur10_union all ph_spiny 138700 z_cur10_union=0.99(0.85,1.14) logmap=0.69(0.47,1.00) mat=1.03(1.01,1.04)
+D legacy 10_union all ph_spiny 138700 z_cur10_union=1.01(0.88,1.15) z_lost10_union=1.19(1.05,1.35) logmap=0.68(0.47,0.98) mat=1.03(1.01,1.04)
+E with woody pn10_union all ph_spiny 118190 z_pn10_union=1.07(0.97,1.18) logmap=0.72(0.46,1.13) mat=1.03(1.01,1.04) woody=0.82(0.72,0.94)
+A noclimate pn10_union old world ph_spiny 63797 z_pn10_union=1.03(0.91,1.18)
+B pn10_union old world ph_spiny 63364 z_pn10_union=0.99(0.86,1.14) logmap=0.56(0.33,0.95) mat=1.02(1.00,1.04)
+C cur10_union old world ph_spiny 63364 z_cur10_union=0.97(0.83,1.13) logmap=0.58(0.34,0.98) mat=1.02(1.00,1.03)
+D legacy 10_union old world ph_spiny 63364 z_cur10_union=0.98(0.85,1.14) z_lost10_union=1.25(1.01,1.56) logmap=0.60(0.36,1.02) mat=1.02(1.00,1.04)
+A noclimate pn10_union new world and australasia ph_spiny 74859 z_pn10_union=1.20(1.07,1.35)
+B pn10_union new world and australasia ph_spiny 74355 z_pn10_union=1.15(1.04,1.28) logmap=0.74(0.56,0.97) mat=1.04(1.02,1.07)
+C cur10_union new world and australasia ph_spiny 74355 z_cur10_union=1.36(0.87,2.13) logmap=0.70(0.51,0.97) mat=1.04(1.02,1.06)
+D legacy 10_union new world and australasia ph_spiny 74355 z_cur10_union=0.93(0.42,2.06) z_lost10_union=1.28(0.99,1.66) logmap=0.75(0.55,1.02) mat=1.05(1.02,1.07)
+A noclimate pn10_union woody ph_spiny 46419 z_pn10_union=1.14(0.99,1.31)
+B pn10_union woody ph_spiny 46010 z_pn10_union=1.12(0.98,1.27) logmap=0.56(0.38,0.85) mat=1.03(1.01,1.05)
+C cur10_union woody ph_spiny 46010 z_cur10_union=0.96(0.83,1.10) logmap=0.52(0.35,0.78) mat=1.03(1.01,1.05)
+D legacy 10_union woody ph_spiny 46010 z_cur10_union=0.99(0.87,1.13) z_lost10_union=1.29(1.06,1.56) logmap=0.51(0.36,0.72) mat=1.03(1.01,1.05)
+A noclimate pn10_union herbaceous ph_spiny 71764 z_pn10_union=1.09(1.00,1.20)
+B pn10_union herbaceous ph_spiny 71500 z_pn10_union=1.06(0.95,1.17) logmap=0.75(0.45,1.27) mat=1.03(1.01,1.05)
+C cur10_union herbaceous ph_spiny 71500 z_cur10_union=0.99(0.85,1.15) logmap=0.73(0.46,1.15) mat=1.03(1.01,1.05)
+D legacy 10_union herbaceous ph_spiny 71500 z_cur10_union=1.01(0.87,1.16) z_lost10_union=1.11(0.97,1.27) logmap=0.76(0.47,1.23) mat=1.03(1.01,1.05)
+A noclimate pn10_union mainland only ph_spiny 101469 z_pn10_union=0.98(0.86,1.12)
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-f/syndromes/04_herbivores.py", line 68, in <module>
+    fit(d, y, ['z_' + pn] + clim, fes, f'B pn{t}_{k}', rows, sub)
+  File "/mnt/data1/leechuck/paper-f/syndromes/04_herbivores.py", line 34, in fit
+    X = X.loc[:, X.std() > 0].assign(const=1.0)
+                 ^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/frame.py", line 18560, in std
+    result = super().std(
+             ^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/generic.py", line 11956, in std
+    return self._stat_function_ddof(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/generic.py", line 11917, in _stat_function_ddof
+    return self._reduce(
+           ^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/frame.py", line 17136, in _reduce
+    res = df._mgr.reduce(blk_func)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py", line 1727, in reduce
+    res_blocks = [blk.reduce(func) for blk in self.blocks]
+                  ^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py", line 365, in reduce
+    result = func(self.values)
+             ^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/frame.py", line 16996, in blk_func
+    return op(values, axis=axis, skipna=skipna, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 643, in new_func
+    return func(_ensure_numeric(values), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 151, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 1246, in nanstd
+    result = np.sqrt(nanvar(values, axis=axis, skipna=skipna, ddof=ddof, mask=mask))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 643, in new_func
+    return func(_ensure_numeric(values), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 91, in _f
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 151, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/core/nanops.py", line 1310, in nanvar
+    values = values.copy()
+             ^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 150. MiB for an array with shape (194, 101469) and data type float64

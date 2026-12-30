@@ -1,0 +1,1 @@
+{"sendNotification": false, "format": "SQL_TSV_ZIP", "sql": "SELECT specieskey, species, basisofrecord, COUNT(*) AS n FROM occurrence WHERE phylum = 'Tracheophyta' AND specieskey IS NOT NULL AND basisofrecord IN ('PRESERVED_SPECIMEN','HUMAN_OBSERVATION') GROUP BY specieskey, species, basisofrecord"}

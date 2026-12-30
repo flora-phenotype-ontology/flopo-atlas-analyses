@@ -1,0 +1,7 @@
+classes 2368 discoveries 4 confirmed 4 sd z 1.09 share perm p<0.05 0.076
+permuted years: discoveries [0, 0, 0] sd z [np.float64(0.97), np.float64(0.89), np.float64(0.96)] share p<0.05 [np.float64(0.052), np.float64(0.027), np.float64(0.039)]
+                        label     b     z   p_b  b_NAm  b_Eur  b_rest  n_with  families_mixed  confirmed     bT
+whole plant evergreen (plant) 0.050 4.729 0.003  0.053  0.006   0.023     343              83       True -0.003
+                 corolla size 0.026 4.034 0.003  0.024  0.030   0.008    2638              85       True -0.021
+                branch amount 0.035 4.015 0.003  0.027  0.047   0.030     651             106       True  0.002
+       leaf lamina coriaceous 0.039 3.980 0.003  0.041  0.025   0.037     401              97       True -0.002

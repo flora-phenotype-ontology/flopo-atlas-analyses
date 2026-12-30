@@ -1,0 +1,7 @@
+/mnt/data2/leechuck/paper-g/f/sort/c1_edge.py:6: RuntimeWarning: Mean of empty slice
+  Pr = np.load('/mnt/data2/leechuck/paper-g/e/sens/data/cru2_pre.npy'); G['annP'] = np.nanmean(Pr[12:372].reshape(30, 12, 90, 180), 0).sum(0)[i, j]
+described rows 900132 species 9554
+main 2458
+shuf0 2458
+shuf1 2458
+shuf2 2458

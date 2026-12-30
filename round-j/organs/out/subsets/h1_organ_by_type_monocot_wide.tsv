@@ -1,0 +1,34 @@
+organ	other	shape	size	measure
+leaf	0.736	0.463	0.718	r_G/r_S
+stem		0.787	0.621	r_G/r_S
+whole plant			0.715	r_G/r_S
+inflorescence			0.770	r_G/r_S
+flower	0.459			r_G/r_S
+calyx		0.418	0.801	r_G/r_S
+corolla		0.200	0.930	r_G/r_S
+androecium				r_G/r_S
+gynoecium				r_G/r_S
+fruit		0.422		r_G/r_S
+seed				r_G/r_S
+leaf	0.079	0.186	0.302	r_F/r_S
+stem		0.146	0.473	r_F/r_S
+whole plant			0.445	r_F/r_S
+inflorescence			0.205	r_F/r_S
+flower	0.078			r_F/r_S
+calyx		0.025	0.164	r_F/r_S
+corolla		0.033	0.152	r_F/r_S
+androecium				r_F/r_S
+gynoecium				r_F/r_S
+fruit		0.140		r_F/r_S
+seed				r_F/r_S
+leaf	1.000	5.000	2.000	traits
+stem		1.000	1.000	traits
+whole plant			1.000	traits
+inflorescence			2.000	traits
+flower	1.000			traits
+calyx		2.000	1.000	traits
+corolla		2.000	1.000	traits
+androecium				traits
+gynoecium				traits
+fruit		1.000		traits
+seed				traits

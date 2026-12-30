@@ -1,0 +1,37 @@
+     coding   subset                              zone  species  within_genus  within_genus_lo  within_genus_hi  same_family_other_genus  sfog_lo  sfog_hi
+0     state      all                      wet tropical  31539.0         0.383            0.373            0.393                    0.528    0.512    0.539
+1     state      all                         temperate  22488.0         0.344            0.332            0.358                    0.476    0.464    0.499
+2     state      all                       subtropical  18691.0         0.360            0.348            0.369                    0.523    0.509    0.535
+3     state      all           seasonally dry tropical  18257.0         0.361            0.348            0.373                    0.501    0.481    0.514
+4     state      all    RATIO wet tropical / temperate      NaN         1.112            1.064            1.166                    1.109    1.051    1.147
+5     state      all  RATIO wet tropical / subtropical      NaN         1.064            1.027            1.108                    1.009    0.973    1.044
+6     state      foc                      wet tropical   3876.0         0.366            0.340            0.386                    0.521    0.491    0.541
+7     state      foc                         temperate  12667.0         0.321            0.305            0.342                    0.470    0.450    0.497
+8     state      foc                       subtropical   6016.0         0.349            0.333            0.364                    0.508    0.490    0.531
+9     state      foc           seasonally dry tropical    960.0         0.321            0.289            0.354                    0.468    0.447    0.501
+10    state      foc    RATIO wet tropical / temperate      NaN         1.139            1.041            1.219                    1.107    1.019    1.170
+11    state      foc  RATIO wet tropical / subtropical      NaN         1.048            0.969            1.114                    1.025    0.944    1.080
+12    state  not foc                      wet tropical  27663.0         0.375            0.369            0.386                    0.526    0.509    0.535
+13    state  not foc                         temperate   9821.0         0.339            0.327            0.349                    0.459    0.450    0.485
+14    state  not foc                       subtropical  12675.0         0.356            0.343            0.370                    0.510    0.489    0.523
+15    state  not foc           seasonally dry tropical  17297.0         0.361            0.349            0.373                    0.498    0.485    0.518
+16    state  not foc    RATIO wet tropical / temperate      NaN         1.107            1.073            1.168                    1.147    1.077    1.169
+17    state  not foc  RATIO wet tropical / subtropical      NaN         1.055            1.011            1.110                    1.032    0.996    1.077
+18  state_r      all                      wet tropical  31539.0         0.435            0.425            0.443                    0.575    0.558    0.587
+19  state_r      all                         temperate  22488.0         0.409            0.395            0.420                    0.550    0.533    0.561
+20  state_r      all                       subtropical  18691.0         0.411            0.400            0.427                    0.574    0.561    0.590
+21  state_r      all           seasonally dry tropical  18257.0         0.424            0.416            0.436                    0.567    0.551    0.583
+22  state_r      all    RATIO wet tropical / temperate      NaN         1.063            1.024            1.106                    1.046    1.009    1.087
+23  state_r      all  RATIO wet tropical / subtropical      NaN         1.060            1.010            1.091                    1.002    0.958    1.040
+24  state_r      foc                      wet tropical   3876.0         0.426            0.404            0.446                    0.576    0.555    0.598
+25  state_r      foc                         temperate  12667.0         0.375            0.359            0.396                    0.529    0.508    0.552
+26  state_r      foc                       subtropical   6016.0         0.403            0.387            0.418                    0.557    0.533    0.581
+27  state_r      foc           seasonally dry tropical    960.0         0.409            0.394            0.431                    0.549    0.531    0.572
+28  state_r      foc    RATIO wet tropical / temperate      NaN         1.136            1.065            1.213                    1.090    1.031    1.156
+29  state_r      foc  RATIO wet tropical / subtropical      NaN         1.057            0.991            1.134                    1.035    0.977    1.093
+30  state_r  not foc                      wet tropical  27663.0         0.428            0.418            0.437                    0.570    0.555    0.582
+31  state_r  not foc                         temperate   9821.0         0.414            0.402            0.429                    0.546    0.534    0.568
+32  state_r  not foc                       subtropical  12675.0         0.409            0.399            0.424                    0.566    0.548    0.581
+33  state_r  not foc           seasonally dry tropical  17297.0         0.424            0.411            0.434                    0.569    0.554    0.586
+34  state_r  not foc    RATIO wet tropical / temperate      NaN         1.035            0.989            1.067                    1.044    0.991    1.078
+35  state_r  not foc  RATIO wet tropical / subtropical      NaN         1.046            1.002            1.078                    1.007    0.975    1.047

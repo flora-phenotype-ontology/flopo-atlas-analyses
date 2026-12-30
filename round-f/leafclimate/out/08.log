@@ -1,0 +1,188 @@
+    climate growth                            set                                        trait      n            r2            lo        hi
+0       mat  woody                    own species                             untoothed margin  12294  1.291968e-02  1.220104e-03  0.040478
+1       mat  woody                    own species                                log leaf area  26366  3.464361e-02  1.996357e-02  0.057701
+2       mat  woody                    own species                             compound (flora)  10030  1.410076e-03  2.244023e-06  0.014491
+3       mat  woody                    own species                           compound (curated)   8411  7.585122e-04  3.253132e-06  0.003383
+4       mat  woody                    own species                               acuminate apex  19725  7.988267e-03  3.099201e-03  0.014268
+5       mat  woody                    own species                                        hairy  24545  1.892214e-03  1.028612e-05  0.007416
+6       mat  woody                    own species                                     leathery  19507  3.884472e-03  4.672061e-04  0.009719
+7       mat  woody                    own species                                 cordate base  19303  3.332659e-07  2.191815e-07  0.001165
+8       mat  woody  margin and area, same species                             untoothed margin   8710  1.241359e-02  4.891385e-04  0.041736
+9       mat  woody  margin and area, same species  untoothed margin (unique, given the others)   8710  1.467221e-02  2.240542e-03  0.040444
+10      mat  woody  margin and area, same species                                log leaf area   8710  4.301062e-02  1.853258e-02  0.069679
+11      mat  woody  margin and area, same species     log leaf area (unique, given the others)   8710  4.526924e-02  1.915145e-02  0.072561
+12      mat  woody  margin and area, same species                                  all jointly   8710  5.768283e-02  3.927083e-02  0.083014
+13      mat  woody  margin and area, same species         log leaf area minus untoothed margin   8710  3.059703e-02 -1.483162e-02  0.067168
+14      mat  woody      five traits, same species                             untoothed margin   2887  1.811641e-02  5.379290e-03  0.043405
+15      mat  woody      five traits, same species  untoothed margin (unique, given the others)   2887  1.468652e-02  4.685032e-03  0.036873
+16      mat  woody      five traits, same species                                log leaf area   2887  2.536954e-02  9.270903e-03  0.051302
+17      mat  woody      five traits, same species     log leaf area (unique, given the others)   2887  2.143459e-02  6.481829e-03  0.043917
+18      mat  woody      five traits, same species                               acuminate apex   2887  5.863006e-03  7.267829e-04  0.015273
+19      mat  woody      five traits, same species    acuminate apex (unique, given the others)   2887  2.471028e-03  3.057433e-05  0.009076
+20      mat  woody      five traits, same species                                        hairy   2887  2.197261e-03  7.409031e-05  0.007776
+21      mat  woody      five traits, same species             hairy (unique, given the others)   2887  1.949372e-04  4.620069e-07  0.002940
+22      mat  woody      five traits, same species                                     leathery   2887  1.145179e-02  7.626881e-04  0.034292
+23      mat  woody      five traits, same species          leathery (unique, given the others)   2887  7.396585e-03  1.425601e-04  0.025668
+24      mat  woody      five traits, same species                                  all jointly   2887  5.527482e-02  3.609608e-02  0.089777
+25      mat  woody      five traits, same species         log leaf area minus untoothed margin   2887  7.253124e-03 -2.458813e-02  0.039089
+26      mat   herb                    own species                             untoothed margin  11769  1.968583e-03  5.260795e-06  0.010425
+27      mat   herb                    own species                                log leaf area  21863  3.909116e-03  3.746810e-04  0.014181
+28      mat   herb                    own species                             compound (flora)   7449  1.096512e-02  1.125368e-03  0.039332
+29      mat   herb                    own species                           compound (curated)   3630  3.762141e-03  1.013397e-05  0.020719
+30      mat   herb                    own species                               acuminate apex  13179  9.392567e-04  3.729429e-06  0.010761
+31      mat   herb                    own species                                        hairy  17377  6.574263e-04  1.159037e-06  0.004661
+32      mat   herb                    own species                                     leathery   7390  5.512129e-03  1.165223e-03  0.014085
+33      mat   herb                    own species                                 cordate base  13073  9.842936e-04  5.732878e-06  0.004098
+34      mat   herb  margin and area, same species                             untoothed margin   8576  4.897918e-03  9.165519e-06  0.017403
+35      mat   herb  margin and area, same species  untoothed margin (unique, given the others)   8576  3.027801e-03  5.153583e-06  0.013510
+36      mat   herb  margin and area, same species                                log leaf area   8576  3.948942e-03  4.897246e-05  0.020177
+37      mat   herb  margin and area, same species     log leaf area (unique, given the others)   8576  2.078825e-03  5.541860e-06  0.016960
+38      mat   herb  margin and area, same species                                  all jointly   8576  6.976742e-03  5.807165e-04  0.023935
+39      mat   herb  margin and area, same species         log leaf area minus untoothed margin   8576 -9.489761e-04 -1.282285e-02  0.016474
+40      mat   herb      five traits, same species                             untoothed margin   1247  5.743055e-04  2.777435e-06  0.006258
+41      mat   herb      five traits, same species  untoothed margin (unique, given the others)   1247  4.901228e-04  2.652318e-06  0.005338
+42      mat   herb      five traits, same species                                log leaf area   1247  1.642013e-03  3.339709e-06  0.026200
+43      mat   herb      five traits, same species     log leaf area (unique, given the others)   1247  1.175213e-03  1.909238e-06  0.022635
+44      mat   herb      five traits, same species                               acuminate apex   1247  2.586122e-04  8.499919e-07  0.009879
+45      mat   herb      five traits, same species    acuminate apex (unique, given the others)   1247  8.118163e-05  1.414219e-06  0.009974
+46      mat   herb      five traits, same species                                        hairy   1247  1.203823e-04  2.574766e-06  0.011439
+47      mat   herb      five traits, same species             hairy (unique, given the others)   1247  1.677855e-04  3.962833e-06  0.010445
+48      mat   herb      five traits, same species                                     leathery   1247  6.716519e-03  3.368456e-04  0.018104
+49      mat   herb      five traits, same species          leathery (unique, given the others)   1247  7.649649e-03  2.365449e-04  0.019439
+50      mat   herb      five traits, same species                                  all jointly   1247  9.580979e-03  5.093936e-03  0.046021
+51      mat   herb      five traits, same species         log leaf area minus untoothed margin   1247  1.067707e-03 -3.750302e-03  0.022762
+52   logmap  woody                    own species                             untoothed margin  12294  4.252444e-03  2.724063e-04  0.015338
+53   logmap  woody                    own species                                log leaf area  26366  1.465238e-01  1.055456e-01  0.193792
+54   logmap  woody                    own species                             compound (flora)  10030  1.318627e-03  3.489062e-06  0.010045
+55   logmap  woody                    own species                           compound (curated)   8411  3.782065e-02  1.178528e-03  0.080466
+56   logmap  woody                    own species                               acuminate apex  19725  4.516036e-02  3.028678e-02  0.062383
+57   logmap  woody                    own species                                        hairy  24545  5.401248e-03  6.464009e-04  0.014403
+58   logmap  woody                    own species                                     leathery  19507  2.734660e-04  9.089577e-07  0.003501
+59   logmap  woody                    own species                                 cordate base  19303  1.198753e-04  3.981071e-07  0.002943
+60   logmap  woody  margin and area, same species                             untoothed margin   8710  2.555510e-03  1.094451e-05  0.015191
+61   logmap  woody  margin and area, same species  untoothed margin (unique, given the others)   8710  4.633938e-03  7.704187e-04  0.013394
+62   logmap  woody  margin and area, same species                                log leaf area   8710  1.425798e-01  1.006760e-01  0.189259
+63   logmap  woody  margin and area, same species     log leaf area (unique, given the others)   8710  1.446582e-01  1.016808e-01  0.191587
+64   logmap  woody  margin and area, same species                                  all jointly   8710  1.472137e-01  1.082261e-01  0.192961
+65   logmap  woody  margin and area, same species         log leaf area minus untoothed margin   8710  1.400243e-01  9.196626e-02  0.187391
+66   logmap  woody      five traits, same species                             untoothed margin   2887  3.765538e-03  3.787937e-05  0.020741
+67   logmap  woody      five traits, same species  untoothed margin (unique, given the others)   2887  3.780520e-03  8.688605e-05  0.015682
+68   logmap  woody      five traits, same species                                log leaf area   2887  1.050690e-01  6.763628e-02  0.147390
+69   logmap  woody      five traits, same species     log leaf area (unique, given the others)   2887  8.212707e-02  4.733301e-02  0.124288
+70   logmap  woody      five traits, same species                               acuminate apex   2887  3.421337e-02  1.546932e-02  0.058998
+71   logmap  woody      five traits, same species    acuminate apex (unique, given the others)   2887  1.191874e-02  2.227432e-03  0.028236
+72   logmap  woody      five traits, same species                                        hairy   2887  1.818807e-03  6.311700e-06  0.013678
+73   logmap  woody      five traits, same species             hairy (unique, given the others)   2887  1.045415e-03  2.103890e-06  0.008832
+74   logmap  woody      five traits, same species                                     leathery   2887  4.011877e-03  7.671933e-05  0.013441
+75   logmap  woody      five traits, same species          leathery (unique, given the others)   2887  3.532113e-03  1.558853e-04  0.010178
+76   logmap  woody      five traits, same species                                  all jointly   2887  1.269780e-01  9.359092e-02  0.171667
+77   logmap  woody      five traits, same species         log leaf area minus untoothed margin   2887  1.013034e-01  5.605126e-02  0.140912
+78   logmap   herb                    own species                             untoothed margin  11769  4.950859e-03  1.009960e-05  0.016546
+79   logmap   herb                    own species                                log leaf area  21863  3.256517e-02  1.905703e-02  0.050954
+80   logmap   herb                    own species                             compound (flora)   7449  6.358411e-03  8.209877e-05  0.020978
+81   logmap   herb                    own species                           compound (curated)   3630  2.957901e-04  1.532347e-06  0.005089
+82   logmap   herb                    own species                               acuminate apex  13179  2.430831e-02  1.006842e-02  0.054461
+83   logmap   herb                    own species                                        hairy  17377  3.069067e-03  4.606925e-05  0.012259
+84   logmap   herb                    own species                                     leathery   7390  9.941656e-04  1.863966e-06  0.012250
+85   logmap   herb                    own species                                 cordate base  13073  2.980763e-04  9.000730e-07  0.001980
+86   logmap   herb  margin and area, same species                             untoothed margin   8576  9.269822e-03  1.185069e-05  0.028282
+87   logmap   herb  margin and area, same species  untoothed margin (unique, given the others)   8576  2.576709e-03  3.332347e-06  0.012973
+88   logmap   herb  margin and area, same species                                log leaf area   8576  3.066461e-02  1.481312e-02  0.046447
+89   logmap   herb  margin and area, same species     log leaf area (unique, given the others)   8576  2.397149e-02  1.257258e-02  0.042539
+90   logmap   herb  margin and area, same species                                  all jointly   8576  3.324131e-02  1.553379e-02  0.051675
+91   logmap   herb  margin and area, same species         log leaf area minus untoothed margin   8576  2.139478e-02  5.113012e-03  0.040685
+92   logmap   herb      five traits, same species                             untoothed margin   1247  1.259477e-03  8.400292e-06  0.027067
+93   logmap   herb      five traits, same species  untoothed margin (unique, given the others)   1247  6.853256e-07  1.035191e-05  0.028663
+94   logmap   herb      five traits, same species                                log leaf area   1247  1.587762e-02  2.858930e-03  0.063879
+95   logmap   herb      five traits, same species     log leaf area (unique, given the others)   1247  8.681154e-03  1.660638e-04  0.048264
+96   logmap   herb      five traits, same species                               acuminate apex   1247  1.811268e-02  4.865442e-03  0.043055
+97   logmap   herb      five traits, same species    acuminate apex (unique, given the others)   1247  1.092555e-02  1.043528e-03  0.021975
+98   logmap   herb      five traits, same species                                        hairy   1247  3.561646e-04  8.342285e-06  0.040380
+99   logmap   herb      five traits, same species             hairy (unique, given the others)   1247  2.426338e-04  4.730637e-06  0.031005
+100  logmap   herb      five traits, same species                                     leathery   1247  9.824440e-06  2.302173e-06  0.020110
+101  logmap   herb      five traits, same species          leathery (unique, given the others)   1247  5.045514e-05  2.524730e-06  0.013233
+102  logmap   herb      five traits, same species                                  all jointly   1247  2.737967e-02  1.648394e-02  0.124511
+103  logmap   herb      five traits, same species         log leaf area minus untoothed margin   1247  1.461814e-02 -1.365974e-02  0.059034
+                                                   rule                   region      n  families    coef      lo      hi        z       p                    note  p_holm
+0                                untoothed with MAT (+)                    world  12294     174.0  0.0107  0.0029  0.0199   2.4363  0.0148                     NaN     NaN
+1                                untoothed with MAT (+)                   Africa   2699     101.0  0.0044 -0.0102  0.0309   0.4185  0.6756                     NaN  1.0000
+2                                untoothed with MAT (+)           Asia-Temperate   2062      81.0  0.0080  0.0000  0.0184   1.7103  0.0872                     NaN  1.0000
+3                                untoothed with MAT (+)            Asia-Tropical   1491      76.0  0.0252  0.0107  0.0377   3.6079  0.0003                     NaN  0.0096
+4                                untoothed with MAT (+)              Australasia     53       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+5                                untoothed with MAT (+)                   Europe    117       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+6                                untoothed with MAT (+)         Northern America   1330      66.0  0.0059 -0.0077  0.0197   0.9010  0.3676                     NaN  1.0000
+7                                untoothed with MAT (+)         Southern America   4419     106.0  0.0131 -0.0022  0.0351   1.3376  0.1810                     NaN  1.0000
+8                           leaf area with rainfall (+)                    world  48229     236.0  1.0316  0.8448  1.1917  11.8074  0.0000                     NaN     NaN
+9                           leaf area with rainfall (+)                   Africa  10446     148.0  1.1753  0.9707  1.4220  10.2076  0.0000                     NaN  0.0000
+10                          leaf area with rainfall (+)           Asia-Temperate  13106     137.0  0.4908  0.2610  0.6747   4.6781  0.0000                     NaN  0.0001
+11                          leaf area with rainfall (+)            Asia-Tropical   6360     143.0  0.6348  0.3252  0.9540   3.9960  0.0001                     NaN  0.0021
+12                          leaf area with rainfall (+)              Australasia    222      14.0  0.6986 -1.0993  2.1440   0.9569  0.3386                     NaN  1.0000
+13                          leaf area with rainfall (+)                   Europe    737      52.0 -0.3157 -0.9534  0.4064  -0.9016  0.3673                     NaN  1.0000
+14                          leaf area with rainfall (+)         Northern America   6683     122.0  1.1119  0.8448  1.3100   9.5101  0.0000                     NaN  0.0000
+15                          leaf area with rainfall (+)         Southern America  10453     147.0  1.5814  0.9926  2.2242   4.7123  0.0000                     NaN  0.0001
+16                    leaf area with MAT (+ wet, - dry)                    world  48229     236.0 -0.0077 -0.0130 -0.0005  -2.3973  0.0165                     NaN     NaN
+17                    leaf area with MAT (+ wet, - dry)                   Africa  10446     148.0  0.0449  0.0305  0.0602   6.1881  0.0000                     NaN  0.0000
+18                    leaf area with MAT (+ wet, - dry)           Asia-Temperate  13106     137.0  0.0006 -0.0057  0.0072   0.1833  0.8545                     NaN  1.0000
+19                    leaf area with MAT (+ wet, - dry)            Asia-Tropical   6360     143.0 -0.0035 -0.0120  0.0048  -0.8241  0.4099                     NaN  1.0000
+20                    leaf area with MAT (+ wet, - dry)              Australasia    222      14.0  0.0043 -0.0402  0.0575   0.1750  0.8611                     NaN  1.0000
+21                    leaf area with MAT (+ wet, - dry)                   Europe    737      52.0 -0.0034 -0.0256  0.0242  -0.2587  0.7958                     NaN  1.0000
+22                    leaf area with MAT (+ wet, - dry)         Northern America   6683     122.0  0.0025 -0.0069  0.0146   0.4624  0.6438                     NaN  1.0000
+23                    leaf area with MAT (+ wet, - dry)         Southern America  10453     147.0 -0.0085 -0.0358  0.0184  -0.6085  0.5429                     NaN  1.0000
+24                    leaf area with MAT (+ wet, - dry)  wet ranges (> 1,500 mm)  15453     179.0  0.0142  0.0047  0.0240   2.9123  0.0036                     NaN     NaN
+25                    leaf area with MAT (+ wet, - dry)    dry ranges (< 600 mm)   9778     132.0 -0.0022 -0.0105  0.0095  -0.4302  0.6670                     NaN     NaN
+26                     acuminate apex with rainfall (+)                    world  19725     191.0  0.4387  0.3733  0.5151  12.4013  0.0000                     NaN     NaN
+27                     acuminate apex with rainfall (+)                   Africa   5061     115.0  0.6996  0.5847  0.8143  11.8087  0.0000                     NaN  0.0000
+28                     acuminate apex with rainfall (+)           Asia-Temperate   3597     103.0  0.1704 -0.0543  0.3798   1.4459  0.1482                     NaN  1.0000
+29                     acuminate apex with rainfall (+)            Asia-Tropical   3020     112.0  0.4107  0.2288  0.6057   4.2173  0.0000                     NaN  0.0008
+30                     acuminate apex with rainfall (+)              Australasia    104       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+31                     acuminate apex with rainfall (+)                   Europe     84       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+32                     acuminate apex with rainfall (+)         Northern America   1513      79.0  0.5216  0.3996  0.6546   8.3355  0.0000                     NaN  0.0000
+33                     acuminate apex with rainfall (+)         Southern America   6260     114.0  0.7758  0.5580  0.9526   7.4305  0.0000                     NaN  0.0000
+34                       compound with MAT (+), curated                    world   8411     127.0  0.0060 -0.0008  0.0116   1.7629  0.0779                     NaN     NaN
+35                       compound with MAT (+), curated                   Africa    110       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+36                       compound with MAT (+), curated           Asia-Temperate     63       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+37                       compound with MAT (+), curated            Asia-Tropical    558      61.0 -0.0175 -0.0272 -0.0042  -2.9703  0.0030                     NaN  0.0893
+38                       compound with MAT (+), curated              Australasia   7415      99.0  0.0091  0.0012  0.0166   2.2755  0.0229                     NaN  0.6634
+39                       compound with MAT (+), curated                   Europe     71       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+40                       compound with MAT (+), curated         Northern America     55       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+41                       compound with MAT (+), curated         Southern America    114       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+42                   compound with dryness (+), curated                    world   8411     127.0 -0.2941 -0.5522 -0.0239  -2.0336  0.0420                     NaN     NaN
+43                   compound with dryness (+), curated                   Africa    110       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+44                   compound with dryness (+), curated           Asia-Temperate     63       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+45                   compound with dryness (+), curated            Asia-Tropical    558      61.0 -0.1759 -0.3522  0.0403  -1.7791  0.0752                     NaN  1.0000
+46                   compound with dryness (+), curated              Australasia   7415      99.0 -0.2965 -0.5556 -0.0323  -2.2362  0.0253                     NaN  0.7095
+47                   compound with dryness (+), curated                   Europe     71       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+48                   compound with dryness (+), curated         Northern America     55       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+49                   compound with dryness (+), curated         Southern America    114       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+50                         compound with MAT (+), flora                    world  10030     117.0 -0.0055 -0.0125 -0.0022  -2.0236  0.0430                     NaN     NaN
+51                         compound with MAT (+), flora                   Africa   2826      79.0 -0.0029 -0.0119  0.0094  -0.5881  0.5565                     NaN  1.0000
+52                         compound with MAT (+), flora           Asia-Temperate   1107      34.0 -0.0075 -0.0140  0.0005  -1.8255  0.0679                     NaN  1.0000
+53                         compound with MAT (+), flora            Asia-Tropical   1103      33.0 -0.0063 -0.0192  0.0015  -1.2010  0.2297                     NaN  1.0000
+54                         compound with MAT (+), flora              Australasia    146       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+55                         compound with MAT (+), flora                   Europe     74       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+56                         compound with MAT (+), flora         Northern America    866      41.0  0.0003 -0.0070  0.0095   0.0776  0.9381                     NaN  1.0000
+57                         compound with MAT (+), flora         Southern America   3855      49.0 -0.0013 -0.0078  0.0042  -0.4537  0.6500                     NaN  1.0000
+58                               hairy with dryness (+)                    world  41922     218.0  0.1563  0.0859  0.2228   4.3882  0.0000                     NaN     NaN
+59                               hairy with dryness (+)                   Africa  10254     138.0  0.1938  0.0887  0.2782   3.8845  0.0001                     NaN  0.0033
+60                               hairy with dryness (+)           Asia-Temperate   8381     121.0  0.0506 -0.0566  0.1770   0.8098  0.4180                     NaN  1.0000
+61                               hairy with dryness (+)            Asia-Tropical   4537     121.0  0.0893 -0.1132  0.2367   1.0176  0.3089                     NaN  1.0000
+62                               hairy with dryness (+)              Australasia    106       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+63                               hairy with dryness (+)                   Europe    732      45.0 -0.2211 -0.4596  0.1697  -1.3682  0.1712                     NaN  1.0000
+64                               hairy with dryness (+)         Northern America   6252     113.0  0.2293  0.1523  0.3309   5.0618  0.0000                     NaN  0.0000
+65                               hairy with dryness (+)         Southern America  11475     134.0  0.0658 -0.0683  0.1892   1.0187  0.3083                     NaN  1.0000
+66                            leathery with dryness (+)                    world  19507     184.0  0.1720  0.0343  0.3210   2.3396  0.0193                     NaN     NaN
+67                            leathery with dryness (+)                   Africa   3570     106.0  0.0447 -0.0816  0.1850   0.6440  0.5196                     NaN  1.0000
+68                            leathery with dryness (+)           Asia-Temperate   3625     102.0  0.1474 -0.1040  0.3833   1.1702  0.2419                     NaN  1.0000
+69                            leathery with dryness (+)            Asia-Tropical   3069     106.0 -0.1649 -0.5782  0.1860  -0.8303  0.4064                     NaN  1.0000
+70                            leathery with dryness (+)              Australasia    114       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+71                            leathery with dryness (+)                   Europe     46       NaN     NaN     NaN     NaN      NaN     NaN  fewer than 200 species     NaN
+72                            leathery with dryness (+)         Northern America   1156      64.0  0.4314  0.2567  0.5938   5.1069  0.0000                     NaN  0.0000
+73                            leathery with dryness (+)         Southern America   7819     121.0  0.4073  0.0406  0.8070   1.8881  0.0590                     NaN  1.0000
+74  untoothed with MAT, photograph head, no flora value                    world  42112     246.0  0.0022 -0.0004  0.0055   1.4609  0.1440                     NaN     NaN
+75  untoothed with MAT, photograph head, no flora value                   Africa   9130     141.0  0.0067  0.0018  0.0109   2.8912  0.0038                     NaN     NaN
+76  untoothed with MAT, photograph head, no flora value           Asia-Temperate   2388     106.0  0.0018 -0.0013  0.0052   1.0729  0.2833                     NaN     NaN
+77  untoothed with MAT, photograph head, no flora value            Asia-Tropical   5257     145.0  0.0019 -0.0021  0.0071   0.7996  0.4239                     NaN     NaN
+78  untoothed with MAT, photograph head, no flora value              Australasia   8359     103.0 -0.0003 -0.0053  0.0036  -0.1239  0.9014                     NaN     NaN
+79  untoothed with MAT, photograph head, no flora value                   Europe   1048      39.0 -0.0046 -0.0144  0.0046  -0.9650  0.3346                     NaN     NaN
+80  untoothed with MAT, photograph head, no flora value         Northern America   3334     107.0 -0.0088 -0.0188  0.0032  -1.5408  0.1234                     NaN     NaN
+81  untoothed with MAT, photograph head, no flora value         Southern America  12471     159.0  0.0026 -0.0015  0.0081   1.0600  0.2892                     NaN     NaN

@@ -1,0 +1,56 @@
+tables/cov_climate.tsv: 9 rows, 72 numbers, 18 moved, 0 by more than 5%
+tables/cov_completeness_region.tsv: paired 51 of 51/51 rows by text columns
+tables/cov_completeness_region.tsv: 51 rows, 306 numbers, 39 moved, 0 by more than 5%
+tables/cov_continent.tsv: 9 rows, 27 numbers, 0 moved, 0 by more than 5%
+tables/cov_country.tsv: 368 rows, 1104 numbers, 0 moved, 0 by more than 5%
+tables/cov_family.tsv: 457 rows, 3600 numbers, 414 moved, 0 by more than 5%
+tables/cov_lifeform.tsv: 11 rows, 88 numbers, 22 moved, 0 by more than 5%
+tables/cov_organ_by_flora.tsv: 40 rows, 480 numbers, 51 moved, 1 by more than 5%
+tables/cov_organs.tsv: 12 rows, 60 numbers, 34 moved, 0 by more than 5%
+tables/cov_range_size.tsv: 5 rows, 40 numbers, 10 moved, 0 by more than 5%
+tables/cross_by_mark.tsv: 42 rows, 168 numbers, 59 moved, 4 by more than 5%
+tables/cross_cat.tsv: paired 30 of 32/32 rows by text columns
+tables/cross_cat.tsv: 30 rows, 240 numbers, 56 moved, 6 by more than 5%
+tables/cross_generic.tsv: paired 68 of 68/68 rows by text columns
+tables/cross_generic.tsv: 68 rows, 272 numbers, 119 moved, 1 by more than 5%
+tables/cross_num.tsv: 28 rows, 336 numbers, 0 moved, 0 by more than 5%
+tables/cross_pairs.tsv: 261 rows, 1044 numbers, 0 moved, 0 by more than 5%
+tables/desc_by_flora.tsv: 40 rows, 280 numbers, 88 moved, 0 by more than 5%
+tables/desc_by_language.tsv: 4 rows, 28 numbers, 10 moved, 0 by more than 5%
+tables/dis_by_family.tsv: shape (148, 6) -> (149, 6)
+tables/dis_by_family.tsv: paired 148 of 148/149 rows by text columns
+tables/dis_by_family.tsv: 148 rows, 740 numbers, 51 moved, 3 by more than 5%
+tables/dis_by_flora.tsv: 31 rows, 155 numbers, 44 moved, 0 by more than 5%
+tables/dis_by_frequency.tsv: 6 rows, 30 numbers, 7 moved, 0 by more than 5%
+tables/dis_by_language.tsv: 5 rows, 25 numbers, 6 moved, 0 by more than 5%
+tables/dis_by_mark.tsv: 4 rows, 20 numbers, 10 moved, 0 by more than 5%
+tables/dis_by_mark_ref.tsv: 11 rows, 55 numbers, 15 moved, 0 by more than 5%
+tables/dis_by_mark_ref_trait.tsv: shape (49, 8) -> (50, 8)
+tables/dis_by_mark_ref_trait.tsv: paired 49 of 49/50 rows by text columns
+tables/dis_by_mark_ref_trait.tsv: 49 rows, 245 numbers, 10 moved, 6 by more than 5%
+tables/dis_by_multi.tsv: 2 rows, 12 numbers, 4 moved, 0 by more than 5%
+tables/dis_by_multi_ref_trait.tsv: 33 rows, 198 numbers, 5 moved, 5 by more than 5%
+tables/dis_by_pattern.tsv: 4 rows, 20 numbers, 8 moved, 0 by more than 5%
+tables/dis_by_status.tsv: 2 rows, 10 numbers, 6 moved, 0 by more than 5%
+tables/dis_by_trait.tsv: 21 rows, 84 numbers, 4 moved, 2 by more than 5%
+tables/dis_classes.tsv: 116 rows, 232 numbers, 7 moved, 4 by more than 5%
+tables/dis_groups.tsv: 8 rows, 24 numbers, 4 moved, 0 by more than 5%
+tables/dis_height_boundary.tsv: 4 rows, 44 numbers, 0 moved, 0 by more than 5%
+tables/dis_mark.tsv: 2 rows, 8 numbers, 5 moved, 0 by more than 5%
+tables/dis_mark_sizes.tsv: 43 rows, 258 numbers, 0 moved, 0 by more than 5%
+tables/onto_absent.tsv: 40 rows, 40 numbers, 0 moved, 0 by more than 5%
+tables/onto_queries.tsv: paired 18 of 23/23 rows by text columns
+tables/onto_queries.tsv: 18 rows, 17 numbers, 2 moved, 0 by more than 5%
+tables/onto_recall.tsv: paired 2 of 8/8 rows by text columns
+tables/onto_recall.tsv: 2 rows, 16 numbers, 0 moved, 0 by more than 5%
+tables/pending_curve.tsv: 12 rows, 72 numbers, 57 moved, 0 by more than 5%
+tables/pending_reasons.tsv: shape (25, 3) -> (27, 3)
+tables/pending_reasons.tsv: paired 25 of 25/27 rows by text columns
+tables/pending_reasons.tsv: 25 rows, 50 numbers, 27 moved, 5 by more than 5%
+tables/pending_top_terms.tsv: paired 190 of 200/200 rows by text columns
+tables/pending_top_terms.tsv: 190 rows, 380 numbers, 23 moved, 1 by more than 5%
+tables/ranges_inside.tsv: 66 rows, 1572 numbers, 0 moved, 0 by more than 5%
+tables/ranges_width.tsv: 6 rows, 36 numbers, 0 moved, 0 by more than 5%
+tmp/subclass.tsv: shape (38346, 2) -> (38409, 2)
+tmp/subclass.tsv: paired 38343 of 38346/38409 rows by text columns
+tmp/subclass.tsv: 0 rows, 0 numbers, 0 moved, 0 by more than 5%

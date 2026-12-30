@@ -1,0 +1,4 @@
+weighting	birds	units	top_share	interval	lo	hi
+units equal (main model)	64	24428	0.469	3.057	1.616	4.499
+bird species equal	64	24428	0.469	2.733	0.089	5.377
+units equal, without Archilochus colubris	63	12965	0.124	3.572	1.351	5.794

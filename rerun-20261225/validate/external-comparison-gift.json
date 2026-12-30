@@ -1,0 +1,210 @@
+{
+ "growth form | GIFT, all sources": {
+  "n": 41884,
+  "precision": 0.8000435078188067,
+  "recall": 0.9239591349424451,
+  "f1": 0.8467076399277514,
+  "classes": {
+   "herb": {
+    "precision": 0.9390351429651089,
+    "recall": 0.9508322173330782,
+    "f1": 0.9448968598498052,
+    "reference": 15681
+   },
+   "shrub": {
+    "precision": 0.5572159319501121,
+    "recall": 0.9258905548658198,
+    "f1": 0.69573017581629,
+    "reference": 10471
+   },
+   "tree": {
+    "precision": 0.9038794485411991,
+    "recall": 0.8951546326284372,
+    "f1": 0.8994958841171591,
+    "reference": 15747
+   }
+  }
+ },
+ "growth form | GIFT, sources not among ours": {
+  "n": 32149,
+  "precision": 0.7858679201795633,
+  "recall": 0.9073112725020523,
+  "f1": 0.829626174380302,
+  "classes": {
+   "herb": {
+    "precision": 0.9293825113966018,
+    "recall": 0.9404512287176047,
+    "f1": 0.9348841087210272,
+    "reference": 11923
+   },
+   "shrub": {
+    "precision": 0.531402676485166,
+    "recall": 0.9139064783244033,
+    "f1": 0.6720394000447728,
+    "reference": 8212
+   },
+   "tree": {
+    "precision": 0.8968185726569218,
+    "recall": 0.8675761104641491,
+    "f1": 0.8819550143751057,
+    "reference": 12022
+   }
+  }
+ },
+ "epiphyte | GIFT, all sources": {
+  "n": 3288,
+  "precision": 0.8179383560063674,
+  "recall": 0.8693968607272374,
+  "f1": 0.8400171324037574,
+  "classes": {
+   "epiphytic": {
+    "precision": 0.819362950544845,
+    "recall": 0.9721531576330183,
+    "f1": 0.8892426654537186,
+    "reference": 2011
+   },
+   "terrestrial": {
+    "precision": 0.8165137614678899,
+    "recall": 0.7666405638214565,
+    "f1": 0.7907915993537963,
+    "reference": 1277
+   }
+  }
+ },
+ "epiphyte | GIFT, sources not among ours": {
+  "n": 3253,
+  "precision": 0.8182942883738964,
+  "recall": 0.8706435297985149,
+  "f1": 0.8409764019044581,
+  "classes": {
+   "epiphytic": {
+    "precision": 0.8213073005093379,
+    "recall": 0.9718734304369664,
+    "f1": 0.8902691511387163,
+    "reference": 1991
+   },
+   "terrestrial": {
+    "precision": 0.815281276238455,
+    "recall": 0.7694136291600634,
+    "f1": 0.7916836526701998,
+    "reference": 1262
+   }
+  }
+ },
+ "climber | GIFT, all sources": {
+  "n": 43836,
+  "precision": 0.8643255644834628,
+  "recall": 0.9264387790415363,
+  "f1": 0.8920162296894953,
+  "classes": {
+   "climber": {
+    "precision": 0.7417987467747881,
+    "recall": 0.8885209713024282,
+    "f1": 0.8085576536761752,
+    "reference": 4530
+   },
+   "self-supporting": {
+    "precision": 0.9868523821921374,
+    "recall": 0.9643565867806442,
+    "f1": 0.9754748057028154,
+    "reference": 39306
+   }
+  }
+ },
+ "climber | GIFT, sources not among ours": {
+  "n": 31379,
+  "precision": 0.8785380363420572,
+  "recall": 0.9199281262361267,
+  "f1": 0.8976739144446824,
+  "classes": {
+   "climber": {
+    "precision": 0.7745190051618959,
+    "recall": 0.8746687864334923,
+    "f1": 0.8215530114484818,
+    "reference": 3774
+   },
+   "self-supporting": {
+    "precision": 0.9825570675222185,
+    "recall": 0.965187466038761,
+    "f1": 0.9737948174408829,
+    "reference": 27605
+   }
+  }
+ },
+ "life cycle | GIFT, all sources": {
+  "n": 17612,
+  "precision": 0.9011694282289029,
+  "recall": 0.9490487877415377,
+  "f1": 0.9243616813354671,
+  "classes": {
+   "annual": {
+    "precision": 0.8554793096277813,
+    "recall": 0.9232495511669659,
+    "f1": 0.8880733944954129,
+    "reference": 4456
+   },
+   "perennial": {
+    "precision": 0.9468595468300244,
+    "recall": 0.9748480243161094,
+    "f1": 0.9606499681755214,
+    "reference": 13160
+   }
+  }
+ },
+ "life cycle | GIFT, sources not among ours": {
+  "n": 11971,
+  "precision": 0.892847987153844,
+  "recall": 0.9371792626071691,
+  "f1": 0.914381559113165,
+  "classes": {
+   "annual": {
+    "precision": 0.8441558441558441,
+    "recall": 0.9051724137931034,
+    "f1": 0.8735999999999999,
+    "reference": 3016
+   },
+   "perennial": {
+    "precision": 0.9415401301518438,
+    "recall": 0.9691861114212348,
+    "f1": 0.9551631182263299,
+    "reference": 8957
+   }
+  }
+ },
+ "height | GIFT, all sources": {
+  "n": 22766,
+  "nmae_log": 0.028985038214316777,
+  "median_factor": 1.1667237656646496,
+  "spearman": 0.947677685984303
+ },
+ "height | GIFT, sources not among ours": {
+  "n": 16278,
+  "nmae_log": 0.03508284927765236,
+  "median_factor": 1.200134707728233,
+  "spearman": 0.941494022449978
+ },
+ "leaf_length | GIFT, all sources": {
+  "n": 9823,
+  "nmae_log": 0.04694557190589516,
+  "median_factor": 1.5001036049309355,
+  "spearman": 0.8369066756977106
+ },
+ "leaf_length | GIFT, sources not among ours": {
+  "n": 1905,
+  "nmae_log": 0.06968991846214831,
+  "median_factor": 1.791362987015732,
+  "spearman": 0.7564572004574979
+ },
+ "leaf_width | GIFT, all sources": {
+  "n": 8941,
+  "nmae_log": 0.05666209640397918,
+  "median_factor": 1.4654015537905514,
+  "spearman": 0.9054088888357141
+ },
+ "leaf_width | GIFT, sources not among ours": {
+  "n": 1545,
+  "nmae_log": 0.07306600122700777,
+  "median_factor": 1.677108899041891,
+  "spearman": 0.8889237975131175
+ }
+}

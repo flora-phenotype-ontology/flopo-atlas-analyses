@@ -1,0 +1,69 @@
+/mnt/data1/leechuck/paper-f/sort/b1_species.py:15: RuntimeWarning: Mean of empty slice
+  T = np.load('/mnt/data1/leechuck/paper-e/sens/data/cru2_tmp.npy'); Pr = np.load('/mnt/data1/leechuck/paper-e/sens/data/cru2_pre.npy'); ct = np.nanmean(T[12:372].reshape(30, 12, 90, 180), 0); cp = np.nanmean(Pr[12:372].reshape(30, 12, 90, 180), 0)
+rows 1095953 species-cells 108049 species 16207 cells 790 zero share 0.082 {'perennial herb': 50867, 'woody': 24504, 'unknown': 20499, 'annual': 12179} sd D 3.53
+0  Z1  sc+cyr  y       D x aT  0.0048  0.0033  0.0063  6.1546  1095953  16207  790
+1  Z1  sc+cyr  y  rangeP x aP -0.1876 -0.3226 -0.0526 -2.7232  1095953  16207  790
+0  Z1 joint with following year  sc+cyr  y       D x aT  0.0046  0.0030  0.0062  5.6164  988077  16207  790
+1  Z1 joint with following year  sc+cyr  y  D x aT next  0.0009 -0.0008  0.0026  1.0815  988077  16207  790
+0  Z1 NAm  sc+cyr  y  D x aT  0.0016 -0.0004  0.0035  1.5607  569558  7125  335
+0  Z1 Eur  sc+cyr  y  D x aT  0.0095  0.0068  0.0122  6.9554  321157  2942  256
+0  Z1 rest  sc+cyr  y  D x aT  0.0106  0.0064  0.0148  4.945  205238  8239  199
+0  Z4 other photographs  sc+cyr  yo  D x aT  0.0023  0.0006  0.004  2.6519  1095953  16207  790
+0  Z4 flowering photographs  sc+cyr  yf  D x aT  0.0045  0.003  0.0059  5.9287  1095953  16207  790
+0  Z4 flowering share as covariate  sc+cyr  y           D x aT  0.0048  0.0033  0.0064  6.1914  1095953  16207  790
+1  Z4 flowering share as covariate  sc+cyr  y  flowering share  0.0570  0.0206  0.0933  3.0722  1095953  16207  790
+0  Z3 form residual  sc+cyr  y              D x aT  0.0048  0.0032  0.0063  6.0731  899957  9553  787
+1  Z3 form residual  sc+cyr  y  form residual x aT -0.0009 -0.0018 -0.0001 -2.1370  899957  9553  787
+0  Z2 by life span  sc+cyr  y          D x aT annual  0.0041  0.0006  0.0075  2.2827  883486  11756  790
+1  Z2 by life span  sc+cyr  y  D x aT perennial herb  0.0064  0.0047  0.0081  7.4564  883486  11756  790
+2  Z2 by life span  sc+cyr  y           D x aT woody  0.0029 -0.0002  0.0059  1.8542  883486  11756  790
+3  Z2 by life span  sc+cyr  y            annual x aT  0.0007 -0.0193  0.0207  0.0691  883486  11756  790
+4  Z2 by life span  sc+cyr  y             woody x aT  0.0188  0.0037  0.0338  2.4483  883486  11756  790
+0  Z2 difference annual minus woody  sc+cyr  y                   D x aT  0.0029 -0.0002  0.0059  1.8542  883486  11756  790
+1  Z2 difference annual minus woody  sc+cyr  y          D x aT x annual  0.0012 -0.0037  0.0060  0.4709  883486  11756  790
+2  Z2 difference annual minus woody  sc+cyr  y  D x aT x perennial herb  0.0035  0.0003  0.0067  2.1228  883486  11756  790
+3  Z2 difference annual minus woody  sc+cyr  y              annual x aT  0.0007 -0.0193  0.0207  0.0691  883486  11756  790
+4  Z2 difference annual minus woody  sc+cyr  y               woody x aT  0.0188  0.0037  0.0338  2.4483  883486  11756  790
+0  Z2 NAm  sc+cyr  y          D x aT annual  0.0010 -0.0036  0.0057  0.4363  456857  5232  335
+1  Z2 NAm  sc+cyr  y  D x aT perennial herb  0.0026  0.0003  0.0048  2.2645  456857  5232  335
+2  Z2 NAm  sc+cyr  y           D x aT woody  0.0008 -0.0030  0.0046  0.4246  456857  5232  335
+0  Z2 Eur  sc+cyr  y          D x aT annual  0.0062  0.0013  0.0112  2.4590  275269  2338  256
+1  Z2 Eur  sc+cyr  y  D x aT perennial herb  0.0126  0.0096  0.0156  8.2199  275269  2338  256
+2  Z2 Eur  sc+cyr  y           D x aT woody  0.0069  0.0015  0.0123  2.4935  275269  2338  256
+0  Z2 rest  sc+cyr  y          D x aT annual  0.0107  0.0042  0.0172  3.2385  151360  5914  199
+1  Z2 rest  sc+cyr  y  D x aT perennial herb  0.0107  0.0059  0.0154  4.3994  151360  5914  199
+2  Z2 rest  sc+cyr  y           D x aT woody  0.0082  0.0011  0.0153  2.2698  151360  5914  199
+{'test': 'Z1 years shuffled within cells, 10 draws: mean z, sd, max |z|', 'model': 'sc+cyr', 'term': 'D x aT', 'est': np.float64(0.04693829884134165), 'lo': np.float64(0.6004406013392309), 'hi': np.float64(1.1355462790507609)}
+0  Z1  sc+cyr+sy  y       D x aT  0.0037  0.0018  0.0057  3.7423  1095953  16207  790
+1  Z1  sc+cyr+sy  y  rangeP x aP -0.1147 -0.2255 -0.0038 -2.0277  1095953  16207  790
+0  Z1 joint with following year  sc+cyr+sy  y       D x aT  0.0043  0.0023  0.0064  4.1170  988077  16207  790
+1  Z1 joint with following year  sc+cyr+sy  y  D x aT next -0.0012 -0.0032  0.0008 -1.1533  988077  16207  790
+0  Z1 NAm  sc+cyr+sy  y  D x aT  0.0036  0.0008  0.0063  2.5495  569558  7125  335
+0  Z1 Eur  sc+cyr+sy  y  D x aT  0.0048  0.0001  0.0095  1.9984  321157  2942  256
+0  Z1 rest  sc+cyr+sy  y  D x aT  0.0097  0.0047  0.0147  3.8201  205238  8239  199
+0  Z4 other photographs  sc+cyr+sy  yo  D x aT  0.0015 -0.0005  0.0036  1.5035  1095953  16207  790
+0  Z4 flowering photographs  sc+cyr+sy  yf  D x aT  0.0043  0.0026  0.0059  4.9557  1095953  16207  790
+0  Z4 flowering share as covariate  sc+cyr+sy  y           D x aT  0.0037  0.0018  0.0057  3.7464  1095953  16207  790
+1  Z4 flowering share as covariate  sc+cyr+sy  y  flowering share  0.0647  0.0272  0.1022  3.3846  1095953  16207  790
+0  Z3 form residual  sc+cyr+sy  y              D x aT  0.0033  0.0014  0.0053  3.3331  899957  9553  787
+1  Z3 form residual  sc+cyr+sy  y  form residual x aT -0.0014 -0.0026 -0.0003 -2.4131  899957  9553  787
+0  Z2 by life span  sc+cyr+sy  y          D x aT annual  0.0042  0.0011  0.0073  2.6399  883486  11756  790
+1  Z2 by life span  sc+cyr+sy  y  D x aT perennial herb  0.0054  0.0033  0.0075  5.0004  883486  11756  790
+2  Z2 by life span  sc+cyr+sy  y           D x aT woody  0.0059  0.0028  0.0090  3.7762  883486  11756  790
+3  Z2 by life span  sc+cyr+sy  y            annual x aT -0.0321 -0.0510 -0.0132 -3.3233  883486  11756  790
+4  Z2 by life span  sc+cyr+sy  y             woody x aT -0.0017 -0.0183  0.0149 -0.2021  883486  11756  790
+0  Z2 difference annual minus woody  sc+cyr+sy  y                   D x aT  0.0059  0.0028  0.0090  3.7762  883486  11756  790
+1  Z2 difference annual minus woody  sc+cyr+sy  y          D x aT x annual -0.0017 -0.0054  0.0019 -0.9235  883486  11756  790
+2  Z2 difference annual minus woody  sc+cyr+sy  y  D x aT x perennial herb -0.0005 -0.0035  0.0024 -0.3604  883486  11756  790
+3  Z2 difference annual minus woody  sc+cyr+sy  y              annual x aT -0.0321 -0.0510 -0.0132 -3.3233  883486  11756  790
+4  Z2 difference annual minus woody  sc+cyr+sy  y               woody x aT -0.0017 -0.0183  0.0149 -0.2021  883486  11756  790
+0  Z2 NAm  sc+cyr+sy  y          D x aT annual  0.0003 -0.0040  0.0045  0.1308  456857  5232  335
+1  Z2 NAm  sc+cyr+sy  y  D x aT perennial herb  0.0046  0.0014  0.0077  2.8618  456857  5232  335
+2  Z2 NAm  sc+cyr+sy  y           D x aT woody  0.0086  0.0044  0.0127  4.0420  456857  5232  335
+0  Z2 Eur  sc+cyr+sy  y          D x aT annual  0.0068 -0.0003  0.0139  1.8680  275269  2338  256
+1  Z2 Eur  sc+cyr+sy  y  D x aT perennial herb  0.0051  0.0001  0.0102  1.9809  275269  2338  256
+2  Z2 Eur  sc+cyr+sy  y           D x aT woody -0.0058 -0.0134  0.0019 -1.4826  275269  2338  256
+0  Z2 rest  sc+cyr+sy  y          D x aT annual  0.0093  0.0011  0.0175  2.2200  151360  5914  199
+1  Z2 rest  sc+cyr+sy  y  D x aT perennial herb  0.0105  0.0045  0.0164  3.4487  151360  5914  199
+2  Z2 rest  sc+cyr+sy  y           D x aT woody  0.0024 -0.0058  0.0106  0.5699  151360  5914  199
+{'test': 'Z1 years shuffled within cells, 10 draws: mean z, sd, max |z|', 'model': 'sc+cyr+sy', 'term': 'D x aT', 'est': np.float64(-0.10699295391754426), 'lo': np.float64(1.0298911193085085), 'hi': np.float64(1.8722271277186704)}

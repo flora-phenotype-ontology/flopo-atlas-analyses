@@ -1,0 +1,24 @@
+master.parquet complete ph_cols: 131200 species
+Overlap S & complete ph_cols: 50760 species
+r(fti_ph12, Th) = 0.4351, r(fti, Th) = 0.4892, r(fti_ph12, fti) = 0.3979
+ALL photographed species (n=130175): r(fti_ph12_all, mat) = 0.4227
+  fti       : within-fam R2(Th)=0.1314, R2(sources)=0.1815, max|src shift|=2.619 C
+  fti_ph12  : within-fam R2(Th)=0.1235, R2(sources)=0.0359, max|src shift|=1.495 C
+
+=== SAME SPECIES (photographed flora species, n_sp_in_J=50760) ===
+  fti        ALL (n=184): grown_only=0.1458, recorded=0.2289, native=0.2013, gap=+0.0830, ratio=0.637
+    MAT<15   (n= 89): grown_only=0.0984, recorded=0.0744, native=0.0674, gap=-0.0240
+    MAT>=15  (n= 95): grown_only=0.1453, recorded=0.3057, native=0.2701, gap=+0.1605
+    ContFE   (n=184): grown_only=0.1200, recorded=0.1677, native=0.1114, gap=+0.0478
+  fti_ph12   ALL (n=184): grown_only=0.1062, recorded=0.1122, native=0.1258, gap=+0.0060, ratio=0.947
+    MAT<15   (n= 89): grown_only=0.0584, recorded=0.0701, native=0.0649, gap=+0.0117
+    MAT>=15  (n= 95): grown_only=0.1165, recorded=0.1068, native=0.1872, gap=-0.0097
+    ContFE   (n=184): grown_only=0.0811, recorded=0.0897, native=0.0910, gap=+0.0087
+
+=== FIG 3a ON SAME SPECIES ===
+  fti        (n=260): native=0.1980, introduced=0.1711, ratio=0.864
+  fti_ph12   (n=260): native=0.1213, introduced=0.0773, ratio=0.637
+
+=== FIG 4c STATUS CONTINUUM ON SAME SPECIES ===
+  fti        (n=62): {'grown_neither': np.float64(0.1152), 'wcvp_only': np.float64(0.1899), 'naturalised': np.float64(0.2153), 'invasive': np.float64(0.3077), 'native': np.float64(0.2154)}
+  fti_ph12   (n=62): {'grown_neither': np.float64(0.1033), 'wcvp_only': np.float64(0.1177), 'naturalised': np.float64(0.1247), 'invasive': np.float64(0.1079), 'native': np.float64(0.144)}

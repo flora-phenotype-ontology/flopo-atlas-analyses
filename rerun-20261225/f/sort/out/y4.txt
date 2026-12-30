@@ -1,0 +1,10 @@
+T all classes: classes 3409, r 0.145 (0.067 to 0.221), Spearman 0.093, same sign 0.546
+T classes with among-species |z| > 3: classes 781, r 0.216 (0.101 to 0.325), Spearman 0.257, same sign 0.617
+T both clear (|z_A| > 3, |z_b| > 2): classes 279, r 0.335 (0.149 to 0.507), Spearman 0.483, same sign 0.767
+T z against z: classes 3409, r 0.089 (0.053 to 0.126), Spearman 0.061, same sign 0.546
+T: classes responding to the year (BH 5%) 505 of 3409
+P all classes: classes 3409, r -0.002 (-0.075 to 0.073), Spearman -0.051, same sign 0.476
+P classes with among-species |z| > 3: classes 766, r 0.095 (-0.010 to 0.203), Spearman 0.011, same sign 0.465
+P both clear (|z_A| > 3, |z_b| > 2): classes 297, r 0.093 (-0.082 to 0.267), Spearman 0.079, same sign 0.495
+P z against z: classes 3409, r -0.008 (-0.045 to 0.027), Spearman -0.034, same sign 0.476
+P: classes responding to the year (BH 5%) 910 of 3409

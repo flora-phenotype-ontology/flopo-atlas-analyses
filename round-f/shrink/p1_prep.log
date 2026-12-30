@@ -1,0 +1,21 @@
+/mnt/data1/leechuck/paper-f/shrink/p1_prep.py:13: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  P['doy'] = pd.to_datetime(dict(year=P.year.where(P.dated, 2000), month=P.month.where(P.dated, 1), day=P.day.where(P.dated, 1)), errors='coerce').dt.dayofyear
+{'records': 2333375, 'dated': 1297219, 'dated_located': 579968, 'with_image': 2022112, 'with_detector': 1436750, 'with_aT6': 575571}
+              count         mean  ...          75%          max
+aT3        575571.0     0.267824  ...     0.665557     5.931111
+aT6        575571.0     0.275983  ...     0.645001     6.622222
+aT12       575571.0     0.274789  ...     0.606389     4.481944
+aT6_lead   575571.0     0.298421  ...     0.671108     5.740556
+aP6        575571.0    -0.032283  ...     0.113086     1.555498
+mat        575571.0    18.626457  ...    24.683054    30.234999
+annP       575571.0  1469.567816  ...  2018.693359  7733.926758
+w         2022112.0  1083.124806  ...  1333.000000  2000.000000
+h         2022112.0  1559.693809  ...  2000.000000  2000.000000
+det_fl    1436750.0     0.548207  ...     0.822800     0.999900
+
+[10 rows x 8 columns]
+                  n       w       h    year
+src                                        
+             311263     NaN     NaN  1940.0
+gbif-cache  1067071   832.0  1200.0  1968.0
+publisher    955041  1333.0  2000.0  1968.0

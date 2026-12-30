@@ -1,0 +1,21 @@
+trait	organ	qt	entity	quality	n_rec	freq	r_S	sG	sG_lo	sG_hi	sF	adjR2_genus	clim_g_lo	adjR2_family	clim_f_lo	bT_family	bP_family	list
+bin:PO:0000003:FLOPO:0987002	whole plant	other	whole plant	frutescent habit	52056	0.2755	0.5501	0.8394	0.7324	0.9611	0.4137	0.001434	0.0003693	0.00754	0.002963	0.01717	-0.08984	vegetative, top tenth of lineage signal
+size:PO:0000003:PATO:0000119	whole plant	size	whole plant	height	37660		0.7172	0.806	0.7326	0.9018	0.4802	0.009527	0.004782	0.05939	0.02897	0.0199	0.4839	vegetative, top tenth of lineage signal
+size:PO:0020039:PATO:0000921	leaf	size	leaf lamina	width	41378		0.8542	0.768	0.6375	0.8925	0.3888	0.01461	0.007484	0.04328	0.02435	0.001186	0.813	vegetative, top tenth of lineage signal
+bin:PO:0009047:PATO:0000402	stem	shape	stem	branched	20385	0.3562	0.3458	0.7389	0.5733	0.8954	0.4421	0.001592	0.0004414	0.009956	0.003336	0.01173	-0.5485	vegetative, top tenth of lineage signal
+bin:PO:0000003:PATO:0002352	whole plant	other	whole plant	herbaceous	52056	0.3293	0.4606	0.7257	0.6481	0.8164	0.387	-3.556e-06	-4.73e-05	0.00612	0.002026	-0.01053	-0.08373	vegetative, top tenth of lineage signal
+bin:PO:0009032:PATO:0000947	corolla	shape	petal	elliptic	24067	0.1379	0.269	0.2749	0.1522	0.4769	0.07257	0.0001407	-0.000103	0.0001972	-8.801e-05	-0.0004112	0.09187	reproductive, bottom tenth of lineage signal
+bin:PO:0009032:PATO:0000946	corolla	shape	petal	oblong	24067	0.2222	0.2853	0.2963	0.2198	0.3896	0.1151	-9.273e-05	-0.0001232	4.555e-05	-8.706e-05	0.002556	-0.009781	reproductive, bottom tenth of lineage signal
+bin:PO:0009031:PATO:0000453	calyx	surface	sepal	glabrous	11410	0.3593	0.3477	0.3083	0.1799	0.455	0.05871	0.001445	0.0004265	0.001393	0.0002623	-0.00787	0.2576	reproductive, bottom tenth of lineage signal
+bin:PO:0009059:PATO:0000453	corolla	surface	corolla	glabrous	7151	0.474	0.4013	0.309	0.08771	0.6499	0.09977	0.001041	-0.0002223	7.28e-05	-0.0003168	-0.0009592	0.1131	reproductive, bottom tenth of lineage signal
+bin:PO:0009032:FLOPO:0988000	corolla	colour	petal	pink	12802	0.1209	0.5181	0.3108	0.2265	0.4383	0.1438	-6.491e-05	-0.0002101	-3.943e-05	-0.0001671	-0.002529	0.01543	reproductive, bottom tenth of lineage signal
+size:PO:0020049:PATO:0000122	leaf	size	leaflet	length	9156		0.6955	0.71	0.5747	1.044	0.2571	0.0154	0.01021	0.1133	0.04125	0.0006722	1.339	conserved above the median AND top tenth of climate response
+size:PO:0020049:PATO:0000921	leaf	size	leaflet	width	7609		0.8407	0.6701	0.5751	0.867	0.192	0.005533	0.002433	0.09556	0.03181	0.008732	1.153	conserved above the median AND top tenth of climate response
+size:PO:0000003:PATO:0000119	whole plant	size	whole plant	height	37660		0.7172	0.806	0.7326	0.9018	0.4802	0.009527	0.004782	0.05939	0.02897	0.0199	0.4839	conserved above the median AND top tenth of climate response
+size:PO:0020039:PATO:0000921	leaf	size	leaf lamina	width	41378		0.8542	0.768	0.6375	0.8925	0.3888	0.01461	0.007484	0.04328	0.02435	0.001186	0.813	conserved above the median AND top tenth of climate response
+size:PO:0020039:PATO:0000122	leaf	size	leaf lamina	length	42507		0.7101	0.716	0.6352	0.8461	0.2997	0.01316	0.00785	0.03405	0.02341	0.002908	0.7482	conserved above the median AND top tenth of climate response
+bin:PO:0020049:PATO:0002228	leaf	shape	leaflet	acuminate	10516	0.2092	0.3225	0.549	0.437	0.9958	0.2011	0.003621	0.001088	0.02858	0.009356	0.002055	0.7325	conserved above the median AND top tenth of climate response
+size:PO:0025034:PATO:0000921	leaf	size	leaf	width	10413		0.7507	0.6664	0.542	0.7849	0.2512	0.007974	0.002807	0.02408	0.01061	0.001435	0.6519	conserved above the median AND top tenth of climate response
+size:PO:0025034:PATO:0000122	leaf	size	leaf	length	15576		0.7364	0.6726	0.5124	0.8661	0.3632	0.005341	0.001834	0.02107	0.007199	0.002049	0.5403	conserved above the median AND top tenth of climate response
+bin:PO:0000003:PATO:0104361	whole plant	other	whole plant	perennial life span	52056	0.2928	0.4843	0.6736	0.566	0.8261	0.3531	0.001574	0.0003676	0.01988	0.01095	-0.02802	0.1051	conserved above the median AND top tenth of climate response
+bin:PO:0000003:FLOPO:0987001	whole plant	other	whole plant	arborescent habit	52056	0.2357	0.767	0.716	0.6573	0.7909	0.3977	0.001147	0.0003825	0.01662	0.006245	0.01013	0.3147	conserved above the median AND top tenth of climate response

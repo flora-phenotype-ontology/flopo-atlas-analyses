@@ -1,0 +1,5 @@
+family and flora-source effects, converged 52942 False 5.988722211429338e-08 {'z_pn': (0.891, 0.79, 1.004), 'logmap': (0.291, 0.184, 0.461), 'mat': (1.054, 1.031, 1.078), 'lognveg': (4.269, 2.662, 6.846)}
+family effects, no flora-source effects 52942 True 9.094947017729282e-12 {'z_pn': (0.88, 0.783, 0.988), 'logmap': (0.276, 0.19, 0.399), 'mat': (1.059, 1.044, 1.074), 'lognveg': (4.292, 2.659, 6.927)}
+no family or source effects 62095 True 3.637978807091713e-12 {'z_pn': (0.963, 0.823, 1.129), 'logmap': (0.338, 0.238, 0.479), 'mat': (1.04, 1.024, 1.055), 'lognveg': (3.603, 2.232, 5.815)}
+family and flora-source effects, no climate 52963 False 5.975744028852832e-08 {'z_pn': (0.916, 0.795, 1.056)}
+family effects, no source effects, no climate 52963 True 3.410605131648481e-13 {'z_pn': (0.883, 0.765, 1.019)}

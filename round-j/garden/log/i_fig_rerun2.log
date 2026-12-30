@@ -1,0 +1,16 @@
+status	slope	lo_blocks	hi_blocks	lo_regions	hi_regions	regions	blocks
+Grown; alien record in neither source	0.1151	0.1012	0.1298	0.09884	0.1324	67	27
+Introduced (WCVP), not naturalised in GloNAF	0.1911	0.1426	0.2212	0.1655	0.2176	67	27
+Naturalised (GloNAF), not invasive	0.2212	0.1891	0.2572	0.1975	0.2468	67	27
+Invasive (GloNAF)	0.3125	0.2697	0.355	0.2808	0.3485	67	27
+Native species	0.2239	0.1931	0.2593	0.1998	0.2495	67	27
+
+step	slope	lo_blocks	hi_blocks	regions
+Grown only, drawn at random from the world grown pool	-1.554e-05			187
+Grown only, drawn by home temperature alone (within 2.5 °C class)	0.1056			187
+Grown only	0.1372	0.1228	0.1531	187
+All grown aliens	0.156	0.136	0.1765	187
+Recorded, if drawn among the grown by home temperature alone	0.1909			187
+Grown and recorded	0.2274	0.1845	0.267	187
+Native species	0.2121	0.1748	0.2504	187
+

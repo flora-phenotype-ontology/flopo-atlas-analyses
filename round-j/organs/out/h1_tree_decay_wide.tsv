@@ -1,0 +1,14 @@
+tree	age_My	vegetative	reproductive	diff_raw	diff_equal_type	lo	hi	traits
+genus tree (Zuntini 2024), pairs in different genera	0-15	0.399	0.352	-0.047	-0.027	-0.129	0.066	267
+genus tree (Zuntini 2024), pairs in different genera	15-30	0.327	0.310	-0.017	-0.011	-0.069	0.041	267
+genus tree (Zuntini 2024), pairs in different genera	30-50	0.261	0.255	-0.006	-0.008	-0.046	0.031	267
+genus tree (Zuntini 2024), pairs in different genera	50-80	0.171	0.175	0.004	0.002	-0.027	0.031	267
+genus tree (Zuntini 2024), pairs in different genera	80-110	0.091	0.113	0.021	0.021	-0.004	0.040	267
+genus tree (Zuntini 2024), pairs in different genera	>110	0.022	0.013	-0.009	-0.007	-0.014	-0.001	267
+species tree (Smith and Brown 2018)	0-2	0.549	0.591	0.042	0.045	-0.040	0.126	259
+species tree (Smith and Brown 2018)	2-5	0.510	0.543	0.034	0.030	-0.046	0.099	259
+species tree (Smith and Brown 2018)	5-10	0.439	0.455	0.016	0.002	-0.054	0.056	259
+species tree (Smith and Brown 2018)	10-20	0.363	0.365	0.003	0.002	-0.042	0.048	259
+species tree (Smith and Brown 2018)	20-40	0.249	0.252	0.003	0.006	-0.032	0.038	259
+species tree (Smith and Brown 2018)	40-80	0.152	0.135	-0.017	-0.021	-0.051	0.004	259
+species tree (Smith and Brown 2018)	>80	0.028	0.013	-0.014	-0.013	-0.019	-0.007	259

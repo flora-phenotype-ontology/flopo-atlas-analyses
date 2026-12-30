@@ -1,0 +1,3 @@
+units	n_units	species	reach_tropics	share_reach	untoothed_reach	untoothed_extratropical_only	n_extratropical_only
+southern extratropical	11	647	570	0.881	0.639	0.578	77
+northern extratropical	114	2394	1266	0.529	0.498	0.302	1128

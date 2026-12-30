@@ -1,0 +1,9 @@
+fig_fruit_data.tsv: 36 rows, 180 numbers, 0 moved, 0 by more than 5%
+r09_consumers.tsv: 8 rows, 24 numbers, 0 moved, 0 by more than 5%
+r09_season.tsv: 42 rows, 1466 numbers, 0 moved, 0 by more than 5%
+r09_trend.tsv: 5 rows, 55 numbers, 0 moved, 0 by more than 5%
+r09_who.tsv: 195 rows, 6076 numbers, 1131 moved, 159 by more than 5%
+   zero: herb (flora value) | interval | gap T_fl [0.0816, 1.54] -> [-0.000955, 1.45]
+   zero: DIFFERENCE woody minus herb (flora value) | gap | gap logn [-3.42, 0.0526] -> [-3.58, -0.109]
+   zero: perennial (flora value) | flowering onset | q10 yr [-0.76, 0.00196] -> [-0.764, -0.0013]
+sp_traits.tsv: rows cannot be paired

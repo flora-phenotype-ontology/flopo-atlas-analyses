@@ -1,0 +1,41 @@
+out/colour_bands.tsv: 84 rows, 252 numbers, 0 moved, 0 by more than 5%
+out/colour_models.tsv: 364 rows, 3640 numbers, 1619 moved, 115 by more than 5%
+out/colour_pairs.tsv: 52 rows, 624 numbers, 0 moved, 0 by more than 5%
+out/colour_pairs_posthoc.tsv: 72 rows, 912 numbers, 0 moved, 0 by more than 5%
+out/colour_perm.tsv: 11 rows, 77 numbers, 0 moved, 0 by more than 5%
+out/fig_spines_a.tsv: 9 rows, 45 numbers, 45 moved, 13 by more than 5%
+out/herb_checks.tsv: 14 rows, 126 numbers, 98 moved, 38 by more than 5%
+out/herb_country_cu_spiny.tsv: 365 rows, 7491 numbers, 0 moved, 0 by more than 5%
+out/herb_country_cw_spiny.tsv: 367 rows, 7527 numbers, 1330 moved, 518 by more than 5%
+out/herb_country_ph_spiny.tsv: 368 rows, 7532 numbers, 0 moved, 0 by more than 5%
+out/herb_country_summary.tsv: 27 rows, 87 numbers, 27 moved, 13 by more than 5%
+out/herb_extra.tsv: 87 rows, 870 numbers, 622 moved, 284 by more than 5%
+out/herb_models.tsv: 621 rows, 6210 numbers, 3584 moved, 964 by more than 5%
+out/herb_perm.tsv: 9 rows, 54 numbers, 18 moved, 8 by more than 5%
+out/herb_r4.tsv: 147 rows, 1470 numbers, 1356 moved, 524 by more than 5%
+out/herb_refit.tsv: 21 rows, 189 numbers, 188 moved, 63 by more than 5%
+out/herb_shares.tsv: 9 rows, 36 numbers, 36 moved, 8 by more than 5%
+out/herb_shares_continent.tsv: 8 rows, 40 numbers, 38 moved, 7 by more than 5%
+out/island.tsv: 210 rows, 2295 numbers, 947 moved, 301 by more than 5%
+   zero: H4 seed length | cu_seed_length | contisl | family diff [-0.107, -0.0003] -> [-0.11, 0.0024]
+out/island_accuracy.tsv: 26 rows, 156 numbers, 26 moved, 6 by more than 5%
+out/island_checks.tsv: 235 rows, 1871 numbers, 431 moved, 109 by more than 5%
+   zero: oceanic | cw_spiny | rainfall, temperature  [-0.0993, -0.0017] -> [-0.106, 0.002]
+   zero: oceanic | cw_spiny | rainfall, temperature, latitude  [-0.117, -0.0037] -> [-0.123, 0.0007]
+   zero: contisl | ph_spiny_hi | none  [-0.0227, -0.0003] -> [-0.0226, 0.0004]
+   zero: contisl | d3_spiny | rainfall, temperature  [0.0006, 0.0267] -> [-0.0008, 0.0292]
+   zero: contisl | d3_spiny | rainfall, temperature, latitude  [0.0004, 0.0281] -> [-0.0004, 0.0268]
+out/island_contisl_flora.tsv: 60 rows, 360 numbers, 130 moved, 62 by more than 5%
+   zero: oceanic | cw_spiny | rainfall, temperature, latitude  [-0.11, -0.0037] -> [-0.105, 0.0075]
+out/island_groups.tsv: shape (210, 14) -> (211, 14)
+out/island_groups.tsv: paired 210 of 210/211 rows by text columns
+out/island_groups.tsv: 210 rows, 2460 numbers, 954 moved, 436 by more than 5%
+   zero: Hawaii | ph_seed_length diff [-0.0037, 0.0709] -> [0.0014, 0.0698]
+   zero: Polynesia, Micronesia (east and north) | d3_spiny diff [-0.0744, 0.0019] -> [-0.0701, -0.0023]
+   zero: Atlantic (St Helena, Ascension, Tristan, Bermuda, Gulf of Guinea) | d3_spiny diff [-0.111, 0.005] -> [-0.112, -0.0002]
+   zero: Norfolk, Lord Howe, Kermadec, subantarctic | ph_seed_length diff [0.0008, 0.0822] -> [-0.0014, 0.0852]
+   zero: fragment: New Zealand | ph_fleshy diff [0.0018, 0.0408] -> [-0.0014, 0.0388]
+   zero: continental: Caribbean | ph_spiny_hi diff [-0.0316, -0.0006] -> [-0.0336, 0.002]
+   zero: post hoc: oceanic with giant tortoises or moa-nalo | ph_seed_length diff [-0.0021, 0.0463] -> [0.0008, 0.0511]
+   zero: Galapagos, Juan Fernandez, E Pacific | ph_spiny_hi OR [0, 0.19] -> [0.0076, 0.188]
+out/spiny_audit.tsv: 12 rows, 71 numbers, 53 moved, 17 by more than 5%

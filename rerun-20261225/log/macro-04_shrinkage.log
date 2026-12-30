@@ -1,0 +1,43 @@
+              trait    truth       prediction       n  slope_on_truth  sd_ratio  leak_lat10  leak_lo  leak_hi  leak_mat10  leak_logmap  mean_truth  mean_pred  sensitivity  specificity
+0            height    flora  photo BioCLIP 2   39557           0.760     0.831      -0.037   -0.043   -0.031       0.033        0.168       0.037      0.047          NaN          NaN
+1            height    flora     photo DINOv3   39557           0.743     0.817      -0.038   -0.043   -0.032       0.031        0.172       0.037      0.050          NaN          NaN
+2            height  curated  photo BioCLIP 2   50766           0.760     0.821      -0.040   -0.046   -0.034       0.029        0.291       0.140      0.117          NaN          NaN
+3            height  curated     photo DINOv3   50766           0.742     0.805      -0.042   -0.047   -0.036       0.034        0.286       0.140      0.119          NaN          NaN
+4         leaf_area    flora  photo BioCLIP 2   35837           0.702     0.786      -0.069   -0.081   -0.058       0.018        0.438      -3.147     -3.144          NaN          NaN
+5         leaf_area    flora     photo DINOv3   35837           0.693     0.777      -0.068   -0.078   -0.059       0.020        0.419      -3.147     -3.145          NaN          NaN
+6         leaf_area  curated  photo BioCLIP 2   18239           0.674     0.780      -0.063   -0.077   -0.051       0.081        0.336      -3.346     -3.512          NaN          NaN
+7         leaf_area  curated     photo DINOv3   18239           0.659     0.769      -0.064   -0.079   -0.053       0.089        0.314      -3.346     -3.501          NaN          NaN
+8       leaf_length    flora  photo BioCLIP 2   42675           0.644     0.748      -0.039   -0.046   -0.032       0.010        0.238      -1.233     -1.225          NaN          NaN
+9       leaf_length    flora     photo DINOv3   42675           0.633     0.736      -0.038   -0.044   -0.032       0.009        0.228      -1.233     -1.226          NaN          NaN
+10      leaf_length  curated  photo BioCLIP 2   18901           0.563     0.708      -0.038   -0.049   -0.028       0.031        0.268      -1.152     -1.330          NaN          NaN
+11      leaf_length  curated     photo DINOv3   18901           0.551     0.699      -0.038   -0.050   -0.029       0.035        0.249      -1.152     -1.324          NaN          NaN
+12      seed_length    flora  photo BioCLIP 2   13854           0.623     0.744      -0.050   -0.056   -0.044       0.071        0.095      -2.530     -2.521          NaN          NaN
+13      seed_length    flora     photo DINOv3   13854           0.607     0.732      -0.056   -0.062   -0.049       0.078        0.111      -2.530     -2.525          NaN          NaN
+14      seed_length  curated  photo BioCLIP 2   10343           0.463     0.678      -0.121   -0.132   -0.110       0.203        0.226      -2.440     -2.480          NaN          NaN
+15      seed_length  curated     photo DINOv3   10343           0.450     0.667      -0.128   -0.141   -0.117       0.218        0.225      -2.440     -2.481          NaN          NaN
+16     fruit_length    flora  photo BioCLIP 2   24480           0.589     0.703      -0.051   -0.058   -0.043       0.063        0.093      -2.001     -2.006          NaN          NaN
+17     fruit_length    flora     photo DINOv3   24480           0.569     0.689      -0.056   -0.064   -0.048       0.069        0.103      -2.001     -2.005          NaN          NaN
+18     fruit_length  curated  photo BioCLIP 2   12296           0.550     0.686      -0.064   -0.079   -0.046       0.114        0.139      -2.046     -2.029          NaN          NaN
+19     fruit_length  curated     photo DINOv3   12296           0.512     0.663      -0.074   -0.092   -0.054       0.130        0.153      -2.046     -2.028          NaN          NaN
+20  flower_diameter    flora  photo BioCLIP 2    6230           0.463     0.597       0.001   -0.007    0.010       0.019       -0.070      -1.930     -1.942          NaN          NaN
+21  flower_diameter    flora     photo DINOv3    6230           0.453     0.593       0.002   -0.007    0.011       0.014       -0.067      -1.930     -1.942          NaN          NaN
+22            woody    flora  photo BioCLIP 2   26235           0.902       NaN      -0.009   -0.013   -0.004       0.029       -0.022       0.574      0.576        0.961        0.942
+23            woody    flora     photo DINOv3   25907           0.888       NaN      -0.012   -0.015   -0.009       0.026        0.004       0.572      0.578        0.958        0.930
+24            woody  curated  photo BioCLIP 2  107044           0.847       NaN      -0.018   -0.022   -0.014       0.060       -0.060       0.418      0.424        0.917        0.930
+25            woody  curated     photo DINOv3  105577           0.834       NaN      -0.019   -0.023   -0.015       0.057       -0.045       0.420      0.434        0.917        0.917
+26           annual    flora  photo BioCLIP 2   16130           0.713       NaN      -0.023   -0.031   -0.017       0.050       -0.023       0.223      0.261        0.816        0.897
+27           annual    flora     photo DINOv3   16130           0.632       NaN      -0.021   -0.029   -0.015       0.047       -0.033       0.223      0.261        0.752        0.879
+28           annual  curated  photo BioCLIP 2   55599           0.728       NaN      -0.008   -0.013   -0.003       0.046       -0.111       0.096      0.155        0.812        0.915
+29           annual  curated     photo DINOv3   55599           0.662       NaN      -0.006   -0.010   -0.002       0.035       -0.095       0.096      0.151        0.749        0.913
+30            spiny    flora  photo BioCLIP 2    4011           0.289       NaN      -0.006   -0.047    0.032       0.058       -0.115       0.720      0.696        0.777        0.512
+31            spiny    flora     photo DINOv3    4011           0.286       NaN       0.015   -0.021    0.049       0.036       -0.150       0.720      0.618        0.698        0.588
+32            spiny  curated  photo BioCLIP 2    6830           0.475       NaN      -0.017   -0.038    0.010       0.042       -0.053       0.088      0.210        0.643        0.832
+33            spiny  curated     photo DINOv3    6830           0.412       NaN      -0.024   -0.042   -0.002       0.043       -0.014       0.088      0.153        0.529        0.883
+34           fleshy    flora  photo BioCLIP 2   16124           0.739       NaN      -0.022   -0.028   -0.015       0.018        0.103       0.184      0.195        0.799        0.941
+35           fleshy    flora     photo DINOv3   16124           0.673       NaN      -0.019   -0.027   -0.010       0.014        0.090       0.184      0.187        0.736        0.937
+36           fleshy  curated  photo BioCLIP 2    5928           0.729       NaN      -0.015   -0.027   -0.003       0.026        0.053       0.198      0.189        0.773        0.955
+37           fleshy  curated     photo DINOv3    5928           0.680       NaN      -0.016   -0.032    0.000       0.018        0.081       0.198      0.182        0.727        0.953
+38         compound    flora  photo BioCLIP 2   11413           0.749       NaN       0.009   -0.006    0.023      -0.028        0.021       0.857      0.748        0.856        0.893
+39         compound    flora     photo DINOv3   11413           0.731       NaN       0.013   -0.001    0.025      -0.027        0.003       0.857      0.758        0.863        0.868
+40         compound  curated  photo BioCLIP 2   13234           0.703       NaN      -0.014   -0.028   -0.001       0.008        0.000       0.120      0.173        0.792        0.911
+41         compound  curated     photo DINOv3   13234           0.741       NaN       0.009   -0.003    0.024      -0.012       -0.071       0.120      0.220        0.872        0.869

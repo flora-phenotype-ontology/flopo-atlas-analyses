@@ -1,0 +1,20 @@
+{
+ "A_mlp_leaf_length": {
+  "sheets": 1389508,
+  "sd_within_species_log10": 0.15300145745277405,
+  "sd_total": 0.42698636651039124,
+  "share_herbarium": 0.7089496850967407,
+  "share_image_source": 0.06608009338378906,
+  "r_flower_score": -0.0518102494506047,
+  "r_log_image_height": -0.004459951991049641
+ },
+ "B_ridge_len": {
+  "sheets": 1389508,
+  "sd_within_species_log10": 0.14096228778362274,
+  "sd_total": 0.3504674732685089,
+  "share_herbarium": 0.7074980735778809,
+  "share_image_source": 0.06885021924972534,
+  "r_flower_score": -0.0715306605613085,
+  "r_log_image_height": -0.07968459843619444
+ }
+}

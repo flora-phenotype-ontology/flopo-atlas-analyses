@@ -1,0 +1,13 @@
+model	quantity	est	lo	hi
+plain	range, C per C	0.045619	0.028472	0.066449
+plain	form, C per C	-0.0012926	-0.014797	0.012304
+plain	residual form, C per C	-0.013625	-0.027395	-0.0002813
+plain	range, % of slope among cells	6.3864	3.9712	9.3456
+plain	form, % of slope among cells	-0.57824	-6.5391	5.541
+plain	difference, points	6.9647	0.94806	13.284
+trend per cell and calendar month removed	range, C per C	0.04567	0.028886	0.066085
+trend per cell and calendar month removed	form, C per C	0.0084941	-0.0036602	0.021236
+trend per cell and calendar month removed	residual form, C per C	-0.0038515	-0.01617	0.0081411
+trend per cell and calendar month removed	range, % of slope among cells	6.3935	4.0225	9.2702
+trend per cell and calendar month removed	form, % of slope among cells	3.7997	-1.6229	9.5299
+trend per cell and calendar month removed	difference, points	2.5938	-2.8925	8.1237

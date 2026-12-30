@@ -1,0 +1,35 @@
+data/traits.tsv: rows cannot be paired
+data/traits_herb.tsv: rows cannot be paired
+figs/traitsens_data.tsv: 37 rows, 185 numbers, 142 moved, 52 by more than 5%
+   zero: a | Annual against perennial herbs (WCVP) | photographs, within family  [-0.001, 0.858] -> [0.001, 0.861]
+out/coverage.tsv: 282 rows, 846 numbers, 41 moved, 3 by more than 5%
+out/followup.tsv: shape (114, 16) -> (171, 16)
+out/followup.tsv: paired 114 of 114/171 rows by text columns
+out/followup.tsv: 114 rows, 1231 numbers, 582 moved, 62 by more than 5%
+   zero: annual against perennial herbs, WCVP life form | N 30-65 | Tx | photographs | M3  [-0.00143, 0.858] -> [0.00068, 0.861]
+out/followup_sheets.tsv: 61 rows, 692 numbers, 252 moved, 4 by more than 5%
+out/herb.tsv: 258 rows, 2934 numbers, 1897 moved, 271 by more than 5%
+   zero: rhizome among perennial herbs (flora growth and life span) | Tx | M3 within family | H3 | rhizome among perennial herbs (flora growth and life span) |  [0.0658, 20] -> [-0.077, 19.9]
+   zero: deciduous against evergreen among woody species (flora) | Tx | M3 within family | H5 | deciduous against evergreen among woody species (flora) | N 30-  [-2.43, -0.0239] -> [-2.32, 0.155]
+out/main.tsv: 995 rows, 11181 numbers, 7420 moved, 1515 by more than 5%
+   zero: corolla tube described, among species with corolla statements | Tx | M3 within family | H2 | corolla tube described, among species with corolla statem  [0.0174, 7.29] -> [-0.121, 7.35]
+   zero: rhizome among perennial herbs (flora growth and life span) | Tx | M2 + cell climate | H3 | rhizome among perennial herbs (flora growth and life span)   [0.0458, 1.28] -> [-0.059, 1.2]
+   zero: rhizome among perennial herbs (flora growth and life span) | Tx | M2 + cell climate | H3 | rhizome among perennial herbs (flora growth and life span)   [0.0364, 0.823] -> [-0.0218, 0.754]
+   zero: rhizome among perennial herbs (flora growth and life span) | Tx | M0 trait alone | H3 | rhizome among perennial herbs (flora growth and life span) | f  [0.00701, 0.735] -> [-0.045, 0.636]
+   zero: rhizome among perennial herbs (flora growth and life span) | Tx | M1 + flowering date, woody, annual | H3 | rhizome among perennial herbs (flora growt  [0.0436, 0.714] -> [-0.00936, 0.589]
+   zero: rhizome, non-woody non-annual with a description, geophytes excluded | Tx | M2 + cell climate | H3 | rhizome, non-woody non-annual with a description,  [0.0137, 0.531] -> [-0.0175, 0.482]
+   zero: annual against perennial among herbs (flora) | Tx | M1 + flowering date, woody, annual | H4 | annual against perennial among herbs (flora) | flora | N  [0.0632, 1.27] -> [-0.00345, 1.21]
+   zero: annual against perennial among herbs, predicted layer only (species without flora life span) | Tx | M3 within family | H4 | annual against perennial a  [0.00484, 1.36] -> [-0.00244, 1.36]
+   zero: annual against perennial among herbs, predicted layer only (species without flora life span) | Tx | M3 within family | H4 | annual against perennial a  [-0.0147, 6.03] -> [0.0166, 6.1]
+out/pairs.tsv: paired 163 of 175/175 rows by text columns
+out/pairs.tsv: 163 rows, 2224 numbers, 1332 moved, 616 by more than 5%
+   zero: specialised (tubular corolla, corolla tube or bilateral) against open | Tx | bees, pairs within 30 days | interval (insect onset minus flowering onset  [-0.496, -0.000399] -> [-0.505, 0.00532]
+   zero: tubular against rotate/bell corolla | Tx | hoverflies | interval (insect onset minus flowering onset) | P2 one response per plant family | flora | ins  [-0.667, 2.02] -> [0.859, 3.72]
+   zero: tubular against rotate/bell, flora then predicted | Tx | hoverflies, pairs within 30 days | interval (insect onset minus flowering onset) | P2 one res  [-0.162, 1.38] -> [0.142, 1.49]
+   zero: tubular against rotate/bell corolla | Tx | Lepidoptera on host plants | interval (insect onset minus flowering onset) | P0 trait alone | flora | plant  [-0.238, 1.96] -> [0.0505, 2.54]
+   zero: tubular against rotate/bell corolla | Tx | Lepidoptera on host plants | interval (insect onset minus flowering onset) | P1 one response per insect spe  [-0.109, 2.14] -> [0.0335, 2.42]
+out/winter.tsv: 312 rows, 3198 numbers, 2372 moved, 405 by more than 5%
+   zero: geophyte | perennial herbs (flora) | all winters | Wx | W0 trait alone | cold-season anomaly x trait  [-0.46, 0.00823] -> [-0.511, -0.0346]
+   zero: bulb | perennial herbs (flora) | all winters | Tx | W0 trait alone | preseason anomaly x trait  [-1.14, -0.029] -> [-1.08, 0.171]
+   zero: bulb | non-woody non-annual with a description | all winters | Tx | W2 + flowering date, growth, cell climate (both anomalies) | preseason anomaly x t  [-0.74, -0.0398] -> [-0.723, 0.00903]
+   zero: bulb | non-woody non-annual with a description | all winters | Tx | W3 within family (preseason slopes per family) | preseason anomaly x trait  [-1.96, -0.0639] -> [-2.02, 0.00995]

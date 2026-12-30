@@ -1,0 +1,49 @@
+check	contrast	est	sd_null	z	p	species_with	species_without	families_mixed
+V1 main	L1 evergreen against deciduous	0.041317	0.010673	3.8712	0.000999	552	573	64
+V2 following year	L1 evergreen against deciduous	0.014753	0.011006	1.3404	0.17283	552	573	64
+V3 flowering photographs	L1 evergreen against deciduous	0.021578	0.024781	0.87074	0.38961	552	573	64
+V3 other photographs	L1 evergreen against deciduous	0.067767	0.01571	4.3137	0.000999	552	573	64
+V5 colder cells	L1 evergreen against deciduous	0.039481	0.013202	2.9904	0.003996	224	327	33
+V5 warmer cells	L1 evergreen against deciduous	0.035362	0.018253	1.9374	0.045954	477	460	58
+V7 within species and year	L1 evergreen against deciduous	-0.00038705	0.0128	-0.030237	0.97902	428	452	56
+region NAm	L1 evergreen against deciduous	0.048704	0.013927	3.4971	0.001998	391	416	45
+region Eur	L1 evergreen against deciduous	0.021828	0.021048	1.037	0.27772	82	96	20
+region rest	L1 evergreen against deciduous	0.061897	0.047691	1.2979	0.1988	191	205	37
+V4 cold season (joint)	L1 evergreen against deciduous	0.011025	0.0034297	3.2147	0.001998	552	573	64
+V4 warm season (joint)	L1 evergreen against deciduous	0.0175	0.010755	1.6272	0.11888	552	573	64
+V4 cold season alone	L1 evergreen against deciduous	0.012805	0.003607	3.5501	0.000999	552	573	64
+V4 warm season alone	L1 evergreen against deciduous	0.018403	0.010465	1.7584	0.087912	552	573	64
+V6 woody species only	L1 evergreen against deciduous	0.048173	0.014982	3.2154	0.003996	305	419	45
+V8 one year left out: range of estimate, smallest |z|	L1 evergreen against deciduous	0.041254	0.030044	2.9917	0.047536			
+V1 main	L2 coriaceous lamina	0.025451	0.00877	2.902	0.004995	618	8807	124
+V2 following year	L2 coriaceous lamina	0.0044473	0.0083516	0.53251	0.58741	618	8807	124
+V3 flowering photographs	L2 coriaceous lamina	-0.051068	0.019544	-2.613	0.006993	618	8807	124
+V3 other photographs	L2 coriaceous lamina	0.077256	0.016247	4.7551	0.000999	618	8807	124
+V5 colder cells	L2 coriaceous lamina	0.017534	0.011567	1.5158	0.12887	142	3579	46
+V5 warmer cells	L2 coriaceous lamina	0.032308	0.012712	2.5414	0.013986	566	7061	119
+V7 within species and year	L2 coriaceous lamina	0.010316	0.010955	0.94173	0.35864	411	5810	102
+region NAm	L2 coriaceous lamina	0.02576	0.011846	2.1745	0.02997	297	5313	77
+region Eur	L2 coriaceous lamina	0.020864	0.018417	1.1328	0.26573	65	1508	34
+region rest	L2 coriaceous lamina	0.032107	0.022263	1.4422	0.14885	372	3734	99
+V4 cold season (joint)	L2 coriaceous lamina	0.0015506	0.0031485	0.49249	0.64036	618	8807	124
+V4 warm season (joint)	L2 coriaceous lamina	0.020874	0.0081104	2.5738	0.015984	618	8807	124
+V4 cold season alone	L2 coriaceous lamina	0.0029762	0.0031377	0.94855	0.34965	618	8807	124
+V4 warm season alone	L2 coriaceous lamina	0.019618	0.0079282	2.4744	0.012987	618	8807	124
+V6 woody species only	L2 coriaceous lamina	0.037744	0.013994	2.6972	0.00999	390	2078	82
+V8 one year left out: range of estimate, smallest |z|	L2 coriaceous lamina	0.02546	0.022077	2.5834	0.027981			
+V1 main	L3 evergreen against other described species	0.044733	0.0084495	5.2942	0.000999	576	8928	107
+V2 following year	L3 evergreen against other described species	0.019801	0.0085075	2.3274	0.024975	576	8928	107
+V3 flowering photographs	L3 evergreen against other described species	-0.007532	0.018288	-0.41185	0.68432	576	8928	107
+V3 other photographs	L3 evergreen against other described species	0.087359	0.015511	5.6322	0.000999	576	8928	107
+V5 colder cells	L3 evergreen against other described species	0.032929	0.010165	3.2394	0.001998	238	3506	55
+V5 warmer cells	L3 evergreen against other described species	0.05873	0.013706	4.285	0.000999	495	7197	100
+V7 within species and year	L3 evergreen against other described species	-0.0066093	0.010554	-0.62622	0.52448	450	5826	96
+region NAm	L3 evergreen against other described species	0.050214	0.010128	4.9581	0.000999	408	5258	79
+region Eur	L3 evergreen against other described species	0.015967	0.017188	0.92895	0.36563	83	1498	37
+region rest	L3 evergreen against other described species	0.028243	0.029266	0.96503	0.33267	202	3933	70
+V4 cold season (joint)	L3 evergreen against other described species	0.011434	0.0031126	3.6735	0.000999	576	8928	107
+V4 warm season (joint)	L3 evergreen against other described species	0.029194	0.0083283	3.5054	0.000999	576	8928	107
+V4 cold season alone	L3 evergreen against other described species	0.013716	0.0032603	4.2069	0.000999	576	8928	107
+V4 warm season alone	L3 evergreen against other described species	0.032682	0.0079739	4.0986	0.000999	576	8928	107
+V6 woody species only	L3 evergreen against other described species	0.067852	0.01416	4.7918	0.000999	319	2170	63
+V8 one year left out: range of estimate, smallest |z|	L3 evergreen against other described species	0.044791	0.039358	4.3892	0.051303			

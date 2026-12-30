@@ -1,0 +1,138 @@
+## e/macro
+## e/vision
+## e/fruit
+## e/sens
+## e/offseason
+results/annot_models.tsv: ratio_lo: 0 of 25 changed side of 1
+results/calendar.tsv: ratio_lo: 0 of 90 changed side of 1
+results/models.tsv: ratio_lo: 0 of 132 changed side of 1
+results_sp/annot_models.tsv: ratio_lo: 0 of 25 changed side of 1
+results_sp/calendar.tsv: ratio_lo: 0 of 90 changed side of 1
+results_sp/models.tsv: ratio_lo: 1 of 132 changed side of 1
+    v50q90 | N 30-65 | growth: climber | k_late | T+yr [1.000, 1.080] -> [0.988, 1.066]
+## f/leafclimate
+## f/morphospace
+out/calib_combos.tsv: ratio_all_lo: 0 of 10 changed side of 1
+out/calib_combos.tsv: ratio_family_lo: 0 of 10 changed side of 1
+out/calib_combos.tsv: ratio_genus_lo: 0 of 10 changed side of 1
+out/calib_combos_matched.tsv: ratio_all_lo: 0 of 17 changed side of 1
+out/calib_combos_matched.tsv: ratio_family_lo: 4 of 17 changed side of 1
+    flora (state_r): habit+leaf_shape+fruit_type [0.963, 1.005] -> [0.931, 0.972]
+    flora (state_r): leaf_shape+leaf_apex+leaf_base+leaf_margin [0.915, 0.963] -> [0.956, 1.012]
+    flora (state): flower_colour+fruit_colour+fruit_shape [0.938, 0.998] -> [0.933, 1.002]
+    flora (state_r): flower_colour+fruit_colour+fruit_shape [0.949, 0.997] -> [0.963, 1.005]
+out/calib_combos_matched.tsv: ratio_genus_lo: 3 of 17 changed side of 1
+    flora (state_r): habit+leaf_shape+leaf_margin+flower_colour+fruit_type [0.964, 0.994] -> [0.974, 1.004]
+    flora (state_r): habit+leaf_shape+fruit_type [0.978, 1.012] -> [0.961, 0.991]
+    flora (state_r): leaf_shape+leaf_apex+leaf_base+leaf_margin [0.931, 0.977] -> [0.962, 1.008]
+out/combos.tsv: ratio_all_lo: 0 of 18 changed side of 1
+out/combos.tsv: ratio_family_lo: 0 of 18 changed side of 1
+out/combos.tsv: ratio_genus_lo: 3 of 18 changed side of 1
+    all | rep3 [0.949, 0.995] -> [0.949, 1.000]
+    single_state | rep3 [0.947, 0.995] -> [0.952, 1.000]
+    other_species | k6 [1.000, 1.037] -> [1.001, 1.033]
+out/combos.tsv: ratio_family_boot_lo: 0 of 18 changed side of 1
+out/combos_state_r.tsv: ratio_all_lo: 2 of 18 changed side of 1
+    all | rep3 [0.961, 1.008] -> [0.956, 0.992]
+    foc_species | rep3 [0.923, 0.976] -> [0.955, 1.024]
+out/combos_state_r.tsv: ratio_family_lo: 2 of 18 changed side of 1
+    other_species | k8 [0.984, 1.001] -> [0.970, 0.987]
+    other_species | rep3 [0.955, 1.009] -> [0.934, 0.983]
+out/combos_state_r.tsv: ratio_genus_lo: 6 of 18 changed side of 1
+    all | k4 [0.971, 0.998] -> [0.977, 1.006]
+    all | k8 [0.985, 1.001] -> [0.978, 0.992]
+    single_state | rep3 [0.947, 0.995] -> [0.952, 1.000]
+    foc_species | k8 [0.985, 1.006] -> [0.978, 0.999]
+    other_species | k8 [0.992, 1.008] -> [0.980, 0.997]
+    other_species | rep3 [0.963, 1.000] -> [0.946, 0.987]
+out/combos_state_r.tsv: ratio_family_boot_lo: 0 of 18 changed side of 1
+out/pack_ratio.tsv: ratio_lo: 2 of 70 changed side of 1
+    all | k6 | seasonally dry tropical | temperate [0.830, 1.002] -> [0.828, 0.989]
+    all | sizes: height, leaf area, fruit length (95% hull volume) | wet tropical | temperate [1.023, 1.450] -> [0.994, 1.407]
+out/pack_ratio.tsv: ratio_distance_lo: 2 of 70 changed side of 1
+    foc | rep3 | wet tropical | temperate [0.902, 1.003] -> [0.893, 0.997]
+    herbaceous (WCVP) | k4 | seasonally dry tropical | temperate [0.993, 1.135] -> [1.012, 1.150]
+out/pack_ratio.tsv: ratio_genus_lo: 2 of 70 changed side of 1
+    foc | k4 | seasonally dry tropical | temperate [0.674, 1.000] -> [0.694, 0.991]
+    woody (WCVP) | k4 | seasonally dry tropical | temperate [0.698, 0.993] -> [0.705, 1.000]
+out/pack_ratio_state_r.tsv: ratio_lo: 7 of 70 changed side of 1
+    all | veg5 | wet tropical | subtropical [0.840, 0.986] -> [0.862, 1.014]
+    all | veg5 | seasonally dry tropical | temperate [0.984, 1.142] -> [1.046, 1.192]
+    afr+fna+other | k4 | seasonally dry tropical | temperate [0.997, 1.224] -> [1.027, 1.266]
+    afr+fna+other | veg5 | wet tropical | temperate [0.794, 0.961] -> [0.824, 1.031]
+    afr+fna+other | veg5 | wet tropical | subtropical [0.826, 1.018] -> [0.810, 0.992]
+    woody (WCVP) | veg5 | wet tropical | subtropical [0.813, 0.994] -> [0.859, 1.029]
+    all | sizes: height, leaf area, fruit length (95% hull volume) | wet tropical | temperate [1.023, 1.450] -> [0.994, 1.407]
+out/pack_ratio_state_r.tsv: ratio_distance_lo: 1 of 70 changed side of 1
+    all | veg5 | wet tropical | temperate [0.936, 0.995] -> [0.955, 1.002]
+out/pack_ratio_state_r.tsv: ratio_genus_lo: 4 of 70 changed side of 1
+    all | veg5 | wet tropical | subtropical [0.842, 0.997] -> [0.883, 1.055]
+    woody (WCVP) | k4 | wet tropical | subtropical [0.817, 1.008] -> [0.795, 0.997]
+    herbaceous (WCVP) | k4 | seasonally dry tropical | temperate [0.978, 1.305] -> [1.063, 1.323]
+    herbaceous (WCVP) | veg5 | wet tropical | subtropical [1.000, 1.238] -> [1.028, 1.312]
+out/pairs_summary.tsv: ratio_lo: 1 of 15 changed side of 1
+    foc_species | family [0.612, 1.013] -> [0.611, 0.967]
+out/pairs_summary.tsv: mean_ratio_lo: 0 of 15 changed side of 1
+out/sat_new_forms.tsv: ratio_lo: 4 of 21 changed side of 1
+    all | after1950 [0.897, 1.733] -> [1.069, 2.214]
+    afr | after1950 [1.083, 4.333] -> [0.933, 2.800]
+    one_source | after1950 [0.959, 1.636] -> [1.026, 1.857]
+    one_source | after2000 [0.875, 7.000] -> [1.125, 9.000]
+out/sat_new_forms.tsv: ratio_all_lo: 7 of 21 changed side of 1
+    all | after1950 [1.000, 2.600] -> [1.192, 2.959]
+    all | after2000 [0.800, 4000000000.000] -> [1.267, 7000000000.000]
+    foc | after1900 [0.944, 1.546] -> [1.036, 1.629]
+    foc | after1950 [0.952, 2.857] -> [1.048, 2.750]
+    one_source | after1950 [0.973, 1.895] -> [1.083, 2.167]
+    one_source | after2000 [1.000, 7000000000.000] -> [1.286, 9000000000.000]
+    one_state | after1900 [0.774, 0.988] -> [0.765, 1.007]
+out/sat_new_forms_state_r.tsv: ratio_lo: 1 of 21 changed side of 1
+    fna | after2000 [1.000, 1000000000.000] -> [0.000, 0.000]
+out/sat_new_forms_state_r.tsv: ratio_all_lo: 6 of 21 changed side of 1
+    all | after2000 [1.250, 5000000000.000] -> [0.750, 3000000000.000]
+    wfo | after2000 [1.111, 10.000] -> [1.000, 9.000]
+    fna | after2000 [0.500, 1000000000.000] -> [0.000, 0.000]
+    afr | after1900 [0.656, 1.000] -> [0.625, 0.987]
+    afr | after1950 [0.409, 1.125] -> [0.278, 0.833]
+    one_state | after1900 [0.774, 0.988] -> [0.765, 1.007]
+## f/syndromes
+out/colour_models.tsv: OR_lo: 5 of 364 changed side of 1
+    fl_yellow | elev | a3 latitude + rain + elevation | all [0.935, 0.999] -> [0.936, 1.000]
+    fl_bluepurple | lat10 | a2 latitude + rain | AFRICA [1.000, 1.180] -> [1.000, 1.180]
+    ph_red | mat | b3 flower birds + climate + latitude | all [0.952, 1.002] -> [0.950, 0.999]
+    ph_tubular | logmap | b2 flower birds + climate | herbaceous [0.976, 1.938] -> [1.002, 1.992]
+    ph_white | lbirds | b2 flower birds + climate | Old World and Australasia [1.002, 1.500] -> [0.997, 1.484]
+out/colour_pairs.tsv: OR_lo: 0 of 52 changed side of 1
+out/colour_pairs_posthoc.tsv: OR_lo: 0 of 36 changed side of 1
+out/herb_checks.tsv: OR_lo: 0 of 14 changed side of 1
+out/herb_extra.tsv: OR_lo: 2 of 87 changed side of 1
+    cw_spiny | z_cur10_union | post hoc: Africa, woody, current richness, no climate [0.570, 1.042] -> [0.547, 0.972]
+    cw_spiny | z_pn10_union | rainfall class: wet (over 1260 mm) [0.692, 1.023] -> [0.679, 0.987]
+out/herb_models.tsv: OR_lo: 12 of 621 changed side of 1
+    B pn10_union | all | cw_spiny | z_pn10_union [0.791, 1.005] -> [0.784, 0.999]
+    B pn10_union | woody | cw_spiny | mat [0.993, 1.057] -> [1.001, 1.060]
+    C cur10_union | woody | cw_spiny | mat [0.994, 1.063] -> [1.001, 1.066]
+    D legacy 10_union | woody | cw_spiny | z_cur10_union [0.745, 1.005] -> [0.737, 0.986]
+    D legacy 10_union | woody | cw_spiny | z_lost10_union [0.708, 0.990] -> [0.709, 1.002]
+    D legacy 10_union | woody | cw_spiny_stem | z_cur10_union [0.730, 1.012] -> [0.723, 0.996]
+    D legacy 10_union | herbaceous | cw_spiny_stem | z_cur10_union [0.743, 0.958] -> [0.769, 1.011]
+    D legacy 10_union | old world | ph_spiny | z_lost10_union [1.011, 1.572] -> [0.974, 1.514]
+    D legacy 10_union | all | ph_spiny_hi | z_lost10_union [0.999, 1.536] -> [1.010, 1.544]
+    E with woody pn100_union | all | cw_spiny | z_pn100_union [0.805, 0.999] -> [0.804, 1.024]
+    B pn100_union | all | ph_spiny | z_pn100_union [0.994, 1.200] -> [1.006, 1.211]
+    B pn1000_mean | all | ph_spiny | logmap [0.412, 0.975] -> [0.443, 1.035]
+out/herb_r4.tsv: OR_lo: 2 of 147 changed side of 1
+    woody species | ridge | mat [0.994, 1.053] -> [1.000, 1.055]
+    one global source (WFO) | ridge | z_pn10 [0.775, 0.994] -> [0.767, 1.002]
+out/herb_refit.tsv: OR_lo: 0 of 21 changed side of 1
+out/island.tsv: OR_lo: 0 of 210 changed side of 1
+out/island_groups.tsv: OR_lo: 4 of 210 changed side of 1
+    Polynesia, Micronesia (east and north) | d3_spiny [0.260, 1.029] -> [0.281, 0.969]
+    Atlantic (St Helena, Ascension, Tristan, Bermuda, Gulf of Guinea) | d3_spiny [0.000, 1.089] -> [0.000, 0.997]
+    fragment: New Zealand | ph_fleshy [1.052, 3.233] -> [0.958, 3.260]
+    continental: Caribbean | ph_spiny_hi [0.401, 0.984] -> [0.374, 1.047]
+## f/traitsens
+## f/climlink
+## f/sort
+## f/winners
+## f/shrink

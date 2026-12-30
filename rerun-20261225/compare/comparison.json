@@ -1,0 +1,426 @@
+{
+ "atlas_species_with_compared_traits": 98808,
+ "gift_species_with_any_trait": 259839,
+ "plant height": {
+  "atlas": 53352,
+  "gift": 53282,
+  "both": 10357,
+  "rho": 0.938474314284096,
+  "within2": 0.8781500434488752,
+  "median_ratio": 1.0
+ },
+ "leaf length": {
+  "atlas": 72521,
+  "gift": 7876,
+  "both": 1741,
+  "rho": 0.6747683287086983,
+  "within2": 0.7604824813325675,
+  "median_ratio": 1.2222222222222219
+ },
+ "leaf width": {
+  "atlas": 66676,
+  "gift": 6941,
+  "both": 1480,
+  "rho": 0.8575163005068621,
+  "within2": 0.7809330628803245,
+  "median_ratio": 1.2142857142857144
+ },
+ "seed length": {
+  "atlas": 19099,
+  "gift": 2517,
+  "both": 512,
+  "rho": 0.6281742415931222,
+  "within2": 0.6094674556213018,
+  "median_ratio": 1.222222222222222
+ },
+ "fruit length": {
+  "atlas": 38655,
+  "gift": 1107,
+  "both": 322,
+  "rho": 0.9412670906186054,
+  "within2": 0.9440993788819876,
+  "median_ratio": 1.0596491228070177
+ },
+ "fruit width": {
+  "atlas": 23184,
+  "gift": 448,
+  "both": 98,
+  "rho": 0.9048693843463609,
+  "within2": 0.9591836734693877,
+  "median_ratio": 1.0
+ },
+ "woodiness": {
+  "atlas": 52147,
+  "gift": 229884,
+  "both": 38977,
+  "agree": 0.9491751545783411,
+  "top_conflicts": [
+   [
+    [
+     "woody"
+    ],
+    [
+     "non-woody"
+    ],
+    915
+   ],
+   [
+    [
+     "non-woody"
+    ],
+    [
+     "woody"
+    ],
+    708
+   ],
+   [
+    [
+     "woody"
+    ],
+    [
+     "variable"
+    ],
+    155
+   ],
+   [
+    [
+     "non-woody"
+    ],
+    [
+     "variable"
+    ],
+    153
+   ],
+   [
+    [
+     "non-woody",
+     "woody"
+    ],
+    [
+     "variable"
+    ],
+    50
+   ]
+  ]
+ },
+ "growth form": {
+  "atlas": 49257,
+  "gift": 211630,
+  "both": 34938,
+  "agree": 0.9168527105157708,
+  "top_conflicts": [
+   [
+    [
+     "shrub"
+    ],
+    [
+     "tree"
+    ],
+    1628
+   ],
+   [
+    [
+     "herb"
+    ],
+    [
+     "shrub"
+    ],
+    629
+   ],
+   [
+    [
+     "shrub"
+    ],
+    [
+     "herb"
+    ],
+    545
+   ],
+   [
+    [
+     "tree"
+    ],
+    [
+     "shrub"
+    ],
+    58
+   ],
+   [
+    [
+     "herb"
+    ],
+    [
+     "tree"
+    ],
+    29
+   ]
+  ]
+ },
+ "life cycle": {
+  "atlas": 26366,
+  "gift": 174885,
+  "both": 14524,
+  "agree": 0.9649545579730102,
+  "top_conflicts": [
+   [
+    [
+     "annual"
+    ],
+    [
+     "perennial"
+    ],
+    243
+   ],
+   [
+    [
+     "perennial"
+    ],
+    [
+     "annual"
+    ],
+    153
+   ],
+   [
+    [
+     "biennial"
+    ],
+    [
+     "perennial"
+    ],
+    45
+   ],
+   [
+    [
+     "perennial"
+    ],
+    [
+     "biennial"
+    ],
+    23
+   ],
+   [
+    [
+     "annual"
+    ],
+    [
+     "biennial"
+    ],
+    7
+   ]
+  ]
+ },
+ "climber": {
+  "atlas": 6983,
+  "gift": 219242,
+  "both": 4667,
+  "agree": 0.748660809942147,
+  "top_conflicts": [
+   [
+    [
+     "climber"
+    ],
+    [
+     "not climber"
+    ],
+    1173
+   ]
+  ]
+ },
+ "epiphyte": {
+  "atlas": 4051,
+  "gift": 193798,
+  "both": 2122,
+  "agree": 0.9245994344957588,
+  "top_conflicts": [
+   [
+    [
+     "epiphyte"
+    ],
+    [
+     "terrestrial"
+    ],
+    137
+   ],
+   [
+    [
+     "terrestrial"
+    ],
+    [
+     "epiphyte"
+    ],
+    23
+   ]
+  ]
+ },
+ "sexual system": {
+  "atlas": 3679,
+  "gift": 2681,
+  "both": 62,
+  "agree": 0.7903225806451613,
+  "top_conflicts": [
+   [
+    [
+     "dioecious"
+    ],
+    [
+     "bisexual"
+    ],
+    5
+   ],
+   [
+    [
+     "monoecious"
+    ],
+    [
+     "bisexual"
+    ],
+    4
+   ],
+   [
+    [
+     "dioecious"
+    ],
+    [
+     "monoecious"
+    ],
+    3
+   ],
+   [
+    [
+     "monoecious"
+    ],
+    [
+     "dioecious"
+    ],
+    1
+   ]
+  ]
+ },
+ "deciduousness": {
+  "atlas": 5734,
+  "gift": 9025,
+  "both": 1224,
+  "agree": 0.9150326797385621,
+  "top_conflicts": [
+   [
+    [
+     "deciduous"
+    ],
+    [
+     "evergreen"
+    ],
+    68
+   ],
+   [
+    [
+     "evergreen"
+    ],
+    [
+     "deciduous"
+    ],
+    32
+   ],
+   [
+    [
+     "deciduous"
+    ],
+    [
+     "variable"
+    ],
+    3
+   ],
+   [
+    [
+     "evergreen"
+    ],
+    [
+     "variable"
+    ],
+    1
+   ]
+  ]
+ },
+ "fruit type": {
+  "atlas": 13657,
+  "gift": 5648,
+  "both": 645,
+  "agree": 0.896124031007752,
+  "top_conflicts": [
+   [
+    [
+     "berry"
+    ],
+    [
+     "drupe"
+    ],
+    16
+   ],
+   [
+    [
+     "legume"
+    ],
+    [
+     "capsule"
+    ],
+    16
+   ],
+   [
+    [
+     "capsule"
+    ],
+    [
+     "other"
+    ],
+    10
+   ],
+   [
+    [
+     "capsule"
+    ],
+    [
+     "berry"
+    ],
+    5
+   ],
+   [
+    [
+     "drupe"
+    ],
+    [
+     "berry"
+    ],
+    3
+   ]
+  ]
+ },
+ "try2012 growth form": {
+  "atlas": 49257,
+  "try": 40440,
+  "both": 9880,
+  "agree": 0.9607287449392713
+ },
+ "try2012 woodiness": {
+  "atlas": 52147,
+  "try": 48006,
+  "both": 11588,
+  "agree": 0.9725578184328616
+ },
+ "try2012 deciduousness": {
+  "atlas": 5734,
+  "try": 17216,
+  "both": 1175,
+  "agree": 0.8493617021276596
+ },
+ "try2012 climber": {
+  "atlas": 6983,
+  "try": 1647,
+  "both": 664,
+  "agree": 1.0
+ },
+ "try2012 epiphyte": {
+  "atlas": 4051,
+  "try": 104,
+  "both": 27,
+  "agree": 0.9629629629629629
+ }
+}

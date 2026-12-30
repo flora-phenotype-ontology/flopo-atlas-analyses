@@ -1,0 +1,29 @@
+check	predictor	est	sd_null	z	p	species	families
+primary: other photographs, trends removed	P1 season position (months after the warmest month)	0.0008309	0.00078803	1.0544	0.29185	12423	278
+primary: other photographs, trends removed	P1 late third against early third	0.019696	0.0050756	3.8806	0.00049975	8281	250
+primary: other photographs, trends removed	P2 tracking (days per C)	-0.0012181	0.00093388	-1.3044	0.2004	1775	115
+primary: other photographs, trends removed	P2 control: mean onset day	-5.2547e-05	6.1462e-05	-0.85495	0.3973	1775	115
+all photographs, trends removed	P1 season position (months after the warmest month)	0.0068604	0.00074949	9.1535	0.00049975	12423	278
+all photographs, trends removed	P1 late third against early third	0.056566	0.0053307	10.611	0.00049975	8281	250
+all photographs, trends removed	P2 tracking (days per C)	-0.0022021	0.00088362	-2.4922	0.014993	1775	115
+all photographs, trends removed	P2 control: mean onset day	0.0002065	5.8147e-05	3.5513	0.0009995	1775	115
+flowering photographs, trends removed	P1 season position (months after the warmest month)	0.008414	0.0008048	10.455	0.00049975	12423	278
+flowering photographs, trends removed	P1 late third against early third	0.062541	0.0053866	11.611	0.00049975	8281	250
+flowering photographs, trends removed	P2 tracking (days per C)	-0.0017303	0.00090713	-1.9074	0.062469	1775	115
+flowering photographs, trends removed	P2 control: mean onset day	0.00027707	6.0938e-05	4.5467	0.00049975	1775	115
+other photographs, trends kept	P1 season position (months after the warmest month)	0.0045998	0.0021056	2.1845	0.026987	12423	278
+other photographs, trends kept	P1 late third against early third	0.033674	0.01309	2.5724	0.0089955	8281	250
+other photographs, trends kept	P2 tracking (days per C)	-0.007884	0.002763	-2.8534	0.0049975	1775	115
+other photographs, trends kept	P2 control: mean onset day	0.00023354	0.00018301	1.2761	0.2069	1775	115
+following year, other photographs	P1 season position (months after the warmest month)	-0.0032832	0.00084648	-3.8787	0.00049975	12423	278
+following year, other photographs	P1 late third against early third	-0.0072872	0.0054982	-1.3254	0.18991	8281	250
+following year, other photographs	P2 tracking (days per C)	0.00076527	0.0010125	0.75581	0.44078	1775	115
+following year, other photographs	P2 control: mean onset day	-0.00019614	6.6236e-05	-2.9612	0.0024988	1775	115
+region NAm, primary	P1 season position (months after the warmest month)	0.00014597	0.0010457	0.13959	0.89105	5719	211
+region NAm, primary	P1 late third against early third	0.01858	0.0066115	2.8102	0.0044978	3638	186
+region NAm, primary	P2 tracking (days per C)	-0.0020528	0.0011699	-1.7547	0.07946	1364	111
+region NAm, primary	P2 control: mean onset day	-0.00013078	7.9907e-05	-1.6366	0.10445	1364	111
+region Eur, primary	P1 season position (months after the warmest month)	0.0069764	0.002077	3.3589	0.0009995	2700	143
+region Eur, primary	P1 late third against early third	0.03921	0.010951	3.5805	0.0009995	1598	122
+region rest, primary	P1 season position (months after the warmest month)	-0.0031274	0.0021712	-1.4404	0.15442	5749	245
+region rest, primary	P1 late third against early third	-0.018293	0.014922	-1.2259	0.21739	4126	209

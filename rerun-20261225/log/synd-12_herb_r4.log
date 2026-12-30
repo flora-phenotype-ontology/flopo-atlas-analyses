@@ -1,0 +1,51 @@
+present-natural richness | ml: n=55968 z_pn10 OR 0.886 (0.784, 1.000) max effect 18.4 score 1.8e-08
+present-natural richness | levels with both outcomes: n=55943 z_pn10 OR 0.886 (0.784, 1.000) max effect 5.2 score 5.1e-12
+present-natural richness | ridge: n=55968 z_pn10 OR 0.891 (0.792, 1.003) max effect 4.7 score 2.3e-12
+current richness | ml: n=55968 z_cur10 OR 0.921 (0.816, 1.040) max effect 18.4 score 1.8e-08
+current richness | levels with both outcomes: n=55943 z_cur10 OR 0.921 (0.816, 1.040) max effect 5.2 score 6.8e-12
+current richness | ridge: n=55968 z_cur10 OR 0.923 (0.820, 1.040) max effect 4.7 score 1.5e-11
+current and lost richness | ml: n=55968 z_cur10 OR 0.894 (0.787, 1.017) max effect 18.4 score 1.8e-08
+current and lost richness | levels with both outcomes: n=55943 z_cur10 OR 0.894 (0.787, 1.017) max effect 5.2 score 2.2e-11
+current and lost richness | ridge: n=55968 z_cur10 OR 0.898 (0.793, 1.018) max effect 4.7 score 1.2e-11
+Old World | ml: n=28554 z_pn10 OR 0.952 (0.864, 1.048) max effect 19.6 score 5.5e-09
+Old World | levels with both outcomes: n=28530 z_pn10 OR 0.952 (0.864, 1.048) max effect 4.5 score 7.2e-13
+Old World | ridge: n=28554 z_pn10 OR 0.957 (0.878, 1.043) max effect 4.3 score 1.0e-11
+New World and Australasia | ml: n=23180 z_pn10 OR 0.875 (0.709, 1.080) max effect 6.7 score 6.0e-13
+New World and Australasia | levels with both outcomes: n=23180 z_pn10 OR 0.875 (0.709, 1.080) max effect 6.7 score 6.0e-13
+New World and Australasia | ridge: n=23180 z_pn10 OR 0.880 (0.718, 1.079) max effect 4.8 score 6.4e-13
+woody species | ml: n=23701 z_pn10 OR 0.845 (0.741, 0.965) max effect 17.4 score 1.2e-08
+woody species | levels with both outcomes: n=23682 z_pn10 OR 0.845 (0.741, 0.965) max effect 5.0 score 4.6e-12
+woody species | ridge: n=23701 z_pn10 OR 0.852 (0.749, 0.969) max effect 4.3 score 1.6e-12
+herbivores of at least 1,000 kg | ml: n=55968 z_pn1000 OR 0.925 (0.819, 1.045) max effect 18.5 score 1.8e-08
+herbivores of at least 1,000 kg | levels with both outcomes: n=55943 z_pn1000 OR 0.925 (0.819, 1.045) max effect 5.2 score 2.1e-12
+herbivores of at least 1,000 kg | ridge: n=55968 z_pn1000 OR 0.930 (0.826, 1.047) max effect 4.7 score 1.5e-11
+no family effects | ml: n=64598 z_pn10 OR 1.016 (0.868, 1.190) max effect 20.0 score 3.5e-09
+no family effects | levels with both outcomes: n=64566 z_pn10 OR 1.016 (0.868, 1.190) max effect 0.8 score 1.2e-11
+no family effects | ridge: n=64598 z_pn10 OR 1.016 (0.867, 1.190) max effect 0.8 score 5.4e-12
+family effects, no source effects | ml: n=55968 z_pn10 OR 0.878 (0.779, 0.989) max effect 5.3 score 3.3e-12
+family effects, no source effects | levels with both outcomes: n=55968 z_pn10 OR 0.878 (0.779, 0.989) max effect 5.3 score 3.3e-12
+family effects, no source effects | ridge: n=55968 z_pn10 OR 0.883 (0.785, 0.993) max effect 4.7 score 9.5e-12
+one global source (WFO) | ml: n=28904 z_pn10 OR 0.872 (0.761, 0.998) max effect 4.8 score 1.2e-11
+one global source (WFO) | levels with both outcomes: n=28904 z_pn10 OR 0.872 (0.761, 0.998) max effect 4.8 score 1.2e-11
+one global source (WFO) | ridge: n=28904 z_pn10 OR 0.877 (0.767, 1.002) max effect 4.2 score 1.2e-11
+Africa, woody species, current richness | ml: n=4189 z_cur10 OR 0.920 (0.810, 1.045) max effect 4.0 score 1.1e-12
+Africa, woody species, current richness | levels with both outcomes: n=4189 z_cur10 OR 0.920 (0.810, 1.045) max effect 4.0 score 1.1e-12
+Africa, woody species, current richness | ridge: n=4189 z_cur10 OR 0.917 (0.802, 1.048) max effect 2.5 score 4.7e-12
+Africa, current richness | ml: n=7726 z_cur10 OR 0.988 (0.808, 1.208) max effect 3.7 score 2.7e-12
+Africa, current richness | levels with both outcomes: n=7726 z_cur10 OR 0.988 (0.808, 1.208) max effect 3.7 score 2.7e-12
+Africa, current richness | ridge: n=7726 z_cur10 OR 0.970 (0.799, 1.177) max effect 2.6 score 2.4e-12
+                                   set  species  curated_spiny  flora_states_spines_of_curated_spiny  flora_states_spines_of_curated_unarmed  curated_spiny_among_flora_without  flora_without
+0                                  all     1055            113                                 0.487                                   0.049                              0.061            954
+1   lowest third of herbivore richness      352             26                                 0.500                                   0.037                              0.040            327
+2                         middle third      351             28                                 0.643                                   0.050                              0.032            317
+3                        highest third      352             59                                 0.407                                   0.061                              0.113            310
+4                               AFRICA       96             19                                 0.737                                   0.052                              0.064             78
+5                       ASIA-TEMPERATE      361             34                                 0.206                                   0.061                              0.081            334
+6                        ASIA-TROPICAL      232             23                                 0.391                                   0.029                              0.065            217
+7                          AUSTRALASIA      122             11                                 0.455                                   0.045                              0.054            112
+8                               EUROPE       61              1                                 0.000                                   0.083                              0.018             56
+9                     NORTHERN AMERICA       41              2                                 0.000                                   0.103                              0.054             37
+10                             PACIFIC        2              0                                   NaN                                   0.000                              0.000              2
+11                    SOUTHERN AMERICA      140             23                                 0.870                                   0.017                              0.025            118
+flora states spines among curated-spiny species, per SD of herbivore richness: OR 0.878 [0.453, 1.703] n 113
+DONE

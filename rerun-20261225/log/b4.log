@@ -1,0 +1,38 @@
+110078 species with flora traits and exposure; trait coverage: {'growth': 0.5, 'annual': 0.22, 'hairy': 0.35, 'spiny': 0.05, 'fleshy_fruit': 0.23, 'climber': 0.62, 'succulent': 0.29, 'height': 0.58, 'leaf_area': 0.58, 'seed_length': 0.2, 'flower_diameter': 0.09}
+small-ranged (1-2 regions): 49.1%; exposed (small and top quartile of warming / SD, >= 2.74): 14.5%, 15983 species
+          trait                                  contrast     n  base_rate      pp      lo     hi     p
+          woody                     exposed vs all others 54709      0.115   0.141  -1.084  1.367 0.821
+          woody among small-ranged: high vs lower warming 25313      0.249  -6.663  -9.911 -3.415 0.000
+          woody                small-ranged vs widespread 54709      0.463  12.029   9.060 14.999 0.000
+         annual                     exposed vs all others 23719      0.102  -0.794  -2.901  1.312 0.460
+         annual among small-ranged: high vs lower warming  9288      0.261   4.791  -2.072 11.653 0.171
+         annual                small-ranged vs widespread 23719      0.392  -8.377 -11.560 -5.193 0.000
+          hairy                     exposed vs all others 37978      0.143   0.788  -0.876  2.452 0.353
+          hairy among small-ranged: high vs lower warming 17934      0.302   2.534  -0.271  5.339 0.077
+          hairy                small-ranged vs widespread 37978      0.472  -1.465  -3.672  0.741 0.193
+          spiny                     exposed vs all others  5214      0.159  -6.360 -10.024 -2.696 0.001
+          spiny among small-ranged: high vs lower warming  2519      0.329  -6.318 -10.296 -2.340 0.002
+          spiny                small-ranged vs widespread  5214      0.483  -5.783 -14.976  3.411 0.218
+   fleshy_fruit                     exposed vs all others 25259      0.122  -8.230 -11.394 -5.066 0.000
+   fleshy_fruit among small-ranged: high vs lower warming  9894      0.312 -14.026 -20.253 -7.800 0.000
+   fleshy_fruit                small-ranged vs widespread 25259      0.392  -8.646 -12.415 -4.876 0.000
+        climber                     exposed vs all others 68305      0.124  -2.941  -4.932 -0.950 0.004
+        climber among small-ranged: high vs lower warming 31337      0.269  -1.603  -5.673  2.467 0.440
+        climber                small-ranged vs widespread 68305      0.459  -8.022 -10.791 -5.253 0.000
+      succulent                     exposed vs all others 31282      0.161  -4.667  -7.296 -2.039 0.001
+      succulent among small-ranged: high vs lower warming 15651      0.321  -8.757 -12.993 -4.520 0.000
+      succulent                small-ranged vs widespread 31282      0.500  -1.735  -5.264  1.795 0.335
+         height                     exposed vs all others 63730      0.119  -2.282  -3.912 -0.651 0.006
+         height among small-ranged: high vs lower warming 28668      0.265  -0.037  -2.441  2.367 0.976
+         height                small-ranged vs widespread 63730      0.450  -8.421 -11.258 -5.585 0.000
+      leaf_area                     exposed vs all others 63268      0.128  -0.996  -1.939 -0.053 0.038
+      leaf_area among small-ranged: high vs lower warming 29211      0.277  -0.102  -1.795  1.590 0.906
+      leaf_area                small-ranged vs widespread 63268      0.462  -3.156  -4.645 -1.668 0.000
+    seed_length                     exposed vs all others 21218      0.114  -0.581  -2.136  0.973 0.464
+    seed_length among small-ranged: high vs lower warming  7718      0.314  -2.491  -6.429  1.447 0.215
+    seed_length                small-ranged vs widespread 21218      0.364   0.876  -1.033  2.784 0.369
+flower_diameter                     exposed vs all others  9218      0.119  -0.189  -1.893  1.514 0.828
+flower_diameter among small-ranged: high vs lower warming  4185      0.262   0.753  -3.188  4.694 0.708
+flower_diameter                small-ranged vs widespread  9218      0.454  -0.807  -3.108  1.494 0.492
+
+39938 species, 1179 trait combinations; 4415 exposed species hold 18 combinations found in no other species; random sets of 4415: 46 (33-60); random small-ranged sets: 23 (15-30)

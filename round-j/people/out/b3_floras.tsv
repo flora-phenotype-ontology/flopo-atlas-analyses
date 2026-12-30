@@ -1,0 +1,16 @@
+test	trait	outcome	n	genera	b	se	z	species_with_petal	share_one_country	sd_range_within_genus	sd_petal_within_genus	median_lat	b_area	z_area	n_only_this_flora	b_only	z_only	b_leaf	z_leaf	b_height	z_height
+species in flora wfo	petal_length	log2 countries	15647	1522	-0.04317	0.01939	-2.227	16896	0.2964	1.217	0.6779	16.69	-0.01826	-0.7876	8152	-0.03717	-2.161	0.1347	10.01	0.1945	12.38
+species in flora eflora-foc	petal_length	log2 countries	7902	765	0.004162	0.02645	0.1573	8592	0.2857	1.263	0.6434	28.48	0.0109	0.4853	5994	0.00697	0.2895	0.07746	5.259	0.1863	14.52
+species in flora eflora-fna	petal_length	log2 countries	3424	373	-0.1477	0.04148	-3.56	3758	0.177	1.389	0.6368	37.17	-0.1169	-2.573	690	-0.1122	-1.385	0.1408	4.479	0.2105	9.382
+species in flora kew-african	petal_length	log2 countries	3587	493	-0.1433	0.02843	-5.039	4141	0.1393	1.321	0.6286	8.864	-0.1134	-3.697	1121	-0.01626	-0.5306	0.07352	5.807	0.1627	5.719
+species in flora nybg-naf	petal_length	log2 countries	2598	269	-0.1162	0.04235	-2.744	2837	0.1674	1.347	0.6038	25.37	-0.1157	-1.464	617	-0.09216	-1.011	0.1111	5.84	0.1616	7.145
+species in flora fdac	petal_length	log2 countries	2448	372	-0.04204	0.03469	-1.212	2825	0.07292	1.189	0.6257	7.979	-0.01857	-1.008	187	-0.05202	-0.8319	0.1183	4.709	0.2264	8.503
+species in flora flora-zimbabwe	petal_length	log2 countries	796	205	-0.08918	0.06874	-1.297	1196	0.03094	1.053	0.5885	14.22	-0.08088	-1.089	0			0.1306	3.372	0.1954	4.603
+species in flora eflora-fop	petal_length	log2 countries	807	180	-0.03037	0.1044	-0.2909	1117	0.06356	1.343	0.6077	30.95	-0.03601	-0.3364	191	0.1601	1.105	0.09242	2.177	0.1278	2.872
+species in flora flora-malesiana	petal_length	log2 countries	487	82	-0.007737	0.02813	-0.2751	548	0.3887	1.363	0.7185	8.213	-0.06327	-1.216	312	-0.03592	-0.8564	0.02054	0.5457	0.2352	6.203
+species in flora flora-gabon	petal_length	log2 countries	817	166	0.004424	0.03417	0.1295	1032	0.0843	1.077	0.6079	5.724	-0.01556	-0.338	127	0.09121	1.828	-0.04361	-1.678	0.06969	2.74
+species in flora powo-neotropical	petal_length	log2 countries	193	62	-0.1629	0.1157	-1.407	494	0.02227	0.8868	0.5734	13.6	-0.1508	-1.132	0			-0.102	-1.757	0.02155	0.4312
+species in flora eflora-other	petal_length	log2 countries	362	79	0.01913	0.09985	0.1916	516	0.2713	1.128	0.6089	33.31	-0.07816	-0.6618	114	0.09584	1.151	0.159	2.54	0.2367	2.053
+species in flora illinois-wildflowers	petal_length	log2 countries	241	74	-0.1512	0.0884	-1.71	378	0.01058	0.7547	0.5753	39.99	-0.1176	-1	0			-0.01159	-0.273	0.01052	0.2027
+species in flora collenette	petal_length	log2 countries	122	46	0.04455	0.1581	0.2817	263	0.003802	0.8479	0.4794	18.67	0.03053	0.206	0			-0.1071	-1.86	0.06542	0.9994
+species in flora flora-guianas	petal_length	log2 countries	337	64	-0.08766	0.1082	-0.81	411	0.07543	1.087	0.5188	7.218	0.08564	0.7921	96	-0.01944	-0.09374	0.04449	1.299	0.07913	1.285

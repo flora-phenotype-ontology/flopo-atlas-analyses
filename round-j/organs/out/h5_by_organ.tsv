@@ -1,0 +1,12 @@
+organ	family_excess_genus_tree	family_excess_species_tree	genus_excess_species_tree
+leaf	0.001	0.051	0.149
+stem	-0.015	0.048	0.250
+whole plant	0.121	0.174	0.249
+inflorescence	-0.036	0.059	0.243
+flower	0.168	0.121	0.178
+calyx	0.132	0.209	0.211
+corolla	0.060	0.093	0.188
+androecium	0.154	0.276	0.361
+gynoecium	0.104	0.035	0.189
+fruit	0.192	0.191	0.156
+seed	0.032	0.129	0.136

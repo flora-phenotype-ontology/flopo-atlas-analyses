@@ -1,0 +1,21 @@
+/mnt/data1/leechuck/paper-e/insects/c_prep_bees.py:9: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  t = pa.table({'sp': c.species.map(names).astype('int32').values, 'year': c.year.astype('int16').values, 'doy': d.dt.dayofyear.astype('int16').values, 'lat': c.decimallatitude.astype('float32').values,
+/mnt/data1/leechuck/paper-e/insects/c_prep_bees.py:9: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  t = pa.table({'sp': c.species.map(names).astype('int32').values, 'year': c.year.astype('int16').values, 'doy': d.dt.dayofyear.astype('int16').values, 'lat': c.decimallatitude.astype('float32').values,
+/mnt/data1/leechuck/paper-e/insects/c_prep_bees.py:9: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  t = pa.table({'sp': c.species.map(names).astype('int32').values, 'year': c.year.astype('int16').values, 'doy': d.dt.dayofyear.astype('int16').values, 'lat': c.decimallatitude.astype('float32').values,
+/mnt/data1/leechuck/paper-e/insects/c_prep_bees.py:9: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  t = pa.table({'sp': c.species.map(names).astype('int32').values, 'year': c.year.astype('int16').values, 'doy': d.dt.dayofyear.astype('int16').values, 'lat': c.decimallatitude.astype('float32').values,
+/mnt/data1/leechuck/paper-e/insects/c_prep_bees.py:9: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  t = pa.table({'sp': c.species.map(names).astype('int32').values, 'year': c.year.astype('int16').values, 'doy': d.dt.dayofyear.astype('int16').values, 'lat': c.decimallatitude.astype('float32').values,
+/mnt/data1/leechuck/paper-e/insects/c_prep_bees.py:9: Pandas4Warning: Series.dt.dayofyear is deprecated and will be removed in a future version. Use Series.dt.day_of_year instead.
+  t = pa.table({'sp': c.species.map(names).astype('int32').values, 'year': c.year.astype('int16').values, 'doy': d.dt.dayofyear.astype('int16').values, 'lat': c.decimallatitude.astype('float32').values,
+10526331 records 7969 species
+              HUMAN_OBSERVATION  PRESERVED_SPECIMEN
+Andrenidae               440870              177024
+Apidae                  4176557              623086
+Colletidae               121270               76302
+Halictidae               343325              653874
+Megachilidae             400155              157347
+Melittidae                83985                7080
+Syrphidae               3128687              136769

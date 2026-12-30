@@ -1,0 +1,13 @@
+                                                                                quantity   value      lo      hi
+0                                                             observed slope: grown only  0.1372     NaN     NaN
+1                                                  observed slope: grown and established  0.2274     NaN     NaN
+2                                                              observed slope: all grown  0.1560     NaN     NaN
+3                                                                 observed slope: native  0.2121     NaN     NaN
+4                                          planting at random from the global grown pool -0.0000 -0.0044  0.0045
+5                                                   planting at random within home class  0.1056  0.1011  0.1094
+6                              established drawn at random among the grown of the region  0.1558  0.1475  0.1644
+7                      established drawn among the grown of the region within home class  0.1909  0.1828  0.1992
+8                                                                          matched share  1.0000  1.0000  1.0000
+9                                  establishment step: observed minus random among grown  0.0717  0.0630  0.0799
+10                                                  establishment step beyond home class  0.0365  0.0282  0.0446
+11  planting step beyond home class (observed grown only minus random within home class)  0.0316     NaN     NaN

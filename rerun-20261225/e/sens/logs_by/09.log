@@ -1,0 +1,139 @@
+                                                                                                                                                     test      term   est    lo    hi  species  units
+                                                                                             N 30-65 | onset (10th percentile) | temperature before onset     anomT -3.36 -3.64 -3.07     5512 264711
+                               N 30-65 | onset (10th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -3.34 -3.61 -3.06     5512 264711
+                                                                             N 30-65 | onset (10th percentile) | temperature before onset | equal numbers     anomT -3.26 -3.54 -2.98     5512 264711
+                                              N 30-65 | onset (10th percentile) | temperature before onset | units with 30 or more flowering observations     anomT -3.30 -3.67 -2.94     4690 115105
+                                                        N 30-65 | onset (10th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.00 -0.06  0.09     5512 264711
+                                                                                                       N 30-65 | peak (median) | temperature before onset     anomT -2.84 -3.10 -2.59     5512 264711
+                                         N 30-65 | peak (median) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -2.66 -2.87 -2.45     5512 264711
+                                                                                       N 30-65 | peak (median) | temperature before onset | equal numbers     anomT -2.80 -3.05 -2.54     5512 264711
+                                                        N 30-65 | peak (median) | temperature before onset | units with 30 or more flowering observations     anomT -2.77 -3.09 -2.44     4690 115105
+                                                                  N 30-65 | peak (median) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.02 -0.04  0.05     5512 264711
+                                                                                   N 30-65 | peak (median) | temperature of the 3 months to the mean peak anomT_med -3.00 -3.28 -2.71     5512 264711
+                     N 30-65 | peak (median) | temperature of the 3 months to the mean peak | + effort timing (same percentile of all plant observations) anomT_med -2.77 -3.01 -2.53     5512 264711
+                                                                   N 30-65 | peak (median) | temperature of the 3 months to the mean peak | equal numbers anomT_med -2.94 -3.23 -2.66     5512 264711
+                                    N 30-65 | peak (median) | temperature of the 3 months to the mean peak | units with 30 or more flowering observations anomT_med -2.97 -3.31 -2.63     4690 115105
+                                              N 30-65 | peak (median) | temperature of the 3 months to the mean peak | placebo (10 draws; mean, min, max) anomT_med  0.01 -0.04  0.10     5512 264711
+                                                                                               N 30-65 | end (90th percentile) | temperature before onset     anomT -2.05 -2.42 -1.69     5512 264711
+                                 N 30-65 | end (90th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -2.12 -2.45 -1.80     5512 264711
+                                                                               N 30-65 | end (90th percentile) | temperature before onset | equal numbers     anomT -2.02 -2.36 -1.68     5512 264711
+                                                N 30-65 | end (90th percentile) | temperature before onset | units with 30 or more flowering observations     anomT -2.16 -2.61 -1.71     4690 115105
+                                                          N 30-65 | end (90th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.01 -0.04  0.08     5512 264711
+                                                                            N 30-65 | end (90th percentile) | temperature of the 3 months to the mean end anomT_q90 -2.86 -3.20 -2.52     5512 264661
+              N 30-65 | end (90th percentile) | temperature of the 3 months to the mean end | + effort timing (same percentile of all plant observations) anomT_q90 -2.83 -3.15 -2.52     5512 264661
+                                                            N 30-65 | end (90th percentile) | temperature of the 3 months to the mean end | equal numbers anomT_q90 -2.86 -3.19 -2.52     5512 264661
+                             N 30-65 | end (90th percentile) | temperature of the 3 months to the mean end | units with 30 or more flowering observations anomT_q90 -2.99 -3.38 -2.60     4690 115075
+                                       N 30-65 | end (90th percentile) | temperature of the 3 months to the mean end | placebo (10 draws; mean, min, max) anomT_q90  0.01 -0.09  0.08     5512 264711
+                                                                                 N 30-65 | length (90th minus 10th percentile) | temperature before onset     anomT  1.30  0.89  1.71     5512 264711
+                   N 30-65 | length (90th minus 10th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT  1.24  0.84  1.63     5512 264711
+                                                                 N 30-65 | length (90th minus 10th percentile) | temperature before onset | equal numbers     anomT  1.24  0.88  1.60     5512 264711
+                                  N 30-65 | length (90th minus 10th percentile) | temperature before onset | units with 30 or more flowering observations     anomT  1.14  0.60  1.69     4690 115105
+                                            N 30-65 | length (90th minus 10th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.02 -0.04  0.08     5512 264711
+                                                              N 30-65 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end anomT_q90 -0.57 -0.95 -0.18     5512 264661
+N 30-65 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | + effort timing (same percentile of all plant observations) anomT_q90 -0.58 -0.97 -0.20     5512 264661
+                                              N 30-65 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | equal numbers anomT_q90 -0.49 -0.84 -0.13     5512 264661
+               N 30-65 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | units with 30 or more flowering observations anomT_q90 -0.78 -1.26 -0.30     4690 115075
+                         N 30-65 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | placebo (10 draws; mean, min, max) anomT_q90 -0.03 -0.15  0.06     5512 264711
+                                                                                                          N 30-65 | q90 | joint: temperature before onset     anomT -1.02 -1.36 -0.69     5512 264661
+                                                                                                       N 30-65 | q90 | joint: temperature to the mean end anomT_q90 -2.44 -2.78 -2.10     5512 264661
+                                                                                                          N 30-65 | dur | joint: temperature before onset     anomT  2.21  1.83  2.59     5512 264661
+                                                                                                       N 30-65 | dur | joint: temperature to the mean end anomT_q90 -2.15 -2.59 -1.72     5512 264661
+                                                                                                    N 30-65 | all plant observations of the cell: eff_q10     anomT -0.26 -0.95  0.44     5512 264711
+                                                                                                    N 30-65 | all plant observations of the cell: eff_q90     anomT  0.45 -0.09  0.98     5512 264711
+                                                                                                    N 30-65 | all plant observations of the cell: eff_dur     anomT  0.70 -0.06  1.47     5512 264711
+                                                                                          N 30-65 | length | species x cell with mean length 3 to 34 days     anomT  0.67  0.50  0.85     2207  66184
+                                                                                         N 30-65 | length | species x cell with mean length 34 to 51 days     anomT  1.14  0.80  1.48     2689  66179
+                                                                                         N 30-65 | length | species x cell with mean length 51 to 75 days     anomT  1.54  0.90  2.19     2283  66175
+                                                                                        N 30-65 | length | species x cell with mean length 75 to 211 days     anomT  2.37  1.34  3.41     1642  66173
+                                                                                             S 23-60 | onset (10th percentile) | temperature before onset     anomT -3.80 -5.98 -1.61     2257  25178
+                               S 23-60 | onset (10th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -3.66 -5.74 -1.58     2257  25178
+                                                                             S 23-60 | onset (10th percentile) | temperature before onset | equal numbers     anomT -3.54 -5.79 -1.29     2257  25178
+                                              S 23-60 | onset (10th percentile) | temperature before onset | units with 30 or more flowering observations     anomT -5.01 -7.52 -2.49     1761  10082
+                                                        S 23-60 | onset (10th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.00 -0.37  0.44     2257  25178
+                                                                                                       S 23-60 | peak (median) | temperature before onset     anomT -3.62 -5.32 -1.91     2257  25178
+                                         S 23-60 | peak (median) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -2.84 -4.35 -1.34     2257  25178
+                                                                                       S 23-60 | peak (median) | temperature before onset | equal numbers     anomT -3.53 -5.23 -1.82     2257  25178
+                                                        S 23-60 | peak (median) | temperature before onset | units with 30 or more flowering observations     anomT -3.99 -5.97 -2.01     1761  10082
+                                                                  S 23-60 | peak (median) | temperature before onset | placebo (10 draws; mean, min, max)     anomT -0.01 -0.30  0.26     2257  25178
+                                                                                   S 23-60 | peak (median) | temperature of the 3 months to the mean peak anomT_med -3.96 -5.32 -2.59     2257  25163
+                     S 23-60 | peak (median) | temperature of the 3 months to the mean peak | + effort timing (same percentile of all plant observations) anomT_med -3.21 -4.42 -2.00     2257  25163
+                                                                   S 23-60 | peak (median) | temperature of the 3 months to the mean peak | equal numbers anomT_med -4.02 -5.40 -2.64     2257  25163
+                                    S 23-60 | peak (median) | temperature of the 3 months to the mean peak | units with 30 or more flowering observations anomT_med -4.50 -6.26 -2.74     1761  10075
+                                              S 23-60 | peak (median) | temperature of the 3 months to the mean peak | placebo (10 draws; mean, min, max) anomT_med  0.19 -0.12  0.57     2257  25178
+                                                                                               S 23-60 | end (90th percentile) | temperature before onset     anomT -3.45 -5.42 -1.47     2257  25178
+                                 S 23-60 | end (90th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -3.14 -4.63 -1.64     2257  25178
+                                                                               S 23-60 | end (90th percentile) | temperature before onset | equal numbers     anomT -3.53 -5.41 -1.65     2257  25178
+                                                S 23-60 | end (90th percentile) | temperature before onset | units with 30 or more flowering observations     anomT -3.44 -5.89 -0.98     1761  10082
+                                                          S 23-60 | end (90th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.04 -0.40  0.52     2257  25178
+                                                                            S 23-60 | end (90th percentile) | temperature of the 3 months to the mean end anomT_q90 -4.33 -5.71 -2.96     2257  24576
+              S 23-60 | end (90th percentile) | temperature of the 3 months to the mean end | + effort timing (same percentile of all plant observations) anomT_q90 -4.57 -5.98 -3.16     2257  24576
+                                                            S 23-60 | end (90th percentile) | temperature of the 3 months to the mean end | equal numbers anomT_q90 -4.62 -5.88 -3.35     2257  24576
+                             S 23-60 | end (90th percentile) | temperature of the 3 months to the mean end | units with 30 or more flowering observations anomT_q90 -5.29 -7.02 -3.56     1748   9831
+                                       S 23-60 | end (90th percentile) | temperature of the 3 months to the mean end | placebo (10 draws; mean, min, max) anomT_q90  0.14 -0.46  0.46     2257  25178
+                                                                                 S 23-60 | length (90th minus 10th percentile) | temperature before onset     anomT  0.35 -1.80  2.50     2257  25178
+                   S 23-60 | length (90th minus 10th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT  0.57 -1.20  2.34     2257  25178
+                                                                 S 23-60 | length (90th minus 10th percentile) | temperature before onset | equal numbers     anomT  0.01 -2.11  2.13     2257  25178
+                                  S 23-60 | length (90th minus 10th percentile) | temperature before onset | units with 30 or more flowering observations     anomT  1.57 -1.19  4.33     1761  10082
+                                            S 23-60 | length (90th minus 10th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT -0.08 -0.96  0.68     2257  25178
+                                                              S 23-60 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end anomT_q90 -0.75 -2.55  1.05     2257  24576
+S 23-60 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | + effort timing (same percentile of all plant observations) anomT_q90 -1.21 -2.97  0.56     2257  24576
+                                              S 23-60 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | equal numbers anomT_q90 -0.89 -2.52  0.73     2257  24576
+               S 23-60 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | units with 30 or more flowering observations anomT_q90 -0.31 -2.77  2.15     1748   9831
+                         S 23-60 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | placebo (10 draws; mean, min, max) anomT_q90 -0.22 -1.09  0.26     2257  25178
+                                                                                                          S 23-60 | q90 | joint: temperature before onset     anomT -1.09 -2.24  0.06     2257  24576
+                                                                                                       S 23-60 | q90 | joint: temperature to the mean end anomT_q90 -5.04 -6.32 -3.76     2257  24576
+                                                                                                          S 23-60 | dur | joint: temperature before onset     anomT  1.31 -0.72  3.33     2257  24576
+                                                                                                       S 23-60 | dur | joint: temperature to the mean end anomT_q90 -2.00 -3.85 -0.14     2257  24576
+                                                                                                    S 23-60 | all plant observations of the cell: eff_q10     anomT -1.08 -4.20  2.04     2257  25178
+                                                                                                    S 23-60 | all plant observations of the cell: eff_q90     anomT -1.37 -8.30  5.56     2257  25178
+                                                                                                    S 23-60 | all plant observations of the cell: eff_dur     anomT -0.29 -5.53  4.94     2257  25178
+                                                                                          S 23-60 | length | species x cell with mean length 7 to 46 days     anomT -0.82 -2.02  0.39      644   6298
+                                                                                         S 23-60 | length | species x cell with mean length 46 to 69 days     anomT  0.53 -1.43  2.49      694   6293
+                                                                                        S 23-60 | length | species x cell with mean length 69 to 107 days     anomT  2.12 -0.87  5.12      753   6295
+                                                                                       S 23-60 | length | species x cell with mean length 107 to 198 days     anomT -0.18 -4.25  3.89      679   6292
+                                                                                             N 23-30 | onset (10th percentile) | temperature before onset     anomT -3.50 -4.25 -2.75     1111  12712
+                               N 23-30 | onset (10th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -3.23 -4.06 -2.41     1111  12712
+                                                                             N 23-30 | onset (10th percentile) | temperature before onset | equal numbers     anomT -2.96 -3.69 -2.23     1111  12712
+                                              N 23-30 | onset (10th percentile) | temperature before onset | units with 30 or more flowering observations     anomT -3.61 -4.65 -2.57      908   5441
+                                                        N 23-30 | onset (10th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT -0.01 -0.54  0.59     1111  12712
+                                                                                                       N 23-30 | peak (median) | temperature before onset     anomT -2.07 -2.78 -1.36     1111  12712
+                                         N 23-30 | peak (median) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -1.93 -2.47 -1.39     1111  12712
+                                                                                       N 23-30 | peak (median) | temperature before onset | equal numbers     anomT -2.24 -3.06 -1.42     1111  12712
+                                                        N 23-30 | peak (median) | temperature before onset | units with 30 or more flowering observations     anomT -2.12 -2.76 -1.48      908   5441
+                                                                  N 23-30 | peak (median) | temperature before onset | placebo (10 draws; mean, min, max)     anomT -0.11 -0.42  0.29     1111  12712
+                                                                                   N 23-30 | peak (median) | temperature of the 3 months to the mean peak anomT_med -2.05 -2.87 -1.23     1111  12711
+                     N 23-30 | peak (median) | temperature of the 3 months to the mean peak | + effort timing (same percentile of all plant observations) anomT_med -1.85 -2.48 -1.22     1111  12711
+                                                                   N 23-30 | peak (median) | temperature of the 3 months to the mean peak | equal numbers anomT_med -2.37 -3.27 -1.48     1111  12711
+                                    N 23-30 | peak (median) | temperature of the 3 months to the mean peak | units with 30 or more flowering observations anomT_med -1.73 -2.57 -0.89      908   5440
+                                              N 23-30 | peak (median) | temperature of the 3 months to the mean peak | placebo (10 draws; mean, min, max) anomT_med  0.02 -0.32  0.31     1111  12712
+                                                                                               N 23-30 | end (90th percentile) | temperature before onset     anomT -0.70 -2.13  0.74     1111  12712
+                                 N 23-30 | end (90th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT -0.53 -1.75  0.70     1111  12712
+                                                                               N 23-30 | end (90th percentile) | temperature before onset | equal numbers     anomT -1.00 -2.32  0.31     1111  12712
+                                                N 23-30 | end (90th percentile) | temperature before onset | units with 30 or more flowering observations     anomT -0.43 -1.91  1.05      908   5441
+                                                          N 23-30 | end (90th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT  0.02 -0.65  0.56     1111  12712
+                                                                            N 23-30 | end (90th percentile) | temperature of the 3 months to the mean end anomT_q90 -0.11 -1.90  1.68     1111  12605
+              N 23-30 | end (90th percentile) | temperature of the 3 months to the mean end | + effort timing (same percentile of all plant observations) anomT_q90 -0.09 -1.83  1.65     1111  12605
+                                                            N 23-30 | end (90th percentile) | temperature of the 3 months to the mean end | equal numbers anomT_q90  0.04 -1.51  1.59     1111  12605
+                             N 23-30 | end (90th percentile) | temperature of the 3 months to the mean end | units with 30 or more flowering observations anomT_q90 -0.28 -1.92  1.37      907   5387
+                                       N 23-30 | end (90th percentile) | temperature of the 3 months to the mean end | placebo (10 draws; mean, min, max) anomT_q90  0.02 -0.56  0.58     1111  12712
+                                                                                 N 23-30 | length (90th minus 10th percentile) | temperature before onset     anomT  2.80  1.27  4.34     1111  12712
+                   N 23-30 | length (90th minus 10th percentile) | temperature before onset | + effort timing (same percentile of all plant observations)     anomT  2.70  1.43  3.97     1111  12712
+                                                                 N 23-30 | length (90th minus 10th percentile) | temperature before onset | equal numbers     anomT  1.96  0.60  3.32     1111  12712
+                                  N 23-30 | length (90th minus 10th percentile) | temperature before onset | units with 30 or more flowering observations     anomT  3.18  1.53  4.83      908   5441
+                                            N 23-30 | length (90th minus 10th percentile) | temperature before onset | placebo (10 draws; mean, min, max)     anomT -0.11 -0.66  0.36     1111  12712
+                                                              N 23-30 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end anomT_q90  2.15  0.56  3.74     1111  12605
+N 23-30 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | + effort timing (same percentile of all plant observations) anomT_q90  1.96  0.52  3.40     1111  12605
+                                              N 23-30 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | equal numbers anomT_q90  2.15  0.75  3.56     1111  12605
+               N 23-30 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | units with 30 or more flowering observations anomT_q90  2.69  1.15  4.24      907   5387
+                         N 23-30 | length (90th minus 10th percentile) | temperature of the 3 months to the mean end | placebo (10 draws; mean, min, max) anomT_q90  0.07 -0.44  0.80     1111  12712
+                                                                                                          N 23-30 | q90 | joint: temperature before onset     anomT -0.89 -2.28  0.50     1111  12605
+                                                                                                       N 23-30 | q90 | joint: temperature to the mean end anomT_q90  0.17 -1.58  1.93     1111  12605
+                                                                                                          N 23-30 | dur | joint: temperature before onset     anomT  2.44  0.85  4.03     1111  12605
+                                                                                                       N 23-30 | dur | joint: temperature to the mean end anomT_q90  0.91 -0.95  2.76     1111  12605
+                                                                                                    N 23-30 | all plant observations of the cell: eff_q10     anomT -1.36 -4.48  1.76     1111  12712
+                                                                                                    N 23-30 | all plant observations of the cell: eff_q90     anomT -0.76 -3.11  1.60     1111  12712
+                                                                                                    N 23-30 | all plant observations of the cell: eff_dur     anomT  0.60 -2.87  4.07     1111  12712
+                                                                                         N 23-30 | length | species x cell with mean length 11 to 59 days     anomT  2.13  0.69  3.58      334   3179
+                                                                                         N 23-30 | length | species x cell with mean length 59 to 90 days     anomT  2.93  0.76  5.11      364   3177
+                                                                                        N 23-30 | length | species x cell with mean length 90 to 123 days     anomT  2.92 -0.31  6.15      380   3184
+                                                                                       N 23-30 | length | species x cell with mean length 123 to 205 days     anomT  3.57  0.22  6.92      337   3172

@@ -1,0 +1,33 @@
+species with labels 117537 from a regional flora 64724
+369896 {'unknown': 86730, 'shrub': 58454, 'tree': 57484, 'perennial herb': 52895, 'epiphyte': 32347, 'geophyte': 31625, 'annual herb': 17583, 'climber': 17578, 'succulent': 6923, 'other': 3175, 'aquatic': 1016} {'wet tropical': 134533, 'temperate': 70018, 'subtropical': 52857, 'seasonally dry tropical': 51776, 'unknown': 26870, 'desert or dry shrubland': 17520, 'subalpine or subarctic': 8284, 'montane tropical': 3952} {'SOUTHERN AMERICA': 105233, 'ASIA-TROPICAL': 64595, 'AFRICA': 59418, 'ASIA-TEMPERATE': 50845, 'NORTHERN AMERICA': 30909, 'EUROPE': 24180, 'AUSTRALASIA': 22469, 'PACIFIC': 6762, 'ANTARCTICA': 107}
+    area_code_l3  native  cov_regional   cov_any         continent                        region                 area
+66           CLM   25490      0.088741  0.408121  SOUTHERN AMERICA         Western South America             Colombia
+259          PER   21056      0.077080  0.359043  SOUTHERN AMERICA         Western South America                 Peru
+55           CHC   20671      0.829036  0.838953    ASIA-TEMPERATE                         China  China South-Central
+96           ECU   18735      0.085081  0.356018  SOUTHERN AMERICA         Western South America              Ecuador
+45           BZL   18491      0.070250  0.621059  SOUTHERN AMERICA                        Brazil     Brazil Southeast
+342          VEN   16357      0.128324  0.516598  SOUTHERN AMERICA        Northern South America            Venezuela
+79           CPP   15792      0.093655  0.700291            AFRICA               Southern Africa       Cape Provinces
+36           BOL   14935      0.106194  0.468564  SOUTHERN AMERICA         Western South America              Bolivia
+209          MXS   14240      0.236096  0.480969  NORTHERN AMERICA                        Mexico     Mexico Southwest
+46           BZN   13645      0.109637  0.684353  SOUTHERN AMERICA                        Brazil         Brazil North
+238          NWG   13556      0.153954  0.176970     ASIA-TROPICAL                      Papuasia           New Guinea
+345          VIE   12151      0.523661  0.563081     ASIA-TROPICAL                    Indo-China              Vietnam
+37           BOR   12121      0.183318  0.227869     ASIA-TROPICAL                       Malesia               Borneo
+183          MDG   11929      0.122139  0.135049            AFRICA          Western Indian Ocean           Madagascar
+61           CHS   11885      0.822970  0.833908    ASIA-TEMPERATE                         China      China Southeast
+44           BZE   11692      0.104003  0.676103  SOUTHERN AMERICA                        Brazil     Brazil Northeast
+205          MXE   11435      0.362134  0.522693  NORTHERN AMERICA                        Mexico     Mexico Northeast
+321          THA   11434      0.418401  0.517667     ASIA-TROPICAL                    Indo-China             Thailand
+211          MYA   11103      0.594794  0.644420     ASIA-TROPICAL                    Indo-China              Myanmar
+77           COS   10835      0.178034  0.722289  SOUTHERN AMERICA               Central America           Costa Rica
+351          WAU   10807      0.046729  0.055149       AUSTRALASIA                     Australia    Western Australia
+255          PAN   10270      0.170594  0.698053  SOUTHERN AMERICA               Central America               Panamá
+331          TUR   10268      0.177931  0.229938    ASIA-TEMPERATE                  Western Asia              Türkiye
+43           BZC   10015      0.113130  0.693959  SOUTHERN AMERICA                        Brazil  Brazil West-Central
+314          TAN    9768      0.780713  0.812858            AFRICA          East Tropical Africa             Tanzania
+365          ZAI    9563      0.736589  0.789815            AFRICA  West-Central Tropical Africa             DR Congo
+260          PHI    9455      0.283236  0.312322     ASIA-TROPICAL                       Malesia          Philippines
+210          MXT    9357      0.268462  0.660254  NORTHERN AMERICA                        Mexico     Mexico Southeast
+190          MLY    8891      0.295805  0.359015     ASIA-TROPICAL                       Malesia               Malaya
+47           BZS    8641      0.108089  0.657447  SOUTHERN AMERICA                        Brazil         Brazil South

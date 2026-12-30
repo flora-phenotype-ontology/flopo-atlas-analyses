@@ -1,0 +1,33 @@
+/mnt/data1/leechuck/paper-f/winners/02_models.py:26: RuntimeWarning: Mean of empty slice
+  clim = np.nanmean(np.load(lib2.SENS + 'cru2_tmp.npy')[12:372].reshape(30, 12, 90, 180), (0, 1)); B = pd.read_parquet('spcell.parquet'); B = B[B.n_all >= 5].copy()
+H1 same species, introduced vs native cell {'T_intro': (np.float64(-0.02), np.float64(0.26))}
+H2 introduced vs native species {'T_intro': (np.float64(0.01), np.float64(0.16))}
+H2 dose: naturalised (GloNAF) / introduced not in GloNAF {'T_intro_glonaf': (np.float64(0.01), np.float64(0.16)), 'T_intro_other': (np.float64(11.41), np.float64(11.25))}
+H3 native units: naturalised elsewhere (binary) {'T_natelse': (np.float64(0.24), np.float64(0.14))}
+H3 native units: per unit log(1 + GloNAF regions) {'T_lglon': (np.float64(0.09), np.float64(0.05))}
+H4 native units: threatened / near threatened vs least concern {'T_thr': (np.float64(0.07), np.float64(1.62)), 'T_nt': (np.float64(-1.33), np.float64(0.64))}
+H6 thermal position (0 cold edge, 1 warm edge), native units {'T_pos': (np.float64(-0.82), np.float64(0.45))}
+H6 thermal position, all units {'T_pos': (np.float64(-0.63), np.float64(0.43))}
+H6 poleward position (0 equatorward, 1 poleward), native units {'T_plat': (np.float64(0.36), np.float64(0.43))}
+H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] {'T_trend': (np.float64(-0.27), np.float64(0.13))}
+H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] {'T_trend': (np.float64(-0.08), np.float64(0.09))}
+H5 native units: per SD of occupancy trend [relative reporting, native cells] {'T_trend': (np.float64(-0.24), np.float64(0.13))}
+H5 native units: per SD of occupancy trend [rarefied occupancy, native cells] {'T_trend': (np.float64(-0.05), np.float64(0.09))}
+H5 native units: per SD of occupancy trend [relative reporting, cells without a timing unit of the species] {'T_trend': (np.float64(-0.18), np.float64(0.09))}
+    0s positive control (post hoc): woody vs herb, flora value, native units | M0 | q10 {'T_woody': (np.float64(-0.4), np.float64(0.36))} 81900
+    0s positive control (post hoc): woody vs herb, flora value, native units | M1 | q10 {'T_woody': (np.float64(-0.61), np.float64(0.23))} 81900
+    0s positive control (post hoc): woody vs not, WCVP life form, native units | M0 | q10 {'T_woody': (np.float64(-0.39), np.float64(0.21))} 186185
+    0s positive control (post hoc): woody vs not, WCVP life form, native units | M1 | q10 {'T_woody': (np.float64(-0.49), np.float64(0.14))} 186185
+    0s positive control (post hoc): Ericaceae and Asteraceae against other families, native units | M0 | q10 {'T_eric': (np.float64(-0.99), np.float64(0.44)), 'T_aster': (np.float64(0.57), np.float64(0.18))} 198437
+    0s positive control (post hoc): Ericaceae and Asteraceae against other families, native units | M1 | q10 {'T_eric': (np.float64(-0.87), np.float64(0.4)), 'T_aster': (np.float64(0.29), np.float64(0.18))} 198437
+    0s H2 post hoc: woody species (WCVP life form) | M1 | q10 {'T_intro': (np.float64(-0.4), np.float64(0.32))} 35271
+    0s H2 post hoc: woody species (WCVP life form) | M2 | q10 {'T_intro': (np.float64(-0.27), np.float64(0.33))} 35271
+    0s H2 post hoc: non-woody species (WCVP life form) | M1 | q10 {'T_intro': (np.float64(0.16), np.float64(0.15))} 195475
+    1s H2 post hoc: non-woody species (WCVP life form) | M2 | q10 {'T_intro': (np.float64(0.09), np.float64(0.16))} 195475
+    0s H2 post hoc: eastern North America | M1 | q10 {'T_intro': (np.float64(-0.16), np.float64(0.2))} 91310
+    0s H2 post hoc: eastern North America | M2 | q10 {'T_intro': (np.float64(-0.03), np.float64(0.2))} 91310
+    0s H2 post hoc: eastern North America, woody (WCVP) | M1 | q10 {'T_intro': (np.float64(-0.83), np.float64(0.4))} 13110
+    0s H2 post hoc: eastern North America, woody (WCVP) | M2 | q10 {'T_intro': (np.float64(-0.57), np.float64(0.42))} 13110
+    2s H1 post hoc: all extratropical units, both hemispheres | M1s | q10 {'T_intro': (np.float64(0.04), np.float64(0.26))} 277465
+    1s H2 post hoc: all extratropical units, both hemispheres | M1 | q10 {'T_intro': (np.float64(0.12), np.float64(0.15))} 277465
+    1s H2 post hoc: all extratropical units, both hemispheres | M2 | q10 {'T_intro': (np.float64(0.06), np.float64(0.16))} 277465

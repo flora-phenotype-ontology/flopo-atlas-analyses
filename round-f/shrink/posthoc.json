@@ -1,0 +1,35 @@
+{
+ "lm3_dated_sheets": 5701,
+ "lm3_year_sd_within_species": 19.700420081268472,
+ "warm_rate_C_per_decade": {
+  "mean": 0.12881649504776843,
+  "sd": 0.06734371888670904,
+  "blocks": 250
+ },
+ "between_species_flora_leaf_length_pct_per_C": {
+  "all species": {
+   "species": 73407,
+   "est": 0.2653612520111981,
+   "lo": -0.9805652323716663,
+   "hi": 1.5269647881579917
+  },
+  "within family": {
+   "species": 73317,
+   "est": -0.5180631989959439,
+   "lo": -1.3999526406361484,
+   "hi": 0.3717139567793515
+  },
+  "within genus": {
+   "species": 70755,
+   "est": -0.3804127698385562,
+   "lo": -0.7576156889918972,
+   "hi": -0.0017761684615869022
+  }
+ },
+ "between_species_ruler_head_pct_per_C": {
+  "species": 56279,
+  "est": 1.0415823143841818,
+  "lo": 0.9510422575090383,
+  "hi": 1.1322035740058745
+ }
+}

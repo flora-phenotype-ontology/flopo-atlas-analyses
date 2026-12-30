@@ -1,0 +1,24 @@
+trait	AusTraits species	floras: species	P	R	F1	macro F1	photographs: species	in the set	balanced accuracy	classes
+plant_growth_form	24828	2584	0.893	0.863	0.878	0.859	2849	0.939	0.894	4
+life_history	24705	1970	0.893	0.826	0.859	0.763	2906	0.890	0.881	3
+fruit_type	20843	1305	0.912	0.875	0.893	0.812	2283	0.709	0.644	12
+leaf_compoundness	16652	732	0.907	0.868	0.887	0.856	2079	0.818	0.861	2
+leaf_shape	13847	1618	0.613	0.603	0.608	0.547	1880	0.704	0.491	8
+leaf_margin	10984	817	0.842	0.771	0.805	0.837	1668	0.712	0.689	2
+leaf_phyllotaxis	10050	491	0.952	0.893	0.922	0.853	1702	0.800	0.775	3
+leaf_phenology	6145	71	0.849	0.765	0.805	0.787	510	0.647	0.712	2
+flower_colour	6263	948	0.678	0.684	0.681	0.604	1102	0.741	0.664	6
+fruit_colour	4399	607	0.672	0.572	0.618	0.530	920	0.542	0.271	8
+leaf_base_shape	4250	540	0.737	0.723	0.730	0.669	847	0.744	0.544	4
+leaf_hairs_adult_leaves	1424	64	0.724	0.797	0.759	0.756	95	0.853	0.812	2
+plant_growth_substrate	1873	22	0.870	0.870	0.870	0.869	111	0.883	0.835	2
+plant_physical_defence_structures	6600	39	0.641	0.641	0.641	0.639	436	0.619	0.652	2
+stem_growth_habit	9951	1118	0.790	0.738	0.763	0.729	1247	0.770	0.645	4
+
+size	AusTraits species	floras: species	Spearman	median factor	photographs: species	Spearman
+plant_height	19524	2216	0.913	1.33	2056	0.917
+leaf_length	18855	2351	0.827	1.28	2251	0.804
+leaf_width	17843	2084	0.907	1.26	2146	0.880
+fruit_length	12186	1476	0.961	1.15	1870	0.873
+fruit_width	8096	1105	0.945	1.14	1262	0.878
+seed_length	9332	721	0.956	1.15	1139	0.752

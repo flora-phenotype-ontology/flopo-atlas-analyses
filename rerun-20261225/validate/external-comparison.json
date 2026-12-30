@@ -1,0 +1,2148 @@
+{
+ "West Africa | flower_colour": {
+  "reference_species": 346,
+  "marcos": {
+   "n": 252,
+   "precision": 0.7767857142857143,
+   "recall": 0.597254004576659,
+   "f1": 0.6752910737386804
+  },
+  "ours": {
+   "n": 197,
+   "precision": 0.7529761904761905,
+   "recall": 0.7249283667621776,
+   "f1": 0.7386861313868613
+  },
+  "marcos_both": {
+   "n": 169,
+   "precision": 0.7869565217391304,
+   "recall": 0.6135593220338983,
+   "f1": 0.6895238095238095
+  },
+  "ours_both": {
+   "n": 169,
+   "precision": 0.7474402730375427,
+   "recall": 0.7423728813559322,
+   "f1": 0.7448979591836734
+  },
+  "marcos_species": 252,
+  "ours_species": 197,
+  "macro_marcos": {
+   "n": 252,
+   "precision": 0.7001529613020296,
+   "recall": 0.585365014520197,
+   "f1": 0.6247220785560288,
+   "classes": {
+    "green": {
+     "precision": 0.6304347826086957,
+     "recall": 0.4142857142857143,
+     "f1": 0.5000000000000001,
+     "reference": 70
+    },
+    "pink": {
+     "precision": 0.6285714285714286,
+     "recall": 0.5116279069767442,
+     "f1": 0.5641025641025641,
+     "reference": 43
+    },
+    "red": {
+     "precision": 0.4864864864864865,
+     "recall": 0.72,
+     "f1": 0.5806451612903226,
+     "reference": 25
+    },
+    "white": {
+     "precision": 0.9083333333333333,
+     "recall": 0.7124183006535948,
+     "f1": 0.7985347985347986,
+     "reference": 153
+    },
+    "yellow": {
+     "precision": 0.8469387755102041,
+     "recall": 0.5684931506849316,
+     "f1": 0.6803278688524591,
+     "reference": 146
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 197,
+   "precision": 0.6672278765874824,
+   "recall": 0.6861619445921772,
+   "f1": 0.6667136938478422,
+   "classes": {
+    "green": {
+     "precision": 0.5510204081632653,
+     "recall": 0.5,
+     "f1": 0.5242718446601942,
+     "reference": 54
+    },
+    "pink": {
+     "precision": 0.6060606060606061,
+     "recall": 0.5128205128205128,
+     "f1": 0.5555555555555556,
+     "reference": 39
+    },
+    "red": {
+     "precision": 0.48148148148148145,
+     "recall": 0.8125,
+     "f1": 0.6046511627906976,
+     "reference": 16
+    },
+    "white": {
+     "precision": 0.9137931034482759,
+     "recall": 0.8217054263565892,
+     "f1": 0.8653061224489796,
+     "reference": 129
+    },
+    "yellow": {
+     "precision": 0.7837837837837838,
+     "recall": 0.7837837837837838,
+     "f1": 0.7837837837837838,
+     "reference": 111
+    }
+   }
+  },
+  "either_species": 280,
+  "difference_both": "+0.055 (+0.016 to +0.098)"
+ },
+ "West Africa | flower_position": {
+  "reference_species": 347,
+  "marcos": {
+   "n": 192,
+   "precision": 0.923469387755102,
+   "recall": 0.8497652582159625,
+   "f1": 0.8850855745721271
+  },
+  "ours": {
+   "n": 131,
+   "precision": 0.8562091503267973,
+   "recall": 0.8851351351351351,
+   "f1": 0.8704318936877076
+  },
+  "marcos_both": {
+   "n": 93,
+   "precision": 0.9468085106382979,
+   "recall": 0.8557692307692307,
+   "f1": 0.898989898989899
+  },
+  "ours_both": {
+   "n": 93,
+   "precision": 0.8623853211009175,
+   "recall": 0.9038461538461539,
+   "f1": 0.8826291079812206
+  },
+  "marcos_species": 192,
+  "ours_species": 131,
+  "macro_marcos": {
+   "n": 192,
+   "precision": 0.9315972222222222,
+   "recall": 0.7637254901960784,
+   "f1": 0.8238152289669862,
+   "classes": {
+    "axillary": {
+     "precision": 0.91875,
+     "recall": 0.9607843137254902,
+     "f1": 0.939297124600639,
+     "reference": 153
+    },
+    "terminal": {
+     "precision": 0.9444444444444444,
+     "recall": 0.5666666666666667,
+     "f1": 0.7083333333333334,
+     "reference": 60
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 131,
+   "precision": 0.8448426573426573,
+   "recall": 0.8836514362830152,
+   "f1": 0.8623500320542175,
+   "classes": {
+    "axillary": {
+     "precision": 0.9204545454545454,
+     "recall": 0.8901098901098901,
+     "f1": 0.9050279329608938,
+     "reference": 91
+    },
+    "terminal": {
+     "precision": 0.7692307692307693,
+     "recall": 0.8771929824561403,
+     "f1": 0.819672131147541,
+     "reference": 57
+    }
+   }
+  },
+  "either_species": 230,
+  "difference_both": "-0.016 (-0.079 to +0.045)"
+ },
+ "West Africa | fruit_type": {
+  "reference_species": 323,
+  "marcos": {
+   "n": 248,
+   "precision": 0.7992565055762082,
+   "recall": 0.7962962962962963,
+   "f1": 0.7977736549165121
+  },
+  "ours": {
+   "n": 143,
+   "precision": 0.8979591836734694,
+   "recall": 0.8627450980392157,
+   "f1": 0.8799999999999999
+  },
+  "marcos_both": {
+   "n": 132,
+   "precision": 0.8402777777777778,
+   "recall": 0.852112676056338,
+   "f1": 0.8461538461538463
+  },
+  "ours_both": {
+   "n": 132,
+   "precision": 0.9044117647058824,
+   "recall": 0.8661971830985915,
+   "f1": 0.8848920863309353
+  },
+  "marcos_species": 248,
+  "ours_species": 143,
+  "macro_marcos": {
+   "n": 248,
+   "precision": 0.8241464272102257,
+   "recall": 0.8200768330321543,
+   "f1": 0.8099065918836906,
+   "classes": {
+    "berry": {
+     "precision": 0.8823529411764706,
+     "recall": 0.4918032786885246,
+     "f1": 0.631578947368421,
+     "reference": 61
+    },
+    "capsule": {
+     "precision": 0.717391304347826,
+     "recall": 0.8918918918918919,
+     "f1": 0.7951807228915664,
+     "reference": 37
+    },
+    "drupe": {
+     "precision": 0.7534246575342466,
+     "recall": 0.8333333333333334,
+     "f1": 0.7913669064748201,
+     "reference": 66
+    },
+    "follicle": {
+     "precision": 0.9285714285714286,
+     "recall": 0.8666666666666667,
+     "f1": 0.896551724137931,
+     "reference": 15
+    },
+    "legume": {
+     "precision": 0.8904109589041096,
+     "recall": 0.9420289855072463,
+     "f1": 0.9154929577464788,
+     "reference": 69
+    },
+    "samara": {
+     "precision": 0.7727272727272727,
+     "recall": 0.8947368421052632,
+     "f1": 0.8292682926829269,
+     "reference": 19
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 143,
+   "precision": 0.9227646016798777,
+   "recall": 0.8379873294346978,
+   "f1": 0.8689775657098283,
+   "classes": {
+    "berry": {
+     "precision": 0.8421052631578947,
+     "recall": 0.5333333333333333,
+     "f1": 0.653061224489796,
+     "reference": 30
+    },
+    "capsule": {
+     "precision": 0.8846153846153846,
+     "recall": 0.9583333333333334,
+     "f1": 0.9199999999999999,
+     "reference": 24
+    },
+    "drupe": {
+     "precision": 0.8780487804878049,
+     "recall": 0.9473684210526315,
+     "f1": 0.9113924050632912,
+     "reference": 38
+    },
+    "follicle": {
+     "precision": 1.0,
+     "recall": 0.8888888888888888,
+     "f1": 0.9411764705882353,
+     "reference": 9
+    },
+    "legume": {
+     "precision": 0.9318181818181818,
+     "recall": 1.0,
+     "f1": 0.9647058823529412,
+     "reference": 41
+    },
+    "samara": {
+     "precision": 1.0,
+     "recall": 0.7,
+     "f1": 0.8235294117647058,
+     "reference": 10
+    }
+   }
+  },
+  "either_species": 259,
+  "difference_both": "+0.039 (-0.005 to +0.082)"
+ },
+ "West Africa | habit": {
+  "reference_species": 356,
+  "marcos": {
+   "n": 348,
+   "precision": 0.8584905660377359,
+   "recall": 0.7608695652173914,
+   "f1": 0.8067375886524824
+  },
+  "ours": {
+   "n": 249,
+   "precision": 0.8508557457212714,
+   "recall": 0.8111888111888111,
+   "f1": 0.8305489260143198
+  },
+  "marcos_both": {
+   "n": 247,
+   "precision": 0.8552971576227391,
+   "recall": 0.7788235294117647,
+   "f1": 0.8152709359605911
+  },
+  "ours_both": {
+   "n": 247,
+   "precision": 0.8514851485148515,
+   "recall": 0.8094117647058824,
+   "f1": 0.8299155609167671
+  },
+  "marcos_species": 348,
+  "ours_species": 249,
+  "macro_marcos": {
+   "n": 348,
+   "precision": 0.8733019056862473,
+   "recall": 0.7051475624646356,
+   "f1": 0.7620049876658196,
+   "classes": {
+    "climber": {
+     "precision": 0.8571428571428571,
+     "recall": 0.5142857142857142,
+     "f1": 0.6428571428571428,
+     "reference": 35
+    },
+    "shrub": {
+     "precision": 0.9727272727272728,
+     "recall": 0.6524390243902439,
+     "f1": 0.781021897810219,
+     "reference": 328
+    },
+    "tree": {
+     "precision": 0.7900355871886121,
+     "recall": 0.9487179487179487,
+     "f1": 0.8621359223300971,
+     "reference": 234
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 249,
+   "precision": 0.8205962059620595,
+   "recall": 0.8452555377346221,
+   "f1": 0.8169056603773585,
+   "classes": {
+    "climber": {
+     "precision": 0.6666666666666666,
+     "recall": 0.8695652173913043,
+     "f1": 0.7547169811320754,
+     "reference": 23
+    },
+    "shrub": {
+     "precision": 0.975609756097561,
+     "recall": 0.6779661016949152,
+     "f1": 0.7999999999999999,
+     "reference": 236
+    },
+    "tree": {
+     "precision": 0.8195121951219512,
+     "recall": 0.9882352941176471,
+     "f1": 0.896,
+     "reference": 170
+    }
+   }
+  },
+  "either_species": 350,
+  "difference_both": "+0.015 (-0.008 to +0.038)"
+ },
+ "West Africa | inflorescence": {
+  "reference_species": 276,
+  "marcos": {
+   "n": 119,
+   "precision": 0.5725190839694656,
+   "recall": 0.5555555555555556,
+   "f1": 0.5639097744360902
+  },
+  "ours": {
+   "n": 131,
+   "precision": 0.5642458100558659,
+   "recall": 0.696551724137931,
+   "f1": 0.6234567901234568
+  },
+  "marcos_both": {
+   "n": 76,
+   "precision": 0.5542168674698795,
+   "recall": 0.5348837209302325,
+   "f1": 0.5443786982248521
+  },
+  "ours_both": {
+   "n": 76,
+   "precision": 0.5825242718446602,
+   "recall": 0.6976744186046512,
+   "f1": 0.6349206349206349
+  },
+  "marcos_species": 119,
+  "ours_species": 131,
+  "macro_marcos": {
+   "n": 119,
+   "precision": 0.4432324089794379,
+   "recall": 0.5420473609498,
+   "f1": 0.47394589976072726,
+   "classes": {
+    "corymb": {
+     "precision": 0.5,
+     "recall": 0.3,
+     "f1": 0.37499999999999994,
+     "reference": 10
+    },
+    "cyme": {
+     "precision": 0.6129032258064516,
+     "recall": 0.6785714285714286,
+     "f1": 0.6440677966101694,
+     "reference": 28
+    },
+    "panicle": {
+     "precision": 0.5964912280701754,
+     "recall": 0.8292682926829268,
+     "f1": 0.6938775510204082,
+     "reference": 41
+    },
+    "raceme": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "reference": 32
+    },
+    "spike": {
+     "precision": 0.55,
+     "recall": 1.0,
+     "f1": 0.7096774193548387,
+     "reference": 11
+    },
+    "umbel": {
+     "precision": 0.4,
+     "recall": 0.4444444444444444,
+     "f1": 0.4210526315789474,
+     "reference": 9
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 131,
+   "precision": 0.5108210607185176,
+   "recall": 0.6480062693297988,
+   "f1": 0.5552692209566851,
+   "classes": {
+    "corymb": {
+     "precision": 0.4,
+     "recall": 0.3076923076923077,
+     "f1": 0.34782608695652173,
+     "reference": 13
+    },
+    "cyme": {
+     "precision": 0.5833333333333334,
+     "recall": 0.8076923076923077,
+     "f1": 0.6774193548387097,
+     "reference": 26
+    },
+    "panicle": {
+     "precision": 0.5849056603773585,
+     "recall": 0.8611111111111112,
+     "f1": 0.696629213483146,
+     "reference": 36
+    },
+    "raceme": {
+     "precision": 0.7619047619047619,
+     "recall": 0.6274509803921569,
+     "f1": 0.6881720430107526,
+     "reference": 51
+    },
+    "spike": {
+     "precision": 0.43478260869565216,
+     "recall": 0.9090909090909091,
+     "f1": 0.5882352941176471,
+     "reference": 11
+    },
+    "umbel": {
+     "precision": 0.3,
+     "recall": 0.375,
+     "f1": 0.33333333333333326,
+     "reference": 8
+    }
+   }
+  },
+  "either_species": 174,
+  "difference_both": "+0.091 (+0.010 to +0.175)"
+ },
+ "West Africa | leaf_apex": {
+  "reference_species": 347,
+  "marcos": {
+   "n": 127,
+   "precision": 0.6458333333333334,
+   "recall": 0.30097087378640774,
+   "f1": 0.4105960264900662
+  },
+  "ours": {
+   "n": 188,
+   "precision": 0.8121546961325967,
+   "recall": 0.6377440347071583,
+   "f1": 0.7144592952612393
+  },
+  "marcos_both": {
+   "n": 88,
+   "precision": 0.7029702970297029,
+   "recall": 0.3256880733944954,
+   "f1": 0.44514106583072105
+  },
+  "ours_both": {
+   "n": 88,
+   "precision": 0.8218390804597702,
+   "recall": 0.6559633027522935,
+   "f1": 0.729591836734694
+  },
+  "marcos_species": 127,
+  "ours_species": 188,
+  "macro_marcos": {
+   "n": 127,
+   "precision": 0.5970223325062035,
+   "recall": 0.31643626568967276,
+   "f1": 0.36533496313984115,
+   "classes": {
+    "acuminate": {
+     "precision": 0.7096774193548387,
+     "recall": 0.7213114754098361,
+     "f1": 0.7154471544715446,
+     "reference": 61
+    },
+    "acute": {
+     "precision": 0.6,
+     "recall": 0.03614457831325301,
+     "f1": 0.06818181818181818,
+     "reference": 83
+    },
+    "emarginate": {
+     "precision": 0.3076923076923077,
+     "recall": 0.3076923076923077,
+     "f1": 0.3076923076923077,
+     "reference": 26
+    },
+    "mucronate": {
+     "precision": 0.4,
+     "recall": 0.22857142857142856,
+     "f1": 0.2909090909090909,
+     "reference": 35
+    },
+    "obtuse": {
+     "precision": 0.967741935483871,
+     "recall": 0.28846153846153844,
+     "f1": 0.4444444444444444,
+     "reference": 104
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 188,
+   "precision": 0.7537723806718342,
+   "recall": 0.5953694266104597,
+   "f1": 0.653794182977252,
+   "classes": {
+    "acuminate": {
+     "precision": 0.7526881720430108,
+     "recall": 0.8235294117647058,
+     "f1": 0.7865168539325843,
+     "reference": 85
+    },
+    "acute": {
+     "precision": 0.782608695652174,
+     "recall": 0.453781512605042,
+     "f1": 0.574468085106383,
+     "reference": 119
+    },
+    "emarginate": {
+     "precision": 0.6363636363636364,
+     "recall": 0.5675675675675675,
+     "f1": 0.6000000000000001,
+     "reference": 37
+    },
+    "mucronate": {
+     "precision": 0.6551724137931034,
+     "recall": 0.3392857142857143,
+     "f1": 0.44705882352941173,
+     "reference": 56
+    },
+    "obtuse": {
+     "precision": 0.9420289855072463,
+     "recall": 0.7926829268292683,
+     "f1": 0.8609271523178808,
+     "reference": 164
+    }
+   }
+  },
+  "either_species": 227,
+  "difference_both": "+0.284 (+0.222 to +0.347)"
+ },
+ "West Africa | leaf_arrangement": {
+  "reference_species": 347,
+  "marcos": {
+   "n": 199,
+   "precision": 0.8807339449541285,
+   "recall": 0.8495575221238938,
+   "f1": 0.8648648648648649
+  },
+  "ours": {
+   "n": 90,
+   "precision": 0.8686868686868687,
+   "recall": 0.8037383177570093,
+   "f1": 0.8349514563106796
+  },
+  "marcos_both": {
+   "n": 74,
+   "precision": 0.8780487804878049,
+   "recall": 0.8089887640449438,
+   "f1": 0.8421052631578947
+  },
+  "ours_both": {
+   "n": 74,
+   "precision": 0.8641975308641975,
+   "recall": 0.7865168539325843,
+   "f1": 0.8235294117647058
+  },
+  "marcos_species": 199,
+  "ours_species": 90,
+  "macro_marcos": {
+   "n": 199,
+   "precision": 0.7901469098277608,
+   "recall": 0.7867328749681691,
+   "f1": 0.7872784553918722,
+   "classes": {
+    "alternate": {
+     "precision": 0.9716312056737588,
+     "recall": 0.8896103896103896,
+     "f1": 0.928813559322034,
+     "reference": 154
+    },
+    "opposite": {
+     "precision": 0.7321428571428571,
+     "recall": 0.803921568627451,
+     "f1": 0.766355140186916,
+     "reference": 51
+    },
+    "whorled": {
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666,
+     "f1": 0.6666666666666666,
+     "reference": 21
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 90,
+   "precision": 0.79168035030104,
+   "recall": 0.6871794871794873,
+   "f1": 0.718337850045167,
+   "classes": {
+    "alternate": {
+     "precision": 0.9655172413793104,
+     "recall": 0.8615384615384616,
+     "f1": 0.9105691056910569,
+     "reference": 65
+    },
+    "opposite": {
+     "precision": 0.7428571428571429,
+     "recall": 0.8666666666666667,
+     "f1": 0.8,
+     "reference": 30
+    },
+    "whorled": {
+     "precision": 0.6666666666666666,
+     "recall": 0.3333333333333333,
+     "f1": 0.4444444444444444,
+     "reference": 12
+    }
+   }
+  },
+  "either_species": 215,
+  "difference_both": "-0.019 (-0.093 to +0.055)"
+ },
+ "West Africa | leaf_attachment": {
+  "reference_species": 216,
+  "marcos": {
+   "n": 205,
+   "precision": 0.9320388349514563,
+   "recall": 0.8571428571428571,
+   "f1": 0.8930232558139534
+  },
+  "ours": {
+   "n": 42,
+   "precision": 0.9767441860465116,
+   "recall": 0.8936170212765957,
+   "f1": 0.9333333333333332
+  },
+  "marcos_both": {
+   "n": 42,
+   "precision": 0.8837209302325582,
+   "recall": 0.8085106382978723,
+   "f1": 0.8444444444444444
+  },
+  "ours_both": {
+   "n": 42,
+   "precision": 0.9767441860465116,
+   "recall": 0.8936170212765957,
+   "f1": 0.9333333333333332
+  },
+  "marcos_species": 205,
+  "ours_species": 42,
+  "macro_marcos": {
+   "n": 205,
+   "precision": 0.5751243781094527,
+   "recall": 0.5089347079037801,
+   "f1": 0.512115732368897,
+   "classes": {
+    "petiolate": {
+     "precision": 0.9502487562189055,
+     "recall": 0.9845360824742269,
+     "f1": 0.9670886075949368,
+     "reference": 194
+    },
+    "sessile": {
+     "precision": 0.2,
+     "recall": 0.03333333333333333,
+     "f1": 0.05714285714285715,
+     "reference": 30
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 42,
+   "precision": 0.9285714285714286,
+   "recall": 0.8365384615384616,
+   "f1": 0.88,
+   "classes": {
+    "petiolate": {
+     "precision": 1.0,
+     "recall": 0.9230769230769231,
+     "f1": 0.9600000000000001,
+     "reference": 39
+    },
+    "sessile": {
+     "precision": 0.8571428571428571,
+     "recall": 0.75,
+     "f1": 0.7999999999999999,
+     "reference": 8
+    }
+   }
+  },
+  "either_species": 205,
+  "difference_both": "+0.089 (-0.011 to +0.189)"
+ },
+ "West Africa | leaf_base": {
+  "reference_species": 347,
+  "marcos": {
+   "n": 70,
+   "precision": 0.7571428571428571,
+   "recall": 0.53,
+   "f1": 0.6235294117647059
+  },
+  "ours": {
+   "n": 155,
+   "precision": 0.7767857142857143,
+   "recall": 0.7219917012448133,
+   "f1": 0.7483870967741936
+  },
+  "marcos_both": {
+   "n": 44,
+   "precision": 0.8409090909090909,
+   "recall": 0.5692307692307692,
+   "f1": 0.6788990825688073
+  },
+  "ours_both": {
+   "n": 44,
+   "precision": 0.7285714285714285,
+   "recall": 0.7846153846153846,
+   "f1": 0.7555555555555555
+  },
+  "marcos_species": 70,
+  "ours_species": 155,
+  "macro_marcos": {
+   "n": 70,
+   "precision": 0.7869167869167869,
+   "recall": 0.528646264130135,
+   "f1": 0.5961737785431814,
+   "classes": {
+    "cordate": {
+     "precision": 0.7575757575757576,
+     "recall": 0.8064516129032258,
+     "f1": 0.7812499999999999,
+     "reference": 31
+    },
+    "cuneate": {
+     "precision": 0.8888888888888888,
+     "recall": 0.26666666666666666,
+     "f1": 0.41025641025641024,
+     "reference": 30
+    },
+    "rounded": {
+     "precision": 0.7142857142857143,
+     "recall": 0.5128205128205128,
+     "f1": 0.5970149253731343,
+     "reference": 39
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 155,
+   "precision": 0.7771510154372798,
+   "recall": 0.7146881958584884,
+   "f1": 0.7440473236964465,
+   "classes": {
+    "cordate": {
+     "precision": 0.7894736842105263,
+     "recall": 0.6976744186046512,
+     "f1": 0.7407407407407408,
+     "reference": 43
+    },
+    "cuneate": {
+     "precision": 0.7980769230769231,
+     "recall": 0.7904761904761904,
+     "f1": 0.7942583732057416,
+     "reference": 105
+    },
+    "rounded": {
+     "precision": 0.7439024390243902,
+     "recall": 0.6559139784946236,
+     "f1": 0.6971428571428571,
+     "reference": 93
+    }
+   }
+  },
+  "either_species": 181,
+  "difference_both": "+0.077 (-0.050 to +0.192)"
+ },
+ "West Africa | leaf_complexity": {
+  "reference_species": 346,
+  "marcos": {
+   "n": 327,
+   "precision": 0.8686567164179104,
+   "recall": 0.8871951219512195,
+   "f1": 0.8778280542986424
+  },
+  "ours": {
+   "n": 124,
+   "precision": 0.9296875,
+   "recall": 0.9596774193548387,
+   "f1": 0.9444444444444444
+  },
+  "marcos_both": {
+   "n": 124,
+   "precision": 0.8307692307692308,
+   "recall": 0.8709677419354839,
+   "f1": 0.8503937007874016
+  },
+  "ours_both": {
+   "n": 124,
+   "precision": 0.9296875,
+   "recall": 0.9596774193548387,
+   "f1": 0.9444444444444444
+  },
+  "marcos_species": 327,
+  "ours_species": 124,
+  "macro_marcos": {
+   "n": 327,
+   "precision": 0.9119999999999999,
+   "recall": 0.8483606557377049,
+   "f1": 0.8623824052885838,
+   "classes": {
+    "compound": {
+     "precision": 1.0,
+     "recall": 0.6967213114754098,
+     "f1": 0.821256038647343,
+     "reference": 122
+    },
+    "simple": {
+     "precision": 0.824,
+     "recall": 1.0,
+     "f1": 0.9035087719298246,
+     "reference": 206
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 124,
+   "precision": 0.9233111849390919,
+   "recall": 0.9418604651162791,
+   "f1": 0.9320887636491724,
+   "classes": {
+    "compound": {
+     "precision": 0.9418604651162791,
+     "recall": 1.0,
+     "f1": 0.970059880239521,
+     "reference": 81
+    },
+    "simple": {
+     "precision": 0.9047619047619048,
+     "recall": 0.8837209302325582,
+     "f1": 0.8941176470588236,
+     "reference": 43
+    }
+   }
+  },
+  "either_species": 327,
+  "difference_both": "+0.094 (+0.030 to +0.161)"
+ },
+ "West Africa | leaf_margin": {
+  "reference_species": 345,
+  "marcos": {
+   "n": 98,
+   "precision": 0.9191919191919192,
+   "recall": 0.7583333333333333,
+   "f1": 0.8310502283105023
+  },
+  "ours": {
+   "n": 101,
+   "precision": 0.9629629629629629,
+   "recall": 0.859504132231405,
+   "f1": 0.908296943231441
+  },
+  "marcos_both": {
+   "n": 48,
+   "precision": 0.9791666666666666,
+   "recall": 0.7704918032786885,
+   "f1": 0.8623853211009173
+  },
+  "ours_both": {
+   "n": 48,
+   "precision": 0.9433962264150944,
+   "recall": 0.819672131147541,
+   "f1": 0.8771929824561403
+  },
+  "marcos_species": 98,
+  "ours_species": 101,
+  "macro_marcos": {
+   "n": 98,
+   "precision": 0.9185714285714286,
+   "recall": 0.7777777777777778,
+   "f1": 0.8346290349839445,
+   "classes": {
+    "entire": {
+     "precision": 0.98,
+     "recall": 0.6805555555555556,
+     "f1": 0.8032786885245902,
+     "reference": 72
+    },
+    "toothed": {
+     "precision": 0.8571428571428571,
+     "recall": 0.875,
+     "f1": 0.8659793814432989,
+     "reference": 48
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 101,
+   "precision": 0.9651663405088062,
+   "recall": 0.8477998794454491,
+   "f1": 0.9020847573479153,
+   "classes": {
+    "entire": {
+     "precision": 0.958904109589041,
+     "recall": 0.8860759493670886,
+     "f1": 0.9210526315789473,
+     "reference": 79
+    },
+    "toothed": {
+     "precision": 0.9714285714285714,
+     "recall": 0.8095238095238095,
+     "f1": 0.8831168831168832,
+     "reference": 42
+    }
+   }
+  },
+  "either_species": 151,
+  "difference_both": "+0.015 (-0.035 to +0.074)"
+ },
+ "West Africa | leaf_shape": {
+  "reference_species": 340,
+  "marcos": {
+   "n": 125,
+   "precision": 0.7857142857142857,
+   "recall": 0.5641025641025641,
+   "f1": 0.6567164179104477
+  },
+  "ours": {
+   "n": 131,
+   "precision": 0.7105263157894737,
+   "recall": 0.6721991701244814,
+   "f1": 0.6908315565031983
+  },
+  "marcos_both": {
+   "n": 74,
+   "precision": 0.7747747747747747,
+   "recall": 0.6231884057971014,
+   "f1": 0.6907630522088353
+  },
+  "ours_both": {
+   "n": 74,
+   "precision": 0.7122302158273381,
+   "recall": 0.717391304347826,
+   "f1": 0.7148014440433211
+  },
+  "marcos_species": 125,
+  "ours_species": 131,
+  "macro_marcos": {
+   "n": 125,
+   "precision": 0.6768707482993197,
+   "recall": 0.47358254528422317,
+   "f1": 0.5420458360810325,
+   "classes": {
+    "elliptic": {
+     "precision": 1.0,
+     "recall": 0.6694214876033058,
+     "f1": 0.801980198019802,
+     "reference": 121
+    },
+    "lanceolate": {
+     "precision": 0.6666666666666666,
+     "recall": 0.3404255319148936,
+     "f1": 0.4507042253521127,
+     "reference": 47
+    },
+    "linear": {
+     "precision": 0.5,
+     "recall": 0.4444444444444444,
+     "f1": 0.47058823529411764,
+     "reference": 9
+    },
+    "obovate": {
+     "precision": 0.5510204081632653,
+     "recall": 0.627906976744186,
+     "f1": 0.5869565217391305,
+     "reference": 43
+    },
+    "round": {
+     "precision": 0.6666666666666666,
+     "recall": 0.2857142857142857,
+     "f1": 0.4,
+     "reference": 14
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 131,
+   "precision": 0.5995448215970174,
+   "recall": 0.5839637396983492,
+   "f1": 0.5847411047411046,
+   "classes": {
+    "elliptic": {
+     "precision": 0.9787234042553191,
+     "recall": 0.7540983606557377,
+     "f1": 0.8518518518518519,
+     "reference": 122
+    },
+    "lanceolate": {
+     "precision": 0.39655172413793105,
+     "recall": 0.5609756097560976,
+     "f1": 0.4646464646464647,
+     "reference": 41
+    },
+    "linear": {
+     "precision": 0.42857142857142855,
+     "recall": 0.375,
+     "f1": 0.39999999999999997,
+     "reference": 8
+    },
+    "obovate": {
+     "precision": 0.6938775510204082,
+     "recall": 0.6415094339622641,
+     "f1": 0.6666666666666666,
+     "reference": 53
+    },
+    "round": {
+     "precision": 0.5,
+     "recall": 0.5882352941176471,
+     "f1": 0.5405405405405405,
+     "reference": 17
+    }
+   }
+  },
+  "either_species": 182,
+  "difference_both": "+0.024 (-0.044 to +0.090)"
+ },
+ "West Africa | spines": {
+  "reference_species": 347,
+  "marcos": {
+   "n": 221,
+   "precision": 0.9864253393665159,
+   "recall": 0.9646017699115044,
+   "f1": 0.9753914988814317
+  },
+  "ours": {
+   "n": 52,
+   "precision": 0.9615384615384616,
+   "recall": 0.9090909090909091,
+   "f1": 0.9345794392523366
+  },
+  "marcos_both": {
+   "n": 32,
+   "precision": 0.96875,
+   "recall": 0.9393939393939394,
+   "f1": 0.9538461538461539
+  },
+  "ours_both": {
+   "n": 32,
+   "precision": 0.9375,
+   "recall": 0.9090909090909091,
+   "f1": 0.923076923076923
+  },
+  "marcos_species": 221,
+  "ours_species": 52,
+  "macro_marcos": {
+   "n": 221,
+   "precision": 0.9922680412371134,
+   "recall": 0.9039095619406501,
+   "f1": 0.9435400516795867,
+   "classes": {
+    "absent": {
+     "precision": 0.9845360824742269,
+     "recall": 0.9896373056994818,
+     "f1": 0.9870801033591732,
+     "reference": 193
+    },
+    "present": {
+     "precision": 1.0,
+     "recall": 0.8181818181818182,
+     "f1": 0.9,
+     "reference": 33
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 52,
+   "precision": 0.9767441860465116,
+   "recall": 0.8214285714285714,
+   "f1": 0.879399585921325,
+   "classes": {
+    "absent": {
+     "precision": 1.0,
+     "recall": 0.6428571428571429,
+     "f1": 0.782608695652174,
+     "reference": 14
+    },
+    "present": {
+     "precision": 0.9534883720930233,
+     "recall": 1.0,
+     "f1": 0.9761904761904763,
+     "reference": 41
+    }
+   }
+  },
+  "either_species": 241,
+  "difference_both": "-0.031 (-0.126 to +0.062)"
+ },
+ "West Africa | stem_shape": {
+  "reference_species": 347,
+  "marcos": {
+   "n": 276,
+   "precision": 0.9818840579710145,
+   "recall": 0.9678571428571429,
+   "f1": 0.9748201438848921
+  },
+  "ours": {
+   "n": 16,
+   "precision": 0.9375,
+   "recall": 0.9375,
+   "f1": 0.9375
+  },
+  "marcos_both": {
+   "n": 14,
+   "precision": 0.8571428571428571,
+   "recall": 0.8571428571428571,
+   "f1": 0.8571428571428571
+  },
+  "ours_both": {
+   "n": 14,
+   "precision": 0.9285714285714286,
+   "recall": 0.9285714285714286,
+   "f1": 0.9285714285714286
+  },
+  "marcos_species": 276,
+  "ours_species": 16,
+  "macro_marcos": {
+   "n": 276,
+   "precision": 0.7222222222222222,
+   "recall": 0.7747252747252746,
+   "f1": 0.7444444444444445,
+   "classes": {
+    "quadrangular": {
+     "precision": 0.4444444444444444,
+     "recall": 0.5714285714285714,
+     "f1": 0.5,
+     "reference": 7
+    },
+    "terete": {
+     "precision": 1.0,
+     "recall": 0.978021978021978,
+     "f1": 0.9888888888888888,
+     "reference": 273
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 16,
+   "precision": 1.0,
+   "recall": 0.9285714285714286,
+   "f1": 0.962962962962963,
+   "classes": {
+    "terete": {
+     "precision": 1.0,
+     "recall": 0.9285714285714286,
+     "f1": 0.962962962962963,
+     "reference": 14
+    }
+   }
+  },
+  "either_species": 278,
+  "difference_both": "+0.071 (+0.000 to +0.214)"
+ },
+ "West Africa | ALL": {
+  "marcos": {
+   "n": 2807,
+   "precision": 0.8502657080337606,
+   "recall": 0.7351351351351352,
+   "f1": 0.7885200753732425
+  },
+  "ours": {
+   "n": 1750,
+   "precision": 0.8095813204508857,
+   "recall": 0.7626090254076602,
+   "f1": 0.7853934778363602
+  },
+  "marcos_both": {
+   "n": 1257,
+   "precision": 0.8230719377835386,
+   "recall": 0.6898424769147202,
+   "f1": 0.7505910165484635
+  },
+  "ours_both": {
+   "n": 1257,
+   "precision": 0.818999437886453,
+   "recall": 0.7914177077675176,
+   "f1": 0.8049723756906076
+  },
+  "reference_pairs": 4630,
+  "difference_both": "+0.054 (+0.037 to +0.071)"
+ },
+ "Caribbean | flower_colour": {
+  "reference_species": 39,
+  "marcos": {
+   "n": 15,
+   "precision": 0.7058823529411765,
+   "recall": 0.75,
+   "f1": 0.7272727272727272
+  },
+  "ours": {
+   "n": 15,
+   "precision": 0.5384615384615384,
+   "recall": 0.875,
+   "f1": 0.6666666666666667
+  },
+  "marcos_both": null,
+  "ours_both": null,
+  "marcos_species": 15,
+  "ours_species": 15,
+  "macro_marcos": {
+   "n": 15,
+   "precision": 0.875,
+   "recall": 0.7,
+   "f1": 0.7777777777777777,
+   "classes": {
+    "white": {
+     "precision": 0.875,
+     "recall": 0.7,
+     "f1": 0.7777777777777777,
+     "reference": 10
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 15,
+   "precision": 0.9,
+   "recall": 0.8181818181818182,
+   "f1": 0.8571428571428572,
+   "classes": {
+    "white": {
+     "precision": 0.9,
+     "recall": 0.8181818181818182,
+     "f1": 0.8571428571428572,
+     "reference": 11
+    }
+   }
+  },
+  "either_species": 21,
+  "difference_both": "-"
+ },
+ "Caribbean | fruit_colour": {
+  "reference_species": 39,
+  "marcos": {
+   "n": 23,
+   "precision": 0.37735849056603776,
+   "recall": 0.5714285714285714,
+   "f1": 0.4545454545454546
+  },
+  "ours": {
+   "n": 18,
+   "precision": 0.45161290322580644,
+   "recall": 0.5384615384615384,
+   "f1": 0.4912280701754386
+  },
+  "marcos_both": {
+   "n": 15,
+   "precision": 0.41379310344827586,
+   "recall": 0.5454545454545454,
+   "f1": 0.47058823529411764
+  },
+  "ours_both": {
+   "n": 15,
+   "precision": 0.4444444444444444,
+   "recall": 0.5454545454545454,
+   "f1": 0.4897959183673469
+  },
+  "marcos_species": 23,
+  "ours_species": 18,
+  "macro_marcos": {
+   "n": 23,
+   "precision": 0.43587301587301586,
+   "recall": 0.599047619047619,
+   "f1": 0.48623376623376624,
+   "classes": {
+    "black": {
+     "precision": 0.6,
+     "recall": 0.5,
+     "f1": 0.5454545454545454,
+     "reference": 6
+    },
+    "green": {
+     "precision": 0.42857142857142855,
+     "recall": 0.42857142857142855,
+     "f1": 0.42857142857142855,
+     "reference": 7
+    },
+    "orange": {
+     "precision": 0.5,
+     "recall": 0.6666666666666666,
+     "f1": 0.5714285714285715,
+     "reference": 6
+    },
+    "red": {
+     "precision": 0.42857142857142855,
+     "recall": 1.0,
+     "f1": 0.6,
+     "reference": 6
+    },
+    "yellow": {
+     "precision": 0.2222222222222222,
+     "recall": 0.4,
+     "f1": 0.2857142857142857,
+     "reference": 5
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 18,
+   "precision": 0.5,
+   "recall": 0.42857142857142855,
+   "f1": 0.4615384615384615,
+   "classes": {
+    "green": {
+     "precision": 0.5,
+     "recall": 0.42857142857142855,
+     "f1": 0.4615384615384615,
+     "reference": 7
+    }
+   }
+  },
+  "either_species": 26,
+  "difference_both": "+0.019 (-0.227 to +0.270)"
+ },
+ "Caribbean | fruit_shape": {
+  "reference_species": 39,
+  "marcos": {
+   "n": 21,
+   "precision": 0.6521739130434783,
+   "recall": 0.7142857142857143,
+   "f1": 0.6818181818181819
+  },
+  "ours": {
+   "n": 13,
+   "precision": 0.47368421052631576,
+   "recall": 0.6923076923076923,
+   "f1": 0.5625
+  },
+  "marcos_both": null,
+  "ours_both": null,
+  "marcos_species": 21,
+  "ours_species": 13,
+  "macro_marcos": {
+   "n": 21,
+   "precision": 0.7,
+   "recall": 0.7628205128205128,
+   "f1": 0.7038043478260869,
+   "classes": {
+    "elongate": {
+     "precision": 0.5,
+     "recall": 0.8333333333333334,
+     "f1": 0.625,
+     "reference": 6
+    },
+    "globose": {
+     "precision": 0.9,
+     "recall": 0.6923076923076923,
+     "f1": 0.7826086956521738,
+     "reference": 13
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 0.6363636363636364,
+   "f1": 0.7777777777777778,
+   "classes": {
+    "globose": {
+     "precision": 1.0,
+     "recall": 0.6363636363636364,
+     "f1": 0.7777777777777778,
+     "reference": 11
+    }
+   }
+  },
+  "either_species": 25,
+  "difference_both": "-"
+ },
+ "Caribbean | fruit_type": {
+  "reference_species": 42,
+  "marcos": {
+   "n": 27,
+   "precision": 0.7857142857142857,
+   "recall": 0.8148148148148148,
+   "f1": 0.7999999999999999
+  },
+  "ours": {
+   "n": 17,
+   "precision": 0.8823529411764706,
+   "recall": 0.8823529411764706,
+   "f1": 0.8823529411764706
+  },
+  "marcos_both": {
+   "n": 14,
+   "precision": 0.9285714285714286,
+   "recall": 0.9285714285714286,
+   "f1": 0.9285714285714286
+  },
+  "ours_both": {
+   "n": 14,
+   "precision": 0.8571428571428571,
+   "recall": 0.8571428571428571,
+   "f1": 0.8571428571428571
+  },
+  "marcos_species": 27,
+  "ours_species": 17,
+  "macro_marcos": {
+   "n": 27,
+   "precision": 0.75,
+   "recall": 0.8282828282828283,
+   "f1": 0.7761904761904762,
+   "classes": {
+    "berry": {
+     "precision": 0.625,
+     "recall": 0.8333333333333334,
+     "f1": 0.7142857142857143,
+     "reference": 6
+    },
+    "capsule": {
+     "precision": 1.0,
+     "recall": 0.8181818181818182,
+     "f1": 0.9,
+     "reference": 11
+    },
+    "drupe": {
+     "precision": 0.625,
+     "recall": 0.8333333333333334,
+     "f1": 0.7142857142857143,
+     "reference": 6
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 17,
+   "precision": 1.0,
+   "recall": 0.8571428571428571,
+   "f1": 0.923076923076923,
+   "classes": {
+    "capsule": {
+     "precision": 1.0,
+     "recall": 0.8571428571428571,
+     "f1": 0.923076923076923,
+     "reference": 7
+    }
+   }
+  },
+  "either_species": 30,
+  "difference_both": "-0.071 (-0.214 to +0.000)"
+ },
+ "Caribbean | habit": {
+  "reference_species": 42,
+  "marcos": {
+   "n": 36,
+   "precision": 0.972972972972973,
+   "recall": 1.0,
+   "f1": 0.9863013698630138
+  },
+  "ours": {
+   "n": 25,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "marcos_both": {
+   "n": 24,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "ours_both": {
+   "n": 24,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "marcos_species": 36,
+  "ours_species": 25,
+  "macro_marcos": {
+   "n": 36,
+   "precision": 0.9722222222222222,
+   "recall": 1.0,
+   "f1": 0.9859154929577464,
+   "classes": {
+    "tree": {
+     "precision": 0.9722222222222222,
+     "recall": 1.0,
+     "f1": 0.9859154929577464,
+     "reference": 35
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 25,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "classes": {
+    "tree": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "reference": 25
+    }
+   }
+  },
+  "either_species": 37,
+  "difference_both": "+0.000 (+0.000 to +0.000)"
+ },
+ "Caribbean | inflorescence": {
+  "reference_species": 30,
+  "marcos": null,
+  "ours": null,
+  "marcos_both": null,
+  "ours_both": null,
+  "marcos_species": 9,
+  "ours_species": 9,
+  "macro_marcos": {
+   "n": 9,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "classes": {}
+  },
+  "macro_ours": {
+   "n": 9,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "classes": {}
+  },
+  "either_species": 14,
+  "difference_both": "-"
+ },
+ "Caribbean | leaf_arrangement": {
+  "reference_species": 42,
+  "marcos": {
+   "n": 26,
+   "precision": 0.9629629629629629,
+   "recall": 0.8666666666666667,
+   "f1": 0.912280701754386
+  },
+  "ours": null,
+  "marcos_both": null,
+  "ours_both": null,
+  "marcos_species": 26,
+  "ours_species": 4,
+  "macro_marcos": {
+   "n": 26,
+   "precision": 1.0,
+   "recall": 0.9375,
+   "f1": 0.9666666666666667,
+   "classes": {
+    "alternate": {
+     "precision": 1.0,
+     "recall": 0.875,
+     "f1": 0.9333333333333333,
+     "reference": 16
+    },
+    "opposite": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "reference": 12
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 4,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "classes": {}
+  },
+  "either_species": 26,
+  "difference_both": "-"
+ },
+ "Caribbean | leaf_hair": {
+  "reference_species": 41,
+  "marcos": {
+   "n": 23,
+   "precision": 0.5555555555555556,
+   "recall": 0.6,
+   "f1": 0.576923076923077
+  },
+  "ours": {
+   "n": 20,
+   "precision": 0.7916666666666666,
+   "recall": 0.8636363636363636,
+   "f1": 0.8260869565217391
+  },
+  "marcos_both": {
+   "n": 16,
+   "precision": 0.6111111111111112,
+   "recall": 0.6111111111111112,
+   "f1": 0.6111111111111112
+  },
+  "ours_both": {
+   "n": 16,
+   "precision": 0.7894736842105263,
+   "recall": 0.8333333333333334,
+   "f1": 0.8108108108108109
+  },
+  "marcos_species": 23,
+  "ours_species": 20,
+  "macro_marcos": {
+   "n": 23,
+   "precision": 0.9285714285714286,
+   "recall": 0.5909090909090909,
+   "f1": 0.7222222222222223,
+   "classes": {
+    "glabrous": {
+     "precision": 0.9285714285714286,
+     "recall": 0.5909090909090909,
+     "f1": 0.7222222222222223,
+     "reference": 22
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 20,
+   "precision": 1.0,
+   "recall": 0.8947368421052632,
+   "f1": 0.9444444444444444,
+   "classes": {
+    "glabrous": {
+     "precision": 1.0,
+     "recall": 0.8947368421052632,
+     "f1": 0.9444444444444444,
+     "reference": 19
+    }
+   }
+  },
+  "either_species": 27,
+  "difference_both": "+0.200 (-0.040 to +0.478)"
+ },
+ "Caribbean | leaf_margin": {
+  "reference_species": 42,
+  "marcos": {
+   "n": 27,
+   "precision": 0.9642857142857143,
+   "recall": 0.8709677419354839,
+   "f1": 0.9152542372881356
+  },
+  "ours": {
+   "n": 10,
+   "precision": 1.0,
+   "recall": 0.8333333333333334,
+   "f1": 0.9090909090909091
+  },
+  "marcos_both": null,
+  "ours_both": null,
+  "marcos_species": 27,
+  "ours_species": 10,
+  "macro_marcos": {
+   "n": 27,
+   "precision": 0.875,
+   "recall": 0.7615384615384615,
+   "f1": 0.8133333333333332,
+   "classes": {
+    "entire": {
+     "precision": 1.0,
+     "recall": 0.9230769230769231,
+     "f1": 0.9600000000000001,
+     "reference": 26
+    },
+    "toothed": {
+     "precision": 0.75,
+     "recall": 0.6,
+     "f1": 0.6666666666666665,
+     "reference": 5
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 10,
+   "precision": 1.0,
+   "recall": 0.9,
+   "f1": 0.9473684210526316,
+   "classes": {
+    "entire": {
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526316,
+     "reference": 10
+    }
+   }
+  },
+  "either_species": 29,
+  "difference_both": "-"
+ },
+ "Caribbean | leaf_shape": {
+  "reference_species": 42,
+  "marcos": {
+   "n": 22,
+   "precision": 0.5714285714285714,
+   "recall": 0.6857142857142857,
+   "f1": 0.6233766233766234
+  },
+  "ours": {
+   "n": 17,
+   "precision": 0.5294117647058824,
+   "recall": 0.5806451612903226,
+   "f1": 0.5538461538461539
+  },
+  "marcos_both": {
+   "n": 10,
+   "precision": 0.7222222222222222,
+   "recall": 0.7222222222222222,
+   "f1": 0.7222222222222222
+  },
+  "ours_both": {
+   "n": 10,
+   "precision": 0.5714285714285714,
+   "recall": 0.6666666666666666,
+   "f1": 0.6153846153846153
+  },
+  "marcos_species": 22,
+  "ours_species": 17,
+  "macro_marcos": {
+   "n": 22,
+   "precision": 0.5363834422657953,
+   "recall": 0.7041666666666666,
+   "f1": 0.5972667855020797,
+   "classes": {
+    "elliptic": {
+     "precision": 0.7647058823529411,
+     "recall": 0.8125,
+     "f1": 0.787878787878788,
+     "reference": 16
+    },
+    "obovate": {
+     "precision": 0.4444444444444444,
+     "recall": 0.5,
+     "f1": 0.47058823529411764,
+     "reference": 8
+    },
+    "ovate": {
+     "precision": 0.4,
+     "recall": 0.8,
+     "f1": 0.5333333333333333,
+     "reference": 5
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 17,
+   "precision": 0.6388888888888888,
+   "recall": 0.615079365079365,
+   "f1": 0.626068376068376,
+   "classes": {
+    "elliptic": {
+     "precision": 0.75,
+     "recall": 0.75,
+     "f1": 0.75,
+     "reference": 12
+    },
+    "obovate": {
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666,
+     "f1": 0.6666666666666666,
+     "reference": 6
+    },
+    "ovate": {
+     "precision": 0.5,
+     "recall": 0.42857142857142855,
+     "f1": 0.4615384615384615,
+     "reference": 7
+    }
+   }
+  },
+  "either_species": 29,
+  "difference_both": "-0.107 (-0.222 to +0.020)"
+ },
+ "Caribbean | spines": {
+  "reference_species": 42,
+  "marcos": {
+   "n": 30,
+   "precision": 0.9666666666666667,
+   "recall": 0.9666666666666667,
+   "f1": 0.9666666666666667
+  },
+  "ours": null,
+  "marcos_both": null,
+  "ours_both": null,
+  "marcos_species": 30,
+  "ours_species": 6,
+  "macro_marcos": {
+   "n": 30,
+   "precision": 0.9629629629629629,
+   "recall": 1.0,
+   "f1": 0.9811320754716981,
+   "classes": {
+    "absent": {
+     "precision": 0.9629629629629629,
+     "recall": 1.0,
+     "f1": 0.9811320754716981,
+     "reference": 26
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 6,
+   "precision": 1.0,
+   "recall": 0.8333333333333334,
+   "f1": 0.9090909090909091,
+   "classes": {
+    "present": {
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091,
+     "reference": 6
+    }
+   }
+  },
+  "either_species": 32,
+  "difference_both": "-"
+ },
+ "Caribbean | ALL": {
+  "marcos": {
+   "n": 259,
+   "precision": 0.7236024844720497,
+   "recall": 0.7898305084745763,
+   "f1": 0.7552674230145867
+  },
+  "ours": {
+   "n": 154,
+   "precision": 0.6602870813397129,
+   "recall": 0.7624309392265194,
+   "f1": 0.7076923076923077
+  },
+  "marcos_both": {
+   "n": 117,
+   "precision": 0.7291666666666666,
+   "recall": 0.7720588235294118,
+   "f1": 0.75
+  },
+  "ours_both": {
+   "n": 117,
+   "precision": 0.6794871794871795,
+   "recall": 0.7794117647058824,
+   "f1": 0.7260273972602739
+  },
+  "reference_pairs": 440,
+  "difference_both": "-0.024 (-0.103 to +0.049)"
+ },
+ "Palms | fruit_colour": {
+  "reference_species": 314,
+  "marcos": {
+   "n": 222,
+   "precision": 0.43263757115749524,
+   "recall": 0.7037037037037037,
+   "f1": 0.535840188014101
+  },
+  "ours": {
+   "n": 47,
+   "precision": 0.8070175438596491,
+   "recall": 0.6865671641791045,
+   "f1": 0.7419354838709676
+  },
+  "marcos_both": {
+   "n": 32,
+   "precision": 0.3584905660377358,
+   "recall": 0.8444444444444444,
+   "f1": 0.5033112582781456
+  },
+  "ours_both": {
+   "n": 32,
+   "precision": 0.7631578947368421,
+   "recall": 0.6444444444444445,
+   "f1": 0.6987951807228916
+  },
+  "marcos_species": 222,
+  "ours_species": 47,
+  "macro_marcos": {
+   "n": 222,
+   "precision": 0.4283656633841774,
+   "recall": 0.6996965148228447,
+   "f1": 0.5269504543186742,
+   "classes": {
+    "black": {
+     "precision": 0.6582278481012658,
+     "recall": 0.7428571428571429,
+     "f1": 0.697986577181208,
+     "reference": 70
+    },
+    "brown": {
+     "precision": 0.4603174603174603,
+     "recall": 0.6590909090909091,
+     "f1": 0.5420560747663551,
+     "reference": 44
+    },
+    "green": {
+     "precision": 0.2641509433962264,
+     "recall": 0.4375,
+     "f1": 0.3294117647058824,
+     "reference": 32
+    },
+    "orange": {
+     "precision": 0.3522727272727273,
+     "recall": 0.6595744680851063,
+     "f1": 0.4592592592592593,
+     "reference": 47
+    },
+    "pink": {
+     "precision": 0.45454545454545453,
+     "recall": 0.8333333333333334,
+     "f1": 0.5882352941176471,
+     "reference": 6
+    },
+    "purple": {
+     "precision": 0.36363636363636365,
+     "recall": 0.7407407407407407,
+     "f1": 0.48780487804878053,
+     "reference": 27
+    },
+    "red": {
+     "precision": 0.5208333333333334,
+     "recall": 0.9090909090909091,
+     "f1": 0.6622516556291391,
+     "reference": 55
+    },
+    "yellow": {
+     "precision": 0.35294117647058826,
+     "recall": 0.6153846153846154,
+     "f1": 0.4485981308411215,
+     "reference": 39
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 47,
+   "precision": 0.7466666666666667,
+   "recall": 0.6025132275132274,
+   "f1": 0.6581194295900178,
+   "classes": {
+    "black": {
+     "precision": 0.9583333333333334,
+     "recall": 0.8518518518518519,
+     "f1": 0.9019607843137256,
+     "reference": 27
+    },
+    "brown": {
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875,
+     "reference": 8
+    },
+    "orange": {
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.7499999999999999,
+     "reference": 10
+    },
+    "purple": {
+     "precision": 0.5,
+     "recall": 0.2857142857142857,
+     "f1": 0.36363636363636365,
+     "reference": 7
+    },
+    "yellow": {
+     "precision": 0.4,
+     "recall": 0.4,
+     "f1": 0.4000000000000001,
+     "reference": 5
+    }
+   }
+  },
+  "either_species": 237,
+  "difference_both": "+0.195 (+0.053 to +0.356)"
+ },
+ "Palms | fruit_shape": {
+  "reference_species": 256,
+  "marcos": {
+   "n": 195,
+   "precision": 0.49019607843137253,
+   "recall": 0.6410256410256411,
+   "f1": 0.5555555555555556
+  },
+  "ours": {
+   "n": 53,
+   "precision": 0.4166666666666667,
+   "recall": 0.5660377358490566,
+   "f1": 0.48000000000000004
+  },
+  "marcos_both": {
+   "n": 42,
+   "precision": 0.54,
+   "recall": 0.6428571428571429,
+   "f1": 0.5869565217391305
+  },
+  "ours_both": {
+   "n": 42,
+   "precision": 0.42592592592592593,
+   "recall": 0.5476190476190477,
+   "f1": 0.4791666666666667
+  },
+  "marcos_species": 195,
+  "ours_species": 53,
+  "macro_marcos": {
+   "n": 195,
+   "precision": 0.38076332541048546,
+   "recall": 0.49402581545438684,
+   "f1": 0.4244314807549241,
+   "classes": {
+    "elongate": {
+     "precision": 0.08,
+     "recall": 0.15384615384615385,
+     "f1": 0.10526315789473685,
+     "reference": 13
+    },
+    "globose": {
+     "precision": 0.5180722891566265,
+     "recall": 0.5119047619047619,
+     "f1": 0.5149700598802395,
+     "reference": 84
+    },
+    "ovoid": {
+     "precision": 0.54421768707483,
+     "recall": 0.8163265306122449,
+     "f1": 0.653061224489796,
+     "reference": 98
+    }
+   }
+  },
+  "macro_ours": {
+   "n": 53,
+   "precision": 0.3914862914862915,
+   "recall": 0.5541666666666667,
+   "f1": 0.4236166836070543,
+   "classes": {
+    "elongate": {
+     "precision": 0.13636363636363635,
+     "recall": 0.6,
+     "f1": 0.22222222222222218,
+     "reference": 5
+    },
+    "globose": {
+     "precision": 0.4666666666666667,
+     "recall": 0.4375,
+     "f1": 0.45161290322580644,
+     "reference": 16
+    },
+    "ovoid": {
+     "precision": 0.5714285714285714,
+     "recall": 0.625,
+     "f1": 0.5970149253731343,
+     "reference": 32
+    }
+   }
+  },
+  "either_species": 206,
+  "difference_both": "-0.108 (-0.216 to +0.012)"
+ },
+ "Palms | ALL": {
+  "marcos": {
+   "n": 417,
+   "precision": 0.4514066496163683,
+   "recall": 0.6801541425818882,
+   "f1": 0.5426594926979247
+  },
+  "ours": {
+   "n": 100,
+   "precision": 0.5891472868217055,
+   "recall": 0.6333333333333333,
+   "f1": 0.610441767068273
+  },
+  "marcos_both": {
+   "n": 74,
+   "precision": 0.4166666666666667,
+   "recall": 0.7471264367816092,
+   "f1": 0.5349794238683128
+  },
+  "ours_both": {
+   "n": 74,
+   "precision": 0.5652173913043478,
+   "recall": 0.5977011494252874,
+   "f1": 0.5810055865921787
+  },
+  "reference_pairs": 570,
+  "difference_both": "+0.046 (-0.052 to +0.144)"
+ }
+}

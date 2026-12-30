@@ -1,0 +1,122 @@
+                                                                                                                                 test  term   est     lo    hi  species    units
+                                                                  N 30-65 | reference window definition (d_rain.py), seasonal species anomT -3.34  -3.43 -3.25   5512.0 264711.0
+                                             N 30-65 | corrected window, seasonal species | covariates: rain, year, log n, log effort anomT -3.36  -3.45 -3.27   5512.0 264711.0
+                                                                         N 30-65 | corrected window, seasonal species | no covariates anomT -3.71  -3.80 -3.63   5512.0 264711.0
+                            N 30-65 | corrected window, seasonal species | + effort onset (10th percentile of all plant observations) anomT -3.34  -3.43 -3.24   5512.0 264711.0
+                             N 30-65 | corrected window, seasonal species | equal numbers (10 random flowering observations per unit) anomT -3.26  -3.35 -3.16   5512.0 264711.0
+                                           N 30-65 | corrected window, seasonal species | share-based onset (0.5 of own observations) anomT -2.96  -3.23 -2.68   1218.0  30071.0
+                                                              N 30-65 | corrected window, seasonal species | share-based onset (0.25) anomT -3.09  -3.48 -2.70   1083.0  25177.0
+N 30-65 | corrected window, seasonal species | placebo: climate shuffled among years within species x cell (20 draws; mean, min, max) anomT  0.00  -0.07  0.05   5512.0 264711.0
+                                                                                              N 30-65 | corrected window, all species anomT -3.32  -3.41 -3.23   5690.0 272749.0
+                                                              N 30-65 | corrected window, units whose onset month wraps the year only anomT -0.43  -3.24  2.38    102.0   1354.0
+                                                                                       N 30-65 | reference window, same wrapped units anomT  5.46   2.06  8.85    102.0   1354.0
+                                                                  S 23-60 | reference window definition (d_rain.py), seasonal species anomT -3.26  -3.92 -2.61   2257.0  25178.0
+                                             S 23-60 | corrected window, seasonal species | covariates: rain, year, log n, log effort anomT -3.80  -4.46 -3.13   2257.0  25178.0
+                                                                         S 23-60 | corrected window, seasonal species | no covariates anomT -3.70  -4.32 -3.09   2257.0  25178.0
+                            S 23-60 | corrected window, seasonal species | + effort onset (10th percentile of all plant observations) anomT -3.66  -4.31 -3.00   2257.0  25178.0
+                             S 23-60 | corrected window, seasonal species | equal numbers (10 random flowering observations per unit) anomT -3.54  -4.28 -2.80   2257.0  25178.0
+                                           S 23-60 | corrected window, seasonal species | share-based onset (0.5 of own observations) anomT -6.71  -9.01 -4.41    337.0   2614.0
+                                                              S 23-60 | corrected window, seasonal species | share-based onset (0.25) anomT -7.25 -10.35 -4.15    268.0   1962.0
+S 23-60 | corrected window, seasonal species | placebo: climate shuffled among years within species x cell (20 draws; mean, min, max) anomT  0.09  -0.63  0.62   2257.0  25178.0
+                                                                                              S 23-60 | corrected window, all species anomT -2.57  -3.28 -1.87   2715.0  32580.0
+                                                              S 23-60 | corrected window, units whose onset month wraps the year only anomT -4.90  -6.98 -2.83    219.0   1894.0
+                                                                                       S 23-60 | reference window, same wrapped units anomT  1.11  -0.83  3.05    219.0   1894.0
+                                                                  N 23-30 | reference window definition (d_rain.py), seasonal species anomT -3.46  -4.01 -2.91   1111.0  12712.0
+                                             N 23-30 | corrected window, seasonal species | covariates: rain, year, log n, log effort anomT -3.50  -4.06 -2.94   1111.0  12712.0
+                                                                         N 23-30 | corrected window, seasonal species | no covariates anomT -3.42  -3.97 -2.87   1111.0  12712.0
+                            N 23-30 | corrected window, seasonal species | + effort onset (10th percentile of all plant observations) anomT -3.23  -3.79 -2.67   1111.0  12712.0
+                             N 23-30 | corrected window, seasonal species | equal numbers (10 random flowering observations per unit) anomT -2.96  -3.59 -2.33   1111.0  12712.0
+                                           N 23-30 | corrected window, seasonal species | share-based onset (0.5 of own observations) anomT -4.65  -6.15 -3.15    215.0   1809.0
+                                                              N 23-30 | corrected window, seasonal species | share-based onset (0.25) anomT -3.70  -6.40 -1.01    167.0   1316.0
+N 23-30 | corrected window, seasonal species | placebo: climate shuffled among years within species x cell (20 draws; mean, min, max) anomT -0.08  -0.73  0.27   1111.0  12712.0
+                                                                                              N 23-30 | corrected window, all species anomT -3.36  -3.90 -2.82   1540.0  22089.0
+                                                              N 23-30 | corrected window, units whose onset month wraps the year only anomT -1.14  -7.14  4.87     70.0    608.0
+                                                                                       N 23-30 | reference window, same wrapped units anomT  0.20  -3.72  4.12     70.0    608.0
+                                                                  tropics | reference window definition (d_rain.py), seasonal species anomT  6.10   2.90  9.30    259.0   2618.0
+                                             tropics | corrected window, seasonal species | covariates: rain, year, log n, log effort anomT  6.05   2.83  9.27    259.0   2618.0
+                                                                         tropics | corrected window, seasonal species | no covariates anomT  5.57   2.54  8.60    259.0   2618.0
+                            tropics | corrected window, seasonal species | + effort onset (10th percentile of all plant observations) anomT  7.23   4.27 10.20    259.0   2618.0
+                             tropics | corrected window, seasonal species | equal numbers (10 random flowering observations per unit) anomT  6.10   2.91  9.29    259.0   2618.0
+                                           tropics | corrected window, seasonal species | share-based onset (0.5 of own observations) anomT   NaN    NaN   NaN      NaN      NaN
+                                                              tropics | corrected window, seasonal species | share-based onset (0.25) anomT   NaN    NaN   NaN      NaN      NaN
+tropics | corrected window, seasonal species | placebo: climate shuffled among years within species x cell (20 draws; mean, min, max) anomT  0.71  -1.64  2.72    259.0   2618.0
+                                                                                              tropics | corrected window, all species anomT  4.38   2.25  6.51    604.0   8074.0
+                                                              tropics | corrected window, units whose onset month wraps the year only anomT  2.91  -9.69 15.51     31.0    205.0
+                                                                                       tropics | reference window, same wrapped units anomT  2.88 -11.10 16.85     31.0    205.0
+                                                                             test      term    est     lo     hi  species    units    r2   sdT                    extra
+                                   N 30-65 | 1 month(s) ending in the onset month      T_w1 -1.039 -1.104 -0.975     5512 264711.0 0.037 1.141                      NaN
+                    N 30-65 | 1 month(s) ending in the onset month + effort onset      T_w1 -1.027 -1.092 -0.963     5512 264711.0 0.050 1.141                      NaN
+                                              N 30-65 | 1 month(s), equal numbers      T_w1 -1.050 -1.122 -0.977     5512 264711.0   NaN   NaN                      NaN
+                                   N 30-65 | 2 month(s) ending in the onset month      T_w2 -2.550 -2.631 -2.468     5512 264711.0 0.071 0.915                      NaN
+                    N 30-65 | 2 month(s) ending in the onset month + effort onset      T_w2 -2.544 -2.626 -2.462     5512 264711.0 0.082 0.915                      NaN
+                                              N 30-65 | 2 month(s), equal numbers      T_w2 -2.488 -2.576 -2.400     5512 264711.0   NaN   NaN                      NaN
+                                   N 30-65 | 3 month(s) ending in the onset month      T_w3 -3.359 -3.450 -3.267     5512 264711.0 0.086 0.823                      NaN
+                    N 30-65 | 3 month(s) ending in the onset month + effort onset      T_w3 -3.337 -3.429 -3.244     5512 264711.0 0.096 0.823                      NaN
+                                              N 30-65 | 3 month(s), equal numbers      T_w3 -3.257 -3.354 -3.160     5512 264711.0   NaN   NaN                      NaN
+                                   N 30-65 | 4 month(s) ending in the onset month      T_w4 -3.459 -3.557 -3.361     5512 264711.0 0.081 0.783                      NaN
+                    N 30-65 | 4 month(s) ending in the onset month + effort onset      T_w4 -3.391 -3.492 -3.291     5512 264711.0 0.090 0.783                      NaN
+                                              N 30-65 | 4 month(s), equal numbers      T_w4 -3.358 -3.460 -3.257     5512 264711.0   NaN   NaN                      NaN
+                                   N 30-65 | 6 month(s) ending in the onset month      T_w6 -3.135 -3.247 -3.022     5512 264711.0 0.062 0.727                      NaN
+                    N 30-65 | 6 month(s) ending in the onset month + effort onset      T_w6 -3.011 -3.128 -2.893     5512 264711.0 0.072 0.727                      NaN
+                                              N 30-65 | 6 month(s), equal numbers      T_w6 -3.032 -3.153 -2.912     5512 264711.0   NaN   NaN                      NaN
+                 N 30-65 | 3 months before the onset month (onset month excluded)      T_b3 -2.695 -2.780 -2.610     5512 264711.0   NaN   NaN                      NaN
+N 30-65 | window chosen per species on the other half of the years (cross-fitted) T_best_cv -2.877 -2.974 -2.779     5511 264706.0   NaN   NaN                      NaN
+               N 30-65 | window chosen per species on the same years (optimistic) T_best_in -3.583 -3.690 -3.475     5512 264711.0   NaN   NaN                      NaN
+                   N 30-65 | share of species by chosen window (1,2,3,4,6 months)      w_in    NaN    NaN    NaN     5512      NaN   NaN   NaN 0.14 0.19 0.25 0.22 0.20
+                                   S 23-60 | 1 month(s) ending in the onset month      T_w1 -1.507 -1.902 -1.112     2257  25178.0 0.024 0.782                      NaN
+                    S 23-60 | 1 month(s) ending in the onset month + effort onset      T_w1 -1.399 -1.791 -1.007     2257  25178.0 0.037 0.782                      NaN
+                                              S 23-60 | 1 month(s), equal numbers      T_w1 -1.414 -1.852 -0.976     2257  25178.0   NaN   NaN                      NaN
+                                   S 23-60 | 2 month(s) ending in the onset month      T_w2 -2.975 -3.514 -2.437     2257  25178.0 0.027 0.594                      NaN
+                    S 23-60 | 2 month(s) ending in the onset month + effort onset      T_w2 -2.785 -3.321 -2.250     2257  25178.0 0.040 0.594                      NaN
+                                              S 23-60 | 2 month(s), equal numbers      T_w2 -2.774 -3.371 -2.176     2257  25178.0   NaN   NaN                      NaN
+                                   S 23-60 | 3 month(s) ending in the onset month      T_w3 -3.797 -4.459 -3.135     2257  25178.0 0.027 0.495                      NaN
+                    S 23-60 | 3 month(s) ending in the onset month + effort onset      T_w3 -3.659 -4.315 -3.003     2257  25178.0 0.041 0.495                      NaN
+                                              S 23-60 | 3 month(s), equal numbers      T_w3 -3.541 -4.284 -2.799     2257  25178.0   NaN   NaN                      NaN
+                                   S 23-60 | 4 month(s) ending in the onset month      T_w4 -3.428 -4.177 -2.679     2257  25178.0 0.026 0.446                      NaN
+                    S 23-60 | 4 month(s) ending in the onset month + effort onset      T_w4 -3.313 -4.051 -2.575     2257  25178.0 0.039 0.446                      NaN
+                                              S 23-60 | 4 month(s), equal numbers      T_w4 -3.248 -4.078 -2.417     2257  25178.0   NaN   NaN                      NaN
+                                   S 23-60 | 6 month(s) ending in the onset month      T_w6 -0.744 -1.601  0.112     2257  25178.0 0.023 0.396                      NaN
+                    S 23-60 | 6 month(s) ending in the onset month + effort onset      T_w6 -0.742 -1.586  0.102     2257  25178.0 0.037 0.396                      NaN
+                                              S 23-60 | 6 month(s), equal numbers      T_w6 -0.875 -1.811  0.061     2257  25178.0   NaN   NaN                      NaN
+                 S 23-60 | 3 months before the onset month (onset month excluded)      T_b3 -1.400 -2.127 -0.673     2257  25178.0   NaN   NaN                      NaN
+S 23-60 | window chosen per species on the other half of the years (cross-fitted) T_best_cv -1.674 -2.214 -1.133     2257  25178.0   NaN   NaN                      NaN
+               S 23-60 | window chosen per species on the same years (optimistic) T_best_in -2.765 -3.519 -2.012     2257  25178.0   NaN   NaN                      NaN
+                   S 23-60 | share of species by chosen window (1,2,3,4,6 months)      w_in    NaN    NaN    NaN     2257      NaN   NaN   NaN 0.22 0.16 0.18 0.17 0.27
+                                   N 23-30 | 1 month(s) ending in the onset month      T_w1 -0.735 -1.151 -0.318     1111  12712.0 0.010 1.074                      NaN
+                    N 23-30 | 1 month(s) ending in the onset month + effort onset      T_w1 -0.722 -1.140 -0.304     1111  12712.0 0.036 1.074                      NaN
+                                              N 23-30 | 1 month(s), equal numbers      T_w1 -0.636 -1.107 -0.164     1111  12712.0   NaN   NaN                      NaN
+                                   N 23-30 | 2 month(s) ending in the onset month      T_w2 -2.062 -2.569 -1.556     1111  12712.0 0.015 0.848                      NaN
+                    N 23-30 | 2 month(s) ending in the onset month + effort onset      T_w2 -2.131 -2.640 -1.622     1111  12712.0 0.042 0.848                      NaN
+                                              N 23-30 | 2 month(s), equal numbers      T_w2 -1.770 -2.311 -1.229     1111  12712.0   NaN   NaN                      NaN
+                                   N 23-30 | 3 month(s) ending in the onset month      T_w3 -3.500 -4.056 -2.944     1111  12712.0 0.024 0.725                      NaN
+                    N 23-30 | 3 month(s) ending in the onset month + effort onset      T_w3 -3.232 -3.793 -2.671     1111  12712.0 0.047 0.725                      NaN
+                                              N 23-30 | 3 month(s), equal numbers      T_w3 -2.963 -3.593 -2.333     1111  12712.0   NaN   NaN                      NaN
+                                   N 23-30 | 4 month(s) ending in the onset month      T_w4 -4.010 -4.666 -3.354     1111  12712.0 0.023 0.612                      NaN
+                    N 23-30 | 4 month(s) ending in the onset month + effort onset      T_w4 -3.481 -4.146 -2.816     1111  12712.0 0.046 0.612                      NaN
+                                              N 23-30 | 4 month(s), equal numbers      T_w4 -3.380 -4.107 -2.653     1111  12712.0   NaN   NaN                      NaN
+                                   N 23-30 | 6 month(s) ending in the onset month      T_w6 -4.521 -5.363 -3.678     1111  12712.0 0.021 0.486                      NaN
+                    N 23-30 | 6 month(s) ending in the onset month + effort onset      T_w6 -3.822 -4.655 -2.988     1111  12712.0 0.044 0.486                      NaN
+                                              N 23-30 | 6 month(s), equal numbers      T_w6 -3.472 -4.385 -2.559     1111  12712.0   NaN   NaN                      NaN
+                 N 23-30 | 3 months before the onset month (onset month excluded)      T_b3 -3.369 -3.923 -2.814     1111  12712.0   NaN   NaN                      NaN
+N 23-30 | window chosen per species on the other half of the years (cross-fitted) T_best_cv -2.618 -3.164 -2.072     1111  12712.0   NaN   NaN                      NaN
+               N 23-30 | window chosen per species on the same years (optimistic) T_best_in -3.711 -4.437 -2.986     1111  12712.0   NaN   NaN                      NaN
+                   N 23-30 | share of species by chosen window (1,2,3,4,6 months)      w_in    NaN    NaN    NaN     1111      NaN   NaN   NaN 0.18 0.16 0.24 0.24 0.18
+                                   tropics | 1 month(s) ending in the onset month      T_w1  1.963 -0.320  4.245      259   2618.0 0.009 0.535                      NaN
+                    tropics | 1 month(s) ending in the onset month + effort onset      T_w1  2.342  0.195  4.490      259   2618.0 0.041 0.535                      NaN
+                                              tropics | 1 month(s), equal numbers      T_w1  1.892 -0.281  4.065      259   2618.0   NaN   NaN                      NaN
+                                   tropics | 2 month(s) ending in the onset month      T_w2  4.313  1.489  7.136      259   2618.0 0.015 0.442                      NaN
+                    tropics | 2 month(s) ending in the onset month + effort onset      T_w2  5.110  2.507  7.713      259   2618.0 0.046 0.442                      NaN
+                                              tropics | 2 month(s), equal numbers      T_w2  4.485  1.655  7.314      259   2618.0   NaN   NaN                      NaN
+                                   tropics | 3 month(s) ending in the onset month      T_w3  6.049  2.826  9.272      259   2618.0 0.017 0.390                      NaN
+                    tropics | 3 month(s) ending in the onset month + effort onset      T_w3  7.232  4.267 10.196      259   2618.0 0.049 0.390                      NaN
+                                              tropics | 3 month(s), equal numbers      T_w3  6.101  2.913  9.289      259   2618.0   NaN   NaN                      NaN
+                                   tropics | 4 month(s) ending in the onset month      T_w4  6.986  3.534 10.438      259   2618.0 0.018 0.355                      NaN
+                    tropics | 4 month(s) ending in the onset month + effort onset      T_w4  8.124  4.920 11.329      259   2618.0 0.049 0.355                      NaN
+                                              tropics | 4 month(s), equal numbers      T_w4  6.710  3.206 10.215      259   2618.0   NaN   NaN                      NaN
+                                   tropics | 6 month(s) ending in the onset month      T_w6  8.407  4.645 12.169      259   2618.0 0.020 0.323                      NaN
+                    tropics | 6 month(s) ending in the onset month + effort onset      T_w6  8.344  4.744 11.944      259   2618.0 0.049 0.323                      NaN
+                                              tropics | 6 month(s), equal numbers      T_w6  6.608  2.735 10.481      259   2618.0   NaN   NaN                      NaN
+                 tropics | 3 months before the onset month (onset month excluded)      T_b3  5.784  3.039  8.530      259   2618.0   NaN   NaN                      NaN
+tropics | window chosen per species on the other half of the years (cross-fitted) T_best_cv  4.410  1.411  7.409      259   2618.0   NaN   NaN                      NaN
+               tropics | window chosen per species on the same years (optimistic) T_best_in  7.012  3.450 10.574      259   2618.0   NaN   NaN                      NaN
+                   tropics | share of species by chosen window (1,2,3,4,6 months)      w_in    NaN    NaN    NaN      259      NaN   NaN   NaN 0.24 0.19 0.15 0.19 0.22

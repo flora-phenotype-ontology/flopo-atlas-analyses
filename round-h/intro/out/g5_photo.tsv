@@ -1,0 +1,179 @@
+set	trait	value	nat	intro
+all introduced	branching	branched	0.8178429375739477	0.35876346243558477
+all introduced	branching	unbranched	-0.8178429375739472	-0.35876346243558443
+all introduced	corolla_shape	bell	-0.8244080682997322	-0.05445967331911507
+all introduced	corolla_shape	rotate	0.25161232669065753	0.1726770615344252
+all introduced	corolla_shape	tubular	-0.10919879300293875	-0.3459068372438601
+all introduced	flower_colour	blue	-0.09079643573187192	-0.23433193983740372
+all introduced	flower_colour	green	-0.14499450960480875	-0.5246927130151764
+all introduced	flower_colour	pink	-0.008487325099580521	0.10966719671211093
+all introduced	flower_colour	purple	-0.05404155161354836	-0.1262542374356983
+all introduced	flower_colour	red	0.05435843400244534	0.35067823678919263
+all introduced	flower_colour	white	0.5418854094814762	0.43294921727866215
+all introduced	flower_colour	yellow	-0.28616504886781136	-0.06203161906627726
+all introduced	flower_position	axillary	1.2789247987891195	0.8606322941672357
+all introduced	flower_position	terminal	-1.2789247987891188	-0.8606322941672356
+all introduced	fruit_colour	brown	-0.11876558684807904	-0.04554271570477945
+all introduced	fruit_colour	red	0.09521615945085046	0.04386377997948409
+all introduced	fruit_shape	elongate	0.14640043881613457	0.29502266347202616
+all introduced	fruit_shape	globose	0.33524666259529856	0.15764652341256027
+all introduced	fruit_shape	ovoid	-0.480111290815802	-0.45266918688458624
+all introduced	fruit_type	achene	-0.8616571267187965	-0.5506057228093267
+all introduced	fruit_type	berry	0.18326919391643579	0.3202689798829199
+all introduced	fruit_type	capsule	0.5445253544558972	0.2901228524403456
+all introduced	fruit_type	caryopsis	-0.08347249624814856	0.22571511973510616
+all introduced	fruit_type	drupe	0.15368198414376052	0.011151155032719191
+all introduced	fruit_type	follicle	0.054543202891042517	-0.005053445847583608
+all introduced	fruit_type	legume	0.2241100871169118	0.18810044584286353
+all introduced	fruit_type	nut	-0.08484627782177363	-0.13395362437245065
+all introduced	fruit_type	silique	-0.1350581433378269	-0.3415044832312726
+all introduced	habit	climber	0.29401017262868273	0.29804618380495695
+all introduced	habit	herb	-1.250477987120006	-0.7935213631993029
+all introduced	habit	shrub	0.46592195910058626	0.17988853864507182
+all introduced	habit	tree	0.49054585539073875	0.31558664074927334
+all introduced	inflorescence	corymb	-0.08095331696501401	-0.06428808686827048
+all introduced	inflorescence	cyme	0.06587747826757068	-0.1188706433949134
+all introduced	inflorescence	panicle	0.1729911424485597	0.0442269450250615
+all introduced	inflorescence	raceme	0.7588721372081553	0.6064738217118569
+all introduced	inflorescence	spike	-0.7242252191795007	-0.2506286184284849
+all introduced	inflorescence	umbel	-0.19256222177977156	-0.21691341804524994
+all introduced	leaf_apex	acuminate	1.1587502185593521	0.8437671666324512
+all introduced	leaf_apex	acute	-0.5689271795883868	-0.30701868790203274
+all introduced	leaf_apex	obtuse	-0.5898929118428743	-0.536748478730419
+all introduced	leaf_arrangement	alternate	-0.2124964629610189	-0.05629450415328843
+all introduced	leaf_arrangement	opposite	0.2515183108784991	0.08277539700494803
+all introduced	leaf_arrangement	whorled	-0.03902184791748023	-0.026480892851659596
+all introduced	leaf_attachment	petiolate	1.2520288516398417	1.267677198687093
+all introduced	leaf_attachment	sessile	-1.2520288516398415	-1.2676771986870932
+all introduced	leaf_base	clasping	-0.025030755625189638	-0.15132275148095684
+all introduced	leaf_base	cordate	0.05391854881175276	0.12182662171364887
+all introduced	leaf_base	cuneate	-0.27840141360853604	-0.22360380169762412
+all introduced	leaf_base	decurrent	-0.000732222881889524	-0.010056033554931948
+all introduced	leaf_base	rounded	0.20778832106299827	0.17152380589470892
+all introduced	leaf_base	truncate	0.042457522240864014	0.09163215912515499
+all introduced	leaf_complexity	compound	-0.7954706066633135	-0.6277056922168499
+all introduced	leaf_complexity	simple	0.7954706066633137	0.6277056922168498
+all introduced	leaf_hair	glabrous	0.26414511735429985	0.5292235425997254
+all introduced	leaf_hair	hairy	-0.2641451173542998	-0.5292235425997256
+all introduced	leaf_margin	entire	0.6339856769502022	0.6730038405633831
+all introduced	leaf_margin	lobed	0.0062665756737994216	0.02772961879421188
+all introduced	leaf_margin	toothed	-0.6402522526240012	-0.7007334593575948
+all introduced	leaf_persistence	deciduous	-0.1954307775637326	0.12821187265126222
+all introduced	leaf_persistence	evergreen	0.1954307775637326	-0.12821187265126213
+all introduced	leaf_position	basal	-0.5116405973183513	-0.6160511143792825
+all introduced	leaf_position	cauline	0.5116405973183517	0.6160511143792825
+all introduced	leaf_shape	cordate	-0.006924664961290561	0.0374285482305664
+all introduced	leaf_shape	elliptic	0.6252231244250137	0.31690343278444183
+all introduced	leaf_shape	lanceolate	-0.3028223176607108	-0.28324641441734194
+all introduced	leaf_shape	linear	-0.5780347258918314	-0.5326020465338317
+all introduced	leaf_shape	oblong	0.07003881804779034	0.005976107725593729
+all introduced	leaf_shape	obovate	0.027961425958561843	0.18236760739833513
+all introduced	leaf_shape	ovate	0.16455834008246736	0.2731727648122367
+all introduced	leaf_texture	coriaceous	0.8700398922346598	0.2738725127734148
+all introduced	leaf_texture	fleshy	-0.12455014139340871	-0.18493244248357935
+all introduced	leaf_texture	membranous	-0.8473813682476544	-0.12703230637859947
+all introduced	leaf_texture	papery	0.10189161740640265	0.03809223608876394
+all introduced	life_span	annual	0.04614091598752572	-0.8170472095512273
+all introduced	life_span	perennial	-0.03827748675920271	0.826533973611955
+all introduced	posture	ascending	-0.07316794106729009	0.05067779775540639
+all introduced	posture	climbing	0.9916700072084221	0.982403937139444
+all introduced	posture	erect	-0.9503072169267462	-1.0052532561982093
+all introduced	posture	prostrate	0.03180515078561288	-0.027828478696640704
+all introduced	spines	absent	0.2533372111822804	-0.002019674865789558
+all introduced	spines	present	-0.2533372111822804	0.0020196748657895524
+all introduced	stem_hair	glabrous	-0.3006757132671749	0.10260831829113
+all introduced	stem_hair	hairy	0.3006757132671751	-0.10260831829112996
+all introduced	stem_shape	angular	-0.29231266346251444	-0.2626963184580572
+all introduced	stem_shape	quadrangular	0.013521149557089582	0.033194663833193735
+all introduced	stem_shape	terete	0.27879151390542495	0.2295016546248633
+all introduced	substrate	epiphytic	1.58041448639997	1.6047489405797508
+all introduced	substrate	terrestrial	-1.5804144863999698	-1.6047489405797508
+other continents only	branching	branched	0.8178429375739477	0.435596556172461
+other continents only	branching	unbranched	-0.8178429375739472	-0.43559655617246096
+other continents only	corolla_shape	bell	-0.8244080682997322	-0.1617536322305923
+other continents only	corolla_shape	rotate	0.25161232669065753	0.22387275223595765
+other continents only	corolla_shape	tubular	-0.10919879300293875	-0.342943940751153
+other continents only	flower_colour	blue	-0.09079643573187192	-0.23656864753698834
+other continents only	flower_colour	green	-0.14499450960480875	-0.42133648564451687
+other continents only	flower_colour	pink	-0.008487325099580521	0.1103239654251698
+other continents only	flower_colour	purple	-0.05404155161354836	-0.08434188502215596
+other continents only	flower_colour	red	0.05435843400244534	0.3804429483137054
+other continents only	flower_colour	white	0.5418854094814762	0.2909460344843014
+other continents only	flower_colour	yellow	-0.28616504886781136	-0.07833989663746746
+other continents only	flower_position	axillary	1.2789247987891195	0.853847637155593
+other continents only	flower_position	terminal	-1.2789247987891188	-0.8538476371555926
+other continents only	fruit_colour	brown	-0.11876558684807904	-0.0452646494419115
+other continents only	fruit_colour	red	0.09521615945085046	0.04545975923808442
+other continents only	fruit_shape	elongate	0.14640043881613457	0.4291629944632561
+other continents only	fruit_shape	globose	0.33524666259529856	-0.01296109549266
+other continents only	fruit_shape	ovoid	-0.480111290815802	-0.4162018989705961
+other continents only	fruit_type	achene	-0.8616571267187965	-0.6187908931987338
+other continents only	fruit_type	berry	0.18326919391643579	0.30042832747651066
+other continents only	fruit_type	capsule	0.5445253544558972	0.3019734503666062
+other continents only	fruit_type	caryopsis	-0.08347249624814856	0.1642014972137412
+other continents only	fruit_type	drupe	0.15368198414376052	-0.006340241316184751
+other continents only	fruit_type	follicle	0.054543202891042517	-0.05113511767842159
+other continents only	fruit_type	legume	0.2241100871169118	0.317090680936866
+other continents only	fruit_type	nut	-0.08484627782177363	-0.11405000352182855
+other continents only	fruit_type	silique	-0.1350581433378269	-0.28980947757434844
+other continents only	habit	climber	0.29401017262868273	0.3053509119926787
+other continents only	habit	herb	-1.250477987120006	-0.7317765791290832
+other continents only	habit	shrub	0.46592195910058626	0.11760776856392129
+other continents only	habit	tree	0.49054585539073875	0.3088178985724836
+other continents only	inflorescence	corymb	-0.08095331696501401	-0.12502662755870977
+other continents only	inflorescence	cyme	0.06587747826757068	-0.18834133672799855
+other continents only	inflorescence	panicle	0.1729911424485597	-0.0366090978283755
+other continents only	inflorescence	raceme	0.7588721372081553	0.970465078373719
+other continents only	inflorescence	spike	-0.7242252191795007	-0.38444059259459595
+other continents only	inflorescence	umbel	-0.19256222177977156	-0.23604742366403966
+other continents only	leaf_apex	acuminate	1.1587502185593521	0.6765755967851556
+other continents only	leaf_apex	acute	-0.5689271795883868	-0.30570682553901096
+other continents only	leaf_apex	obtuse	-0.5898929118428743	-0.370868771246144
+other continents only	leaf_arrangement	alternate	-0.2124964629610189	-0.0907127036196047
+other continents only	leaf_arrangement	opposite	0.2515183108784991	0.10843383154142748
+other continents only	leaf_arrangement	whorled	-0.03902184791748023	-0.017721127921822726
+other continents only	leaf_attachment	petiolate	1.2520288516398417	1.2303351801882645
+other continents only	leaf_attachment	sessile	-1.2520288516398415	-1.2303351801882645
+other continents only	leaf_base	clasping	-0.025030755625189638	-0.14939960505237915
+other continents only	leaf_base	cordate	0.05391854881175276	0.1272098863372432
+other continents only	leaf_base	cuneate	-0.27840141360853604	-0.24367355377203398
+other continents only	leaf_base	decurrent	-0.000732222881889524	-0.01342400562278262
+other continents only	leaf_base	rounded	0.20778832106299827	0.16780607271329262
+other continents only	leaf_base	truncate	0.042457522240864014	0.1114812053966597
+other continents only	leaf_complexity	compound	-0.7954706066633135	-0.4406806760480675
+other continents only	leaf_complexity	simple	0.7954706066633137	0.44068067604806765
+other continents only	leaf_hair	glabrous	0.26414511735429985	0.34294823784944345
+other continents only	leaf_hair	hairy	-0.2641451173542998	-0.34294823784944345
+other continents only	leaf_margin	entire	0.6339856769502022	0.7452206540073644
+other continents only	leaf_margin	lobed	0.0062665756737994216	0.04653360887146397
+other continents only	leaf_margin	toothed	-0.6402522526240012	-0.7917542628788286
+other continents only	leaf_persistence	deciduous	-0.1954307775637326	0.030647537290175195
+other continents only	leaf_persistence	evergreen	0.1954307775637326	-0.030647537290175154
+other continents only	leaf_position	basal	-0.5116405973183513	-0.5648131636517473
+other continents only	leaf_position	cauline	0.5116405973183517	0.5648131636517473
+other continents only	leaf_shape	cordate	-0.006924664961290561	0.04163655668325375
+other continents only	leaf_shape	elliptic	0.6252231244250137	0.26984166148980815
+other continents only	leaf_shape	lanceolate	-0.3028223176607108	-0.1865576501670706
+other continents only	leaf_shape	linear	-0.5780347258918314	-0.7650402632385808
+other continents only	leaf_shape	oblong	0.07003881804779034	0.0063456123562001705
+other continents only	leaf_shape	obovate	0.027961425958561843	0.1704853040522298
+other continents only	leaf_shape	ovate	0.16455834008246736	0.46328877882415903
+other continents only	leaf_texture	coriaceous	0.8700398922346598	0.21689513689659262
+other continents only	leaf_texture	fleshy	-0.12455014139340871	-0.18609026233343873
+other continents only	leaf_texture	membranous	-0.8473813682476544	-0.07378646841909123
+other continents only	leaf_texture	papery	0.10189161740640265	0.04298159385593769
+other continents only	life_span	annual	0.04614091598752572	-0.8570498019451906
+other continents only	life_span	perennial	-0.03827748675920271	0.857473869142765
+other continents only	posture	ascending	-0.07316794106729009	0.06653955596265311
+other continents only	posture	climbing	0.9916700072084221	1.0035400207362444
+other continents only	posture	erect	-0.9503072169267462	-1.0300306051470431
+other continents only	posture	prostrate	0.03180515078561288	-0.04004897155185475
+other continents only	spines	absent	0.2533372111822804	-0.007095372782951062
+other continents only	spines	present	-0.2533372111822804	0.007095372782951083
+other continents only	stem_hair	glabrous	-0.3006757132671749	-0.06876418329082798
+other continents only	stem_hair	hairy	0.3006757132671751	0.06876418329082801
+other continents only	stem_shape	angular	-0.29231266346251444	-0.29141847340999666
+other continents only	stem_shape	quadrangular	0.013521149557089582	0.12659927640517982
+other continents only	stem_shape	terete	0.27879151390542495	0.16481919700481687
+other continents only	substrate	epiphytic	1.58041448639997	1.0781733902143182
+other continents only	substrate	terrestrial	-1.5804144863999698	-1.0781733902143182

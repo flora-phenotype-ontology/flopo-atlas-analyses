@@ -1,0 +1,18 @@
+test	species	classes	r_all	r_within_family	r_within_genus	slope	alphas	term	est	lo	hi	rows	cells	sd_dT
+gate	1.024e+05	3418	0.50059	0.36784	0.17962	0.27483	[(0, 1000.0, np.float64(0.5046815657428334)), (1, 100.0, np.float64(0.5026492311304472)), (2, 100.0, np.float64(0.5195603517682428)), (3, 1000.0, np.float64(0.6494686142672306)), (4, 1000.0, np.float64(0.523829786416599)), (5, 10.0, np.float64(0.5401757923663563)), (6, 1000.0, np.float64(0.5295271217445559)), (7, 10.0, np.float64(0.3629922548942912)), (8, 100.0, np.float64(0.4750491858376678)), (9, 1000.0, np.float64(0.5074967917143594))]							
+trend, cell and species effects, FTI x warming, min 10	11350							FTI	0.010784	-0.005096	0.026663	2.3913e+05	472	0.34852
+trend, cell and species effects, range temperature x warming, min 10	11350							range temperature	0.0477	-0.0038744	0.099275	2.3913e+05	472	0.34852
+trend, cell and species effects, both, min 10	11350							FTI	0.0044604	-0.011531	0.020451	2.3913e+05	472	0.34852
+trend, cell and species effects, both, min 10	11350							range temperature	0.045396	-0.0078488	0.09864	2.3913e+05	472	0.34852
+trend, main effect within cells (clustered by species), min 10	11350							FTI	0.02342	0.014642	0.032198	2.3913e+05	472	
+trend, main effect within cells (clustered by species), min 10	11350							range temperature	0.10254	0.088523	0.11655	2.3913e+05	472	
+trend, cell and species effects, FTI x warming, min 30	7605							FTI	0.014646	-0.0054795	0.034772	1.3564e+05	472	0.34852
+trend, cell and species effects, range temperature x warming, min 30	7605							range temperature	0.055297	-0.00081973	0.11141	1.3564e+05	472	0.34852
+trend, cell and species effects, both, min 30	7605							FTI	0.0080072	-0.011391	0.027406	1.3564e+05	472	0.34852
+trend, cell and species effects, both, min 30	7605							range temperature	0.051017	-0.0057415	0.10777	1.3564e+05	472	0.34852
+trend, main effect within cells (clustered by species), min 30	7605							FTI	0.021266	0.011855	0.030676	1.3564e+05	472	
+trend, main effect within cells (clustered by species), min 30	7605							range temperature	0.097785	0.082242	0.11333	1.3564e+05	472	
+sheets by cell and decade, cell and decade effects, min 20 species								mean fti per C of the decade	0.022875	-0.056228	0.10198	4752	702	
+sheets by cell and decade, cell and decade effects, min 20 species								mean cti per C of the decade	0.09398	-0.01839	0.20635	4752	702	
+sheets by cell and decade, cell and decade effects, min 50 species								mean fti per C of the decade	-0.10651	-0.21841	0.0053863	2696	411	
+sheets by cell and decade, cell and decade effects, min 50 species								mean cti per C of the decade	0.0087084	-0.12766	0.14507	2696	411	

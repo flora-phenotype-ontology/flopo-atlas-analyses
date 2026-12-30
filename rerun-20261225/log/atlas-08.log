@@ -1,0 +1,252 @@
+marks for 40 floras, 7411860 records
+295796 statement x reference comparisons; 120130 statements; 56117 species
+                            species  species_agree  statements  statements_agree
+ref       trait                                                                 
+austraits fruit_type            950       0.957895        1434          0.955370
+          habit                2598       0.983449        7817          0.917615
+          leaf_arrangement      519       0.944123         839          0.917759
+          leaf_complexity       440       0.861364         669          0.866966
+          leaf_persistence       88       0.840909         122          0.860656
+          life_span            1962       0.972987        5067          0.928755
+          sex                   122       0.877049         212          0.886792
+          woodiness            2518       0.978157        6767          0.956258
+gift      climber              4941       0.731228        7887          0.764296
+          fruit_type            774       0.881137        1237          0.876314
+          habit               38031       0.926770       62860          0.869122
+          leaf_persistence     1246       0.916533        1658          0.902292
+          life_span           14684       0.968265       23172          0.938460
+          sex                    63       0.793651         112          0.776786
+          substrate            2218       0.924707        2576          0.880047
+          woodiness           41130       0.960977       69122          0.949307
+try       fruit_type           1016       0.938976        1550          0.933548
+          habit               27534       0.968693       50499          0.954078
+          leaf_persistence     1764       0.878685        2556          0.876369
+          life_span            4978       0.963640        9527          0.916973
+          woodiness           19432       0.972931       40113          0.962356
+ref                                       austraits    gift     try
+group                                                              
+definition (boundary)                           147    5370    1271
+flora gives several values                      764    5696    1873
+floras differ                                   365    1512     666
+grounding (word applied to another part)         29       0       0
+qualified statement                              30     227      29
+unexplained contradiction                       229    2860    1200
+all disagreeing statements                     1564   15665    5039
+all compared statements                       22927  168624  104245
+ref                                       austraits    gift     try
+group                                                              
+definition (boundary)                         0.094   0.343   0.252
+flora gives several values                    0.488   0.364   0.372
+floras differ                                 0.233   0.097   0.132
+grounding (word applied to another part)      0.019   0.000   0.000
+qualified statement                           0.019   0.014   0.006
+unexplained contradiction                     0.146   0.183   0.238
+all disagreeing statements                    1.000   1.000   1.000
+all compared statements                      14.659  10.764  20.688
+group
+flora gives several values                  0.369
+definition (boundary)                       0.308
+unexplained contradiction                   0.203
+floras differ                               0.103
+qualified statement                         0.015
+grounding (word applied to another part)    0.002
+Name: proportion, dtype: float64
+               count       mean        std     min  10%   25%   50%   75%   90%     max
+atlas agree                                                                            
+shrub False   6640.0  10.976890  65.377712  0.0080  1.0   3.0   6.0  14.0  21.0  3000.0
+      True   20995.0   4.880859  39.604052  0.0015  0.6   1.5   3.0   5.0  10.0  3000.0
+tree  False    892.0   8.411769   6.307700  0.0250  3.0   4.0   7.0  10.0  15.0    65.0
+      True   25827.0  25.149392  95.054000  0.0060  7.0  12.0  20.0  30.0  40.0  3000.0
+                   flora  statements  disagree  species        lo        hi
+18                 plazi         283  0.130742       98  0.091464  0.170020
+27      powo-neotropical       17444  0.109837     1793  0.105197  0.114477
+6                   fdac       16208  0.108650     4050  0.103859  0.113441
+8            flora-gabon        5911  0.104212     1759  0.096423  0.112002
+30                   wfo      102776  0.086207    31295  0.084491  0.087923
+28    smithsonian-botany         872  0.086009      244  0.067399  0.104619
+1             collenette        3138  0.084130      802  0.074418  0.093842
+16              nybg-naf       13809  0.083786     3401  0.079165  0.088407
+4             eflora-fop        5837  0.078465     1543  0.071566  0.085363
+22             powo-ftea        2716  0.076215      526  0.066236  0.086194
+5           eflora-other        1902  0.074132      577  0.062358  0.085907
+15                  ncvc        1099  0.072793      236  0.057433  0.088153
+13           kew-african       25121  0.072529     6500  0.069322  0.075736
+24               powo-fz        3379  0.067476      648  0.059018  0.075934
+20              powo-fiq         296  0.064189       55  0.036268  0.092110
+14           korup-flora         483  0.064182      107  0.042325  0.086039
+2             eflora-fna       10294  0.064018     3654  0.059289  0.068747
+9          flora-guianas        2408  0.061462      586  0.051869  0.071055
+11        flora-zimbabwe       11978  0.057188     2575  0.053030  0.061347
+19           powo-cayman         777  0.056628      135  0.040376  0.072880
+7            feis-plants        3998  0.054777      709  0.047724  0.061831
+26              powo-kew         758  0.048813      173  0.033473  0.064153
+21             powo-fsom        1026  0.046784      195  0.033862  0.059705
+3             eflora-foc       46591  0.045223    13163  0.043336  0.047110
+17          plants-tibet         999  0.045045      253  0.032184  0.057906
+25            powo-ildis        1619  0.042619      365  0.032779  0.052458
+12  illinois-wildflowers        4080  0.041422     1043  0.035307  0.047536
+29           usda-plants        3115  0.038844      568  0.032059  0.045630
+23             powo-fwta        1132  0.033569      282  0.023076  0.044062
+0         africa-tree-db         985  0.032487      287  0.021415  0.043559
+10       flora-malesiana        4219  0.030102     1272  0.024946  0.035258
+                       language  statements  disagree  species        lo        hi
+3                            es       25903  0.127090     6879  0.123033  0.131146
+4                            fr       26435  0.109060     5311  0.105302  0.112818
+1                            en      196664  0.071076    38687  0.069940  0.072211
+2  en (translated from Chinese)       46591  0.045223    13163  0.043336  0.047110
+0                                       203  0.039409       78  0.012643  0.066174
+               family  statements  disagree  species        lo        hi
+77          Loasaceae         201  0.263682       68  0.202766  0.324598
+46          Costaceae         251  0.243028       31  0.189965  0.296090
+63       Gesneriaceae        1183  0.203719      264  0.180768  0.226671
+28    Calceolariaceae         477  0.171908      144  0.138048  0.205768
+54       Elaeagnaceae         347  0.164265       63  0.125280  0.203250
+10            Araceae        1340  0.164179      367  0.144345  0.184014
+145          Vitaceae        1332  0.162162      341  0.142367  0.181957
+14       Asparagaceae        1255  0.156175      246  0.136091  0.176260
+19        Begoniaceae         848  0.155660      261  0.131259  0.180061
+142       Verbenaceae        1042  0.150672      120  0.128951  0.172393
+62        Geraniaceae         743  0.142665      161  0.117517  0.167812
+27          Cactaceae         665  0.139850       95  0.113489  0.166211
+85    Melastomataceae        2528  0.139636      592  0.126124  0.153148
+128       Santalaceae         647  0.137558      165  0.111017  0.164099
+0         Acanthaceae        2700  0.137037      625  0.124066  0.150009
+111    Plumbaginaceae         359  0.130919       54  0.096026  0.165812
+134      Siparunaceae         204  0.122549       24  0.077550  0.167548
+2           Aizoaceae        1589  0.118943      516  0.103026  0.134860
+39         Cleomaceae         242  0.115702       49  0.075401  0.156004
+125         Rubiaceae       11583  0.113960     2505  0.108173  0.119747
+25       Bromeliaceae         379  0.113456      180  0.081526  0.145387
+132  Scrophulariaceae        1441  0.109646      372  0.093514  0.125779
+135        Solanaceae        5331  0.106922      929  0.098627  0.115217
+83          Malvaceae        7585  0.105076     1115  0.098175  0.111977
+71          Lamiaceae        4535  0.104079     1082  0.095192  0.112967
+106    Phyllanthaceae        2810  0.103915      393  0.092632  0.115197
+102    Passifloraceae        1065  0.103286      189  0.085008  0.121564
+38          Cistaceae         217  0.101382       40  0.061222  0.141543
+4       Amaranthaceae        3064  0.098564      341  0.088009  0.109118
+30      Campanulaceae        1736  0.097350      382  0.083406  0.111295
+40         Clusiaceae        1079  0.097312      114  0.079628  0.114997
+57    Erythroxylaceae         313  0.095847       40  0.063233  0.128460
+36     Chloranthaceae         296  0.094595       50  0.061255  0.127935
+13   Aristolochiaceae         234  0.094017       65  0.056622  0.131412
+108        Piperaceae        1771  0.093168      261  0.079630  0.106705
+59           Fabaceae       33969  0.092378     5321  0.089299  0.095458
+116  Potamogetonaceae         271  0.092251       22  0.057797  0.126705
+12          Arecaceae         532  0.092105       96  0.067532  0.116678
+94          Ochnaceae         747  0.089692      120  0.069201  0.110183
+79       Loranthaceae         357  0.089636      161  0.060003  0.119268
+88      Molluginaceae         281  0.088968       24  0.055680  0.122256
+97         Onagraceae        1418  0.088858      204  0.074047  0.103668
+35       Celastraceae        2287  0.086139      466  0.074640  0.097638
+53          Ebenaceae        1651  0.084797      211  0.071359  0.098235
+58      Euphorbiaceae        8442  0.083748     1513  0.077839  0.089657
+   multi  statements  disagree  species        lo        hi
+0  False      259811  0.080035    52596  0.078992  0.081079
+1   True       35985  0.040962     7004  0.038914  0.043009
+                                   pattern  statements  disagree  species        lo        hi
+3          17 continuum between two values         839  0.098927      302  0.078724  0.119130
+2  16 quality of a whole towards its parts         825  0.081212      512  0.062572  0.099852
+0                      00 part and quality      258782  0.079897    52548  0.078853  0.080942
+1                          07 alternatives       35056  0.039508     6731  0.037469  0.041547
+     status  statements  disagree  species        lo        hi
+1    review       21287  0.151783     4560  0.146963  0.156603
+0  accepted      274509  0.069349    54740  0.068399  0.070300
+           mark  statements  disagree  species        lo        hi
+3     qwen_only       42155  0.118183    12994  0.115101  0.121265
+2  not compared        5401  0.103314     1516  0.095197  0.111432
+0          both      248037  0.067409    52463  0.066423  0.068396
+1      no table         203  0.039409       78  0.012643  0.066174
+      frequency  statements  disagree  species        lo        hi
+4     sometimes        1331  0.355372      507  0.329658  0.381086
+1  occasionally         246  0.349593       94  0.290005  0.409182
+3        rarely         969  0.272446      322  0.244413  0.300479
+2         often         432  0.266204      185  0.224525  0.307882
+5       usually         818  0.099022      310  0.078553  0.119491
+0                    292000  0.072771    55924  0.071828  0.073713
+          ref             trait          mark  statements  disagree  species        lo        hi
+0   austraits        fruit_type          both         144  0.048611      130  0.013486  0.083737
+1   austraits        fruit_type     qwen_only        1252  0.044728      854  0.033278  0.056179
+2   austraits             habit          both        6468  0.073438     2441  0.067081  0.079796
+3   austraits             habit  not compared         307  0.071661      256  0.042809  0.100514
+4   austraits             habit     qwen_only        1037  0.140791      671  0.119622  0.161960
+5   austraits  leaf_arrangement          both         791  0.072061      498  0.054040  0.090082
+6   austraits   leaf_complexity          both         488  0.120902      358  0.091976  0.149827
+7   austraits   leaf_complexity  not compared          51  0.235294       46  0.118875  0.351713
+8   austraits   leaf_complexity     qwen_only         129  0.139535       95  0.079739  0.199330
+9   austraits  leaf_persistence          both         113  0.106195       84  0.049389  0.163000
+10  austraits         life_span          both        4502  0.060640     1915  0.053668  0.067612
+11  austraits         life_span     qwen_only         526  0.163498      349  0.131893  0.195103
+12  austraits               sex          both         206  0.111650      122  0.068643  0.154658
+13  austraits         woodiness          both        5703  0.040505     2364  0.035388  0.045622
+14  austraits         woodiness  not compared         265  0.049057      230  0.023051  0.075062
+15  austraits         woodiness     qwen_only         797  0.065245      556  0.048099  0.082390
+16       gift           climber          both        6097  0.206659     4028  0.196495  0.216823
+17       gift           climber  not compared         153  0.320261      132  0.246329  0.394194
+18       gift           climber     qwen_only        1633  0.334966     1401  0.312074  0.357858
+19       gift        fruit_type          both         121  0.140496      111  0.078578  0.202414
+20       gift        fruit_type     qwen_only        1077  0.116992      699  0.097796  0.136188
+21       gift             habit          both       53011  0.126332    35272  0.123504  0.129160
+22       gift             habit  not compared        1058  0.127599      919  0.107495  0.147704
+23       gift             habit     qwen_only        8772  0.158915     7295  0.151264  0.166566
+24       gift  leaf_persistence          both        1538  0.080624     1172  0.067017  0.094231
+25       gift  leaf_persistence  not compared          52  0.288462       51  0.165322  0.411601
+26       gift  leaf_persistence     qwen_only          58  0.396552       52  0.270656  0.522448
+27       gift         life_span          both       21729  0.052234    14134  0.049276  0.055193
+28       gift         life_span  not compared         133  0.045113      132  0.009839  0.080387
+29       gift         life_span     qwen_only        1298  0.218798     1094  0.196306  0.241290
+30       gift               sex          both         110  0.218182       62  0.140999  0.295365
+31       gift         substrate          both        2071  0.107195     1875  0.093871  0.120518
+32       gift         substrate  not compared         143  0.041958      131  0.009097  0.074820
+33       gift         substrate     qwen_only         362  0.223757      347  0.180824  0.266690
+34       gift         woodiness          both       57693  0.041582    38000  0.039953  0.043211
+35       gift         woodiness  not compared        1156  0.097751      994  0.080631  0.114871
+36       gift         woodiness     qwen_only       10248  0.096799     8421  0.091075  0.102524
+37        try        fruit_type          both         259  0.092664      238  0.057350  0.127978
+38        try        fruit_type     qwen_only        1229  0.056143      841  0.043273  0.069013
+39        try             habit          both       42399  0.041251    25493  0.039358  0.043144
+40        try             habit  not compared         928  0.073276      794  0.056510  0.090042
+41        try             habit     qwen_only        7151  0.070200     5700  0.064278  0.076122
+42        try  leaf_persistence          both        2377  0.114430     1666  0.101633  0.127227
+43        try  leaf_persistence  not compared          78  0.269231       74  0.170793  0.367668
+44        try  leaf_persistence     qwen_only          94  0.244681       86  0.157773  0.331588
+45        try         life_span          both        8804  0.071899     4808  0.066503  0.077295
+46        try         life_span     qwen_only         671  0.230999      515  0.199108  0.262889
+47        try         woodiness          both       33413  0.030737    18143  0.028886  0.032587
+48        try         woodiness  not compared         891  0.077441      752  0.059890  0.094992
+49        try         woodiness     qwen_only        5788  0.071527     4434  0.064888  0.078166
+           statements  disagree  unexplained  not_stated_by_any_flora
+mark                                                                 
+both           157880  0.083975     0.017551                 0.045744
+qwen_only       27409  0.143639     0.018607                 0.071254
+mark only: odds ratio of disagreement, Qwen-only against both = 1.85 (1.76-1.95); n = 290192, species = 55621
+mark + trait-by-reference + flora + several values: odds ratio of disagreement, Qwen-only against both = 2.12 (2.01-2.25); n = 290192, species = 55621
+outcome unexplained contradiction, same covariates: OR = 1.19 (1.05-1.35)
+          ref      trait          mark  statements  species  beyond_factor_2  beyond_factor_10  factor_10_100_1000  median_factor
+10       gift  all sizes          both       33838    14724         0.165613          0.023021            0.007506       1.266667
+11       gift  all sizes      no table          22       21         0.090909          0.000000            0.000000       1.290994
+12       gift  all sizes  not compared         310      261         0.583871          0.074194            0.019355       2.500000
+13       gift  all sizes     qwen_only        2917     1887         0.162839          0.035653            0.006171       1.290000
+23        try  all sizes          both       20761     7744         0.247098          0.017244            0.003275       1.454545
+24        try  all sizes      no table          18       16         0.333333          0.055556            0.055556       1.745225
+25        try  all sizes  not compared         251      206         0.442231          0.027888            0.007968       1.875000
+26        try  all sizes     qwen_only        1843     1261         0.266956          0.056972            0.003256       1.466667
+39  austraits  all sizes          both       17800     2877         0.138034          0.015730            0.002528       1.312336
+40  austraits  all sizes      no table          18       11         0.111111          0.055556            0.000000       1.333333
+41  austraits  all sizes  not compared         200      162         0.520000          0.055000            0.010000       2.261335
+42  austraits  all sizes     qwen_only        3819     1542         0.094789          0.014664            0.004451       1.233333
+     ref         trait          mark  statements  species  beyond_factor_2  beyond_factor_10  factor_10_100_1000  median_factor
+0   gift  fruit_length          both         269      148         0.081784          0.003717            0.000000       1.166667
+1   gift  fruit_length     qwen_only         645      266         0.080620          0.026357            0.001550       1.200000
+2   gift        height          both       24513    14139         0.140415          0.009750            0.003794       1.250000
+3   gift        height  not compared         277      239         0.602888          0.068592            0.018051       2.500000
+4   gift        height     qwen_only        2092     1594         0.183078          0.037285            0.007170       1.333333
+5   gift   leaf_length          both        4577     1743         0.235307          0.062049            0.008521       1.428571
+6   gift   leaf_length     qwen_only          94       63         0.244681          0.031915            0.000000       1.683251
+7   gift    leaf_width          both        3555     1460         0.194655          0.023629            0.004501       1.400000
+8   gift    leaf_width     qwen_only          59       42         0.186441          0.016949            0.000000       1.500000
+9   gift   seed_length          both         924      497         0.401515          0.185065            0.114719       1.500000
+10  gift     all sizes          both       33838    14724         0.165613          0.023021            0.007506       1.266667
+11  gift     all sizes      no table          22       21         0.090909          0.000000            0.000000       1.290994
+12  gift     all sizes  not compared         310      261         0.583871          0.074194            0.019355       2.500000
+13  gift     all sizes     qwen_only        2917     1887         0.162839          0.035653            0.006171       1.290000

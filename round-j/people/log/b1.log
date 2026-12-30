@@ -1,0 +1,317 @@
+/mnt/data1/leechuck/paper-j/people/lib.py:32: RuntimeWarning: invalid value encountered in scalar divide
+  return [(c,len(d),ng,beta[i],se[i],beta[i]/se[i]) for i,c in enumerate(X.columns)]
+
+== b0_printed.tsv
+                                                               test            trait         outcome      n  genera      b     se       z
+0                                        species value, pilot model     petal_length  log2 countries  28687    2317 -0.085  0.018  -4.632
+1                                                     species value     petal_length  log2 countries  28687    2317 -0.066  0.015  -4.347
+2                                                 printed low value     petal_length  log2 countries  28687    2317 -0.120  0.018  -6.754
+3                                                printed high value     petal_length  log2 countries  28687    2317 -0.004  0.012  -0.363
+4                    species value, statements and sources in model     petal_length  log2 countries  28687    2317 -0.060  0.015  -4.026
+5                                        species with one statement     petal_length  log2 countries  18566    1804 -0.046  0.016  -2.915
+6   printed span (high-low, doublings) on range; x = log2 countries     petal_length            span  28687    2317  0.049  0.004  12.600
+7                 number of statements on range; x = log2 countries     petal_length      statements  28687    2317  0.019  0.014   1.382
+8                                        species value, pilot model  flower_diameter  log2 countries   8586     850 -0.062  0.029  -2.094
+9                                                     species value  flower_diameter  log2 countries   8586     850 -0.030  0.022  -1.336
+10                                                printed low value  flower_diameter  log2 countries   8586     850 -0.072  0.023  -3.146
+11                                               printed high value  flower_diameter  log2 countries   8586     850  0.015  0.021   0.737
+12                   species value, statements and sources in model  flower_diameter  log2 countries   8586     850 -0.030  0.022  -1.334
+13                                       species with one statement  flower_diameter  log2 countries   6889     717 -0.041  0.027  -1.506
+14  printed span (high-low, doublings) on range; x = log2 countries  flower_diameter            span   8586     850  0.038  0.004   8.408
+15                number of statements on range; x = log2 countries  flower_diameter      statements   8586     850  0.010  0.009   1.072
+16                                       species value, pilot model      leaf_length  log2 countries  69679    4478  0.100  0.010  10.196
+17                                                    species value      leaf_length  log2 countries  69679    4478  0.086  0.009   9.512
+18                                                printed low value      leaf_length  log2 countries  69679    4478  0.023  0.008   2.880
+19                                               printed high value      leaf_length  log2 countries  69679    4478  0.146  0.010  15.011
+20                   species value, statements and sources in model      leaf_length  log2 countries  69679    4478  0.095  0.009  10.490
+21                                       species with one statement      leaf_length  log2 countries  46300    3510  0.085  0.009   9.164
+22  printed span (high-low, doublings) on range; x = log2 countries      leaf_length            span  69679    4478  0.083  0.005  18.360
+23                number of statements on range; x = log2 countries      leaf_length      statements  69679    4478  0.026  0.004   6.601
+24                                       species value, pilot model           height  log2 countries  60905    4177  0.176  0.011  15.780
+25                                                    species value           height  log2 countries  60905    4177  0.166  0.010  17.076
+26                                                printed low value           height  log2 countries  60905    4177  0.166  0.010  17.076
+27                                               printed high value           height  log2 countries  60905    4177  0.166  0.010  17.076
+28                   species value, statements and sources in model           height  log2 countries  60905    4177  0.166  0.010  16.815
+29                                       species with one statement           height  log2 countries  42557    3344  0.160  0.010  15.978
+30  printed span (high-low, doublings) on range; x = log2 countries           height            span  60905    4177  0.000  0.000     NaN
+31                number of statements on range; x = log2 countries           height      statements  60905    4177  0.030  0.004   6.913
+32                                       species value, pilot model        n_flowers  log2 countries  26942    2156  0.094  0.012   7.621
+33                                                    species value        n_flowers  log2 countries  26942    2156  0.088  0.012   7.388
+34                                                printed low value        n_flowers  log2 countries  26942    2156  0.026  0.011   2.412
+35                                               printed high value        n_flowers  log2 countries  26942    2156  0.101  0.011   9.141
+36                   species value, statements and sources in model        n_flowers  log2 countries  26942    2156  0.088  0.012   7.407
+37                                       species with one statement        n_flowers  log2 countries  20444    1846  0.078  0.012   6.365
+38  printed span (high-low, doublings) on range; x = log2 countries        n_flowers            span  26942    2156  0.070  0.006  11.707
+39                number of statements on range; x = log2 countries        n_flowers      statements  26942    2156  0.016  0.006   2.840
+40                                       species value, pilot model      seed_length  log2 countries  19975    1852 -0.098  0.026  -3.729
+41                                                    species value      seed_length  log2 countries  19975    1852 -0.071  0.024  -3.000
+42                                                printed low value      seed_length  log2 countries  19975    1852 -0.119  0.025  -4.712
+43                                               printed high value      seed_length  log2 countries  19975    1852 -0.015  0.021  -0.726
+44                   species value, statements and sources in model      seed_length  log2 countries  19975    1852 -0.068  0.023  -2.921
+45                                       species with one statement      seed_length  log2 countries  13972    1450 -0.039  0.022  -1.752
+46  printed span (high-low, doublings) on range; x = log2 countries      seed_length            span  19975    1852  0.025  0.002  11.275
+47                number of statements on range; x = log2 countries      seed_length      statements  19975    1852 -0.006  0.004  -1.319
+48                                       species value, pilot model     fruit_length  log2 countries  36228    3071  0.002  0.015   0.146
+49                                                    species value     fruit_length  log2 countries  36228    3071  0.002  0.013   0.170
+50                                                printed low value     fruit_length  log2 countries  36228    3071 -0.051  0.012  -4.268
+51                                               printed high value     fruit_length  log2 countries  36228    3071  0.055  0.014   3.976
+52                   species value, statements and sources in model     fruit_length  log2 countries  36228    3071  0.015  0.013   1.168
+53                                       species with one statement     fruit_length  log2 countries  26003    2531  0.012  0.016   0.745
+54  printed span (high-low, doublings) on range; x = log2 countries     fruit_length            span  36228    3071  0.044  0.003  16.496
+55                number of statements on range; x = log2 countries     fruit_length      statements  36228    3071  0.008  0.005   1.744
+
+== b2_measures.tsv
+                                 test            trait                          outcome      n  genera      b     se       z
+0                       range measure     petal_length                   log2 countries  28687    2317 -0.066  0.015  -4.347
+1                       range measure     petal_length                 log2 summed area  28687    2317 -0.045  0.019  -2.390
+2                       range measure     petal_length         latitudinal extent (deg)  28687    2317 -0.764  0.125  -6.102
+3                       range measure     petal_length                  log2 (extent+1)  28687    2317 -0.075  0.019  -3.892
+4                       range measure     petal_length             log2 level-2 regions  28687    2317 -0.038  0.009  -4.407
+5                       range measure     petal_length      more than one country (0/1)  28687    2317 -0.009  0.005  -1.966
+6                       range measure     petal_length  log2 countries incl. introduced  28687    2317 -0.042  0.015  -2.753
+7   area at equal number of countries     petal_length                 log2 summed area  28687    2317  0.020  0.011   1.817
+8                       range measure  flower_diameter                   log2 countries   8586     850 -0.030  0.022  -1.336
+9                       range measure  flower_diameter                 log2 summed area   8586     850 -0.029  0.024  -1.241
+10                      range measure  flower_diameter         latitudinal extent (deg)   8586     850 -0.590  0.224  -2.634
+11                      range measure  flower_diameter                  log2 (extent+1)   8586     850 -0.041  0.030  -1.371
+12                      range measure  flower_diameter             log2 level-2 regions   8586     850 -0.023  0.014  -1.651
+13                      range measure  flower_diameter      more than one country (0/1)   8586     850 -0.005  0.008  -0.700
+14                      range measure  flower_diameter  log2 countries incl. introduced   8586     850  0.003  0.025   0.105
+15  area at equal number of countries  flower_diameter                 log2 summed area   8586     850 -0.003  0.020  -0.146
+16                      range measure      leaf_length                   log2 countries  69679    4478  0.086  0.009   9.512
+17                      range measure      leaf_length                 log2 summed area  69679    4478  0.104  0.012   8.548
+18                      range measure      leaf_length         latitudinal extent (deg)  69679    4478  0.619  0.080   7.722
+19                      range measure      leaf_length                  log2 (extent+1)  69679    4478  0.109  0.010  10.627
+20                      range measure      leaf_length             log2 level-2 regions  69679    4478  0.041  0.005   7.654
+21                      range measure      leaf_length      more than one country (0/1)  69679    4478  0.021  0.002   9.145
+22                      range measure      leaf_length  log2 countries incl. introduced  69679    4478  0.099  0.009  10.658
+23  area at equal number of countries      leaf_length                 log2 summed area  69679    4478  0.019  0.006   3.038
+24                      range measure           height                   log2 countries  60905    4177  0.166  0.010  17.076
+25                      range measure           height                 log2 summed area  60905    4177  0.154  0.011  13.878
+26                      range measure           height         latitudinal extent (deg)  60905    4177  1.227  0.073  16.726
+27                      range measure           height                  log2 (extent+1)  60905    4177  0.218  0.011  20.393
+28                      range measure           height             log2 level-2 regions  60905    4177  0.080  0.006  14.384
+29                      range measure           height      more than one country (0/1)  60905    4177  0.046  0.003  17.837
+30                      range measure           height  log2 countries incl. introduced  60905    4177  0.180  0.010  17.549
+31  area at equal number of countries           height                 log2 summed area  60905    4177 -0.005  0.007  -0.731
+32                      range measure        n_flowers                   log2 countries  26942    2156  0.088  0.012   7.388
+33                      range measure        n_flowers                 log2 summed area  26942    2156  0.091  0.015   6.271
+34                      range measure        n_flowers         latitudinal extent (deg)  26942    2156  0.648  0.084   7.756
+35                      range measure        n_flowers                  log2 (extent+1)  26942    2156  0.099  0.012   7.911
+36                      range measure        n_flowers             log2 level-2 regions  26942    2156  0.045  0.007   6.842
+37                      range measure        n_flowers      more than one country (0/1)  26942    2156  0.017  0.003   5.207
+38                      range measure        n_flowers  log2 countries incl. introduced  26942    2156  0.092  0.012   7.872
+39  area at equal number of countries        n_flowers                 log2 summed area  26942    2156  0.005  0.008   0.701
+40                      range measure      seed_length                   log2 countries  19975    1852 -0.071  0.024  -3.000
+41                      range measure      seed_length                 log2 summed area  19975    1852 -0.078  0.030  -2.622
+42                      range measure      seed_length         latitudinal extent (deg)  19975    1852 -1.095  0.217  -5.040
+43                      range measure      seed_length                  log2 (extent+1)  19975    1852 -0.065  0.027  -2.410
+44                      range measure      seed_length             log2 level-2 regions  19975    1852 -0.051  0.014  -3.528
+45                      range measure      seed_length      more than one country (0/1)  19975    1852  0.002  0.006   0.334
+46                      range measure      seed_length  log2 countries incl. introduced  19975    1852 -0.052  0.023  -2.235
+47  area at equal number of countries      seed_length                 log2 summed area  19975    1852 -0.009  0.017  -0.507
+48                      range measure     fruit_length                   log2 countries  36228    3071  0.002  0.013   0.170
+49                      range measure     fruit_length                 log2 summed area  36228    3071 -0.002  0.016  -0.135
+50                      range measure     fruit_length         latitudinal extent (deg)  36228    3071 -0.256  0.138  -1.855
+51                      range measure     fruit_length                  log2 (extent+1)  36228    3071  0.007  0.017   0.419
+52                      range measure     fruit_length             log2 level-2 regions  36228    3071 -0.007  0.008  -0.922
+53                      range measure     fruit_length      more than one country (0/1)  36228    3071  0.006  0.004   1.474
+54                      range measure     fruit_length  log2 countries incl. introduced  36228    3071  0.028  0.013   2.194
+55  area at equal number of countries     fruit_length                 log2 summed area  36228    3071 -0.005  0.011  -0.438
+
+== b3_simple.tsv
+                                              test            trait         outcome      n  genera      b     se      z
+0                                             base     petal_length  log2 countries  28687    2317 -0.066  0.015 -4.347
+1                            + height, leaf length     petal_length  log2 countries  16652    1601 -0.120  0.022 -5.434
+2            same species, without height and leaf     petal_length  log2 countries  16652    1601 -0.092  0.021 -4.314
+3          relative size: flower minus leaf length     petal_length  log2 countries  23594    2042 -0.097  0.016 -6.147
+4               relative size: flower minus height     petal_length  log2 countries  19742    1818 -0.135  0.014 -9.780
+5                                + annual (floras)     petal_length  log2 countries   6992     626 -0.127  0.027 -4.786
+6                      same species without annual     petal_length  log2 countries   6992     626 -0.133  0.026 -5.037
+7                                 annuals (floras)     petal_length  log2 countries   2005     270 -0.176  0.040 -4.380
+8                              perennials (floras)     petal_length  log2 countries   4759     472 -0.052  0.037 -1.399
+9                                      WCVP annual     petal_length  log2 countries   2314     283 -0.232  0.039 -5.980
+10                           WCVP not annual, herb     petal_length  log2 countries  10276     825 -0.015  0.013 -1.148
+11                                      WCVP woody     petal_length  log2 countries  13708    1381 -0.055  0.018 -2.957
+12        without hybrid-rich and apomictic genera     petal_length  log2 countries  27920    2305 -0.071  0.016 -4.494
+13           hybrid-rich and apomictic genera only     petal_length  log2 countries    767      12  0.100  0.070  1.418
+14              wind-pollinated families (control)     petal_length  log2 countries     17       0    NaN    NaN    NaN
+15                              all other families     petal_length  log2 countries  28670    2315 -0.066  0.015 -4.343
+16                                  latitude <23.5     petal_length  log2 countries  15770    1582 -0.071  0.015 -4.723
+17                                latitude 23.5-40     petal_length  log2 countries   9935     922 -0.014  0.022 -0.647
+18                                   latitude >=40     petal_length  log2 countries   2368     269 -0.144  0.059 -2.429
+19                               continent: AFRICA     petal_length  log2 countries   6508     696 -0.058  0.016 -3.603
+20                       continent: ASIA-TEMPERATE     petal_length  log2 countries   4298     395 -0.008  0.011 -0.754
+21                        continent: ASIA-TROPICAL     petal_length  log2 countries    896     163 -0.026  0.024 -1.088
+22                          continent: AUSTRALASIA     petal_length  log2 countries     37       3 -0.007  0.003 -2.185
+23                               continent: EUROPE     petal_length  log2 countries     40      16 -0.454  0.339 -1.340
+24                     continent: NORTHERN AMERICA     petal_length  log2 countries   3954     392 -0.064  0.035 -1.845
+25                              continent: PACIFIC     petal_length  log2 countries      8       0    NaN    NaN    NaN
+26                     continent: SOUTHERN AMERICA     petal_length  log2 countries   5864     547 -0.010  0.020 -0.523
+27                           described before 1850     petal_length  log2 countries   7060    1107 -0.152  0.025 -6.028
+28                                       1850-1949     petal_length  log2 countries  13925    1477 -0.058  0.016 -3.573
+29                                       from 1950     petal_length  log2 countries   6134     805 -0.009  0.012 -0.802
+30                           + year of description     petal_length  log2 countries  28687    2317 -0.078  0.015 -5.240
+31                              + specimens (log2)     petal_length  log2 countries  28687    2317 -0.063  0.012 -5.137
+32                 family effects instead of genus     petal_length  log2 countries  30260     307 -0.033  0.024 -1.384
+33                       errors clustered by genus     petal_length  log2 countries  28687    2317 -0.066  0.014 -4.831
+34                                            base  flower_diameter  log2 countries   8586     850 -0.030  0.022 -1.336
+35                           + height, leaf length  flower_diameter  log2 countries   5320     585 -0.064  0.036 -1.784
+36           same species, without height and leaf  flower_diameter  log2 countries   5320     585 -0.049  0.032 -1.553
+37         relative size: flower minus leaf length  flower_diameter  log2 countries   7201     752 -0.043  0.020 -2.150
+38              relative size: flower minus height  flower_diameter  log2 countries   6045     648 -0.131  0.014 -9.161
+39                               + annual (floras)  flower_diameter  log2 countries   2181     272 -0.067  0.041 -1.639
+40                     same species without annual  flower_diameter  log2 countries   2181     272 -0.078  0.043 -1.813
+41                                annuals (floras)  flower_diameter  log2 countries    568     107 -0.188  0.100 -1.887
+42                             perennials (floras)  flower_diameter  log2 countries   1524     211  0.018  0.040  0.451
+43                                     WCVP annual  flower_diameter  log2 countries    664     116 -0.201  0.079 -2.541
+44                           WCVP not annual, herb  flower_diameter  log2 countries   2440     300  0.025  0.037  0.681
+45                                      WCVP woody  flower_diameter  log2 countries   4640     511 -0.011  0.023 -0.454
+46        without hybrid-rich and apomictic genera  flower_diameter  log2 countries   7775     837 -0.043  0.023 -1.837
+47           hybrid-rich and apomictic genera only  flower_diameter  log2 countries    811      13  0.130  0.059  2.211
+48              wind-pollinated families (control)  flower_diameter  log2 countries      2       0    NaN    NaN    NaN
+49                              all other families  flower_diameter  log2 countries   8584     849 -0.030  0.022 -1.336
+50                                  latitude <23.5  flower_diameter  log2 countries   3367     434 -0.043  0.027 -1.571
+51                                latitude 23.5-40  flower_diameter  log2 countries   4015     430 -0.045  0.032 -1.390
+52                                   latitude >=40  flower_diameter  log2 countries    908     139 -0.063  0.057 -1.107
+53                               continent: AFRICA  flower_diameter  log2 countries   1455     209 -0.002  0.047 -0.038
+54                       continent: ASIA-TEMPERATE  flower_diameter  log2 countries   1701     162 -0.047  0.023 -2.029
+55                        continent: ASIA-TROPICAL  flower_diameter  log2 countries    249      44  0.043  0.065  0.664
+56                          continent: AUSTRALASIA  flower_diameter  log2 countries     71       4  0.004  0.002  2.008
+57                               continent: EUROPE  flower_diameter  log2 countries     13       0    NaN    NaN    NaN
+58                     continent: NORTHERN AMERICA  flower_diameter  log2 countries    999     128 -0.033  0.069 -0.483
+59                              continent: PACIFIC  flower_diameter  log2 countries      5       0    NaN    NaN    NaN
+60                     continent: SOUTHERN AMERICA  flower_diameter  log2 countries   1502     136 -0.015  0.019 -0.789
+61                           described before 1850  flower_diameter  log2 countries   2608     448 -0.155  0.036 -4.317
+62                                       1850-1949  flower_diameter  log2 countries   3727     442 -0.032  0.029 -1.113
+63                                       from 1950  flower_diameter  log2 countries   1655     216 -0.001  0.021 -0.064
+64                           + year of description  flower_diameter  log2 countries   8586     850 -0.061  0.018 -3.483
+65                              + specimens (log2)  flower_diameter  log2 countries   8586     850 -0.040  0.018 -2.230
+66                 family effects instead of genus  flower_diameter  log2 countries   9409     202 -0.035  0.021 -1.717
+67                       errors clustered by genus  flower_diameter  log2 countries   8586     850 -0.030  0.025 -1.188
+68             petal and number of flowers jointly     petal_length  log2 countries  10355     984 -0.042  0.032 -1.336
+69             petal and number of flowers jointly        n_flowers  log2 countries  10355     984  0.092  0.020  4.599
+70  petal, number of flowers, height, leaf jointly     petal_length  log2 countries   6384     656 -0.111  0.040 -2.800
+71  petal, number of flowers, height, leaf jointly        n_flowers  log2 countries   6384     656  0.046  0.018  2.512
+72  petal, number of flowers, height, leaf jointly           height  log2 countries   6384     656  0.135  0.019  7.003
+73  petal, number of flowers, height, leaf jointly      leaf_length  log2 countries   6384     656  0.005  0.019  0.272
+74                              five sizes jointly     petal_length  log2 countries   4085     540 -0.230  0.032 -7.269
+75                              five sizes jointly           height  log2 countries   4085     540  0.122  0.020  6.180
+76                              five sizes jointly      leaf_length  log2 countries   4085     540  0.056  0.040  1.413
+77                              five sizes jointly     fruit_length  log2 countries   4085     540  0.073  0.037  1.958
+78                              five sizes jointly      seed_length  log2 countries   4085     540 -0.204  0.048 -4.284
+
+== b3_floras.tsv
+                                     test         trait         outcome      n  genera      b     se      z  species_with_petal  share_one_country  sd_range_within_genus  sd_petal_within_genus  median_lat  b_area  z_area  n_only_this_flora  b_only  z_only  b_leaf  z_leaf  b_height  z_height
+0                    species in flora wfo  petal_length  log2 countries  15647    1522 -0.043  0.019 -2.227               16896              0.296                  1.217                  0.678      16.692  -0.018  -0.788               8152  -0.037  -2.161   0.135  10.007     0.194    12.382
+1             species in flora eflora-foc  petal_length  log2 countries   7902     765  0.004  0.026  0.157                8592              0.286                  1.263                  0.643      28.479   0.011   0.485               5994   0.007   0.290   0.077   5.259     0.186    14.521
+2             species in flora eflora-fna  petal_length  log2 countries   3424     373 -0.148  0.041 -3.560                3758              0.177                  1.389                  0.637      37.174  -0.117  -2.573                690  -0.112  -1.385   0.141   4.479     0.211     9.382
+3            species in flora kew-african  petal_length  log2 countries   3587     493 -0.143  0.028 -5.039                4141              0.139                  1.321                  0.629       8.864  -0.113  -3.697               1121  -0.016  -0.531   0.074   5.807     0.163     5.719
+4               species in flora nybg-naf  petal_length  log2 countries   2598     269 -0.116  0.042 -2.744                2837              0.167                  1.347                  0.604      25.374  -0.116  -1.464                617  -0.092  -1.011   0.111   5.840     0.162     7.145
+5                   species in flora fdac  petal_length  log2 countries   2448     372 -0.042  0.035 -1.212                2825              0.073                  1.189                  0.626       7.979  -0.019  -1.008                187  -0.052  -0.832   0.118   4.709     0.226     8.503
+6         species in flora flora-zimbabwe  petal_length  log2 countries    796     205 -0.089  0.069 -1.297                1196              0.031                  1.053                  0.588      14.216  -0.081  -1.089                  0     NaN     NaN   0.131   3.372     0.195     4.603
+7             species in flora eflora-fop  petal_length  log2 countries    807     180 -0.030  0.104 -0.291                1117              0.064                  1.343                  0.608      30.953  -0.036  -0.336                191   0.160   1.105   0.092   2.177     0.128     2.872
+8        species in flora flora-malesiana  petal_length  log2 countries    487      82 -0.008  0.028 -0.275                 548              0.389                  1.363                  0.718       8.213  -0.063  -1.216                312  -0.036  -0.856   0.021   0.546     0.235     6.203
+9            species in flora flora-gabon  petal_length  log2 countries    817     166  0.004  0.034  0.129                1032              0.084                  1.077                  0.608       5.724  -0.016  -0.338                127   0.091   1.828  -0.044  -1.678     0.070     2.740
+10      species in flora powo-neotropical  petal_length  log2 countries    193      62 -0.163  0.116 -1.407                 494              0.022                  0.887                  0.573      13.604  -0.151  -1.132                  0     NaN     NaN  -0.102  -1.757     0.022     0.431
+11          species in flora eflora-other  petal_length  log2 countries    362      79  0.019  0.100  0.192                 516              0.271                  1.128                  0.609      33.310  -0.078  -0.662                114   0.096   1.151   0.159   2.540     0.237     2.053
+12  species in flora illinois-wildflowers  petal_length  log2 countries    241      74 -0.151  0.088 -1.710                 378              0.011                  0.755                  0.575      39.992  -0.118  -1.000                  0     NaN     NaN  -0.012  -0.273     0.011     0.203
+13            species in flora collenette  petal_length  log2 countries    122      46  0.045  0.158  0.282                 263              0.004                  0.848                  0.479      18.667   0.031   0.206                  0     NaN     NaN  -0.107  -1.860     0.065     0.999
+14         species in flora flora-guianas  petal_length  log2 countries    337      64 -0.088  0.108 -0.810                 411              0.075                  1.087                  0.519       7.218   0.086   0.792                 96  -0.019  -0.094   0.044   1.299     0.079     1.285
+Q 31.420251781756985 14 0.004839091377724503 -0.05268127781071378 11
+
+== b4_latitude_islands.tsv
+                                                                                   test                                    trait           outcome      n  genera      b     se       z
+0                                                         B4a interaction with latitude                             petal_length    log2 countries  28687    2317 -0.066  0.015  -4.344
+1                                                         B4a interaction with latitude     petal_length x latitude (per 10 deg)    log2 countries  28687    2317 -0.002  0.011  -0.219
+2                                           B4a outcome: highest latitude reached (deg)                             petal_length  max abs latitude  28687    2317 -0.282  0.067  -4.204
+3                                                         B4a interaction with latitude                          flower_diameter    log2 countries   8586     850 -0.032  0.024  -1.377
+4                                                         B4a interaction with latitude  flower_diameter x latitude (per 10 deg)    log2 countries   8586     850 -0.023  0.016  -1.434
+5                                           B4a outcome: highest latitude reached (deg)                          flower_diameter  max abs latitude   8586     850  0.137  0.173   0.796
+6                                                         B4a interaction with latitude                              leaf_length    log2 countries  69679    4478  0.086  0.009   9.530
+7                                                         B4a interaction with latitude      leaf_length x latitude (per 10 deg)    log2 countries  69679    4478 -0.003  0.006  -0.541
+8                                           B4a outcome: highest latitude reached (deg)                              leaf_length  max abs latitude  69679    4478  0.264  0.063   4.182
+9                                                         B4a interaction with latitude                                   height    log2 countries  60905    4177  0.166  0.010  16.778
+10                                                        B4a interaction with latitude           height x latitude (per 10 deg)    log2 countries  60905    4177 -0.004  0.006  -0.677
+11                                          B4a outcome: highest latitude reached (deg)                                   height  max abs latitude  60905    4177  0.552  0.078   7.116
+12             B4b island endemic against mainland-only congeners; y = size (doublings)                             petal_length              size  24436    2016  0.001  0.036   0.029
+13                             B4b small-island endemic against mainland-only congeners                             petal_length              size  23432    1944 -0.028  0.075  -0.376
+14                                  B4b island endemic, no climate or latitude in model                             petal_length              size  24436    2016 -0.009  0.032  -0.291
+15  B4c reaches islands and mainland, against mainland-only at equal mainland countries                             petal_length              size  27396    2248 -0.055  0.018  -3.082
+16             B4b island endemic against mainland-only congeners; y = size (doublings)                          flower_diameter              size   6964     707 -0.100  0.104  -0.967
+17                             B4b small-island endemic against mainland-only congeners                          flower_diameter              size   6650     672 -0.193  0.248  -0.779
+18                                  B4b island endemic, no climate or latitude in model                          flower_diameter              size   6964     707 -0.129  0.103  -1.256
+19  B4c reaches islands and mainland, against mainland-only at equal mainland countries                          flower_diameter              size   8199     819 -0.007  0.027  -0.243
+20             B4b island endemic against mainland-only congeners; y = size (doublings)                              leaf_length              size  58264    3909 -0.292  0.040  -7.296
+21                             B4b small-island endemic against mainland-only congeners                              leaf_length              size  54982    3795 -0.065  0.057  -1.154
+22                                  B4b island endemic, no climate or latitude in model                              leaf_length              size  58264    3909 -0.134  0.038  -3.497
+23  B4c reaches islands and mainland, against mainland-only at equal mainland countries                              leaf_length              size  65488    4344 -0.076  0.016  -4.626
+24             B4b island endemic against mainland-only congeners; y = size (doublings)                                   height              size  50977    3652 -0.137  0.061  -2.254
+25                             B4b small-island endemic against mainland-only congeners                                   height              size  48957    3568  0.081  0.057   1.411
+26                                  B4b island endemic, no climate or latitude in model                                   height              size  50977    3652  0.034  0.043   0.795
+27  B4c reaches islands and mainland, against mainland-only at equal mainland countries                                   height              size  58232    4082  0.018  0.017   1.054
+28             B4b island endemic against mainland-only congeners; y = size (doublings)                                n_flowers              size  23258    1892 -0.200  0.067  -2.981
+29                             B4b small-island endemic against mainland-only congeners                                n_flowers              size  22166    1837  0.106  0.136   0.777
+30                                  B4b island endemic, no climate or latitude in model                                n_flowers              size  23258    1892 -0.126  0.061  -2.048
+31  B4c reaches islands and mainland, against mainland-only at equal mainland countries                                n_flowers              size  25564    2090 -0.079  0.029  -2.667
+32             B4b island endemic against mainland-only congeners; y = size (doublings)                              seed_length              size  16327    1579 -0.139  0.050  -2.792
+33                             B4b small-island endemic against mainland-only congeners                              seed_length              size  15380    1520 -0.009  0.068  -0.133
+34                                  B4b island endemic, no climate or latitude in model                              seed_length              size  16327    1579 -0.145  0.051  -2.861
+35  B4c reaches islands and mainland, against mainland-only at equal mainland countries                              seed_length              size  18810    1793 -0.059  0.019  -3.159
+36             B4b island endemic against mainland-only congeners; y = size (doublings)                             fruit_length              size  29739    2617  0.008  0.094   0.086
+37                             B4b small-island endemic against mainland-only congeners                             fruit_length              size  28057    2512 -0.025  0.047  -0.529
+38                                  B4b island endemic, no climate or latitude in model                             fruit_length              size  29739    2617  0.034  0.101   0.335
+39  B4c reaches islands and mainland, against mainland-only at equal mainland countries                             fruit_length              size  34136    2961 -0.041  0.015  -2.631
+
+== b6_attention.tsv
+                                                            test            trait                                outcome       n  genera      b     se       z
+0                                      total: range not in model     petal_length                 photographs (log2 n+1)   28687    2317  0.141  0.038   3.731
+1                                         direct: range in model     petal_length                 photographs (log2 n+1)   28687    2317  0.242  0.039   6.147
+2                                      total: range not in model     petal_length                     photographed (0/1)   28687    2317  0.014  0.007   2.135
+3                                         direct: range in model     petal_length                     photographed (0/1)   28687    2317  0.021  0.006   3.335
+4                                      total: range not in model     petal_length                   specimens (log2 n+1)   28687    2317  0.009  0.027   0.324
+5                                         direct: range in model     petal_length                   specimens (log2 n+1)   28687    2317  0.090  0.022   4.006
+6                                      total: range not in model     petal_length                   wikipedia (log2 n+1)   28687    2317  0.028  0.007   4.055
+7                                         direct: range in model     petal_length                   wikipedia (log2 n+1)   28687    2317  0.039  0.007   5.242
+8                                                  range on size     petal_length                         log2 countries   28687    2317 -0.066  0.015  -4.347
+9                         photographs per country (log2) on size     petal_length  log2 (photographs+1) - log2 countries   28687    2317  0.206  0.038   5.462
+10                                     total: range not in model  flower_diameter                 photographs (log2 n+1)    8586     850  0.164  0.047   3.497
+11                                        direct: range in model  flower_diameter                 photographs (log2 n+1)    8586     850  0.218  0.043   5.044
+12                                     total: range not in model  flower_diameter                     photographed (0/1)    8586     850  0.022  0.005   4.068
+13                                        direct: range in model  flower_diameter                     photographed (0/1)    8586     850  0.023  0.005   4.811
+14                                     total: range not in model  flower_diameter                   specimens (log2 n+1)    8586     850  0.058  0.038   1.533
+15                                        direct: range in model  flower_diameter                   specimens (log2 n+1)    8586     850  0.088  0.034   2.582
+16                                     total: range not in model  flower_diameter                   wikipedia (log2 n+1)    8586     850  0.074  0.012   6.118
+17                                        direct: range in model  flower_diameter                   wikipedia (log2 n+1)    8586     850  0.082  0.012   6.934
+18                                                 range on size  flower_diameter                         log2 countries    8586     850 -0.030  0.022  -1.336
+19                        photographs per country (log2) on size  flower_diameter  log2 (photographs+1) - log2 countries    8586     850  0.194  0.042   4.634
+20                                     total: range not in model           height                 photographs (log2 n+1)   60905    4177  0.366  0.025  14.453
+21                                        direct: range in model           height                 photographs (log2 n+1)   60905    4177  0.161  0.021   7.709
+22                                     total: range not in model           height                     photographed (0/1)   60905    4177  0.038  0.003  15.121
+23                                        direct: range in model           height                     photographed (0/1)   60905    4177  0.015  0.002   8.524
+24                                     total: range not in model           height                   specimens (log2 n+1)   60905    4177  0.434  0.019  22.942
+25                                        direct: range in model           height                   specimens (log2 n+1)   60905    4177  0.222  0.012  18.984
+26                                     total: range not in model           height                   wikipedia (log2 n+1)   60905    4177  0.041  0.004  10.135
+27                                        direct: range in model           height                   wikipedia (log2 n+1)   60905    4177  0.026  0.004   6.644
+28                                                 range on size           height                         log2 countries   60905    4177  0.166  0.010  17.076
+29                        photographs per country (log2) on size           height  log2 (photographs+1) - log2 countries   60905    4177  0.200  0.022   9.099
+30                                     total: range not in model      leaf_length                 photographs (log2 n+1)   69679    4478  0.138  0.022   6.269
+31                                        direct: range in model      leaf_length                 photographs (log2 n+1)   69679    4478  0.031  0.017   1.813
+32                                     total: range not in model      leaf_length                     photographed (0/1)   69679    4478  0.014  0.002   5.686
+33                                        direct: range in model      leaf_length                     photographed (0/1)   69679    4478  0.001  0.002   0.663
+34                                     total: range not in model      leaf_length                   specimens (log2 n+1)   69679    4478  0.175  0.018   9.895
+35                                        direct: range in model      leaf_length                   specimens (log2 n+1)   69679    4478  0.061  0.011   5.484
+36                                     total: range not in model      leaf_length                   wikipedia (log2 n+1)   69679    4478  0.022  0.004   5.474
+37                                        direct: range in model      leaf_length                   wikipedia (log2 n+1)   69679    4478  0.014  0.004   3.743
+38                                                 range on size      leaf_length                         log2 countries   69679    4478  0.086  0.009   9.512
+39                        photographs per country (log2) on size      leaf_length  log2 (photographs+1) - log2 countries   69679    4478  0.051  0.018   2.825
+40                attention on range (per doubling of countries)   log2 countries                 photographs (log2 n+1)   28687    2317  1.257  0.033  37.628
+41                attention on range (per doubling of countries)   log2 countries                   specimens (log2 n+1)   28687    2317  1.271  0.020  62.919
+42  photographs per country on range (per doubling of countries)   log2 countries  log2 (photographs+1) - log2 countries  103228    5697  0.301  0.019  15.544
+       species  mean_countries  median_countries  share_one_country  geo_mean_area_Mkm2  share_photographed  median_photographs  median_specimens  share_used  median_petal_mm  median_photographs_per_country
+fifth                                                                                                                                                                                                         
+1         4643           6.905               3.0              0.315               1.809               0.638                 3.0             102.0       0.204            3.464                           1.000
+2         5109           6.437               3.0              0.298               1.757               0.657                 4.0             113.0       0.216            5.000                           1.000
+3         5088           5.874               3.0              0.317               1.695               0.655                 4.0             113.5       0.216            6.494                           1.250
+4         5143           6.046               3.0              0.304               1.712               0.666                 5.0             113.0       0.231            8.366                           1.375
+5         5521           5.879               3.0              0.323               1.740               0.674                 5.0             103.0       0.246           12.001                           1.500

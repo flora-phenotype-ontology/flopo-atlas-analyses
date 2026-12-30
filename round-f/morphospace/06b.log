@@ -1,0 +1,87 @@
+     coding      subset                                                           zone  species  genera  mean_distance     lo     hi  between_families  within_family  share_pairs_same_family
+0     state         all                                                   wet tropical  31508.0  3990.0          0.627  0.616  0.635             0.630          0.525                    0.022
+1     state         all                                        seasonally dry tropical  18255.0  2841.0          0.611  0.598  0.621             0.615          0.485                    0.029
+2     state         all                                                    subtropical  18689.0  2846.0          0.631  0.622  0.639             0.634          0.514                    0.024
+3     state         all                                                      temperate  22487.0  2565.0          0.598  0.584  0.609             0.604          0.446                    0.033
+4     state         all                                        desert or dry shrubland   4962.0  1147.0          0.609  0.593  0.618             0.613          0.505                    0.039
+5     state         all                                         subalpine or subarctic   4007.0   445.0          0.544  0.508  0.583             0.554          0.406                    0.068
+6     state         all                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.048  1.023  1.075               NaN            NaN                      NaN
+7     state         all  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.043  1.017  1.066               NaN            NaN                      NaN
+8     state         all          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.178  1.098  1.316               NaN            NaN                      NaN
+9     state         foc                                                   wet tropical   3876.0  1202.0          0.624  0.613  0.633             0.627          0.524                    0.036
+10    state         foc                                        seasonally dry tropical    960.0   532.0          0.589  0.569  0.602             0.601          0.453                    0.082
+11    state         foc                                                    subtropical   6015.0  1146.0          0.632  0.619  0.641             0.637          0.481                    0.033
+12    state         foc                                                      temperate  12666.0  1631.0          0.619  0.603  0.626             0.626          0.427                    0.036
+13    state         foc                                         subalpine or subarctic   2897.0   329.0          0.539  0.499  0.574             0.551          0.389                    0.074
+14    state         foc                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.007  0.987  1.040               NaN            NaN                      NaN
+15    state         foc  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.001  0.984  1.033               NaN            NaN                      NaN
+16    state         foc          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.229  1.038  1.399               NaN            NaN                      NaN
+17    state         wfo                                                   wet tropical  17711.0  2223.0          0.627  0.617  0.637             0.630          0.519                    0.029
+18    state         wfo                                        seasonally dry tropical   8641.0  1510.0          0.630  0.614  0.641             0.637          0.504                    0.055
+19    state         wfo                                                    subtropical   9187.0  1321.0          0.609  0.596  0.621             0.616          0.460                    0.044
+20    state         wfo                                                      temperate   1817.0   610.0          0.589  0.563  0.609             0.595          0.478                    0.057
+21    state         wfo                                        desert or dry shrubland   2164.0   507.0          0.609  0.589  0.618             0.621          0.480                    0.086
+22    state         wfo                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.065  1.023  1.120               NaN            NaN                      NaN
+23    state         wfo  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.058  1.011  1.107               NaN            NaN                      NaN
+24    state         wfo          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.086  0.967  1.246               NaN            NaN                      NaN
+25    state       woody                                                   wet tropical  20097.0  2842.0          0.599  0.591  0.607             0.601          0.517                    0.027
+26    state       woody                                        seasonally dry tropical   9181.0  1733.0          0.602  0.588  0.611             0.606          0.494                    0.038
+27    state       woody                                                    subtropical   8649.0  1534.0          0.606  0.595  0.614             0.610          0.472                    0.028
+28    state       woody                                                      temperate   6536.0   883.0          0.584  0.562  0.607             0.591          0.442                    0.051
+29    state       woody                                        desert or dry shrubland   2969.0   682.0          0.585  0.572  0.599             0.591          0.478                    0.051
+30    state       woody                                         subalpine or subarctic    827.0   118.0          0.556  0.473  0.588             0.583          0.394                    0.140
+31    state       woody                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.026  0.986  1.066               NaN            NaN                      NaN
+32    state       woody  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.016  0.976  1.050               NaN            NaN                      NaN
+33    state       woody          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.169  1.072  1.293               NaN            NaN                      NaN
+34    state  herbaceous                                                   wet tropical   8612.0  1406.0          0.653  0.643  0.664             0.660          0.574                    0.083
+35    state  herbaceous                                        seasonally dry tropical   7066.0  1302.0          0.558  0.541  0.576             0.564          0.442                    0.050
+36    state  herbaceous                                                    subtropical   8486.0  1482.0          0.599  0.584  0.614             0.603          0.480                    0.035
+37    state  herbaceous                                                      temperate  14937.0  1855.0          0.551  0.537  0.563             0.556          0.422                    0.042
+38    state  herbaceous                                        desert or dry shrubland   1616.0   525.0          0.561  0.546  0.577             0.565          0.447                    0.036
+39    state  herbaceous                                         subalpine or subarctic   3101.0   382.0          0.529  0.488  0.557             0.539          0.407                    0.074
+40    state  herbaceous                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.186  1.157  1.220               NaN            NaN                      NaN
+41    state  herbaceous  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.187  1.147  1.222               NaN            NaN                      NaN
+42    state  herbaceous          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.359  1.262  1.506               NaN            NaN                      NaN
+43  state_r         all                                                   wet tropical  31508.0  3990.0          0.668  0.658  0.677             0.670          0.594                    0.023
+44  state_r         all                                        seasonally dry tropical  18255.0  2841.0          0.672  0.659  0.680             0.675          0.553                    0.028
+45  state_r         all                                                    subtropical  18689.0  2846.0          0.681  0.674  0.690             0.684          0.546                    0.024
+46  state_r         all                                                      temperate  22487.0  2565.0          0.658  0.644  0.668             0.663          0.511                    0.034
+47  state_r         all                                        desert or dry shrubland   4962.0  1147.0          0.663  0.649  0.675             0.667          0.551                    0.038
+48  state_r         all                                         subalpine or subarctic   4007.0   445.0          0.588  0.550  0.626             0.598          0.448                    0.068
+49  state_r         all                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.016  0.994  1.043               NaN            NaN                      NaN
+50  state_r         all  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.011  0.989  1.035               NaN            NaN                      NaN
+51  state_r         all          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.162  1.055  1.229               NaN            NaN                      NaN
+52  state_r         foc                                                   wet tropical   3876.0  1202.0          0.678  0.668  0.686             0.681          0.581                    0.036
+53  state_r         foc                                        seasonally dry tropical    960.0   532.0          0.659  0.648  0.671             0.671          0.525                    0.082
+54  state_r         foc                                                    subtropical   6015.0  1146.0          0.681  0.670  0.689             0.686          0.528                    0.032
+55  state_r         foc                                                      temperate  12666.0  1631.0          0.669  0.656  0.679             0.676          0.484                    0.035
+56  state_r         foc                                         subalpine or subarctic   2897.0   329.0          0.576  0.523  0.621             0.588          0.422                    0.072
+57  state_r         foc                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.012  0.992  1.036               NaN            NaN                      NaN
+58  state_r         foc  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.008  0.987  1.029               NaN            NaN                      NaN
+59  state_r         foc          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.200  1.036  1.351               NaN            NaN                      NaN
+60  state_r         wfo                                                   wet tropical  17711.0  2223.0          0.662  0.651  0.672             0.665          0.551                    0.029
+61  state_r         wfo                                        seasonally dry tropical   8641.0  1510.0          0.669  0.653  0.680             0.677          0.535                    0.056
+62  state_r         wfo                                                    subtropical   9187.0  1321.0          0.657  0.638  0.665             0.663          0.522                    0.046
+63  state_r         wfo                                                      temperate   1817.0   610.0          0.643  0.613  0.661             0.650          0.523                    0.058
+64  state_r         wfo                                        desert or dry shrubland   2164.0   507.0          0.653  0.632  0.669             0.667          0.507                    0.085
+65  state_r         wfo                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.030  0.993  1.087               NaN            NaN                      NaN
+66  state_r         wfo  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.023  0.984  1.075               NaN            NaN                      NaN
+67  state_r         wfo          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.054  0.919  1.186               NaN            NaN                      NaN
+68  state_r       woody                                                   wet tropical  20097.0  2842.0          0.642  0.629  0.650             0.644          0.576                    0.026
+69  state_r       woody                                        seasonally dry tropical   9181.0  1733.0          0.675  0.664  0.680             0.679          0.585                    0.038
+70  state_r       woody                                                    subtropical   8649.0  1534.0          0.667  0.656  0.674             0.671          0.524                    0.028
+71  state_r       woody                                                      temperate   6536.0   883.0          0.660  0.643  0.669             0.666          0.536                    0.051
+72  state_r       woody                                        desert or dry shrubland   2969.0   682.0          0.655  0.638  0.665             0.661          0.539                    0.051
+73  state_r       woody                                         subalpine or subarctic    827.0   118.0          0.607  0.522  0.634             0.632          0.453                    0.140
+74  state_r       woody                      RATIO wet tropical / temperate, all pairs      NaN     NaN          0.974  0.947  1.002               NaN            NaN                      NaN
+75  state_r       woody  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          0.966  0.939  0.991               NaN            NaN                      NaN
+76  state_r       woody          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.076  0.986  1.197               NaN            NaN                      NaN
+77  state_r  herbaceous                                                   wet tropical   8612.0  1406.0          0.694  0.685  0.704             0.701          0.620                    0.084
+78  state_r  herbaceous                                        seasonally dry tropical   7066.0  1302.0          0.613  0.596  0.624             0.619          0.505                    0.049
+79  state_r  herbaceous                                                    subtropical   8486.0  1482.0          0.648  0.632  0.658             0.652          0.524                    0.036
+80  state_r  herbaceous                                                      temperate  14937.0  1855.0          0.609  0.594  0.620             0.614          0.496                    0.042
+81  state_r  herbaceous                                        desert or dry shrubland   1616.0   525.0          0.612  0.591  0.630             0.616          0.510                    0.035
+82  state_r  herbaceous                                         subalpine or subarctic   3101.0   382.0          0.568  0.518  0.602             0.579          0.442                    0.075
+83  state_r  herbaceous                      RATIO wet tropical / temperate, all pairs      NaN     NaN          1.140  1.114  1.176               NaN            NaN                      NaN
+84  state_r  herbaceous  RATIO wet tropical / temperate, pairs from different families      NaN     NaN          1.142  1.115  1.172               NaN            NaN                      NaN
+85  state_r  herbaceous          RATIO wet tropical / temperate, pairs within a family      NaN     NaN          1.252  1.157  1.389               NaN            NaN                      NaN

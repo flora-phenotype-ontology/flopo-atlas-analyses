@@ -1,0 +1,27 @@
+photo labels 2009521 species 185930 traits 26
+states 89
+all introduced {'states': 89, 'r': np.float64(0.879), 'slope': np.float64(0.768), 'same_sign': np.float64(0.831)}
+  placebo within-continent shuffle: slope mean 0.444 sd 0.025 max 0.51
+   recipient Old World {'states': 89, 'r': np.float64(0.85), 'slope': np.float64(0.772), 'same_sign': np.float64(0.831)} ; native slopes of the other hemisphere {'states': 89, 'r': np.float64(0.825), 'slope': np.float64(0.615), 'same_sign': np.float64(0.865)}
+   recipient New World {'states': 89, 'r': np.float64(0.785), 'slope': np.float64(0.665), 'same_sign': np.float64(0.843)} ; native slopes of the other hemisphere {'states': 89, 'r': np.float64(0.826), 'slope': np.float64(0.841), 'same_sign': np.float64(0.831)}
+other continents only {'states': 89, 'r': np.float64(0.866), 'slope': np.float64(0.706), 'same_sign': np.float64(0.82)}
+  placebo within-continent shuffle: slope mean 0.406 sd 0.025 max 0.475
+   recipient Old World {'states': 87, 'r': np.float64(0.618), 'slope': np.float64(0.559), 'same_sign': np.float64(0.747)} ; native slopes of the other hemisphere {'states': 87, 'r': np.float64(0.666), 'slope': np.float64(0.527), 'same_sign': np.float64(0.782)}
+   recipient New World {'states': 87, 'r': np.float64(0.643), 'slope': np.float64(0.553), 'same_sign': np.float64(0.747)} ; native slopes of the other hemisphere {'states': 87, 'r': np.float64(0.752), 'slope': np.float64(0.724), 'same_sign': np.float64(0.782)}
+                  set           trait       value   nat  intro
+other continents only       substrate   epiphytic  1.58   1.08
+other continents only       substrate terrestrial -1.58  -1.08
+other continents only flower_position    axillary  1.28   0.85
+other continents only flower_position    terminal -1.28  -0.85
+other continents only leaf_attachment   petiolate  1.25   1.23
+other continents only leaf_attachment     sessile -1.25  -1.23
+other continents only           habit        herb -1.25  -0.73
+other continents only       leaf_apex   acuminate  1.16   0.68
+other continents only         posture    climbing  0.99   1.00
+other continents only         posture       erect -0.95  -1.03
+other continents only    leaf_texture  coriaceous  0.87   0.22
+other continents only      fruit_type      achene -0.86  -0.62
+other continents only    leaf_texture  membranous -0.85  -0.07
+other continents only   corolla_shape        bell -0.82  -0.16
+other continents only       branching    branched  0.82   0.44
+other continents only       branching  unbranched -0.82  -0.44

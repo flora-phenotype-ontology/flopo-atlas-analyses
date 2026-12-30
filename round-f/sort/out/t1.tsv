@@ -1,0 +1,9 @@
+index	term	est	lo	hi	z
+mat	trend part	0.043062	0.0060476	0.080076	2.2802
+mat	year-to-year part	0.046405	0.032756	0.060053	6.6639
+fti	trend part	-0.055716	-0.089509	-0.021924	-3.2316
+fti	year-to-year part	0.014044	0.0029421	0.025146	2.4794
+fti_res	trend part	-0.067567	-0.1019	-0.033232	-3.857
+fti_res	year-to-year part	0.0012739	-0.0097938	0.012342	0.2256
+fri	trend part	-0.0031735	-0.004651	-0.001696	-4.2099
+fri	year-to-year part	-0.00048803	-0.00099335	1.7285e-05	-1.893

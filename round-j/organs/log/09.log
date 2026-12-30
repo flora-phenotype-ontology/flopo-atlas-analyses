@@ -1,0 +1,43 @@
+                              flora                   measure  vegetative  reproductive  diff_equal_type     lo     hi  traits
+0                    Flora of China   same genus, uncorrected       0.337         0.388            0.074  0.043  0.101     260
+1                    Flora of China  same family, uncorrected       0.127         0.149            0.030  0.008  0.052     260
+2            Flora of North America   same genus, uncorrected       0.376         0.442            0.085  0.045  0.125     174
+3            Flora of North America  same family, uncorrected       0.114         0.138            0.015 -0.013  0.043     174
+4     Flora of Tropical East Africa   same genus, uncorrected       0.333         0.389            0.051  0.021  0.081     230
+5     Flora of Tropical East Africa  same family, uncorrected       0.131         0.141            0.011 -0.011  0.034     230
+6       North American Flora (NYBG)   same genus, uncorrected       0.313         0.361            0.045  0.011  0.079     155
+7       North American Flora (NYBG)  same family, uncorrected       0.114         0.131            0.009 -0.020  0.036     155
+8          Flore d'Afrique centrale   same genus, uncorrected       0.325         0.388            0.044  0.003  0.084     131
+9          Flore d'Afrique centrale  same family, uncorrected       0.128         0.141            0.003 -0.030  0.035     131
+10  World Flora Online (aggregator)   same genus, uncorrected       0.312         0.376            0.062  0.036  0.090     266
+11  World Flora Online (aggregator)  same family, uncorrected       0.105         0.122            0.012 -0.005  0.029     266
+12  all floras, pairs across floras   same genus, uncorrected       0.191         0.237            0.036  0.008  0.064     267
+13  all floras, pairs across floras  same family, uncorrected       0.073         0.096            0.022  0.005  0.038     267
+14  all floras, pairs across floras     same genus, corrected       0.465         0.479            0.003 -0.038  0.041     267
+15  all floras, pairs across floras    same family, corrected       0.180         0.190            0.010 -0.018  0.038     267
+                                            run                   measure  vegetative  reproductive  diff_equal_type     lo     hi  traits
+0                                          main    between genera r_G/r_S       0.465         0.479            0.003 -0.038  0.045     267
+1                                          main  between families r_F/r_S       0.180         0.190            0.010 -0.020  0.036     267
+2                                          main         noise ceiling r_S       0.390         0.456            0.061  0.015  0.109     267
+3                 standardised over all records    between genera r_G/r_S       0.482         0.498            0.012 -0.031  0.057     267
+4                 standardised over all records  between families r_F/r_S       0.194         0.201            0.009 -0.022  0.040     267
+5                 standardised over all records         noise ceiling r_S       0.413         0.463            0.060  0.005  0.106     267
+6   scoring universe organ group x quality kind    between genera r_G/r_S       0.531         0.550            0.018 -0.028  0.064     203
+7   scoring universe organ group x quality kind  between families r_F/r_S       0.237         0.241            0.010 -0.029  0.048     203
+8   scoring universe organ group x quality kind         noise ceiling r_S       0.427         0.466            0.025 -0.036  0.076     203
+9          species described by two floras only    between genera r_G/r_S       0.490         0.535            0.033 -0.011  0.070     256
+10         species described by two floras only  between families r_F/r_S       0.194         0.200            0.004 -0.027  0.032     256
+11         species described by two floras only         noise ceiling r_S       0.382         0.444            0.058  0.017  0.096     256
+12                                     monocots    between genera r_G/r_S       0.601         0.539           -0.082 -0.238  0.090      21
+13                                     monocots  between families r_F/r_S       0.243         0.106           -0.142 -0.228 -0.066      21
+14                                     monocots         noise ceiling r_S       0.387         0.459            0.056 -0.055  0.175      21
+15                             all but monocots    between genera r_G/r_S       0.456         0.482            0.013 -0.037  0.058     238
+16                             all but monocots  between families r_F/r_S       0.153         0.182            0.026 -0.003  0.054     238
+17                             all but monocots         noise ceiling r_S       0.383         0.462            0.069  0.020  0.115     238
+18                                        woody    between genera r_G/r_S       0.412         0.528            0.123  0.053  0.196     122
+19                                        woody  between families r_F/r_S       0.142         0.182            0.037 -0.011  0.084     122
+20                                        woody         noise ceiling r_S       0.386         0.515            0.096  0.040  0.149     122
+21                                   herbaceous    between genera r_G/r_S       0.487         0.543            0.086  0.031  0.141     125
+22                                   herbaceous  between families r_F/r_S       0.219         0.262            0.063  0.013  0.113     125
+23                                   herbaceous         noise ceiling r_S       0.426         0.510            0.041 -0.015  0.089     125
+intervals: traits resampled (1000)

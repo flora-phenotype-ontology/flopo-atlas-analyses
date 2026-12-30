@@ -1,0 +1,106 @@
+height
+seed_length
+seed_mass
+fruit_length
+leaf_area
+fleshy
+           trait      sample                       scheme  slope     lo     hi      n    ess  change  change_lo  change_hi
+0         height     curated                   unweighted -0.331 -0.350 -0.313  69804  69804   0.000      0.000      0.000
+1         height     curated                         main -0.227 -0.249 -0.204  69804   3161   0.104      0.080      0.123
+2         height     curated                        cap50 -0.254 -0.274 -0.233  69804  18313   0.076      0.061      0.094
+3         height     curated                         min5 -0.229 -0.252 -0.207  69804   4175   0.101      0.080      0.119
+4         height     curated                       coarse -0.222 -0.244 -0.200  69804   3398   0.108      0.086      0.127
+5         height     curated                       trim99 -0.249 -0.271 -0.227  69804  15033   0.081      0.067      0.098
+6         height     curated  unweighted, life form known -0.332 -0.351 -0.311  60084  60084  -0.002     -0.005      0.002
+7         height     curated                       bandlf -0.191 -0.216 -0.165  60084  27451   0.141      0.123      0.160
+8         height     curated                       contlf -0.219 -0.244 -0.190  60084   3977   0.113      0.089      0.140
+9         height  flora only                   unweighted -0.210 -0.231 -0.188  66388  66388   0.000      0.000      0.000
+10        height  flora only                         main -0.160 -0.188 -0.139  66388   3194   0.050      0.029      0.073
+11        height  flora only                        cap50 -0.170 -0.198 -0.141  66388  16570   0.040      0.016      0.065
+12        height  flora only                         min5 -0.164 -0.189 -0.142  66388   6733   0.046      0.027      0.065
+13        height  flora only                       coarse -0.160 -0.187 -0.138  66388   3891   0.050      0.029      0.074
+14        height  flora only                       trim99 -0.194 -0.216 -0.175  66388  18971   0.016      0.002      0.029
+15        height  flora only  unweighted, life form known -0.217 -0.239 -0.195  58737  58737  -0.007     -0.011     -0.002
+16        height  flora only                       bandlf -0.181 -0.204 -0.160  58737  42094   0.036      0.026      0.047
+17        height  flora only                       contlf -0.197 -0.227 -0.163  58737   3649   0.020      0.001      0.039
+18   seed_length     curated                   unweighted -0.161 -0.184 -0.140  12046  12046   0.000      0.000      0.000
+19   seed_length     curated                         main -0.132 -0.154 -0.103  12046    917   0.029      0.008      0.055
+20   seed_length     curated                        cap50 -0.186 -0.206 -0.165  12046   6032  -0.025     -0.036     -0.014
+21   seed_length     curated                         min5 -0.132 -0.158 -0.100  12046    804   0.029      0.011      0.054
+22   seed_length     curated                       coarse -0.134 -0.156 -0.104  12046    919   0.028      0.007      0.052
+23   seed_length     curated                       trim99 -0.142 -0.166 -0.114  12046   1443   0.020      0.000      0.044
+24   seed_length     curated  unweighted, life form known -0.171 -0.192 -0.152  10369  10369  -0.010     -0.018     -0.004
+25   seed_length     curated                       bandlf -0.111 -0.155 -0.062  10369    846   0.061      0.024      0.105
+26   seed_length     curated                       contlf -0.112 -0.150 -0.071  10369    384   0.059      0.025      0.090
+27   seed_length  flora only                   unweighted -0.128 -0.147 -0.112  22275  22275   0.000      0.000      0.000
+28   seed_length  flora only                         main -0.074 -0.098 -0.051  22275   1507   0.054      0.031      0.072
+29   seed_length  flora only                        cap50 -0.119 -0.139 -0.100  22275  11690   0.009     -0.001      0.018
+30   seed_length  flora only                         min5 -0.102 -0.129 -0.078  22275   3583   0.026      0.005      0.044
+31   seed_length  flora only                       coarse -0.073 -0.098 -0.049  22275   1549   0.055      0.032      0.074
+32   seed_length  flora only                       trim99 -0.093 -0.117 -0.070  22275   5021   0.035      0.014      0.054
+33   seed_length  flora only  unweighted, life form known -0.136 -0.155 -0.122  20938  20938  -0.009     -0.015     -0.004
+34   seed_length  flora only                       bandlf -0.093 -0.112 -0.076  20938   9053   0.044      0.034      0.054
+35   seed_length  flora only                       contlf -0.102 -0.136 -0.079  20938   3246   0.034      0.013      0.053
+36     seed_mass     curated                   unweighted -0.321 -0.365 -0.274  27128  27128   0.000      0.000      0.000
+37     seed_mass     curated                         main -0.171 -0.290 -0.071  27128   1535   0.151      0.029      0.237
+38     seed_mass     curated                        cap50 -0.426 -0.471 -0.382  27128   9327  -0.105     -0.143     -0.078
+39     seed_mass     curated                         min5 -0.209 -0.318 -0.108  27128   1900   0.113     -0.002      0.197
+40     seed_mass     curated                       coarse -0.170 -0.287 -0.072  27128   1577   0.151      0.030      0.240
+41     seed_mass     curated                       trim99 -0.343 -0.406 -0.282  27128   5771  -0.022     -0.080      0.027
+42     seed_mass     curated  unweighted, life form known -0.343 -0.389 -0.294  23384  23384  -0.021     -0.031     -0.013
+43     seed_mass     curated                       bandlf -0.220 -0.292 -0.147  23384   2534   0.122      0.064      0.190
+44     seed_mass     curated                       contlf -0.262 -0.350 -0.173  23384   1274   0.080     -0.004      0.163
+45  fruit_length     curated                   unweighted -0.155 -0.185 -0.118  15470  15470   0.000      0.000      0.000
+46  fruit_length     curated                         main -0.131 -0.153 -0.100  15470   1816   0.024     -0.004      0.058
+47  fruit_length     curated                        cap50 -0.157 -0.183 -0.131  15470   6282  -0.003     -0.022      0.016
+48  fruit_length     curated                         min5 -0.141 -0.167 -0.115  15470   2460   0.013     -0.012      0.041
+49  fruit_length     curated                       coarse -0.130 -0.152 -0.097  15470   1824   0.025     -0.003      0.058
+50  fruit_length     curated                       trim99 -0.132 -0.150 -0.105  15470   2884   0.023     -0.004      0.051
+51  fruit_length     curated  unweighted, life form known -0.138 -0.171 -0.098  13136  13136   0.017      0.009      0.026
+52  fruit_length     curated                       bandlf -0.144 -0.181 -0.103  13136   1604  -0.006     -0.036      0.020
+53  fruit_length     curated                       contlf -0.128 -0.163 -0.084  13136    600   0.009     -0.022      0.046
+54  fruit_length  flora only                   unweighted -0.101 -0.116 -0.083  39787  39787   0.000      0.000      0.000
+55  fruit_length  flora only                         main -0.089 -0.108 -0.066  39787   2007   0.012     -0.008      0.031
+56  fruit_length  flora only                        cap50 -0.084 -0.102 -0.063  39787  14692   0.017      0.005      0.032
+57  fruit_length  flora only                         min5 -0.078 -0.099 -0.055  39787   4639   0.023      0.005      0.043
+58  fruit_length  flora only                       coarse -0.082 -0.103 -0.061  39787   2880   0.020      0.002      0.036
+59  fruit_length  flora only                       trim99 -0.089 -0.110 -0.067  39787   9699   0.012     -0.003      0.028
+60  fruit_length  flora only  unweighted, life form known -0.101 -0.116 -0.083  35913  35913   0.000     -0.004      0.005
+61  fruit_length  flora only                       bandlf -0.084 -0.105 -0.066  35913  22555   0.016      0.008      0.026
+62  fruit_length  flora only                       contlf -0.083 -0.106 -0.058  35913   2000   0.018      0.001      0.037
+63     leaf_area     curated                   unweighted -0.201 -0.242 -0.170  21473  21473   0.000      0.000      0.000
+64     leaf_area     curated                         main -0.260 -0.329 -0.190  21473    827  -0.059     -0.127      0.006
+65     leaf_area     curated                        cap50 -0.216 -0.253 -0.176  21473   7199  -0.015     -0.042      0.017
+66     leaf_area     curated                         min5 -0.276 -0.338 -0.214  21473   1721  -0.075     -0.130     -0.010
+67     leaf_area     curated                       coarse -0.262 -0.331 -0.195  21473    833  -0.061     -0.130     -0.001
+68     leaf_area     curated                       trim99 -0.283 -0.339 -0.225  21473   2897  -0.082     -0.134     -0.020
+69     leaf_area     curated  unweighted, life form known -0.194 -0.234 -0.164  17684  17684   0.007     -0.003      0.020
+70     leaf_area     curated                       bandlf -0.274 -0.321 -0.237  17684   2901  -0.080     -0.120     -0.045
+71     leaf_area     curated                       contlf -0.240 -0.339 -0.153  17684    728  -0.046     -0.135      0.032
+72     leaf_area  flora only                   unweighted -0.222 -0.246 -0.195  66000  66000   0.000      0.000      0.000
+73     leaf_area  flora only                         main -0.224 -0.261 -0.190  66000   4051  -0.002     -0.028      0.028
+74     leaf_area  flora only                        cap50 -0.218 -0.249 -0.191  66000  16743   0.004     -0.017      0.024
+75     leaf_area  flora only                         min5 -0.218 -0.253 -0.188  66000   7432   0.005     -0.017      0.027
+76     leaf_area  flora only                       coarse -0.212 -0.246 -0.178  66000   4703   0.010     -0.012      0.040
+77     leaf_area  flora only                       trim99 -0.235 -0.266 -0.204  66000  15857  -0.012     -0.034      0.011
+78     leaf_area  flora only  unweighted, life form known -0.229 -0.259 -0.204  58079  58079  -0.007     -0.015     -0.000
+79     leaf_area  flora only                       bandlf -0.218 -0.244 -0.189  58079  42991   0.011      0.003      0.021
+80     leaf_area  flora only                       contlf -0.215 -0.262 -0.176  58079   2193   0.014     -0.020      0.050
+81        fleshy     curated                   unweighted -0.108 -0.131 -0.077   6264   6264   0.000      0.000      0.000
+82        fleshy     curated                         main -0.135 -0.176 -0.095   6264    673  -0.027     -0.060      0.006
+83        fleshy     curated                        cap50 -0.118 -0.143 -0.087   6264   5246  -0.010     -0.018     -0.003
+84        fleshy     curated                         min5 -0.144 -0.184 -0.107   6264    765  -0.036     -0.067     -0.002
+85        fleshy     curated                       coarse -0.135 -0.176 -0.099   6264    675  -0.028     -0.059      0.003
+86        fleshy     curated                       trim99 -0.148 -0.185 -0.111   6264   1130  -0.040     -0.067     -0.015
+87        fleshy     curated  unweighted, life form known -0.113 -0.135 -0.087   5161   5161  -0.006     -0.010     -0.001
+88        fleshy     curated                       bandlf -0.180 -0.204 -0.153   5161    936  -0.067     -0.089     -0.046
+89        fleshy     curated                       contlf -0.167 -0.191 -0.137   5161    429  -0.053     -0.076     -0.029
+90        fleshy  flora only                   unweighted -0.061 -0.083 -0.037  26416  26416   0.000      0.000      0.000
+91        fleshy  flora only                         main -0.065 -0.087 -0.044  26416   2197  -0.004     -0.024      0.013
+92        fleshy  flora only                        cap50 -0.065 -0.085 -0.045  26416  12830  -0.005     -0.013      0.004
+93        fleshy  flora only                         min5 -0.070 -0.093 -0.052  26416   4112  -0.009     -0.026      0.005
+94        fleshy  flora only                       coarse -0.070 -0.090 -0.052  26416   3295  -0.010     -0.026      0.005
+95        fleshy  flora only                       trim99 -0.068 -0.088 -0.049  26416   6432  -0.007     -0.021      0.007
+96        fleshy  flora only  unweighted, life form known -0.063 -0.080 -0.045  23095  23095  -0.003     -0.010      0.005
+97        fleshy  flora only                       bandlf -0.087 -0.108 -0.068  23095  15890  -0.023     -0.034     -0.011
+98        fleshy  flora only                       contlf -0.083 -0.110 -0.059  23095   3526  -0.020     -0.034     -0.006

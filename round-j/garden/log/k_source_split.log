@@ -1,0 +1,101 @@
+=== CHECK 1: EXACT SPECIES UNION COUNTS (FIG 1c & '200,000 SPECIES') ===
+any_species rows: 260821 cols: ['taxon', 'gift', 'aus', 'try', 'trym']
+  gift: 240064
+  aus: 23923
+  try: 198499
+  trym: 197068
+  curated (gift|aus|trym): 260274
+  predicted-layer/predicted-traits.tsv.gz: rows=1523094, unique_taxa=105190, evidence={'agree': 678430, 'sheets': 598422, 'differ': 190473, 'photos': 55769}
+  predicted-layer/predicted-sizes.tsv.gz: rows=930723, unique_taxa=104935, evidence={'both': 486376, 'sheets': 405986, 'photos': 38361}
+
+=== CHECK 2: COMPARE INDEX.PARQUET VERSIONS ===
+  paper-g/f/sort: shape=(102397, 10), cols=['taxon', 'family', 'genus', 'mat', 'logmap', 'fti_old', 'fti', 'fri', 'wc_woody', 'wc_annual']
+  paper-h/intro/new: shape=(102397, 10), cols=['taxon', 'family', 'genus', 'mat', 'logmap', 'fti_old', 'fti', 'fri', 'wc_woody', 'wc_annual']
+  paper-f/sort: shape=(102361, 10), cols=['taxon', 'family', 'genus', 'mat', 'logmap', 'fti_old', 'fti', 'fri', 'wc_woody', 'wc_annual']
+  garden/sp: shape=(102397, 18), cols=['Th', 'Th_min', 'Th_max', 'Ph', 'Ph_min', 'Ph_max', 'lat_h', 'n_nat', 'cont_h', 'family', 'genus', 'fti']
+  paper-g vs paper-h/new: shared=102397, max|fti diff|=0.000000, corr=1.000000
+
+=== CHECK 3: FLORA-SOURCE CONFOUNDING IN FORM INDEX (FTI) ===
+src rows: 158023 unique taxa: 117490 top sources:
+sources
+wfo                     72165
+eflora-foc              28390
+eflora-fna              10208
+kew-african              9000
+nybg-naf                 7365
+fdac                     5391
+eflora-fop               3152
+flora-zimbabwe           3122
+flora-malesiana          2531
+flora-gabon              2468
+powo-neotropical         1821
+eflora-other             1767
+illinois-wildflowers     1212
+collenette               1038
+flora-guianas             920
+climlink taxa.parquet: (135457, 4) ['taxon', 'n_statements', 'obits', 't']
+
+Joined S with flora sources: 101451 of 102397 species; wfo_only=38363
+FTI R^2 from cubic(Th): 0.2779
+FTI R^2 from top-25 flora sources alone: 0.2596
+FTI R^2 from cubic(Th) + top-25 flora sources: 0.3302 (incremental R^2 = 0.0523)
+Within-family FTI R^2 from Th_wf: 0.1361
+Within-family FTI R^2 from flora sources alone: 0.1890
+Within-family FTI R^2 from Th_wf + flora sources: 0.2198 (incremental R^2 = 0.0838)
+
+Within-family FTI shift (deg C) per flora source, holding Th constant:
+  illinois-wildflowers     : -2.607 C  (n=1204)
+  feis-plants              : -1.985 C  (n=784)
+  eflora-fna               : -1.704 C  (n=9962)
+  eflora-foc               : -1.205 C  (n=27942)
+  usda-plants              : -1.011 C  (n=622)
+  kew-african              : -1.009 C  (n=8897)
+  nybg-naf                 : -0.917 C  (n=7041)
+  plants-tibet             : -0.777 C  (n=424)
+  eflora-other             : -0.764 C  (n=1560)
+  eflora-fop               : -0.577 C  (n=3024)
+  flora-zimbabwe           : -0.549 C  (n=3009)
+  powo-ildis               : -0.361 C  (n=293)
+  powo-fz                  : +0.215 C  (n=762)
+  plazi                    : +0.242 C  (n=435)
+  powo-ftea                : +0.388 C  (n=612)
+  wfo                      : +0.427 C  (n=58869)
+  powo-fwta                : +0.581 C  (n=317)
+  flora-guianas            : +0.621 C  (n=908)
+  collenette               : +0.692 C  (n=807)
+  flora-malesiana          : +0.834 C  (n=2459)
+  flora-gabon              : +1.162 C  (n=2409)
+  smithsonian-botany       : +1.184 C  (n=421)
+  powo-neotropical         : +1.223 C  (n=1388)
+  fdac                     : +1.360 C  (n=5313)
+  africa-tree-db           : +1.884 C  (n=620)
+
+=== CHECK 4: GARDEN SLOPES — BASELINE, FLORA-SOURCE DEBIASED, WFO-ONLY, COLD vs WARM ===
+  Baseline (all, raw fti)                         : n_ctry=187 grown_only=+0.1372 recorded=+0.2274 gap=+0.0902 ratio=0.603
+  FTI minus source-bias (holding Th fixed)        : n_ctry=187 grown_only=+0.0966 recorded=+0.1531 gap=+0.0564 ratio=0.631
+  PURE FLORA-SOURCE BIAS component of FTI!        : n_ctry=187 grown_only=+0.0413 recorded=+0.0745 gap=+0.0332 ratio=0.554
+  WFO-only species (single global source, min20)  : n_ctry= 14 grown_only=+0.0724 recorded=+0.1614 gap=+0.0889 ratio=0.449
+  WFO-only species (single global source, min10)  : n_ctry= 36 grown_only=+0.0740 recorded=+0.1221 gap=+0.0481 ratio=0.606
+  Excluding species in Flora of North America     : n_ctry=174 grown_only=+0.1312 recorded=+0.2199 gap=+0.0887 ratio=0.597
+  Excluding FNA and Flora of China                : n_ctry= 94 grown_only=+0.1146 recorded=+0.2297 gap=+0.1151 ratio=0.499
+  Cold/temperate countries (MAT < 15 C)           : n_ctry= 90 grown_only=+0.0949 recorded=+0.0785 gap=-0.0164 ratio=1.209
+  Warm/tropical countries (MAT >= 15 C)           : n_ctry= 97 grown_only=+0.1298 recorded=+0.2831 gap=+0.1533 ratio=0.459
+  Cold countries (MAT < 12 C)                     : n_ctry= 73 grown_only=+0.0806 recorded=+0.0391 gap=-0.0415 ratio=2.061
+  Warm countries (MAT >= 12 C)                    : n_ctry=114 grown_only=+0.1477 recorded=+0.2994 gap=+0.1517 ratio=0.493
+  Temperate (0 <= MAT < 15 C)                     : n_ctry= 86 grown_only=+0.1162 recorded=+0.1382 gap=+0.0220 ratio=0.841
+
+Mean (recorded - grown_only) FTI by country MAT bin:
+  MAT [-30,  5): n=19, mean_grown=16.02, mean_rec=14.70, diff=-1.32 C
+  MAT [  5, 10): n=41, mean_grown=16.51, mean_rec=14.96, diff=-1.55 C
+  MAT [ 10, 15): n=30, mean_grown=17.13, mean_rec=15.88, diff=-1.25 C
+  MAT [ 15, 20): n=25, mean_grown=18.02, mean_rec=17.38, diff=-0.64 C
+  MAT [ 20, 25): n=43, mean_grown=18.90, mean_rec=19.27, diff=+0.37 C
+  MAT [ 25, 35): n=29, mean_grown=19.24, mean_rec=19.80, diff=+0.56 C
+
+Share of pairs in FNA / FOC / WFO-only by MAT bin and status:
+  MAT [-30,10) grown_only: n=106015, FNA=0.225, FOC=0.428, wfo_only=0.168, mean_src_bias=-0.903 C
+  MAT [-30,10) recorded  : n= 12195, FNA=0.334, FOC=0.529, wfo_only=0.046, mean_src_bias=-1.839 C
+  MAT [ 10,20) grown_only: n= 63351, FNA=0.185, FOC=0.423, wfo_only=0.187, mean_src_bias=-0.708 C
+  MAT [ 10,20) recorded  : n=  9123, FNA=0.257, FOC=0.602, wfo_only=0.037, mean_src_bias=-1.453 C
+  MAT [ 20,35) grown_only: n= 26381, FNA=0.138, FOC=0.429, wfo_only=0.157, mean_src_bias=-0.405 C
+  MAT [ 20,35) recorded  : n=  9295, FNA=0.149, FOC=0.636, wfo_only=0.033, mean_src_bias=-0.592 C

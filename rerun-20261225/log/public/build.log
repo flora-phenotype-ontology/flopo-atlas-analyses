@@ -1,0 +1,6 @@
+rdf: 31 graphs rewritten (352s)
+rdf: 126624291 plain triples (617s)
+tsv: 15 tables rewritten (655s)
+dwca: {'taxa': 138062, 'facts': 6127566, 'places': 369150} (1027s)
+release 20261225-2100: 8.9 GB of downloads (1143s)
+local-corpora/saudi-flora/releases/20261225-2100

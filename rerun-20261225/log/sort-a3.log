@@ -1,0 +1,221 @@
+observations with index 43296231 species 53798
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:20: RuntimeWarning: Mean of empty slice
+  clim = {v: np.nanmean(G[v][12:372].reshape(30, 12, 90, 180), 0) for v in G}
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:32: RuntimeWarning: Mean of empty slice
+  i = (U.cy.values + 45).clip(0, 89); j = (U.cx.values + 90).clip(0, 179); U['annP'] = clim['pre'].sum(0)[i, j]; U['Tcell'] = np.nanmean(clim['tmp'], 0)[i, j]
+units 51788 cells 997 cell-months 6417
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:32: RuntimeWarning: Mean of empty slice
+  i = (U.cy.values + 45).clip(0, 89); j = (U.cx.values + 90).clip(0, 179); U['annP'] = clim['pre'].sum(0)[i, j]; U['Tcell'] = np.nanmean(clim['tmp'], 0)[i, j]
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:32: RuntimeWarning: Mean of empty slice
+  i = (U.cy.values + 45).clip(0, 89); j = (U.cx.values + 90).clip(0, 179); U['annP'] = clim['pre'].sum(0)[i, j]; U['Tcell'] = np.nanmean(clim['tmp'], 0)[i, j]
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:32: RuntimeWarning: Mean of empty slice
+  i = (U.cy.values + 45).clip(0, 89); j = (U.cx.values + 90).clip(0, 179); U['annP'] = clim['pre'].sum(0)[i, j]; U['Tcell'] = np.nanmean(clim['tmp'], 0)[i, j]
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:32: RuntimeWarning: Mean of empty slice
+  i = (U.cy.values + 45).clip(0, 89); j = (U.cx.values + 90).clip(0, 179); U['annP'] = clim['pre'].sum(0)[i, j]; U['Tcell'] = np.nanmean(clim['tmp'], 0)[i, j]
+/mnt/data2/leechuck/paper-g/f/sort/a3_fit.py:32: RuntimeWarning: Mean of empty slice
+  i = (U.cy.values + 45).clip(0, 89); j = (U.cx.values + 90).clip(0, 179); U['annP'] = clim['pre'].sum(0)[i, j]; U['Tcell'] = np.nanmean(clim['tmp'], 0)[i, j]
+                                                test  outcome  term       est    units  cells        lo        hi         z
+0              space: cell mean against cell climate      fti     T  0.223546    997.0  997.0       NaN       NaN       NaN
+1              space: cell mean against cell climate      mat     T  0.714307    997.0  997.0       NaN       NaN       NaN
+2              space: cell mean against cell climate      fri  logP  0.057221    997.0  997.0       NaN       NaN       NaN
+3              space: cell mean against cell climate   logmap  logP  0.180376    997.0  997.0       NaN       NaN       NaN
+4                                               main      fti    aT -0.001293  51788.0  997.0 -0.012714  0.010129 -0.221829
+5                                               main      fti    aP -0.040168  51788.0  997.0 -0.072536 -0.007799 -2.432255
+6                                               main      fri    aT -0.000854  51788.0  997.0 -0.001375 -0.000332 -3.208564
+7                                               main      fri    aP -0.000544  51788.0  997.0 -0.002080  0.000993 -0.693399
+8                                               main      mat    aT  0.045619  51788.0  997.0  0.033264  0.057973  7.237221
+9                                               main      mat    aP -0.006497  51788.0  997.0 -0.038859  0.025864 -0.393527
+10                                              main   logmap    aT -0.000664  51788.0  997.0 -0.001172 -0.000157 -2.564606
+11                                              main   logmap    aP -0.000365  51788.0  997.0 -0.002082  0.001352 -0.416964
+12                                              main  fti_res    aT -0.013625  51788.0  997.0 -0.025365 -0.001884 -2.274543
+13                                              main  fti_res    aP -0.038411  51788.0  997.0 -0.069183 -0.007639 -2.446559
+14                                              main  fri_res    aT -0.000651  51788.0  997.0 -0.001130 -0.000172 -2.662523
+15                                              main  fri_res    aP -0.000432  51788.0  997.0 -0.001834  0.000970 -0.604114
+16                                no where covariate      fti    aT -0.001010  51788.0  997.0 -0.012521  0.010501 -0.171973
+17                                no where covariate      fti    aP -0.036375  51788.0  997.0 -0.068676 -0.004075 -2.207279
+18                                no where covariate      fri    aT -0.000853  51788.0  997.0 -0.001374 -0.000331 -3.205611
+19                                no where covariate      fri    aP -0.000531  51788.0  997.0 -0.002066  0.001004 -0.678231
+20                                no where covariate      mat    aT  0.046524  51788.0  997.0  0.033099  0.059949  6.792391
+21                                no where covariate      mat    aP  0.005648  51788.0  997.0 -0.028157  0.039454  0.327494
+22                                no where covariate   logmap    aT -0.000659  51788.0  997.0 -0.001168 -0.000151 -2.540439
+23                                no where covariate   logmap    aP -0.000297  51788.0  997.0 -0.002018  0.001424 -0.338465
+24                                no where covariate  fti_res    aT -0.013587  51788.0  997.0 -0.025326 -0.001848 -2.268499
+25                                no where covariate  fti_res    aP -0.037902  51788.0  997.0 -0.068646 -0.007158 -2.416356
+26                                no where covariate  fri_res    aT -0.000652  51788.0  997.0 -0.001131 -0.000173 -2.665618
+27                                no where covariate  fri_res    aP -0.000441  51788.0  997.0 -0.001841  0.000960 -0.616631
+28                    joint with following 12 months      fti    aT -0.002253  45465.0  997.0 -0.014329  0.009823 -0.365682
+29                    joint with following 12 months      fti    aP -0.039800  45465.0  997.0 -0.076457 -0.003143 -2.128035
+30                    joint with following 12 months      fti   aT1 -0.012680  45465.0  997.0 -0.025074 -0.000285 -2.005009
+31                    joint with following 12 months      fti   aP1  0.003616  45465.0  997.0 -0.027955  0.035186  0.224473
+32                    joint with following 12 months      fri    aT -0.001057  45465.0  997.0 -0.001606 -0.000508 -3.775949
+33                    joint with following 12 months      fri    aP -0.001382  45465.0  997.0 -0.003078  0.000315 -1.596278
+34                    joint with following 12 months      fri   aT1 -0.000543  45465.0  997.0 -0.001099  0.000014 -1.910872
+35                    joint with following 12 months      fri   aP1 -0.000251  45465.0  997.0 -0.001820  0.001318 -0.313229
+36                    joint with following 12 months      mat    aT  0.046550  45465.0  997.0  0.033534  0.059566  7.009675
+37                    joint with following 12 months      mat    aP -0.018859  45465.0  997.0 -0.053218  0.015500 -1.075788
+38                    joint with following 12 months      mat   aT1 -0.007670  45465.0  997.0 -0.020318  0.004978 -1.188618
+39                    joint with following 12 months      mat   aP1 -0.010696  45465.0  997.0 -0.044651  0.023260 -0.617386
+40                    joint with following 12 months   logmap    aT -0.000910  45465.0  997.0 -0.001441 -0.000380 -3.363127
+41                    joint with following 12 months   logmap    aP -0.001726  45465.0  997.0 -0.003596  0.000144 -1.809172
+42                    joint with following 12 months   logmap   aT1 -0.001467  45465.0  997.0 -0.002015 -0.000919 -5.247040
+43                    joint with following 12 months   logmap   aP1 -0.002146  45465.0  997.0 -0.003944 -0.000348 -2.339383
+44                    joint with following 12 months  fti_res    aT -0.014837  45465.0  997.0 -0.027239 -0.002435 -2.344801
+45                    joint with following 12 months  fti_res    aP -0.034702  45465.0  997.0 -0.069659  0.000255 -1.945676
+46                    joint with following 12 months  fti_res   aT1 -0.010606  45465.0  997.0 -0.023309  0.002096 -1.636516
+47                    joint with following 12 months  fti_res   aP1  0.006507  45465.0  997.0 -0.023673  0.036687  0.422581
+48                    joint with following 12 months  fri_res    aT -0.000780  45465.0  997.0 -0.001281 -0.000279 -3.049332
+49                    joint with following 12 months  fri_res    aP -0.000855  45465.0  997.0 -0.002381  0.000671 -1.098042
+50                    joint with following 12 months  fri_res   aT1 -0.000095  45465.0  997.0 -0.000611  0.000421 -0.360855
+51                    joint with following 12 months  fri_res   aP1  0.000404  45465.0  997.0 -0.001014  0.001822  0.558565
+52                                        region NAm      fti    aT  0.005824  26938.0  418.0 -0.009524  0.021171  0.743729
+53                                        region NAm      fti    aP -0.051846  26938.0  418.0 -0.094673 -0.009018 -2.372718
+54                                        region NAm      fri    aT -0.000419  26938.0  418.0 -0.001068  0.000230 -1.264649
+55                                        region NAm      fri    aP -0.001385  26938.0  418.0 -0.003232  0.000462 -1.470019
+56                                        region NAm  fti_res    aT  0.002062  26938.0  418.0 -0.013552  0.017676  0.258842
+57                                        region NAm  fti_res    aP -0.040147  26938.0  418.0 -0.081135  0.000841 -1.919770
+58                                        region NAm  fri_res    aT -0.000167  26938.0  418.0 -0.000772  0.000438 -0.541430
+59                                        region NAm  fri_res    aP -0.000897  26938.0  418.0 -0.002665  0.000871 -0.994022
+60                                        region Eur      fti    aT  0.024252  14797.0  332.0 -0.000901  0.049405  1.889825
+61                                        region Eur      fti    aP -0.012978  14797.0  332.0 -0.080071  0.054114 -0.379146
+62                                        region Eur      fri    aT -0.000516  14797.0  332.0 -0.001647  0.000616 -0.893209
+63                                        region Eur      fri    aP -0.000380  14797.0  332.0 -0.003597  0.002838 -0.231345
+64                                        region Eur  fti_res    aT  0.007559  14797.0  332.0 -0.017543  0.032662  0.590242
+65                                        region Eur  fti_res    aP -0.012331  14797.0  332.0 -0.076410  0.051749 -0.377157
+66                                        region Eur  fri_res    aT -0.000386  14797.0  332.0 -0.001440  0.000667 -0.718686
+67                                        region Eur  fri_res    aP -0.000341  14797.0  332.0 -0.003317  0.002635 -0.224537
+68                                       region rest      fti    aT -0.010239  10053.0  247.0 -0.040621  0.020143 -0.660550
+69                                       region rest      fti    aP -0.040159  10053.0  247.0 -0.115965  0.035648 -1.038321
+70                                       region rest      fri    aT -0.001646  10053.0  247.0 -0.003256 -0.000035 -2.002402
+71                                       region rest      fri    aP -0.001176  10053.0  247.0 -0.005444  0.003093 -0.539840
+72                                       region rest  fti_res    aT -0.044187  10053.0  247.0 -0.075063 -0.013310 -2.804889
+73                                       region rest  fti_res    aP -0.064218  10053.0  247.0 -0.133089  0.004653 -1.827575
+74                                       region rest  fri_res    aT -0.001998  10053.0  247.0 -0.003506 -0.000489 -2.594870
+75                                       region rest  fri_res    aP -0.001430  10053.0  247.0 -0.005192  0.002331 -0.745275
+76                               dry cells (<500 mm)      fti    aT  0.031106   9191.0  216.0  0.002882  0.059330  2.160138
+77                               dry cells (<500 mm)      fti    aP -0.073071   9191.0  216.0 -0.125586 -0.020556 -2.727193
+78                               dry cells (<500 mm)      fri    aT  0.000028   9191.0  216.0 -0.001335  0.001391  0.040181
+79                               dry cells (<500 mm)      fri    aP -0.002869   9191.0  216.0 -0.005479 -0.000260 -2.155131
+80                               dry cells (<500 mm)  fti_res    aT  0.004857   9191.0  216.0 -0.023461  0.033176  0.336185
+81                               dry cells (<500 mm)  fti_res    aP -0.082625   9191.0  216.0 -0.131245 -0.034006 -3.330875
+82                               dry cells (<500 mm)  fri_res    aT -0.000450   9191.0  216.0 -0.001737  0.000837 -0.685756
+83                               dry cells (<500 mm)  fri_res    aP -0.002835   9191.0  216.0 -0.005327 -0.000344 -2.231037
+84                              wet cells (>=500 mm)      fti    aT -0.008229  42597.0  781.0 -0.020992  0.004533 -1.263811
+85                              wet cells (>=500 mm)      fti    aP -0.012967  42597.0  781.0 -0.053534  0.027601 -0.626471
+86                              wet cells (>=500 mm)      fri    aT -0.001166  42597.0  781.0 -0.001723 -0.000609 -4.101925
+87                              wet cells (>=500 mm)      fri    aP  0.001182  42597.0  781.0 -0.000646  0.003010  1.267130
+88                              wet cells (>=500 mm)  fti_res    aT -0.017565  42597.0  781.0 -0.030726 -0.004404 -2.615840
+89                              wet cells (>=500 mm)  fti_res    aP -0.009955  42597.0  781.0 -0.049063  0.029153 -0.498934
+90                              wet cells (>=500 mm)  fri_res    aT -0.000901  42597.0  781.0 -0.001417 -0.000384 -3.417739
+91                              wet cells (>=500 mm)  fri_res    aP  0.000870  42597.0  781.0 -0.000829  0.002568  1.003735
+92                                cold cells (<10 C)      fti    aT  0.004309  20657.0  508.0 -0.010162  0.018780  0.583625
+93                                cold cells (<10 C)      fti    aP  0.065750  20657.0  508.0  0.005825  0.125675  2.150525
+94                                cold cells (<10 C)      fri    aT -0.000633  20657.0  508.0 -0.001269  0.000003 -1.950167
+95                                cold cells (<10 C)      fri    aP  0.003266  20657.0  508.0  0.000531  0.006001  2.340539
+96                                cold cells (<10 C)  fti_res    aT -0.003475  20657.0  508.0 -0.019415  0.012464 -0.427340
+97                                cold cells (<10 C)  fti_res    aP  0.052071  20657.0  508.0 -0.011404  0.115546  1.607870
+98                                cold cells (<10 C)  fri_res    aT -0.000446  20657.0  508.0 -0.001059  0.000168 -1.424385
+99                                cold cells (<10 C)  fri_res    aP  0.002879  20657.0  508.0  0.000259  0.005499  2.153412
+100                              warm cells (>=10 C)      fti    aT  0.007518  31131.0  489.0 -0.010075  0.025111  0.837538
+101                              warm cells (>=10 C)      fti    aP -0.064549  31131.0  489.0 -0.101447 -0.027650 -3.428747
+102                              warm cells (>=10 C)      fri    aT -0.000779  31131.0  489.0 -0.001627  0.000068 -1.802046
+103                              warm cells (>=10 C)      fri    aP -0.001547  31131.0  489.0 -0.003313  0.000218 -1.717733
+104                              warm cells (>=10 C)  fti_res    aT -0.014317  31131.0  489.0 -0.031090  0.002456 -1.673036
+105                              warm cells (>=10 C)  fti_res    aP -0.064962  31131.0  489.0 -0.099032 -0.030892 -3.737183
+106                              warm cells (>=10 C)  fri_res    aT -0.000638  31131.0  489.0 -0.001411  0.000135 -1.618662
+107                              warm cells (>=10 C)  fri_res    aP -0.001400  31131.0  489.0 -0.003010  0.000210 -1.704028
+108                                    north of 23 N      fti    aT  0.000801  41756.0  800.0 -0.010955  0.012557  0.133573
+109                                    north of 23 N      fti    aP -0.030707  41756.0  800.0 -0.068437  0.007024 -1.595139
+110                                    north of 23 N      fri    aT -0.000711  41756.0  800.0 -0.001239 -0.000183 -2.640894
+111                                    north of 23 N      fri    aP -0.000435  41756.0  800.0 -0.002015  0.001146 -0.538896
+112                                    north of 23 N  fti_res    aT -0.010698  41756.0  800.0 -0.023052  0.001655 -1.697377
+113                                    north of 23 N  fti_res    aP -0.025639  41756.0  800.0 -0.062117  0.010839 -1.377620
+114                                    north of 23 N  fri_res    aT -0.000563  41756.0  800.0 -0.001055 -0.000071 -2.243888
+115                                    north of 23 N  fri_res    aP -0.000418  41756.0  800.0 -0.001893  0.001057 -0.555537
+116                                    south of 23 S      fti    aT -0.031552   4906.0   89.0 -0.084765  0.021660 -1.162184
+117                                    south of 23 S      fti    aP -0.155866   4906.0   89.0 -0.273236 -0.038496 -2.602867
+118                                    south of 23 S      fri    aT -0.001702   4906.0   89.0 -0.004539  0.001134 -1.176297
+119                                    south of 23 S      fri    aP -0.002947   4906.0   89.0 -0.009113  0.003219 -0.936710
+120                                    south of 23 S  fti_res    aT -0.045532   4906.0   89.0 -0.093133  0.002069 -1.874818
+121                                    south of 23 S  fti_res    aP -0.144671   4906.0   89.0 -0.254881 -0.034460 -2.572851
+122                                    south of 23 S  fri_res    aT -0.002359   4906.0   89.0 -0.004925  0.000207 -1.801834
+123                                    south of 23 S  fri_res    aP -0.002880   4906.0   89.0 -0.008319  0.002559 -1.037976
+124                                          tropics      fti    aT  0.053865   5126.0  108.0 -0.016004  0.123734  1.511055
+125                                          tropics      fti    aP -0.005507   5126.0  108.0 -0.091053  0.080038 -0.126181
+126                                          tropics      fri    aT  0.000894   5126.0  108.0 -0.002803  0.004590  0.473894
+127                                          tropics      fri    aP  0.001973   5126.0  108.0 -0.002736  0.006681  0.821249
+128                                          tropics  fti_res    aT  0.023990   5126.0  108.0 -0.036683  0.084664  0.774992
+129                                          tropics  fti_res    aP -0.020615   5126.0  108.0 -0.094150  0.052920 -0.549473
+130                                          tropics  fri_res    aT  0.000092   5126.0  108.0 -0.003279  0.003463  0.053376
+131                                          tropics  fri_res    aP  0.002268   5126.0  108.0 -0.002168  0.006703  1.001914
+132                                200+ observations      fti    aT  0.012436  30081.0  915.0  0.000114  0.024758  1.978156
+133                                200+ observations      fti    aP -0.031961  30081.0  915.0 -0.063079 -0.000843 -2.013099
+134                                200+ observations      fri    aT -0.000478  30081.0  915.0 -0.001053  0.000098 -1.626847
+135                                200+ observations      fri    aP -0.000912  30081.0  915.0 -0.002445  0.000622 -1.164831
+136                                200+ observations  fti_res    aT -0.000127  30081.0  915.0 -0.012384  0.012130 -0.020294
+137                                200+ observations  fti_res    aP -0.028533  30081.0  915.0 -0.058053  0.000986 -1.894517
+138                                200+ observations  fri_res    aT -0.000464  30081.0  915.0 -0.000985  0.000058 -1.743089
+139                                200+ observations  fri_res    aP -0.000859  30081.0  915.0 -0.002252  0.000534 -1.208948
+140                                   2019 and later      fti    aT  0.008176  41057.0  997.0 -0.005328  0.021681  1.186665
+141                                   2019 and later      fti    aP -0.033355  41057.0  997.0 -0.065333 -0.001378 -2.044484
+142                                   2019 and later      fri    aT -0.000807  41057.0  997.0 -0.001403 -0.000211 -2.654057
+143                                   2019 and later      fri    aP -0.000598  41057.0  997.0 -0.002158  0.000961 -0.752006
+144                                   2019 and later  fti_res    aT -0.005007  41057.0  997.0 -0.018165  0.008152 -0.745742
+145                                   2019 and later  fti_res    aP -0.031600  41057.0  997.0 -0.060978 -0.002223 -2.108301
+146                                   2019 and later  fri_res    aT -0.000739  41057.0  997.0 -0.001282 -0.000196 -2.666597
+147                                   2019 and later  fri_res    aP -0.000590  41057.0  997.0 -0.002046  0.000866 -0.794465
+148                                      before 2019      fti    aT  0.013020  10731.0  757.0 -0.006638  0.032679  1.298167
+149                                      before 2019      fti    aP -0.039508  10731.0  757.0 -0.113714  0.034698 -1.043534
+150                                      before 2019      fri    aT -0.000282  10731.0  757.0 -0.001225  0.000660 -0.587063
+151                                      before 2019      fri    aP -0.002548  10731.0  757.0 -0.005686  0.000589 -1.591819
+152                                      before 2019  fti_res    aT  0.007185  10731.0  757.0 -0.013359  0.027729  0.685504
+153                                      before 2019  fti_res    aP -0.043121  10731.0  757.0 -0.118836  0.032594 -1.116260
+154                                      before 2019  fri_res    aT -0.000272  10731.0  757.0 -0.001153  0.000609 -0.605136
+155                                      before 2019  fri_res    aP -0.001896  10731.0  757.0 -0.004757  0.000964 -1.299477
+156                            flowering photographs      fti    aT  0.010685  34492.0  807.0 -0.002559  0.023930  1.581258
+157                            flowering photographs      fti    aP -0.003411  34492.0  807.0 -0.037825  0.031004 -0.194245
+158                            flowering photographs      fri    aT -0.000512  34492.0  807.0 -0.001114  0.000090 -1.668442
+159                            flowering photographs      fri    aP  0.001955  34492.0  807.0  0.000272  0.003639  2.276813
+160                            flowering photographs  fti_res    aT -0.004424  34492.0  807.0 -0.017872  0.009025 -0.644754
+161                            flowering photographs  fti_res    aP -0.001655  34492.0  807.0 -0.034944  0.031634 -0.097426
+162                            flowering photographs  fri_res    aT -0.000409  34492.0  807.0 -0.000940  0.000123 -1.508031
+163                            flowering photographs  fri_res    aP  0.002598  34492.0  807.0  0.001107  0.004089  3.415081
+164                                other photographs      fti    aT  0.000291  35746.0  706.0 -0.013885  0.014468  0.040302
+165                                other photographs      fti    aP  0.028321  35746.0  706.0 -0.008898  0.065541  1.491419
+166                                other photographs      fri    aT -0.000948  35746.0  706.0 -0.001595 -0.000301 -2.870533
+167                                other photographs      fri    aP  0.001064  35746.0  706.0 -0.000695  0.002822  1.185654
+168                                other photographs  fti_res    aT -0.007531  35746.0  706.0 -0.022118  0.007057 -1.011875
+169                                other photographs  fti_res    aP  0.030510  35746.0  706.0 -0.006070  0.067089  1.634766
+170                                other photographs  fri_res    aT -0.000761  35746.0  706.0 -0.001374 -0.000148 -2.433867
+171                                other photographs  fri_res    aP  0.000956  35746.0  706.0 -0.000701  0.002612  1.130540
+172                                  without annuals      fti    aT -0.007353  48610.0  946.0 -0.019211  0.004505 -1.215370
+173                                  without annuals      fti    aP -0.047056  48610.0  946.0 -0.081064 -0.013049 -2.712041
+174                                  without annuals      fri    aT -0.000810  48610.0  946.0 -0.001296 -0.000324 -3.267916
+175                                  without annuals      fri    aP -0.000299  48610.0  946.0 -0.001724  0.001126 -0.411059
+176                                  without annuals  fti_res    aT -0.015993  48610.0  946.0 -0.028335 -0.003651 -2.539862
+177                                  without annuals  fti_res    aP -0.044102  48610.0  946.0 -0.077144 -0.011061 -2.616094
+178                                  without annuals  fri_res    aT -0.000586  48610.0  946.0 -0.001037 -0.000135 -2.546211
+179                                  without annuals  fri_res    aP -0.000041  48610.0  946.0 -0.001359  0.001277 -0.060993
+180                                    without woody      fti    aT  0.002717  43983.0  915.0 -0.010281  0.015714  0.409661
+181                                    without woody      fti    aP -0.027259  43983.0  915.0 -0.065336  0.010819 -1.403111
+182                                    without woody      fri    aT -0.000859  43983.0  915.0 -0.001452 -0.000267 -2.842790
+183                                    without woody      fri    aP  0.001236  43983.0  915.0 -0.000444  0.002916  1.442092
+184                                    without woody  fti_res    aT -0.010298  43983.0  915.0 -0.023413  0.002817 -1.538934
+185                                    without woody  fti_res    aP -0.025251  43983.0  915.0 -0.061373  0.010870 -1.370168
+186                                    without woody  fri_res    aT -0.000741  43983.0  915.0 -0.001270 -0.000212 -2.746385
+187                                    without woody  fri_res    aP  0.001226  43983.0  915.0 -0.000290  0.002742  1.585323
+188                                       herbs only      fti    aT -0.002821  37796.0  827.0 -0.017331  0.011688 -0.381136
+189                                       herbs only      fti    aP  0.050606  37796.0  827.0  0.007478  0.093733  2.299849
+190                                       herbs only      fri    aT -0.000745  37796.0  827.0 -0.001395 -0.000095 -2.246395
+191                                       herbs only      fri    aP  0.002379  37796.0  827.0  0.000478  0.004280  2.453061
+192                                       herbs only  fti_res    aT -0.014717  37796.0  827.0 -0.029162 -0.000272 -1.996905
+193                                       herbs only  fti_res    aP  0.050455  37796.0  827.0  0.009523  0.091388  2.415985
+194                                       herbs only  fri_res    aT -0.000635  37796.0  827.0 -0.001217 -0.000053 -2.138061
+195                                       herbs only  fri_res    aP  0.002425  37796.0  827.0  0.000681  0.004169  2.725418
+196  shuffled years, 20 draws: mean z, sd z, max |z|      fti    aT -0.008451      NaN    NaN  1.237817  2.912482       NaN
+197  shuffled years, 20 draws: mean z, sd z, max |z|      fti    aP  0.141085      NaN    NaN  0.939260  2.044117       NaN
+198  shuffled years, 20 draws: mean z, sd z, max |z|      fri    aT -0.167450      NaN    NaN  1.142069  2.617939       NaN
+199  shuffled years, 20 draws: mean z, sd z, max |z|      fri    aP -0.136814      NaN    NaN  0.759461  2.159097       NaN
+200  shuffled years, 20 draws: mean z, sd z, max |z|  fti_res    aT -0.019992      NaN    NaN  1.181348  2.787075       NaN
+201  shuffled years, 20 draws: mean z, sd z, max |z|  fti_res    aP  0.255544      NaN    NaN  0.921510  2.147725       NaN
+202  shuffled years, 20 draws: mean z, sd z, max |z|  fri_res    aT -0.208218      NaN    NaN  1.119728  2.591738       NaN
+203  shuffled years, 20 draws: mean z, sd z, max |z|  fri_res    aP -0.196103      NaN    NaN  0.803061  2.429375       NaN

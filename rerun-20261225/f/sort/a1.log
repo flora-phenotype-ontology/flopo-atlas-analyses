@@ -1,0 +1,5 @@
+half-degree grid (420, 360, 720)
+/mnt/data1/leechuck/paper-f/sort/a1_counts.py:7: RuntimeWarning: Mean of empty slice
+  Tc = np.nanmean(np.asarray(T[:360], dtype='float32'), 0)                      # long-term mean per half-degree cell
+[-89.75 -89.25 -88.75] [-179.75 -179.25 -178.75]
+(15852763, 7) 54291783 142764 (269912, 6)

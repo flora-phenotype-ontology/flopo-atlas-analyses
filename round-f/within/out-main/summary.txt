@@ -1,0 +1,542 @@
+outcomes 143 | photographs T 91237577 species-cells 560014 cells 2418 | S 93759107 species 40802
+
+== counts over outcomes: |z|>3 and BH 5% discoveries; median |effect| in within-group sd per unit (1 C or 1 log unit of rain)
+S           temperature n= 93759107 |z|>3: 113  BH: 125 of 143  median|e|=0.0039  median se/sd=0.0005
+S           rain        n= 93759107 |z|>3:  98  BH: 111 of 143  median|e|=0.0264  median se/sd=0.0050
+S_Eur       temperature n= 21989750 |z|>3: 111  BH: 125 of 143  median|e|=0.0069  median se/sd=0.0010
+S_Eur       rain        n= 21989750 |z|>3:  86  BH: 101 of 143  median|e|=0.0447  median se/sd=0.0101
+S_NAm       temperature n= 50540312 |z|>3: 107  BH: 112 of 143  median|e|=0.0035  median se/sd=0.0006
+S_NAm       rain        n= 50540312 |z|>3:  89  BH: 111 of 143  median|e|=0.0282  median se/sd=0.0059
+S_close     temperature n= 37963694 |z|>3: 109  BH: 117 of 143  median|e|=0.0032  median se/sd=0.0005
+S_close     rain        n= 37963694 |z|>3:  98  BH: 110 of 143  median|e|=0.0252  median se/sd=0.0047
+S_dry       temperature n= 36329517 |z|>3: 107  BH: 116 of 143  median|e|=0.0041  median se/sd=0.0007
+S_dry       rain        n= 36329517 |z|>3:  78  BH:  86 of 143  median|e|=0.0263  median se/sd=0.0076
+S_flower    temperature n= 42970450 |z|>3: 122  BH: 128 of 143  median|e|=0.0040  median se/sd=0.0005
+S_flower    rain        n= 42970450 |z|>3: 102  BH: 116 of 143  median|e|=0.0243  median se/sd=0.0049
+S_leaf      temperature n= 16068238 |z|>3: 112  BH: 125 of 143  median|e|=0.0044  median se/sd=0.0007
+S_leaf      rain        n= 16068238 |z|>3: 108  BH: 114 of 143  median|e|=0.0366  median se/sd=0.0074
+S_nocov     temperature n= 93759107 |z|>3: 110  BH: 122 of 143  median|e|=0.0039  median se/sd=0.0005
+S_nocov     rain        n= 93759107 |z|>3:  97  BH: 108 of 143  median|e|=0.0285  median se/sd=0.0050
+S_observer  temperature n= 20942425 |z|>3: 106  BH: 118 of 143  median|e|=0.0038  median se/sd=0.0006
+S_observer  rain        n= 20942425 |z|>3:  91  BH: 109 of 143  median|e|=0.0204  median se/sd=0.0047
+S_pos0      temperature n= 51916752 |z|>3: 112  BH: 125 of 143  median|e|=0.0041  median se/sd=0.0005
+S_pos0      rain        n= 51916752 |z|>3: 100  BH: 111 of 143  median|e|=0.0274  median se/sd=0.0054
+S_rest      temperature n= 20960232 |z|>3:  95  BH: 104 of 143  median|e|=0.0029  median se/sd=0.0006
+S_rest      rain        n= 20960232 |z|>3:  97  BH: 109 of 143  median|e|=0.0291  median se/sd=0.0053
+T           temperature n= 91237577 |z|>3:  45  BH:  63 of 143  median|e|=0.0021  median se/sd=0.0011
+T           rain        n= 91237577 |z|>3: 100  BH: 120 of 143  median|e|=0.0167  median se/sd=0.0029
+T_Eur       temperature n= 20660092 |z|>3:  18  BH:  31 of 143  median|e|=0.0031  median se/sd=0.0021
+T_Eur       rain        n= 20660092 |z|>3:  85  BH: 104 of 143  median|e|=0.0231  median se/sd=0.0062
+T_NAm       temperature n= 49734262 |z|>3:  31  BH:  54 of 143  median|e|=0.0029  median se/sd=0.0015
+T_NAm       rain        n= 49734262 |z|>3:  94  BH: 107 of 143  median|e|=0.0138  median se/sd=0.0034
+T_close     temperature n= 34845957 |z|>3:  42  BH:  62 of 143  median|e|=0.0024  median se/sd=0.0012
+T_close     rain        n= 34845957 |z|>3:  91  BH: 107 of 143  median|e|=0.0124  median se/sd=0.0031
+T_cold      temperature n=  6620479 |z|>3:  38  BH:  57 of 143  median|e|=0.0035  median se/sd=0.0018
+T_cold      rain        n=  6620479 |z|>3:  68  BH:  79 of 143  median|e|=0.0319  median se/sd=0.0116
+T_flower    temperature n= 40616490 |z|>3:  48  BH:  62 of 143  median|e|=0.0023  median se/sd=0.0011
+T_flower    rain        n= 40616490 |z|>3: 109  BH: 120 of 143  median|e|=0.0195  median se/sd=0.0036
+T_lead      temperature n= 71716104 |z|>3:  23  BH:  38 of 143  median|e|=0.0016  median se/sd=0.0012
+T_lead      rain        n= 71716104 |z|>3:  28  BH:  43 of 143  median|e|=0.0040  median se/sd=0.0028
+T_leaf      temperature n= 14046195 |z|>3:  16  BH:  32 of 143  median|e|=0.0023  median se/sd=0.0017
+T_leaf      rain        n= 14046195 |z|>3:  80  BH:  94 of 143  median|e|=0.0153  median se/sd=0.0046
+T_nocov     temperature n= 91237577 |z|>3:  51  BH:  66 of 143  median|e|=0.0024  median se/sd=0.0012
+T_nocov     rain        n= 91237577 |z|>3: 103  BH: 114 of 143  median|e|=0.0149  median se/sd=0.0030
+T_observer  temperature n= 38886841 |z|>3:  25  BH:  41 of 143  median|e|=0.0025  median se/sd=0.0016
+T_observer  rain        n= 38886841 |z|>3:  92  BH: 102 of 143  median|e|=0.0182  median se/sd=0.0041
+T_pos0      temperature n= 48192233 |z|>3:  42  BH:  59 of 143  median|e|=0.0023  median se/sd=0.0012
+T_pos0      rain        n= 48192233 |z|>3: 100  BH: 117 of 143  median|e|=0.0179  median se/sd=0.0031
+T_rest      temperature n= 20798923 |z|>3:  11  BH:  12 of 143  median|e|=0.0023  median se/sd=0.0021
+T_rest      rain        n= 20798923 |z|>3:  75  BH:  93 of 143  median|e|=0.0175  median se/sd=0.0058
+T_shuffle   temperature n= 91237577 |z|>3:   0  BH:   0 of 143  median|e|=0.0003  median se/sd=0.0006
+T_shuffle   rain        n= 91237577 |z|>3:   2  BH:   2 of 143  median|e|=0.0020  median se/sd=0.0027
+
+== W1 clines against rules among species (trait values present in both; interval by resampling traits)
+S           temperature, flora labels          r=+0.60 (+0.40 to +0.73) same sign 0.65 n=93
+S           temperature, image species values  r=+0.35 (+0.08 to +0.57) same sign 0.61 n=93
+S           rain, flora labels                 r=+0.70 (+0.46 to +0.84) same sign 0.68 n=93
+S           rain, image species values         r=+0.64 (+0.38 to +0.79) same sign 0.66 n=93
+S_nocov     temperature, flora labels          r=+0.55 (+0.35 to +0.70) same sign 0.66 n=93
+S_nocov     temperature, image species values  r=+0.32 (+0.06 to +0.54) same sign 0.62 n=93
+S_nocov     rain, flora labels                 r=+0.71 (+0.47 to +0.84) same sign 0.70 n=93
+S_nocov     rain, image species values         r=+0.64 (+0.38 to +0.79) same sign 0.68 n=93
+S_pos0      temperature, flora labels          r=+0.59 (+0.40 to +0.73) same sign 0.63 n=93
+S_pos0      temperature, image species values  r=+0.35 (+0.08 to +0.56) same sign 0.62 n=93
+S_pos0      rain, flora labels                 r=+0.68 (+0.43 to +0.82) same sign 0.69 n=93
+S_pos0      rain, image species values         r=+0.63 (+0.37 to +0.78) same sign 0.65 n=93
+S_observer  temperature, flora labels          r=+0.57 (+0.35 to +0.73) same sign 0.58 n=93
+S_observer  temperature, image species values  r=+0.45 (+0.23 to +0.63) same sign 0.61 n=93
+S_observer  rain, flora labels                 r=+0.68 (+0.41 to +0.82) same sign 0.65 n=93
+S_observer  rain, image species values         r=+0.63 (+0.35 to +0.79) same sign 0.65 n=93
+S_flower    temperature, flora labels          r=+0.61 (+0.40 to +0.75) same sign 0.61 n=93
+S_flower    temperature, image species values  r=+0.33 (+0.08 to +0.52) same sign 0.62 n=93
+S_flower    rain, flora labels                 r=+0.66 (+0.44 to +0.80) same sign 0.68 n=93
+S_flower    rain, image species values         r=+0.60 (+0.38 to +0.75) same sign 0.66 n=93
+S_NAm       temperature, flora labels          r=+0.56 (+0.35 to +0.73) same sign 0.63 n=93
+S_NAm       temperature, image species values  r=+0.35 (+0.05 to +0.58) same sign 0.60 n=93
+S_NAm       rain, flora labels                 r=+0.64 (+0.32 to +0.80) same sign 0.62 n=93
+S_NAm       rain, image species values         r=+0.52 (+0.16 to +0.72) same sign 0.65 n=93
+S_Eur       temperature, flora labels          r=+0.53 (+0.32 to +0.67) same sign 0.65 n=93
+S_Eur       temperature, image species values  r=+0.28 (+0.01 to +0.53) same sign 0.68 n=93
+S_Eur       rain, flora labels                 r=+0.27 (-0.07 to +0.50) same sign 0.52 n=93
+S_Eur       rain, image species values         r=+0.35 (-0.04 to +0.60) same sign 0.49 n=93
+S_rest      temperature, flora labels          r=+0.55 (+0.29 to +0.74) same sign 0.63 n=93
+S_rest      temperature, image species values  r=+0.30 (+0.06 to +0.52) same sign 0.58 n=93
+S_rest      rain, flora labels                 r=+0.69 (+0.54 to +0.80) same sign 0.69 n=93
+S_rest      rain, image species values         r=+0.57 (+0.32 to +0.76) same sign 0.62 n=93
+
+== W2 years against clines (all outcomes; interval by resampling traits)
+T           on S           temperature r=+0.47 (+0.24 to +0.65) slope=+0.256
+T           on S           rain        r=+0.55 (+0.37 to +0.71) slope=+0.295
+T_nocov     on S_nocov     temperature r=+0.35 (+0.11 to +0.56) slope=+0.217
+T_nocov     on S_nocov     rain        r=+0.55 (+0.36 to +0.70) slope=+0.275
+T_pos0      on S_pos0      temperature r=+0.51 (+0.30 to +0.67) slope=+0.288
+T_pos0      on S_pos0      rain        r=+0.53 (+0.34 to +0.69) slope=+0.279
+T_observer  on S_observer  temperature r=+0.55 (+0.37 to +0.71) slope=+0.389
+T_observer  on S_observer  rain        r=+0.64 (+0.47 to +0.77) slope=+0.444
+T_lead      on S           temperature r=-0.35 (-0.57 to -0.09) slope=-0.171
+T_lead      on S           rain        r=-0.51 (-0.63 to -0.34) slope=-0.077
+T_shuffle   on S           temperature r=+0.34 (+0.12 to +0.52) slope=+0.031
+T_shuffle   on S           rain        r=+0.14 (-0.09 to +0.38) slope=+0.010
+T_NAm       on S_NAm       temperature r=+0.41 (+0.17 to +0.60) slope=+0.264
+T_NAm       on S_NAm       rain        r=+0.52 (+0.33 to +0.67) slope=+0.223
+T_Eur       on S_Eur       temperature r=+0.44 (+0.22 to +0.61) slope=+0.180
+T_Eur       on S_Eur       rain        r=+0.10 (-0.22 to +0.42) slope=+0.059
+T_rest      on S_rest      temperature r=+0.26 (+0.04 to +0.45) slope=+0.243
+T_rest      on S_rest      rain        r=+0.58 (+0.45 to +0.70) slope=+0.377
+
+== strongest T outcomes (main), with controls: z in T, T_nocov, T_pos0, T_observer, T_lead, T_shuffle, NAm, Eur, rest; S
+temperature
+  leaf_shape=obovate                 b=+0.00033 e=+0.0052 z= +8.7  +9.5  +7.5  +7.0  +1.4  +2.1  +8.3  +1.7  +0.5  +4.4
+  branching=unbranched               b=-0.00181 e=-0.0128 z= -7.0  -6.8  -7.4  -5.6  +0.6  -0.0  -5.6  -3.9  -2.6 -22.2
+  branching=branched                 b=+0.00181 e=+0.0128 z= +7.0  +6.8  +7.4  +5.6  -0.6  +0.0  +5.6  +3.9  +2.6 +22.2
+  fruit_type=berry                   b=+0.00046 e=+0.0047 z= +5.6  +6.2  +5.0  +4.1  -0.5  -0.0  +4.2  +2.5  +1.2 +10.4
+  leaf_shape=cordate                 b=+0.00026 e=+0.0036 z= +5.4  +6.7  +5.0  +4.7  -0.8  +0.5  +3.4  +1.7  +1.4  -3.6
+  leaf_margin=lobed                  b=+0.00055 e=+0.0058 z= +5.3  +5.6  +5.9  +3.6  +2.2  -0.3  +2.9  +4.4  +1.2 +10.9
+  fruit_colour=green                 b=+0.00057 e=+0.0070 z= +5.0  +5.8  +4.2  +4.0  +3.3  +1.8  +4.1  +0.8  +1.6  -7.1
+  leaf_persistence=evergreen         b=+0.00108 e=+0.0074 z= +4.7  +3.6  +5.2  +2.3  -4.9  +1.3  +2.6  +2.6  +0.0 +19.8
+  leaf_persistence=deciduous         b=-0.00108 e=-0.0074 z= -4.7  -3.6  -5.2  -2.3  +4.9  -1.3  -2.6  -2.6  -0.0 -19.8
+  stem_shape=quadrangular            b=-0.00030 e=-0.0040 z= -4.7  -4.0  -5.9  -2.4  -2.9  -2.1  -0.7  -3.0  -2.5  -6.6
+  leaf_position=cauline              b=+0.00125 e=+0.0081 z= +4.7  +4.3  +3.9  +4.0  -0.6  -0.4  +3.3  +1.0  +4.0  +9.0
+  leaf_position=basal                b=-0.00125 e=-0.0081 z= -4.7  -4.3  -3.9  -4.0  +0.6  +0.4  -3.3  -1.0  -4.0  -9.0
+  size:height                        b=+0.00111 e=+0.0069 z= +4.6  +4.1  +4.7  +3.0  +1.6  +0.3  +3.2  +2.1  +3.0 +20.9
+  absent_stipules=absent             b=-0.00020 e=-0.0042 z= -4.6  -3.9  -3.8  -2.6  +1.4  +0.1  -2.2  -3.6  -2.2 -16.4
+  absent_stipules=present            b=+0.00020 e=+0.0042 z= +4.6  +3.9  +3.8  +2.6  -1.4  -0.1  +2.2  +3.6  +2.2 +16.4
+rain
+  size:leaf_width                    b=+0.00813 e=+0.0470 z=+17.6 +16.4 +13.0  +8.7  -0.7  +1.5 +14.1  +9.4  +5.7 +15.8
+  size:leaflet_length                b=+0.00751 e=+0.0582 z=+16.5 +14.5 +13.8 +10.1  -3.2  +1.1 +13.4 +10.5  +8.5 +18.0
+  size:height                        b=+0.00981 e=+0.0607 z=+16.4 +14.9 +14.2 +12.7  -1.9  +0.7 +10.8  +7.7  +8.2 +11.1
+  posture=climbing                   b=+0.00356 e=+0.0353 z=+14.9 +12.8 +14.1 +12.5  -5.3  +0.4 +12.8  +7.6  +8.5 +15.6
+  habit=shrub                        b=-0.00768 e=-0.0484 z=-14.6 -15.4 -14.0 -14.6  +3.0  -1.8 -10.7  -8.4  -7.7 -12.8
+  leaf_texture=membranous            b=+0.00764 e=+0.0607 z=+13.7 +13.6 +16.9 +11.8  -4.1  +0.3  +9.2  +8.7  +7.5  +5.5
+  fruit_colour=black                 b=+0.00198 e=+0.0374 z=+13.5 +12.9 +10.6 +11.8  -4.4  +0.9  +8.3  +9.9  +5.5  +5.9
+  size:leaf_length                   b=+0.00833 e=+0.0571 z=+12.8 +12.1 +10.1  +8.1  -2.0  +0.9 +10.2  +9.6  +7.7 +15.8
+  size:seed_length                   b=-0.00314 e=-0.0282 z=-12.1 -12.4 -11.0 -10.5  +2.7  +0.1  -8.6  -5.1  -5.7  -2.1
+  fruit_colour=yellow                b=-0.00196 e=-0.0371 z=-11.9 -11.8 -11.1 -10.1  +1.6  +0.1  -7.5  -7.6  -5.7 -13.5
+  size:leaflet_width                 b=+0.00617 e=+0.0394 z=+11.7 +10.4  +9.6  +6.6  -1.7  +0.6  +9.8 +12.0  +5.8 +20.6
+  flower_position=axillary           b=+0.00685 e=+0.0426 z=+11.3  +8.0 +10.4  +7.9  -0.4  -0.1  +9.0  +8.5  +9.2  +0.3
+  flower_position=terminal           b=-0.00685 e=-0.0426 z=-11.3  -8.0 -10.4  -7.9  +0.4  +0.1  -9.0  -8.5  -9.2  -0.3
+  habit=herb                         b=+0.00468 e=+0.0313 z=+11.1 +12.9 +10.0 +10.0  -1.4  +1.3  +7.9  +7.7  +3.9  +5.1
+  leaf_apex=acuminate                b=+0.00526 e=+0.0431 z=+11.0 +10.1 +10.9  +7.3  -3.4  +2.0 +10.2 +13.0 +10.2 +12.3
+
+== W3 named contrasts: b (z) per variant
+available ['flower_colour=brown', 'leaf_hair=glabrous', 'flower_colour=green', 'leaf_hair=hairy', 'leaf_texture=coriaceous', 'flower_colour=orange', 'leaf_margin=entire', 'leaf_texture=fleshy', 'flower_colour=pink', 'habit=climber', 'leaf_margin=lobed', 'leaf_texture=membranous', 'flower_colour=purple', 'habit=herb', 'leaf_margin=toothed', 'leaf_texture=papery', 'spines=absent', 'flower_colour=red', 'habit=shrub', 'spines=present', 'flower_colour=white', 'habit=tree', 'stem_hair=glabrous', 'flower_colour=blue', 'flower_colour=yellow', 'stem_hair=hairy']
+S
+  leaf_margin=toothed        temp -0.00006 ( -0.7)  rain -0.00013 ( -0.2)  mean 0.432 sd 0.171
+  leaf_margin=entire         temp -0.00062 ( -6.6)  rain -0.00168 ( -2.0)  mean 0.446 sd 0.172
+  leaf_margin=lobed          temp +0.00068 (+10.9)  rain +0.00182 ( +3.4)  mean 0.122 sd 0.096
+  size:leaf_length           temp +0.00016 ( +1.8)  rain +0.01389 (+15.8)  mean -1.228 sd 0.150
+  size:leaf_width            temp -0.00037 ( -2.7)  rain +0.01793 (+15.8)  mean -1.764 sd 0.179
+  size:height                temp +0.00192 (+20.9)  rain +0.01121 (+11.1)  mean 0.061 sd 0.166
+  leaf_hair=hairy            temp +0.00080 ( +8.5)  rain -0.01346 (-12.2)  mean 0.522 sd 0.159
+  stem_hair=hairy            temp +0.00188 (+16.2)  rain -0.00322 ( -3.0)  mean 0.543 sd 0.170
+  flower_colour=white        temp +0.00076 ( +8.8)  rain +0.00490 ( +4.8)  mean 0.315 sd 0.185
+  flower_colour=pink         temp +0.00040 ( +8.4)  rain -0.00055 ( -1.3)  mean 0.100 sd 0.113
+  flower_colour=purple       temp -0.00013 ( -4.3)  rain +0.00477 (+12.8)  mean 0.122 sd 0.117
+  flower_colour=blue         temp +0.00006 ( +3.5)  rain -0.00062 ( -4.2)  mean 0.033 sd 0.069
+  flower_colour=red          temp -0.00029 ( -8.0)  rain -0.00244 ( -5.2)  mean 0.048 sd 0.075
+  flower_colour=yellow       temp +0.00002 ( +0.2)  rain -0.00352 ( -4.8)  mean 0.248 sd 0.165
+  size:flower_diameter       temp -0.00028 ( -4.8)  rain -0.00136 ( -1.9)  mean -2.019 sd 0.148
+  size:petal_length          temp -0.00061 (-13.6)  rain +0.00009 ( +0.2)  mean -2.219 sd 0.144
+  spines=present             temp +0.00207 (+16.7)  rain -0.00596 ( -4.2)  mean 0.504 sd 0.137
+  habit=tree                 temp +0.00041 (+10.7)  rain +0.00348 ( +9.5)  mean 0.107 sd 0.120
+  habit=herb                 temp -0.00163 (-20.3)  rain +0.00459 ( +5.1)  mean 0.651 sd 0.152
+S_nocov
+  leaf_margin=toothed        temp -0.00010 ( -1.2)  rain -0.00045 ( -0.6)  mean 0.432 sd 0.171
+  leaf_margin=entire         temp -0.00061 ( -6.5)  rain -0.00154 ( -1.8)  mean 0.446 sd 0.172
+  leaf_margin=lobed          temp +0.00071 (+11.4)  rain +0.00199 ( +3.6)  mean 0.122 sd 0.096
+  size:leaf_length           temp +0.00011 ( +1.2)  rain +0.01465 (+16.3)  mean -1.228 sd 0.150
+  size:leaf_width            temp -0.00031 ( -2.2)  rain +0.01932 (+16.2)  mean -1.764 sd 0.179
+  size:height                temp +0.00156 (+16.8)  rain +0.01196 (+11.2)  mean 0.061 sd 0.166
+  leaf_hair=hairy            temp +0.00081 ( +8.3)  rain -0.01557 (-14.2)  mean 0.522 sd 0.159
+  stem_hair=hairy            temp +0.00212 (+17.4)  rain -0.00527 ( -4.5)  mean 0.543 sd 0.170
+  flower_colour=white        temp +0.00078 ( +9.7)  rain +0.00547 ( +5.6)  mean 0.315 sd 0.185
+  flower_colour=pink         temp +0.00045 ( +8.4)  rain -0.00029 ( -0.6)  mean 0.100 sd 0.113
+  flower_colour=purple       temp -0.00002 ( -0.5)  rain +0.00464 (+11.3)  mean 0.122 sd 0.117
+  flower_colour=blue         temp +0.00016 ( +7.4)  rain -0.00035 ( -1.7)  mean 0.033 sd 0.069
+  flower_colour=red          temp -0.00026 ( -7.1)  rain -0.00266 ( -5.6)  mean 0.048 sd 0.075
+  flower_colour=yellow       temp +0.00007 ( +1.0)  rain -0.00423 ( -5.4)  mean 0.248 sd 0.165
+  size:flower_diameter       temp -0.00029 ( -4.3)  rain -0.00061 ( -0.7)  mean -2.019 sd 0.148
+  size:petal_length          temp -0.00057 (-10.7)  rain +0.00087 ( +1.4)  mean -2.219 sd 0.144
+  spines=present             temp +0.00241 (+19.0)  rain -0.00633 ( -4.2)  mean 0.504 sd 0.137
+  habit=tree                 temp +0.00015 ( +3.5)  rain +0.00346 ( +9.3)  mean 0.107 sd 0.120
+  habit=herb                 temp -0.00147 (-17.2)  rain +0.00478 ( +4.8)  mean 0.651 sd 0.152
+S_pos0
+  leaf_margin=toothed        temp -0.00016 ( -2.0)  rain -0.00064 ( -0.8)  mean 0.430 sd 0.160
+  leaf_margin=entire         temp -0.00061 ( -6.5)  rain -0.00225 ( -2.6)  mean 0.440 sd 0.160
+  leaf_margin=lobed          temp +0.00077 (+11.8)  rain +0.00289 ( +5.1)  mean 0.130 sd 0.093
+  size:leaf_length           temp +0.00019 ( +2.1)  rain +0.01311 (+14.7)  mean -1.221 sd 0.141
+  size:leaf_width            temp -0.00034 ( -2.4)  rain +0.01731 (+15.4)  mean -1.738 sd 0.168
+  size:height                temp +0.00200 (+20.8)  rain +0.01004 ( +9.3)  mean 0.059 sd 0.158
+  leaf_hair=hairy            temp +0.00077 ( +8.3)  rain -0.01384 (-12.0)  mean 0.519 sd 0.148
+  stem_hair=hairy            temp +0.00191 (+17.7)  rain -0.00311 ( -2.9)  mean 0.542 sd 0.158
+  flower_colour=white        temp +0.00071 ( +8.2)  rain +0.00536 ( +5.1)  mean 0.319 sd 0.177
+  flower_colour=pink         temp +0.00040 ( +8.3)  rain -0.00047 ( -1.1)  mean 0.102 sd 0.110
+  flower_colour=purple       temp -0.00011 ( -3.4)  rain +0.00518 (+14.2)  mean 0.124 sd 0.112
+  flower_colour=blue         temp +0.00007 ( +3.8)  rain -0.00068 ( -4.2)  mean 0.034 sd 0.065
+  flower_colour=red          temp -0.00030 ( -8.2)  rain -0.00240 ( -5.1)  mean 0.048 sd 0.072
+  flower_colour=yellow       temp -0.00005 ( -0.7)  rain -0.00373 ( -5.1)  mean 0.244 sd 0.155
+  size:flower_diameter       temp -0.00021 ( -3.5)  rain -0.00133 ( -1.8)  mean -2.011 sd 0.140
+  size:petal_length          temp -0.00059 (-12.6)  rain -0.00021 ( -0.4)  mean -2.211 sd 0.136
+  spines=present             temp +0.00192 (+15.0)  rain -0.00583 ( -4.0)  mean 0.501 sd 0.127
+  habit=tree                 temp +0.00044 (+11.2)  rain +0.00316 ( +8.8)  mean 0.104 sd 0.114
+  habit=herb                 temp -0.00167 (-20.8)  rain +0.00362 ( +4.0)  mean 0.659 sd 0.143
+S_observer
+  leaf_margin=toothed        temp +0.00012 ( +1.2)  rain +0.00487 ( +6.9)  mean 0.432 sd 0.164
+  leaf_margin=entire         temp -0.00064 ( -5.4)  rain -0.00552 ( -6.4)  mean 0.440 sd 0.165
+  leaf_margin=lobed          temp +0.00052 (+10.7)  rain +0.00066 ( +2.0)  mean 0.128 sd 0.095
+  size:leaf_length           temp +0.00108 ( +8.0)  rain +0.01120 (+10.8)  mean -1.236 sd 0.147
+  size:leaf_width            temp +0.00091 ( +5.6)  rain +0.01545 (+12.6)  mean -1.775 sd 0.176
+  size:height                temp +0.00237 (+18.4)  rain +0.01145 ( +9.2)  mean 0.092 sd 0.166
+  leaf_hair=hairy            temp +0.00092 (+10.4)  rain -0.00367 ( -4.0)  mean 0.521 sd 0.152
+  stem_hair=hairy            temp +0.00129 (+11.7)  rain +0.00181 ( +1.9)  mean 0.535 sd 0.163
+  flower_colour=white        temp +0.00071 ( +9.6)  rain +0.00394 ( +7.0)  mean 0.319 sd 0.170
+  flower_colour=pink         temp +0.00006 ( +1.1)  rain -0.00035 ( -0.7)  mean 0.091 sd 0.100
+  flower_colour=purple       temp -0.00010 ( -2.6)  rain +0.00350 ( +9.4)  mean 0.111 sd 0.104
+  flower_colour=blue         temp +0.00008 ( +5.0)  rain -0.00022 ( -1.7)  mean 0.026 sd 0.058
+  flower_colour=red          temp -0.00034 ( -7.2)  rain -0.00274 ( -6.4)  mean 0.045 sd 0.066
+  flower_colour=yellow       temp -0.00020 ( -2.4)  rain -0.00314 ( -3.9)  mean 0.255 sd 0.156
+  size:flower_diameter       temp +0.00005 ( +0.7)  rain -0.00042 ( -0.6)  mean -2.040 sd 0.138
+  size:petal_length          temp -0.00029 ( -5.6)  rain -0.00005 ( -0.1)  mean -2.239 sd 0.134
+  spines=present             temp +0.00129 (+11.1)  rain -0.00143 ( -2.0)  mean 0.489 sd 0.128
+  habit=tree                 temp +0.00045 ( +6.6)  rain +0.00253 ( +4.4)  mean 0.130 sd 0.124
+  habit=herb                 temp -0.00111 (-12.2)  rain +0.00353 ( +4.1)  mean 0.628 sd 0.143
+S_dry
+  leaf_margin=toothed        temp -0.00021 ( -1.5)  rain +0.00261 ( +1.8)  mean 0.424 sd 0.171
+  leaf_margin=entire         temp -0.00085 ( -8.1)  rain -0.00427 ( -3.2)  mean 0.466 sd 0.173
+  leaf_margin=lobed          temp +0.00106 (+14.6)  rain +0.00166 ( +2.0)  mean 0.110 sd 0.093
+  size:leaf_length           temp +0.00032 ( +2.7)  rain +0.01801 (+13.4)  mean -1.301 sd 0.154
+  size:leaf_width            temp -0.00016 ( -0.9)  rain +0.01968 (+10.1)  mean -1.875 sd 0.182
+  size:height                temp +0.00244 (+17.9)  rain +0.01721 ( +8.8)  mean -0.027 sd 0.160
+  leaf_hair=hairy            temp +0.00038 ( +3.1)  rain -0.00053 ( -0.4)  mean 0.565 sd 0.161
+  stem_hair=hairy            temp +0.00106 ( +8.9)  rain +0.00451 ( +3.8)  mean 0.567 sd 0.173
+  flower_colour=white        temp +0.00078 ( +6.1)  rain -0.00039 ( -0.3)  mean 0.285 sd 0.185
+  flower_colour=pink         temp +0.00062 (+10.4)  rain -0.00087 ( -1.2)  mean 0.103 sd 0.118
+  flower_colour=purple       temp +0.00007 ( +1.4)  rain +0.00552 ( +7.6)  mean 0.126 sd 0.122
+  flower_colour=blue         temp +0.00002 ( +0.7)  rain -0.00021 ( -0.7)  mean 0.037 sd 0.075
+  flower_colour=red          temp -0.00062 (-10.3)  rain -0.00559 ( -6.3)  mean 0.053 sd 0.080
+  flower_colour=yellow       temp -0.00030 ( -3.8)  rain +0.00001 ( +0.0)  mean 0.275 sd 0.177
+  size:flower_diameter       temp -0.00030 ( -4.6)  rain +0.00169 ( +1.6)  mean -2.016 sd 0.147
+  size:petal_length          temp -0.00067 (-11.6)  rain -0.00048 ( -0.7)  mean -2.219 sd 0.144
+  spines=present             temp +0.00122 ( +9.3)  rain -0.00545 ( -3.2)  mean 0.537 sd 0.138
+  habit=tree                 temp +0.00037 ( +7.9)  rain +0.00283 ( +3.7)  mean 0.074 sd 0.107
+  habit=herb                 temp -0.00186 (-15.0)  rain +0.00925 ( +5.4)  mean 0.668 sd 0.154
+S_flower
+  leaf_margin=toothed        temp -0.00043 ( -5.0)  rain +0.00151 ( +1.9)  mean 0.430 sd 0.144
+  leaf_margin=entire         temp -0.00012 ( -1.3)  rain -0.00343 ( -4.6)  mean 0.454 sd 0.146
+  leaf_margin=lobed          temp +0.00055 ( +9.3)  rain +0.00193 ( +4.2)  mean 0.116 sd 0.078
+  size:leaf_length           temp -0.00047 ( -5.3)  rain +0.01129 (+14.6)  mean -1.290 sd 0.123
+  size:leaf_width            temp -0.00127 ( -9.5)  rain +0.01694 (+16.2)  mean -1.824 sd 0.153
+  size:height                temp +0.00140 (+14.6)  rain +0.00795 ( +7.5)  mean -0.149 sd 0.123
+  leaf_hair=hairy            temp +0.00042 ( +4.9)  rain -0.01065 (-11.1)  mean 0.552 sd 0.140
+  stem_hair=hairy            temp +0.00103 (+14.1)  rain -0.00088 ( -1.1)  mean 0.593 sd 0.149
+  flower_colour=white        temp +0.00083 (+11.5)  rain +0.00177 ( +3.1)  mean 0.282 sd 0.157
+  flower_colour=pink         temp +0.00038 ( +6.6)  rain -0.00047 ( -0.9)  mean 0.134 sd 0.120
+  flower_colour=purple       temp -0.00039 ( -9.1)  rain +0.00428 ( +8.9)  mean 0.171 sd 0.119
+  flower_colour=blue         temp +0.00005 ( +1.7)  rain -0.00192 ( -7.6)  mean 0.060 sd 0.079
+  flower_colour=red          temp -0.00029 ( -9.0)  rain -0.00139 ( -4.2)  mean 0.049 sd 0.066
+  flower_colour=yellow       temp -0.00043 (-10.4)  rain -0.00115 ( -2.2)  mean 0.249 sd 0.118
+  size:flower_diameter       temp -0.00087 (-14.2)  rain +0.00325 ( +5.3)  mean -1.958 sd 0.120
+  size:petal_length          temp -0.00103 (-19.4)  rain +0.00178 ( +3.5)  mean -2.165 sd 0.117
+  spines=present             temp +0.00123 (+11.4)  rain -0.00454 ( -3.9)  mean 0.538 sd 0.116
+  habit=tree                 temp +0.00001 ( +1.4)  rain +0.00111 (+10.9)  mean 0.017 sd 0.049
+  habit=herb                 temp -0.00109 (-15.5)  rain +0.00499 ( +6.2)  mean 0.812 sd 0.128
+S_NAm
+  leaf_margin=toothed        temp +0.00044 ( +3.9)  rain +0.00480 ( +5.0)  mean 0.431 sd 0.168
+  leaf_margin=entire         temp -0.00091 ( -6.3)  rain -0.00644 ( -5.7)  mean 0.439 sd 0.168
+  leaf_margin=lobed          temp +0.00047 ( +6.3)  rain +0.00165 ( +3.3)  mean 0.131 sd 0.098
+  size:leaf_length           temp +0.00011 ( +0.8)  rain +0.01671 (+13.0)  mean -1.221 sd 0.145
+  size:leaf_width            temp -0.00024 ( -1.1)  rain +0.02255 (+13.6)  mean -1.741 sd 0.175
+  size:height                temp +0.00208 (+16.3)  rain +0.01280 ( +8.7)  mean 0.098 sd 0.163
+  leaf_hair=hairy            temp +0.00135 (+11.1)  rain -0.00868 ( -8.2)  mean 0.505 sd 0.157
+  stem_hair=hairy            temp +0.00226 (+13.7)  rain -0.00224 ( -1.7)  mean 0.523 sd 0.167
+  flower_colour=white        temp +0.00075 ( +7.0)  rain +0.00305 ( +2.9)  mean 0.333 sd 0.186
+  flower_colour=pink         temp +0.00023 ( +4.1)  rain -0.00232 ( -5.8)  mean 0.103 sd 0.114
+  flower_colour=purple       temp -0.00013 ( -3.4)  rain +0.00442 ( +8.4)  mean 0.120 sd 0.115
+  flower_colour=blue         temp +0.00007 ( +3.0)  rain -0.00043 ( -2.2)  mean 0.027 sd 0.062
+  flower_colour=red          temp -0.00016 ( -3.6)  rain -0.00328 ( -6.3)  mean 0.047 sd 0.072
+  flower_colour=yellow       temp -0.00001 ( -0.0)  rain -0.00218 ( -2.6)  mean 0.234 sd 0.159
+  size:flower_diameter       temp -0.00007 ( -1.0)  rain +0.00234 ( +3.4)  mean -2.015 sd 0.144
+  size:petal_length          temp -0.00060 (-10.0)  rain +0.00138 ( +2.8)  mean -2.203 sd 0.140
+  spines=present             temp +0.00240 (+13.5)  rain -0.00781 ( -4.9)  mean 0.488 sd 0.132
+  habit=tree                 temp +0.00041 ( +7.2)  rain +0.00231 ( +6.2)  mean 0.117 sd 0.118
+  habit=herb                 temp -0.00169 (-17.7)  rain +0.00615 ( +5.8)  mean 0.641 sd 0.152
+S_Eur
+  leaf_margin=toothed        temp -0.00074 ( -3.2)  rain -0.01078 ( -4.3)  mean 0.459 sd 0.165
+  leaf_margin=entire         temp -0.00067 ( -4.5)  rain +0.00287 ( +1.6)  mean 0.417 sd 0.162
+  leaf_margin=lobed          temp +0.00142 (+10.7)  rain +0.00791 ( +6.4)  mean 0.125 sd 0.092
+  size:leaf_length           temp -0.00022 ( -1.1)  rain -0.00051 ( -0.2)  mean -1.239 sd 0.138
+  size:leaf_width            temp -0.00132 ( -5.0)  rain +0.00308 ( +1.1)  mean -1.769 sd 0.170
+  size:height                temp +0.00154 ( +8.2)  rain -0.00286 ( -1.4)  mean -0.076 sd 0.145
+  leaf_hair=hairy            temp +0.00067 ( +4.3)  rain -0.01177 ( -8.5)  mean 0.566 sd 0.151
+  stem_hair=hairy            temp +0.00277 (+17.8)  rain +0.00428 ( +2.9)  mean 0.565 sd 0.162
+  flower_colour=white        temp +0.00056 ( +6.1)  rain +0.00159 ( +0.9)  mean 0.288 sd 0.178
+  flower_colour=pink         temp +0.00116 (+10.3)  rain +0.00598 ( +6.1)  mean 0.105 sd 0.114
+  flower_colour=purple       temp -0.00022 ( -2.0)  rain +0.00782 ( +9.5)  mean 0.147 sd 0.126
+  flower_colour=blue         temp +0.00007 ( +2.5)  rain +0.00005 ( +0.2)  mean 0.049 sd 0.079
+  flower_colour=red          temp -0.00035 ( -6.1)  rain -0.00071 ( -1.1)  mean 0.037 sd 0.059
+  flower_colour=yellow       temp -0.00034 ( -3.6)  rain -0.00105 ( -1.1)  mean 0.255 sd 0.166
+  size:flower_diameter       temp -0.00007 ( -0.9)  rain +0.00053 ( +0.4)  mean -2.019 sd 0.138
+  size:petal_length          temp -0.00031 ( -2.8)  rain -0.00026 ( -0.2)  mean -2.223 sd 0.135
+  spines=present             temp +0.00275 (+10.1)  rain +0.00694 ( +2.3)  mean 0.508 sd 0.129
+  habit=tree                 temp +0.00039 ( +7.1)  rain +0.00120 ( +1.8)  mean 0.059 sd 0.092
+  habit=herb                 temp -0.00223 (-13.8)  rain -0.00465 ( -3.0)  mean 0.799 sd 0.124
+S_rest
+  leaf_margin=toothed        temp -0.00031 ( -2.7)  rain -0.00194 ( -1.5)  mean 0.409 sd 0.184
+  leaf_margin=entire         temp -0.00025 ( -1.9)  rain +0.00706 ( +4.8)  mean 0.493 sd 0.188
+  leaf_margin=lobed          temp +0.00056 ( +7.6)  rain -0.00512 ( -8.3)  mean 0.097 sd 0.093
+  size:leaf_length           temp +0.00080 ( +4.6)  rain +0.01316 (+10.1)  mean -1.236 sd 0.170
+  size:leaf_width            temp +0.00068 ( +3.9)  rain +0.01523 (+11.3)  mean -1.814 sd 0.192
+  size:height                temp +0.00187 (+10.9)  rain +0.01324 ( +8.4)  mean 0.117 sd 0.189
+  leaf_hair=hairy            temp +0.00038 ( +3.2)  rain -0.00839 ( -7.5)  mean 0.515 sd 0.170
+  stem_hair=hairy            temp +0.00090 ( +8.6)  rain -0.00176 ( -1.7)  mean 0.569 sd 0.182
+  flower_colour=white        temp +0.00082 (+10.8)  rain +0.00555 ( +8.0)  mean 0.299 sd 0.189
+  flower_colour=pink         temp +0.00002 ( +0.4)  rain -0.00212 ( -3.8)  mean 0.086 sd 0.110
+  flower_colour=purple       temp -0.00040 ( -8.5)  rain +0.00317 ( +8.4)  mean 0.102 sd 0.111
+  flower_colour=blue         temp +0.00010 ( +4.7)  rain +0.00002 ( +0.1)  mean 0.032 sd 0.072
+  flower_colour=red          temp -0.00027 ( -5.8)  rain +0.00078 ( +1.1)  mean 0.062 sd 0.092
+  flower_colour=yellow       temp +0.00034 ( +3.8)  rain -0.00609 ( -7.4)  mean 0.273 sd 0.177
+  size:flower_diameter       temp -0.00065 ( -8.8)  rain -0.00889 ( -8.2)  mean -2.030 sd 0.165
+  size:petal_length          temp -0.00079 (-12.3)  rain -0.00107 ( -1.5)  mean -2.251 sd 0.161
+  spines=present             temp +0.00151 ( +8.9)  rain +0.00312 ( +2.1)  mean 0.538 sd 0.152
+  habit=tree                 temp +0.00049 ( +6.9)  rain +0.00491 ( +5.9)  mean 0.132 sd 0.148
+  habit=herb                 temp -0.00070 ( -6.7)  rain +0.00959 ( +7.2)  mean 0.518 sd 0.173
+T
+  leaf_margin=toothed        temp +0.00031 ( +1.4)  rain +0.00297 ( +4.9)  mean 0.431 sd 0.168
+  leaf_margin=entire         temp -0.00086 ( -3.3)  rain -0.00242 ( -4.4)  mean 0.447 sd 0.168
+  leaf_margin=lobed          temp +0.00055 ( +5.3)  rain -0.00055 ( -2.5)  mean 0.122 sd 0.094
+  size:leaf_length           temp +0.00041 ( +2.0)  rain +0.00833 (+12.8)  mean -1.235 sd 0.146
+  size:leaf_width            temp +0.00070 ( +3.5)  rain +0.00813 (+17.6)  mean -1.768 sd 0.173
+  size:height                temp +0.00111 ( +4.6)  rain +0.00981 (+16.4)  mean 0.061 sd 0.162
+  leaf_hair=hairy            temp -0.00032 ( -2.1)  rain -0.00261 ( -3.3)  mean 0.521 sd 0.155
+  stem_hair=hairy            temp +0.00031 ( +1.4)  rain -0.00176 ( -1.6)  mean 0.546 sd 0.166
+  flower_colour=white        temp +0.00017 ( +1.2)  rain -0.00050 ( -1.8)  mean 0.314 sd 0.179
+  flower_colour=pink         temp +0.00008 ( +0.9)  rain -0.00001 ( -0.0)  mean 0.102 sd 0.111
+  flower_colour=purple       temp -0.00037 ( -3.9)  rain -0.00035 ( -1.8)  mean 0.122 sd 0.113
+  flower_colour=blue         temp -0.00007 ( -1.6)  rain -0.00000 ( -0.0)  mean 0.033 sd 0.067
+  flower_colour=red          temp -0.00010 ( -1.6)  rain +0.00115 ( +6.3)  mean 0.049 sd 0.074
+  flower_colour=yellow       temp -0.00027 ( -1.9)  rain -0.00140 ( -4.9)  mean 0.248 sd 0.160
+  size:flower_diameter       temp -0.00018 ( -1.1)  rain +0.00066 ( +2.5)  mean -2.015 sd 0.144
+  size:petal_length          temp -0.00040 ( -1.9)  rain +0.00048 ( +1.5)  mean -2.217 sd 0.141
+  spines=present             temp +0.00017 ( +0.9)  rain +0.00110 ( +2.7)  mean 0.502 sd 0.133
+  habit=tree                 temp +0.00035 ( +2.0)  rain +0.00135 ( +5.3)  mean 0.108 sd 0.118
+  habit=herb                 temp -0.00035 ( -2.7)  rain +0.00468 (+11.1)  mean 0.639 sd 0.150
+T_nocov
+  leaf_margin=toothed        temp +0.00028 ( +1.3)  rain +0.00231 ( +3.7)  mean 0.431 sd 0.168
+  leaf_margin=entire         temp -0.00098 ( -3.6)  rain -0.00226 ( -4.1)  mean 0.447 sd 0.168
+  leaf_margin=lobed          temp +0.00070 ( +5.6)  rain -0.00005 ( -0.2)  mean 0.122 sd 0.094
+  size:leaf_length           temp +0.00036 ( +1.7)  rain +0.00816 (+12.1)  mean -1.235 sd 0.146
+  size:leaf_width            temp +0.00083 ( +4.0)  rain +0.00841 (+16.4)  mean -1.768 sd 0.173
+  size:height                temp +0.00101 ( +4.1)  rain +0.00882 (+14.9)  mean 0.061 sd 0.162
+  leaf_hair=hairy            temp -0.00017 ( -1.1)  rain -0.00322 ( -3.7)  mean 0.521 sd 0.155
+  stem_hair=hairy            temp +0.00027 ( +1.2)  rain -0.00162 ( -1.3)  mean 0.546 sd 0.166
+  flower_colour=white        temp +0.00027 ( +1.8)  rain +0.00007 ( +0.3)  mean 0.314 sd 0.179
+  flower_colour=pink         temp +0.00003 ( +0.3)  rain +0.00047 ( +2.3)  mean 0.102 sd 0.111
+  flower_colour=purple       temp -0.00049 ( -4.3)  rain -0.00005 ( -0.2)  mean 0.122 sd 0.113
+  flower_colour=blue         temp -0.00015 ( -2.2)  rain +0.00052 ( +5.3)  mean 0.033 sd 0.067
+  flower_colour=red          temp -0.00015 ( -2.3)  rain +0.00096 ( +5.0)  mean 0.049 sd 0.074
+  flower_colour=yellow       temp -0.00021 ( -1.5)  rain -0.00127 ( -4.1)  mean 0.248 sd 0.160
+  size:flower_diameter       temp -0.00051 ( -2.6)  rain +0.00202 ( +6.3)  mean -2.015 sd 0.144
+  size:petal_length          temp -0.00063 ( -2.7)  rain +0.00168 ( +4.6)  mean -2.217 sd 0.141
+  spines=present             temp +0.00004 ( +0.2)  rain +0.00158 ( +3.2)  mean 0.502 sd 0.133
+  habit=tree                 temp +0.00016 ( +0.9)  rain +0.00085 ( +3.4)  mean 0.108 sd 0.118
+  habit=herb                 temp -0.00024 ( -1.8)  rain +0.00584 (+12.9)  mean 0.639 sd 0.150
+T_pos0
+  leaf_margin=toothed        temp +0.00010 ( +0.5)  rain +0.00281 ( +4.4)  mean 0.429 sd 0.156
+  leaf_margin=entire         temp -0.00077 ( -3.1)  rain -0.00223 ( -3.8)  mean 0.439 sd 0.156
+  leaf_margin=lobed          temp +0.00067 ( +5.9)  rain -0.00058 ( -2.3)  mean 0.132 sd 0.091
+  size:leaf_length           temp +0.00035 ( +1.6)  rain +0.00793 (+10.1)  mean -1.224 sd 0.137
+  size:leaf_width            temp +0.00061 ( +2.9)  rain +0.00774 (+13.0)  mean -1.735 sd 0.163
+  size:height                temp +0.00119 ( +4.7)  rain +0.00935 (+14.2)  mean 0.062 sd 0.153
+  leaf_hair=hairy            temp -0.00014 ( -0.9)  rain -0.00290 ( -3.6)  mean 0.518 sd 0.144
+  stem_hair=hairy            temp +0.00054 ( +2.4)  rain -0.00201 ( -1.9)  mean 0.544 sd 0.154
+  flower_colour=white        temp +0.00015 ( +0.9)  rain -0.00019 ( -0.6)  mean 0.320 sd 0.170
+  flower_colour=pink         temp +0.00017 ( +1.7)  rain -0.00022 ( -0.9)  mean 0.104 sd 0.107
+  flower_colour=purple       temp -0.00022 ( -2.2)  rain -0.00020 ( -1.0)  mean 0.124 sd 0.107
+  flower_colour=blue         temp -0.00006 ( -1.3)  rain -0.00004 ( -0.5)  mean 0.034 sd 0.062
+  flower_colour=red          temp -0.00009 ( -1.4)  rain +0.00104 ( +5.9)  mean 0.049 sd 0.070
+  flower_colour=yellow       temp -0.00025 ( -1.5)  rain -0.00142 ( -4.8)  mean 0.243 sd 0.149
+  size:flower_diameter       temp -0.00010 ( -0.5)  rain +0.00093 ( +2.9)  mean -2.006 sd 0.135
+  size:petal_length          temp -0.00035 ( -1.6)  rain +0.00074 ( +2.4)  mean -2.208 sd 0.132
+  spines=present             temp +0.00011 ( +0.6)  rain +0.00086 ( +2.2)  mean 0.497 sd 0.123
+  habit=tree                 temp +0.00049 ( +2.4)  rain +0.00154 ( +5.4)  mean 0.106 sd 0.112
+  habit=herb                 temp -0.00055 ( -4.1)  rain +0.00423 (+10.0)  mean 0.648 sd 0.141
+T_observer
+  leaf_margin=toothed        temp +0.00042 ( +1.3)  rain +0.00427 ( +6.0)  mean 0.433 sd 0.162
+  leaf_margin=entire         temp -0.00085 ( -2.6)  rain -0.00323 ( -5.4)  mean 0.446 sd 0.162
+  leaf_margin=lobed          temp +0.00043 ( +3.6)  rain -0.00104 ( -3.5)  mean 0.122 sd 0.090
+  size:leaf_length           temp +0.00040 ( +1.4)  rain +0.00781 ( +8.1)  mean -1.239 sd 0.140
+  size:leaf_width            temp +0.00087 ( +3.0)  rain +0.00753 ( +8.7)  mean -1.779 sd 0.167
+  size:height                temp +0.00110 ( +3.0)  rain +0.00932 (+12.7)  mean 0.067 sd 0.156
+  leaf_hair=hairy            temp -0.00021 ( -0.8)  rain -0.00358 ( -4.4)  mean 0.526 sd 0.149
+  stem_hair=hairy            temp +0.00002 ( +0.1)  rain -0.00233 ( -1.8)  mean 0.544 sd 0.160
+  flower_colour=white        temp +0.00019 ( +0.9)  rain -0.00002 ( -0.0)  mean 0.315 sd 0.166
+  flower_colour=pink         temp +0.00005 ( +0.5)  rain -0.00029 ( -0.8)  mean 0.097 sd 0.101
+  flower_colour=purple       temp -0.00046 ( -3.5)  rain -0.00005 ( -0.2)  mean 0.116 sd 0.104
+  flower_colour=blue         temp +0.00002 ( +0.2)  rain -0.00004 ( -0.3)  mean 0.030 sd 0.060
+  flower_colour=red          temp -0.00018 ( -2.1)  rain +0.00062 ( +2.6)  mean 0.047 sd 0.067
+  flower_colour=yellow       temp -0.00038 ( -1.8)  rain -0.00153 ( -3.8)  mean 0.254 sd 0.152
+  size:flower_diameter       temp -0.00050 ( -2.2)  rain +0.00030 ( +0.6)  mean -2.028 sd 0.137
+  size:petal_length          temp -0.00051 ( -1.8)  rain -0.00003 ( -0.0)  mean -2.230 sd 0.133
+  spines=present             temp +0.00029 ( +1.2)  rain +0.00161 ( +3.6)  mean 0.501 sd 0.126
+  habit=tree                 temp +0.00015 ( +0.6)  rain +0.00132 ( +3.1)  mean 0.114 sd 0.115
+  habit=herb                 temp -0.00021 ( -1.1)  rain +0.00563 (+10.0)  mean 0.628 sd 0.143
+T_cold
+  leaf_margin=toothed        temp +0.00018 ( +0.7)  rain -0.00209 ( -1.1)  mean 0.469 sd 0.164
+  leaf_margin=entire         temp -0.00095 ( -3.5)  rain -0.00016 ( -0.1)  mean 0.429 sd 0.162
+  leaf_margin=lobed          temp +0.00076 ( +6.0)  rain +0.00226 ( +2.4)  mean 0.102 sd 0.081
+  size:leaf_length           temp +0.00175 ( +5.6)  rain +0.01477 ( +6.1)  mean -1.265 sd 0.134
+  size:leaf_width            temp +0.00237 ( +6.6)  rain +0.01266 ( +5.2)  mean -1.784 sd 0.171
+  size:height                temp +0.00182 ( +4.2)  rain +0.01018 ( +4.2)  mean -0.052 sd 0.152
+  leaf_hair=hairy            temp +0.00042 ( +1.1)  rain -0.01080 ( -4.4)  mean 0.532 sd 0.152
+  stem_hair=hairy            temp +0.00094 ( +2.4)  rain -0.01673 ( -7.7)  mean 0.542 sd 0.163
+  flower_colour=white        temp -0.00025 ( -0.8)  rain +0.00442 ( +3.2)  mean 0.307 sd 0.177
+  flower_colour=pink         temp +0.00005 ( +0.3)  rain +0.00094 ( +0.8)  mean 0.093 sd 0.103
+  flower_colour=purple       temp +0.00041 ( +2.2)  rain +0.00272 ( +2.4)  mean 0.131 sd 0.118
+  flower_colour=blue         temp +0.00000 ( +0.0)  rain +0.00097 ( +1.2)  mean 0.036 sd 0.072
+  flower_colour=red          temp -0.00004 ( -0.3)  rain -0.00154 ( -1.9)  mean 0.048 sd 0.070
+  flower_colour=yellow       temp -0.00003 ( -0.1)  rain -0.00512 ( -3.9)  mean 0.256 sd 0.161
+  size:flower_diameter       temp +0.00033 ( +1.5)  rain +0.00206 ( +1.2)  mean -2.029 sd 0.133
+  size:petal_length          temp +0.00035 ( +1.7)  rain +0.00004 ( +0.0)  mean -2.224 sd 0.130
+  spines=present             temp -0.00053 ( -2.0)  rain -0.00231 ( -1.4)  mean 0.482 sd 0.127
+  habit=tree                 temp -0.00027 ( -1.6)  rain +0.00054 ( +0.5)  mean 0.063 sd 0.090
+  habit=herb                 temp +0.00013 ( +0.5)  rain +0.00542 ( +4.7)  mean 0.767 sd 0.130
+T_flower
+  leaf_margin=toothed        temp -0.00004 ( -0.2)  rain +0.00345 ( +6.3)  mean 0.428 sd 0.140
+  leaf_margin=entire         temp -0.00047 ( -2.2)  rain -0.00323 ( -6.9)  mean 0.455 sd 0.142
+  leaf_margin=lobed          temp +0.00052 ( +6.1)  rain -0.00022 ( -0.6)  mean 0.117 sd 0.076
+  size:leaf_length           temp -0.00027 ( -1.2)  rain +0.00901 ( +9.0)  mean -1.299 sd 0.119
+  size:leaf_width            temp -0.00009 ( -0.4)  rain +0.00954 (+11.7)  mean -1.836 sd 0.147
+  size:height                temp +0.00032 ( +1.5)  rain +0.01088 (+14.4)  mean -0.157 sd 0.118
+  leaf_hair=hairy            temp -0.00047 ( -3.0)  rain -0.00212 ( -3.5)  mean 0.552 sd 0.135
+  stem_hair=hairy            temp -0.00019 ( -1.2)  rain -0.00220 ( -2.4)  mean 0.596 sd 0.145
+  flower_colour=white        temp +0.00048 ( +3.4)  rain +0.00060 ( +1.3)  mean 0.279 sd 0.146
+  flower_colour=pink         temp +0.00031 ( +2.7)  rain +0.00101 ( +4.3)  mean 0.139 sd 0.115
+  flower_colour=purple       temp -0.00053 ( -4.5)  rain -0.00081 ( -2.6)  mean 0.172 sd 0.113
+  flower_colour=blue         temp -0.00010 ( -1.2)  rain -0.00017 ( -0.9)  mean 0.061 sd 0.076
+  flower_colour=red          temp -0.00019 ( -3.4)  rain +0.00106 ( +6.4)  mean 0.050 sd 0.064
+  flower_colour=yellow       temp -0.00009 ( -0.9)  rain -0.00169 ( -6.4)  mean 0.247 sd 0.110
+  size:flower_diameter       temp -0.00025 ( -1.0)  rain +0.00389 ( +6.7)  mean -1.951 sd 0.116
+  size:petal_length          temp -0.00067 ( -2.1)  rain +0.00337 ( +6.4)  mean -2.160 sd 0.114
+  spines=present             temp -0.00028 ( -2.0)  rain +0.00123 ( +3.5)  mean 0.536 sd 0.112
+  habit=tree                 temp -0.00001 ( -0.2)  rain +0.00042 ( +5.0)  mean 0.015 sd 0.045
+  habit=herb                 temp -0.00007 ( -0.6)  rain +0.00361 ( +7.4)  mean 0.804 sd 0.126
+T_lead
+  leaf_margin=toothed        temp +0.00020 ( +0.8)  rain -0.00175 ( -3.4)  mean 0.431 sd 0.167
+  leaf_margin=entire         temp -0.00046 ( -1.7)  rain +0.00133 ( +2.0)  mean 0.446 sd 0.168
+  leaf_margin=lobed          temp +0.00026 ( +2.2)  rain +0.00042 ( +1.3)  mean 0.123 sd 0.094
+  size:leaf_length           temp +0.00090 ( +3.2)  rain -0.00104 ( -2.0)  mean -1.235 sd 0.145
+  size:leaf_width            temp +0.00110 ( +3.5)  rain -0.00056 ( -0.7)  mean -1.768 sd 0.173
+  size:height                temp +0.00051 ( +1.6)  rain -0.00106 ( -1.9)  mean 0.062 sd 0.161
+  leaf_hair=hairy            temp -0.00080 ( -3.4)  rain +0.00015 ( +0.3)  mean 0.521 sd 0.154
+  stem_hair=hairy            temp -0.00070 ( -2.5)  rain +0.00055 ( +1.0)  mean 0.545 sd 0.165
+  flower_colour=white        temp +0.00037 ( +1.9)  rain +0.00044 ( +1.0)  mean 0.314 sd 0.179
+  flower_colour=pink         temp +0.00002 ( +0.2)  rain +0.00043 ( +1.4)  mean 0.103 sd 0.111
+  flower_colour=purple       temp -0.00010 ( -1.1)  rain -0.00083 ( -3.8)  mean 0.122 sd 0.113
+  flower_colour=blue         temp +0.00007 ( +1.4)  rain +0.00007 ( +0.7)  mean 0.033 sd 0.067
+  flower_colour=red          temp +0.00009 ( +1.4)  rain +0.00030 ( +1.2)  mean 0.049 sd 0.073
+  flower_colour=yellow       temp -0.00039 ( -1.7)  rain -0.00053 ( -1.5)  mean 0.248 sd 0.160
+  size:flower_diameter       temp +0.00034 ( +1.9)  rain -0.00112 ( -3.1)  mean -2.014 sd 0.143
+  size:petal_length          temp +0.00003 ( +0.1)  rain -0.00077 ( -2.2)  mean -2.216 sd 0.140
+  spines=present             temp -0.00028 ( -1.2)  rain -0.00138 ( -2.2)  mean 0.502 sd 0.132
+  habit=tree                 temp +0.00023 ( +0.9)  rain +0.00013 ( +0.5)  mean 0.108 sd 0.118
+  habit=herb                 temp -0.00030 ( -1.3)  rain -0.00060 ( -1.4)  mean 0.638 sd 0.149
+T_shuffle
+  leaf_margin=toothed        temp -0.00004 ( -0.4)  rain +0.00031 ( +0.6)  mean 0.431 sd 0.168
+  leaf_margin=entire         temp +0.00006 ( +0.5)  rain -0.00022 ( -0.4)  mean 0.447 sd 0.168
+  leaf_margin=lobed          temp -0.00002 ( -0.3)  rain -0.00010 ( -0.4)  mean 0.122 sd 0.094
+  size:leaf_length           temp +0.00006 ( +0.4)  rain +0.00057 ( +0.9)  mean -1.235 sd 0.146
+  size:leaf_width            temp +0.00008 ( +0.5)  rain +0.00101 ( +1.5)  mean -1.768 sd 0.173
+  size:height                temp +0.00005 ( +0.3)  rain +0.00065 ( +0.7)  mean 0.061 sd 0.162
+  leaf_hair=hairy            temp +0.00002 ( +0.2)  rain +0.00030 ( +0.7)  mean 0.521 sd 0.155
+  stem_hair=hairy            temp +0.00014 ( +1.3)  rain -0.00007 ( -0.1)  mean 0.546 sd 0.166
+  flower_colour=white        temp -0.00006 ( -0.7)  rain +0.00073 ( +2.2)  mean 0.314 sd 0.179
+  flower_colour=pink         temp -0.00002 ( -0.5)  rain -0.00070 ( -3.7)  mean 0.102 sd 0.111
+  flower_colour=purple       temp -0.00004 ( -0.7)  rain -0.00007 ( -0.3)  mean 0.122 sd 0.113
+  flower_colour=blue         temp +0.00001 ( +0.3)  rain +0.00004 ( +0.3)  mean 0.033 sd 0.067
+  flower_colour=red          temp +0.00003 ( +0.7)  rain +0.00003 ( +0.2)  mean 0.049 sd 0.074
+  flower_colour=yellow       temp +0.00005 ( +0.7)  rain +0.00023 ( +0.6)  mean 0.248 sd 0.160
+  size:flower_diameter       temp -0.00001 ( -0.1)  rain -0.00041 ( -1.3)  mean -2.015 sd 0.144
+  size:petal_length          temp -0.00000 ( -0.0)  rain +0.00001 ( +0.0)  mean -2.217 sd 0.141
+  spines=present             temp +0.00002 ( +0.2)  rain +0.00046 ( +1.6)  mean 0.502 sd 0.133
+  habit=tree                 temp +0.00002 ( +0.3)  rain +0.00054 ( +2.4)  mean 0.108 sd 0.118
+  habit=herb                 temp +0.00006 ( +0.8)  rain +0.00063 ( +1.3)  mean 0.639 sd 0.150
+T_NAm
+  leaf_margin=toothed        temp +0.00067 ( +1.7)  rain +0.00318 ( +4.2)  mean 0.429 sd 0.165
+  leaf_margin=entire         temp -0.00110 ( -2.3)  rain -0.00222 ( -3.2)  mean 0.440 sd 0.165
+  leaf_margin=lobed          temp +0.00043 ( +2.9)  rain -0.00096 ( -4.3)  mean 0.131 sd 0.097
+  size:leaf_length           temp +0.00001 ( +0.0)  rain +0.00659 (+10.2)  mean -1.224 sd 0.141
+  size:leaf_width            temp +0.00030 ( +1.2)  rain +0.00705 (+14.1)  mean -1.740 sd 0.171
+  size:height                temp +0.00090 ( +3.2)  rain +0.00792 (+10.8)  mean 0.099 sd 0.160
+  leaf_hair=hairy            temp -0.00044 ( -2.1)  rain -0.00141 ( -1.5)  mean 0.506 sd 0.153
+  stem_hair=hairy            temp +0.00043 ( +1.6)  rain +0.00033 ( +0.3)  mean 0.525 sd 0.164
+  flower_colour=white        temp -0.00023 ( -1.1)  rain -0.00019 ( -0.5)  mean 0.332 sd 0.180
+  flower_colour=pink         temp -0.00006 ( -0.4)  rain +0.00013 ( +0.5)  mean 0.104 sd 0.112
+  flower_colour=purple       temp -0.00048 ( -3.7)  rain -0.00086 ( -3.6)  mean 0.120 sd 0.112
+  flower_colour=blue         temp -0.00009 ( -1.5)  rain -0.00002 ( -0.2)  mean 0.027 sd 0.060
+  flower_colour=red          temp +0.00008 ( +0.9)  rain +0.00162 ( +9.4)  mean 0.047 sd 0.071
+  flower_colour=yellow       temp -0.00009 ( -0.4)  rain -0.00187 ( -4.9)  mean 0.235 sd 0.155
+  size:flower_diameter       temp -0.00017 ( -0.7)  rain +0.00100 ( +3.1)  mean -2.012 sd 0.141
+  size:petal_length          temp -0.00061 ( -1.8)  rain +0.00081 ( +1.9)  mean -2.200 sd 0.137
+  spines=present             temp +0.00057 ( +1.8)  rain +0.00174 ( +3.0)  mean 0.488 sd 0.129
+  habit=tree                 temp +0.00048 ( +1.9)  rain +0.00132 ( +4.6)  mean 0.118 sd 0.116
+  habit=herb                 temp -0.00069 ( -4.5)  rain +0.00440 ( +7.9)  mean 0.636 sd 0.150
+T_Eur
+  leaf_margin=toothed        temp +0.00057 ( +1.6)  rain +0.00309 ( +3.1)  mean 0.458 sd 0.161
+  leaf_margin=entire         temp -0.00137 ( -4.0)  rain -0.00319 ( -3.9)  mean 0.416 sd 0.157
+  leaf_margin=lobed          temp +0.00080 ( +4.4)  rain +0.00009 ( +0.2)  mean 0.126 sd 0.090
+  size:leaf_length           temp +0.00062 ( +1.4)  rain +0.01251 ( +9.6)  mean -1.239 sd 0.133
+  size:leaf_width            temp +0.00062 ( +1.3)  rain +0.01291 ( +9.4)  mean -1.762 sd 0.165
+  size:height                temp +0.00098 ( +2.1)  rain +0.01031 ( +7.7)  mean -0.075 sd 0.141
+  leaf_hair=hairy            temp +0.00024 ( +0.9)  rain -0.00605 ( -5.9)  mean 0.567 sd 0.147
+  stem_hair=hairy            temp +0.00052 ( +1.7)  rain -0.00938 (-10.0)  mean 0.568 sd 0.157
+  flower_colour=white        temp +0.00069 ( +2.3)  rain +0.00019 ( +0.2)  mean 0.288 sd 0.171
+  flower_colour=pink         temp +0.00017 ( +1.0)  rain -0.00019 ( -0.3)  mean 0.106 sd 0.110
+  flower_colour=purple       temp -0.00037 ( -2.3)  rain +0.00129 ( +2.2)  mean 0.148 sd 0.122
+  flower_colour=blue         temp -0.00021 ( -2.4)  rain -0.00020 ( -0.7)  mean 0.049 sd 0.077
+  flower_colour=red          temp -0.00025 ( -2.5)  rain +0.00099 ( +2.6)  mean 0.037 sd 0.057
+  flower_colour=yellow       temp -0.00035 ( -1.2)  rain -0.00198 ( -2.1)  mean 0.255 sd 0.160
+  size:flower_diameter       temp -0.00026 ( -0.9)  rain +0.00226 ( +2.4)  mean -2.015 sd 0.134
+  size:petal_length          temp -0.00052 ( -1.7)  rain +0.00264 ( +2.9)  mean -2.220 sd 0.131
+  spines=present             temp +0.00024 ( +0.8)  rain +0.00210 ( +1.9)  mean 0.506 sd 0.125
+  habit=tree                 temp -0.00021 ( -0.8)  rain -0.00057 ( -1.1)  mean 0.060 sd 0.090
+  habit=herb                 temp +0.00055 ( +2.2)  rain +0.00612 ( +7.7)  mean 0.797 sd 0.122
+T_rest
+  leaf_margin=toothed        temp -0.00024 ( -0.6)  rain +0.00202 ( +1.8)  mean 0.406 sd 0.181
+  leaf_margin=entire         temp -0.00003 ( -0.1)  rain -0.00225 ( -1.5)  mean 0.496 sd 0.184
+  leaf_margin=lobed          temp +0.00027 ( +1.2)  rain +0.00024 ( +0.4)  mean 0.097 sd 0.092
+  size:leaf_length           temp +0.00127 ( +3.2)  rain +0.00959 ( +7.7)  mean -1.259 sd 0.167
+  size:leaf_width            temp +0.00195 ( +4.9)  rain +0.00725 ( +5.7)  mean -1.843 sd 0.186
+  size:height                temp +0.00185 ( +3.0)  rain +0.01274 ( +8.2)  mean 0.104 sd 0.184
+  leaf_hair=hairy            temp -0.00054 ( -1.3)  rain -0.00500 ( -5.3)  mean 0.509 sd 0.167
+  stem_hair=hairy            temp -0.00064 ( -1.4)  rain -0.00410 ( -3.5)  mean 0.573 sd 0.178
+  flower_colour=white        temp +0.00032 ( +0.9)  rain -0.00195 ( -3.1)  mean 0.296 sd 0.182
+  flower_colour=pink         temp -0.00011 ( -0.6)  rain +0.00053 ( +1.1)  mean 0.094 sd 0.110
+  flower_colour=purple       temp -0.00030 ( -1.5)  rain +0.00031 ( +0.7)  mean 0.099 sd 0.106
+  flower_colour=blue         temp +0.00012 ( +1.0)  rain +0.00053 ( +2.2)  mean 0.031 sd 0.070
+  flower_colour=red          temp -0.00044 ( -3.1)  rain +0.00038 ( +0.8)  mean 0.065 sd 0.092
+  flower_colour=yellow       temp -0.00035 ( -1.3)  rain +0.00079 ( +1.1)  mean 0.273 sd 0.172
+  size:flower_diameter       temp -0.00004 ( -0.1)  rain -0.00123 ( -1.5)  mean -2.024 sd 0.160
+  size:petal_length          temp +0.00045 ( +1.3)  rain -0.00127 ( -1.3)  mean -2.252 sd 0.156
+  spines=present             temp -0.00056 ( -1.5)  rain +0.00157 ( +1.5)  mean 0.531 sd 0.149
+  habit=tree                 temp +0.00046 ( +1.6)  rain +0.00224 ( +2.8)  mean 0.130 sd 0.143
+  habit=herb                 temp +0.00038 ( +1.0)  rain +0.00385 ( +3.9)  mean 0.487 sd 0.171

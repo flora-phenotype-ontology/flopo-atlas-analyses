@@ -1,0 +1,183 @@
+test	trait	outcome	n	genera	b	rel	z	rate
+a base (same species)	height	any use	60905	4177	0.02022	0.08011	10.13	0.2524
+a + specimens	height	any use	60905	4177	0.01094	0.04333	5.668	0.2524
+a + photographs	height	any use	60905	4177	0.01486	0.05885	8.073	0.2524
+a + all attention	height	any use	60905	4177	0.01113	0.04407	6.099	0.2524
+c no photograph	height	any use	18812	1818	0.008612	0.1242	4.303	0.06937
+c at most 5 specimens	height	any use	4671	673	0.00577	0.1549	2.383	0.03725
+c no photograph, + specimens, wiki, year, seq	height	any use	18812	1818	0.004896	0.07058	2.727	0.06937
+a base (same species)	height	medicine	60905	4177	0.01585	0.08257	9.067	0.192
+a + specimens	height	medicine	60905	4177	0.008816	0.04592	5.327	0.192
+a + photographs	height	medicine	60905	4177	0.01152	0.06	7.196	0.192
+a + all attention	height	medicine	60905	4177	0.008959	0.04666	5.626	0.192
+c no photograph	height	medicine	18812	1818	0.005368	0.1387	3.798	0.0387
+c at most 5 specimens	height	medicine	4671	673	0.002846	0.1187	1.358	0.02398
+c no photograph, + specimens, wiki, year, seq	height	medicine	18812	1818	0.003628	0.09375	3.165	0.0387
+b attention, base	height	photographs	60905	4177	0.1606		7.709	4.051
+b attention, + 10 use flags	height	photographs	60905	4177	0.1146		5.446	4.051
+b attention, unused species only	height	photographs	44987	3245	0.1184		5.86	2.875
+b attention, base	height	specimens	60905	4177	0.2218		18.98	7.05
+b attention, + 10 use flags	height	specimens	60905	4177	0.2002		16.78	7.05
+b attention, unused species only	height	specimens	44987	3245	0.2158		18.03	6.174
+b attention, base	height	wikipedia	60905	4177	0.02554		6.644	2.601
+b attention, + 10 use flags	height	wikipedia	60905	4177	0.01576		4.519	2.601
+b attention, unused species only	height	wikipedia	44987	3245	0.012		2.984	2.425
+b attention, base	height	year of description (later = +)	60905	4177	-2.222		-8.252	1891
+b attention, + 10 use flags	height	year of description (later = +)	60905	4177	-1.542		-5.505	1891
+b attention, unused species only	height	year of description (later = +)	44987	3245	-1.883		-6.54	1909
+a base (same species)	fruit_length	any use	36227	3071	0.02306	0.07946	7.47	0.2902
+a + specimens	fruit_length	any use	36227	3071	0.01961	0.06758	6.233	0.2902
+a + photographs	fruit_length	any use	36227	3071	0.01705	0.05877	5.959	0.2902
+a + all attention	fruit_length	any use	36227	3071	0.01521	0.05241	5.188	0.2902
+c no photograph	fruit_length	any use	10390	1256	0.007272	0.08248	2.408	0.08816
+c at most 5 specimens	fruit_length	any use	1770	360	0.0009263	0.01782	0.2099	0.05198
+c no photograph, + specimens, wiki, year, seq	fruit_length	any use	10390	1256	0.006409	0.0727	2.114	0.08816
+a base (same species)	fruit_length	medicine	36227	3071	0.02098	0.0907	7.482	0.2313
+a + specimens	fruit_length	medicine	36227	3071	0.01828	0.07901	6.712	0.2313
+a + photographs	fruit_length	medicine	36227	3071	0.01605	0.0694	6.122	0.2313
+a + all attention	fruit_length	medicine	36227	3071	0.01444	0.06242	5.5	0.2313
+c no photograph	fruit_length	medicine	10390	1256	0.001985	0.03472	0.8545	0.05717
+c at most 5 specimens	fruit_length	medicine	1770	360	-0.0006976	-0.01625	-0.1661	0.04294
+c no photograph, + specimens, wiki, year, seq	fruit_length	medicine	10390	1256	0.001174	0.02053	0.5528	0.05717
+b attention, base	fruit_length	photographs	36228	3071	0.1645		5.529	4.239
+b attention, + 10 use flags	fruit_length	photographs	36228	3071	0.09956		3.285	4.239
+b attention, unused species only	fruit_length	photographs	25249	2270	0.1275		3.564	2.948
+b attention, base	fruit_length	specimens	36228	3071	0.0846		4.465	7.37
+b attention, + 10 use flags	fruit_length	specimens	36228	3071	0.05282		2.819	7.37
+b attention, unused species only	fruit_length	specimens	25249	2270	0.07545		3.354	6.449
+b attention, base	fruit_length	wikipedia	36228	3071	0.0403		4.163	2.606
+b attention, + 10 use flags	fruit_length	wikipedia	36228	3071	0.0241		2.624	2.606
+b attention, unused species only	fruit_length	wikipedia	25249	2270	0.01222		1.132	2.403
+b attention, base	fruit_length	year of description (later = +)	36227	3071	-2.324		-5.291	1886
+b attention, + 10 use flags	fruit_length	year of description (later = +)	36227	3071	-1.473		-3.331	1886
+b attention, unused species only	fruit_length	year of description (later = +)	25249	2270	-1.944		-3.295	1906
+a base (same species)	petal_length	any use	28687	2317	0.02544	0.1066	5.482	0.2385
+a + specimens	petal_length	any use	28687	2317	0.02038	0.08543	5.072	0.2385
+a + photographs	petal_length	any use	28687	2317	0.01705	0.07147	4.373	0.2385
+a + all attention	petal_length	any use	28687	2317	0.01603	0.06721	4.148	0.2385
+c no photograph	petal_length	any use	9054	1059	0.007799	0.1293	2.483	0.0603
+c at most 5 specimens	petal_length	any use	2120	378	0.004504	0.1646	1.197	0.02736
+c no photograph, + specimens, wiki, year, seq	petal_length	any use	9054	1059	0.006602	0.1095	2.209	0.0603
+a base (same species)	petal_length	medicine	28687	2317	0.01629	0.0867	5.27	0.1879
+a + specimens	petal_length	medicine	28687	2317	0.01213	0.06457	4.719	0.1879
+a + photographs	petal_length	medicine	28687	2317	0.009244	0.0492	3.812	0.1879
+a + all attention	petal_length	medicine	28687	2317	0.008447	0.04496	3.519	0.1879
+c no photograph	petal_length	medicine	9054	1059	0.001514	0.04081	0.6096	0.03711
+c at most 5 specimens	petal_length	medicine	2120	378	0.002813	0.1325	0.7848	0.02123
+c no photograph, + specimens, wiki, year, seq	petal_length	medicine	9054	1059	0.0005892	0.01588	0.2344	0.03711
+b attention, base	petal_length	photographs	28687	2317	0.2417		6.147	3.716
+b attention, + 10 use flags	petal_length	photographs	28687	2317	0.1742		5.235	3.716
+b attention, unused species only	petal_length	photographs	21532	1793	0.1572		4.2	2.63
+b attention, base	petal_length	specimens	28687	2317	0.08955		4.006	6.843
+b attention, + 10 use flags	petal_length	specimens	28687	2317	0.0564		2.787	6.843
+b attention, unused species only	petal_length	specimens	21532	1793	0.05925		2.429	6.003
+b attention, base	petal_length	wikipedia	28687	2317	0.0389		5.242	2.591
+b attention, + 10 use flags	petal_length	wikipedia	28687	2317	0.02375		3.751	2.591
+b attention, unused species only	petal_length	wikipedia	21532	1793	0.01311		1.738	2.431
+b attention, base	petal_length	year of description (later = +)	28687	2317	-2.772		-4.807	1895
+b attention, + 10 use flags	petal_length	year of description (later = +)	28687	2317	-1.9		-3.712	1895
+b attention, unused species only	petal_length	year of description (later = +)	21532	1793	-1.865		-3.258	1913
+a base (same species)	flower_diameter	any use	8586	850	0.04559	0.1547	5.193	0.2947
+a + specimens	flower_diameter	any use	8586	850	0.04109	0.1394	5.073	0.2947
+a + photographs	flower_diameter	any use	8586	850	0.03839	0.1303	4.544	0.2947
+a + all attention	flower_diameter	any use	8586	850	0.03472	0.1178	4.226	0.2947
+c no photograph	flower_diameter	any use	2402	288	0.02497	0.2596	2.049	0.09617
+c at most 5 specimens	flower_diameter	any use	650	128	1.662e-05	0.0002771	0.001893	0.06
+c no photograph, + specimens, wiki, year, seq	flower_diameter	any use	2402	288	0.02334	0.2427	1.906	0.09617
+a base (same species)	flower_diameter	medicine	8586	850	0.02761	0.1219	4.504	0.2264
+a + specimens	flower_diameter	medicine	8586	850	0.02402	0.1061	4.051	0.2264
+a + photographs	flower_diameter	medicine	8586	850	0.02141	0.09455	3.798	0.2264
+a + all attention	flower_diameter	medicine	8586	850	0.01789	0.07903	3.16	0.2264
+c no photograph	flower_diameter	medicine	2402	288	0.0001155	0.002983	0.0208	0.03872
+c at most 5 specimens	flower_diameter	medicine	650	128	-0.002649	-0.09061	-0.3501	0.02923
+c no photograph, + specimens, wiki, year, seq	flower_diameter	medicine	2402	288	-0.001227	-0.03169	-0.218	0.03872
+b attention, base	flower_diameter	photographs	8586	850	0.2176		5.044	4.345
+b attention, + 10 use flags	flower_diameter	photographs	8586	850	0.1036		2.665	4.345
+b attention, unused species only	flower_diameter	photographs	5902	586	0.1058		2.117	2.84
+b attention, base	flower_diameter	specimens	8586	850	0.08781		2.582	7.213
+b attention, + 10 use flags	flower_diameter	specimens	8586	850	0.02732		0.7226	7.213
+b attention, unused species only	flower_diameter	specimens	5902	586	0.03247		0.7044	6.1
+b attention, base	flower_diameter	wikipedia	8586	850	0.08191		6.934	2.751
+b attention, + 10 use flags	flower_diameter	wikipedia	8586	850	0.05479		4.946	2.751
+b attention, unused species only	flower_diameter	wikipedia	5902	586	0.009812		0.8686	2.514
+b attention, base	flower_diameter	year of description (later = +)	8586	850	-3.497		-4.098	1887
+b attention, + 10 use flags	flower_diameter	year of description (later = +)	8586	850	-1.889		-2.299	1887
+b attention, unused species only	flower_diameter	year of description (later = +)	5902	586	-1.377		-1.379	1911
+a base (same species)	leaf_length	any use	69677	4478	0.01058	0.04571	5.123	0.2315
+a + specimens	leaf_length	any use	69677	4478	0.008485	0.03666	4.497	0.2315
+a + photographs	leaf_length	any use	69677	4478	0.009535	0.04119	4.816	0.2315
+a + all attention	leaf_length	any use	69677	4478	0.00817	0.03529	4.283	0.2315
+c no photograph	leaf_length	any use	23866	2111	0.004794	0.07593	3.105	0.06314
+c at most 5 specimens	leaf_length	any use	6111	865	0.003854	0.1085	1.791	0.03551
+c no photograph, + specimens, wiki, year, seq	leaf_length	any use	23866	2111	0.003538	0.05603	2.31	0.06314
+a base (same species)	leaf_length	medicine	69677	4478	0.007472	0.04235	4.876	0.1764
+a + specimens	leaf_length	medicine	69677	4478	0.005957	0.03376	4.18	0.1764
+a + photographs	leaf_length	medicine	69677	4478	0.006621	0.03753	4.666	0.1764
+a + all attention	leaf_length	medicine	69677	4478	0.005669	0.03213	4.074	0.1764
+c no photograph	leaf_length	medicine	23866	2111	0.002187	0.06163	1.729	0.03549
+c at most 5 specimens	leaf_length	medicine	6111	865	0.001902	0.08739	1.277	0.02176
+c no photograph, + specimens, wiki, year, seq	leaf_length	medicine	23866	2111	0.00152	0.04283	1.221	0.03549
+b attention, base	leaf_length	photographs	69679	4478	0.03073		1.813	3.673
+b attention, + 10 use flags	leaf_length	photographs	69679	4478	0.008651		0.5238	3.673
+b attention, unused species only	leaf_length	photographs	53041	3603	0.02423		1.604	2.601
+b attention, base	leaf_length	specimens	69679	4478	0.06127		5.484	6.832
+b attention, + 10 use flags	leaf_length	specimens	69679	4478	0.04995		4.657	6.832
+b attention, unused species only	leaf_length	specimens	53041	3603	0.05678		4.899	6.018
+b attention, base	leaf_length	wikipedia	69679	4478	0.01376		3.743	2.563
+b attention, + 10 use flags	leaf_length	wikipedia	69679	4478	0.0088		2.417	2.563
+b attention, unused species only	leaf_length	wikipedia	53041	3603	0.008284		2.032	2.403
+b attention, base	leaf_length	year of description (later = +)	69677	4478	-0.7619		-3.343	1896
+b attention, + 10 use flags	leaf_length	year of description (later = +)	69677	4478	-0.4607		-2.098	1896
+b attention, unused species only	leaf_length	year of description (later = +)	53040	3603	-0.5004		-1.907	1913
+a base (same species)	seed_length	any use	19975	1852	0.01578	0.04918	2.283	0.3208
+a + specimens	seed_length	any use	19975	1852	0.01308	0.04078	2.098	0.3208
+a + photographs	seed_length	any use	19975	1852	0.00953	0.02971	1.538	0.3208
+a + all attention	seed_length	any use	19975	1852	0.009216	0.02873	1.578	0.3208
+c no photograph	seed_length	any use	5202	720	-1.684e-05	-0.0001656	-0.002296	0.1017
+c at most 5 specimens	seed_length	any use	774	166	0.01952	0.285	1.724	0.06848
+c no photograph, + specimens, wiki, year, seq	seed_length	any use	5202	720	-0.001026	-0.01009	-0.1412	0.1017
+a base (same species)	seed_length	medicine	19975	1852	0.02071	0.08117	3.662	0.2552
+a + specimens	seed_length	medicine	19975	1852	0.0187	0.07327	3.73	0.2552
+a + photographs	seed_length	medicine	19975	1852	0.01502	0.05888	2.889	0.2552
+a + all attention	seed_length	medicine	19975	1852	0.01491	0.05843	3.094	0.2552
+c no photograph	seed_length	medicine	5202	720	0.005542	0.0921	1.254	0.06017
+c at most 5 specimens	seed_length	medicine	774	166	0.02476	0.4913	2.667	0.05039
+c no photograph, + specimens, wiki, year, seq	seed_length	medicine	5202	720	0.004652	0.07731	1.06	0.06017
+b attention, base	seed_length	photographs	19975	1852	0.1708		3.56	4.345
+b attention, + 10 use flags	seed_length	photographs	19975	1852	0.1069		2.401	4.345
+b attention, unused species only	seed_length	photographs	13268	1301	0.1607		3.114	3.003
+b attention, base	seed_length	specimens	19975	1852	0.08956		2.584	7.558
+b attention, + 10 use flags	seed_length	specimens	19975	1852	0.05993		1.916	7.558
+b attention, unused species only	seed_length	specimens	13268	1301	0.1002		2.854	6.607
+b attention, base	seed_length	wikipedia	19975	1852	0.0434		3.475	2.669
+b attention, + 10 use flags	seed_length	wikipedia	19975	1852	0.02753		2.271	2.669
+b attention, unused species only	seed_length	wikipedia	13268	1301	0.02084		1.412	2.454
+b attention, base	seed_length	year of description (later = +)	19975	1852	-2.1		-3.044	1886
+b attention, + 10 use flags	seed_length	year of description (later = +)	19975	1852	-1.275		-2.059	1886
+b attention, unused species only	seed_length	year of description (later = +)	13268	1301	-2.29		-2.978	1907
+a base (same species)	n_flowers	any use	26941	2156	0.01142	0.05298	3.206	0.2155
+a + specimens	n_flowers	any use	26941	2156	0.006485	0.03009	2.113	0.2155
+a + photographs	n_flowers	any use	26941	2156	0.009326	0.04327	2.593	0.2155
+a + all attention	n_flowers	any use	26941	2156	0.007011	0.03253	2.226	0.2155
+c no photograph	n_flowers	any use	9157	986	0.007618	0.1264	2.255	0.06028
+c at most 5 specimens	n_flowers	any use	2307	369	0.008794	0.2818	1.959	0.03121
+c no photograph, + specimens, wiki, year, seq	n_flowers	any use	9157	986	0.005583	0.09261	1.817	0.06028
+a base (same species)	n_flowers	medicine	26941	2156	0.006901	0.04219	3.047	0.1636
+a + specimens	n_flowers	medicine	26941	2156	0.003021	0.01847	1.397	0.1636
+a + photographs	n_flowers	medicine	26941	2156	0.005091	0.03112	2.378	0.1636
+a + all attention	n_flowers	medicine	26941	2156	0.003446	0.02107	1.548	0.1636
+c no photograph	n_flowers	medicine	9157	986	0.002835	0.08567	1.401	0.03309
+c at most 5 specimens	n_flowers	medicine	2307	369	0.00473	0.248	1.843	0.01907
+c no photograph, + specimens, wiki, year, seq	n_flowers	medicine	9157	986	0.001749	0.05286	0.8872	0.03309
+b attention, base	n_flowers	photographs	26942	2156	0.06398		3.144	3.61
+b attention, + 10 use flags	n_flowers	photographs	26942	2156	0.0443		2.317	3.61
+b attention, unused species only	n_flowers	photographs	20854	1729	0.03638		1.916	2.584
+b attention, base	n_flowers	specimens	26942	2156	0.1127		6.734	6.734
+b attention, + 10 use flags	n_flowers	specimens	26942	2156	0.1023		6.479	6.734
+b attention, unused species only	n_flowers	specimens	20854	1729	0.09794		5.198	5.948
+b attention, base	n_flowers	wikipedia	26942	2156	0.008369		1.222	2.545
+b attention, + 10 use flags	n_flowers	wikipedia	26942	2156	0.004327		0.6147	2.545
+b attention, unused species only	n_flowers	wikipedia	20854	1729	0.001696		0.2387	2.396
+b attention, base	n_flowers	year of description (later = +)	26941	2156	-1.137		-2.532	1897
+b attention, + 10 use flags	n_flowers	year of description (later = +)	26941	2156	-0.859		-1.976	1897
+b attention, unused species only	n_flowers	year of description (later = +)	20854	1729	-0.5616		-1.212	1914

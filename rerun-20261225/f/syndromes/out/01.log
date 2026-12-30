@@ -1,0 +1,100 @@
+/mnt/data1/leechuck/paper-f/syndromes/01_build.py:115: DtypeWarning: Columns (8: value, 10: values) have mixed types. Specify dtype option on import or set low_memory=False.
+  P = pd.read_csv('data/photo_bc2.tsv.gz', sep='\t')
+species with native range 364703
+island
+mainland    266411
+contisl      45362
+mixed        31486
+fragment     14790
+oceanic       6654
+species x source 167013 positive 7195 stem 6212 explicit negative 1302
+closed-world species (>=5 vegetative statements) 62121 spiny 3231.0 stem 2677.0
+family                  364703
+genus                   364703
+lifeform_description    278120
+n_areas                 364703
+abslat                  362368
+lat                     364517
+mat                     362368
+logmap                  362368
+elev                    362368
+island                  364703
+continent               364703
+region                  364660
+area1                   364517
+n_continents            364703
+wc_woody                234184
+fl_colour                57517
+fl_colour_src            57517
+fl_white                 57517
+fl_yellow                57517
+fl_purple                57517
+fl_pink                  57517
+fl_red                   57517
+fl_green                 57517
+fl_blue                  57517
+fl_orange                57517
+fl_brown                 57517
+fl_woody                 49601
+fl_habit_src             54904
+fl_tubular               12293
+fl_fleshy                26430
+fl_spiny                  5524
+fl_opposite              11426
+fl_annual                24726
+fl_seed_length           22280
+fl_flower_diameter        9862
+fl_petal_length          31499
+fl_height                66431
+fl_fruit_length          39819
+cw_source                97168
+cw_nveg                  97168
+cw_nall                  97168
+cw_spiny                 62121
+cw_spiny_stem            62121
+cw_neg                   97168
+cu_spiny                  8542
+cu_woody                150310
+cu_fleshy                 6327
+cu_seed_length           10255
+cu_white                  1776
+cu_yellow                 1776
+cu_purple                 1776
+cu_pink                   1776
+cu_red                    1776
+cu_green                  1776
+cu_blue                   1776
+cu_orange                 1776
+cu_brown                  1776
+ph_spiny                142090
+ph_spiny_conf           142090
+ph_n                    142090
+ph_spiny_p              142090
+ph_woody                129076
+ph_colour               142090
+ph_colour_conf          142090
+ph_p_white              142090
+ph_p_yellow             142090
+ph_p_purple             142090
+ph_p_pink               142090
+ph_p_red                142090
+ph_p_green              142090
+ph_p_blue               142090
+ph_p_orange             142090
+ph_p_brown              142090
+ph_tubular              142090
+ph_fleshy               142090
+fl_colour {'mainland': 46513, 'mixed': 8678, 'contisl': 2141, 'fragment': 106, 'oceanic': 79}
+fl_woody {'mainland': 38701, 'mixed': 7888, 'contisl': 2722, 'fragment': 147, 'oceanic': 143}
+cw_spiny {'mainland': 49808, 'mixed': 9883, 'contisl': 2265, 'oceanic': 94, 'fragment': 71}
+fl_spiny {'mainland': 4438, 'mixed': 814, 'contisl': 229, 'fragment': 30, 'oceanic': 13}
+cu_spiny {'mainland': 5112, 'mixed': 2397, 'contisl': 690, 'fragment': 235, 'oceanic': 108}
+ph_spiny {'mainland': 103181, 'mixed': 22682, 'contisl': 7345, 'fragment': 6010, 'oceanic': 2872}
+fl_seed_length {'mainland': 16513, 'mixed': 4536, 'contisl': 1161, 'fragment': 35, 'oceanic': 35}
+cu_seed_length {'mainland': 7121, 'mixed': 2796, 'contisl': 292, 'oceanic': 32, 'fragment': 14}
+fl_flower_diameter {'mainland': 7456, 'mixed': 1987, 'contisl': 358, 'fragment': 45, 'oceanic': 16}
+fl_petal_length {'mainland': 24979, 'mixed': 5132, 'contisl': 1259, 'fragment': 74, 'oceanic': 55}
+fl_fleshy {'mainland': 20234, 'mixed': 5357, 'contisl': 755, 'oceanic': 51, 'fragment': 33}
+ph_colour {'mainland': 103181, 'mixed': 22682, 'contisl': 7345, 'fragment': 6010, 'oceanic': 2872}
+cu_woody {'mainland': 101913, 'mixed': 18110, 'contisl': 17873, 'fragment': 9178, 'oceanic': 3236}
+wc_woody {'mainland': 166655, 'contisl': 29199, 'mixed': 25505, 'fragment': 8765, 'oceanic': 4060}

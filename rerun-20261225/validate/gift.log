@@ -1,0 +1,15 @@
+trait	reference	species	macro precision	macro recall	macro F1	per class F1
+growth form	GIFT, all sources	41884	0.800	0.924	0.847	herb 0.945, shrub 0.696, tree 0.899
+growth form	GIFT, sources not among ours	32149	0.786	0.907	0.830	herb 0.935, shrub 0.672, tree 0.882
+epiphyte	GIFT, all sources	3288	0.818	0.869	0.840	epiphytic 0.889, terrestrial 0.791
+epiphyte	GIFT, sources not among ours	3253	0.818	0.871	0.841	epiphytic 0.890, terrestrial 0.792
+climber	GIFT, all sources	43836	0.864	0.926	0.892	climber 0.809, self-supporting 0.975
+climber	GIFT, sources not among ours	31379	0.879	0.920	0.898	climber 0.822, self-supporting 0.974
+life cycle	GIFT, all sources	17612	0.901	0.949	0.924	annual 0.888, perennial 0.961
+life cycle	GIFT, sources not among ours	11971	0.893	0.937	0.914	annual 0.874, perennial 0.955
+height	GIFT, all sources	22766	nMAE of log 0.029	median factor 1.17	Spearman 0.948
+height	GIFT, sources not among ours	16278	nMAE of log 0.035	median factor 1.20	Spearman 0.941
+leaf_length	GIFT, all sources	9823	nMAE of log 0.047	median factor 1.50	Spearman 0.837
+leaf_length	GIFT, sources not among ours	1905	nMAE of log 0.070	median factor 1.79	Spearman 0.756
+leaf_width	GIFT, all sources	8941	nMAE of log 0.057	median factor 1.47	Spearman 0.905
+leaf_width	GIFT, sources not among ours	1545	nMAE of log 0.073	median factor 1.68	Spearman 0.889

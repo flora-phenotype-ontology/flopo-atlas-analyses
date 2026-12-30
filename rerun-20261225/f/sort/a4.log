@@ -1,0 +1,17 @@
+units 51788 species with observations 41073 classes 3414
+500
+1000
+1500
+2000
+2500
+3000
+T all classes: classes 3408, r 0.147 (0.070 to 0.227), Spearman 0.099, same sign 0.548
+T classes with among-species |z| > 3: classes 790, r 0.215 (0.104 to 0.331), Spearman 0.261, same sign 0.622
+T both clear (|z_A| > 3, |z_b| > 2): classes 279, r 0.334 (0.141 to 0.515), Spearman 0.490, same sign 0.771
+T z against z: classes 3408, r 0.093 (0.058 to 0.131), Spearman 0.065, same sign 0.548
+T: classes responding to the year (BH 5%) 511 of 3408
+P all classes: classes 3408, r 0.001 (-0.075 to 0.075), Spearman -0.052, same sign 0.478
+P classes with among-species |z| > 3: classes 772, r 0.099 (-0.008 to 0.208), Spearman 0.014, same sign 0.466
+P both clear (|z_A| > 3, |z_b| > 2): classes 302, r 0.100 (-0.072 to 0.276), Spearman 0.080, same sign 0.490
+P z against z: classes 3408, r -0.008 (-0.044 to 0.027), Spearman -0.034, same sign 0.478
+P: classes responding to the year (BH 5%) 911 of 3408

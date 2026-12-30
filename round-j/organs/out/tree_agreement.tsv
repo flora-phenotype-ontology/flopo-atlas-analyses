@@ -1,0 +1,12 @@
+measure_1	measure_2	spearman	pearson	traits
+rank: between genera r_G/r_S	species tree: pairs younger than 10 My / same species	0.814	0.783	110
+rank: between genera r_G/r_S	species tree: nodes inside one genus	0.869	0.863	110
+rank: between families r_F/r_S	species tree: pairs 10-40 My	0.890	0.890	110
+rank: between families r_F/r_S	genus tree: pairs in different genera younger than 30 My	0.827	0.803	112
+rank: between families r_F/r_S	genus tree: 30-50 My	0.880	0.873	112
+rank: between orders r_O/r_S	genus tree: 80-110 My	0.448	0.392	112
+rank: between genera r_G/r_S	1 - D, uncorrected	0.538	0.675	84
+rank: uncorrected r_G	1 - D, uncorrected	0.906	0.941	84
+rank: between genera r_G/r_S	(1 - D) / r_S	0.575	0.534	84
+species tree: younger than 10 My	(1 - D) / r_S	0.608	0.601	82
+noise ceiling r_S	1 - D, uncorrected	0.758	0.695	84

@@ -1,0 +1,71 @@
+S pairs within 45 d ov Tc est -0.385 (-3.223, 2.454) pairs 83933 mean 37.09
+   placebo [-0.17  -2.355  1.575]
+S pairs within 45 d ov10 Tc est -0.858 (-2.866, 1.151) pairs 83933 mean 29.60
+   placebo [ 0.014 -1.493  1.415]
+S pairs within 45 d ovs Tc est -0.421 (-3.241, 2.399) pairs 83933 mean 36.69
+S pairs within 45 d sep Tc est -0.493 (-2.464, 1.478) pairs 83933 mean 19.90
+   placebo [ 0.087 -1.373  1.468]
+S pairs within 45 d sep10 Tc est -0.015 (-2.015, 1.985) pairs 83933 mean 20.21
+S pairs within 45 d sumdur Tc est 0.675 (-11.058, 12.408) pairs 83933 mean 140.94
+S pairs within 45 d sumdur10 Tc est -1.892 (-11.171, 7.388) pairs 83933 mean 125.64
+S pairs within 45 d ov Tcal est -1.119 (-2.723, 0.485) pairs 83933 mean 37.09
+S pairs within 45 d ov10 Tcal est -1.055 (-2.471, 0.360) pairs 83933 mean 29.60
+S pairs within 45 d ovs Tcal est -1.140 (-2.734, 0.455) pairs 83933 mean 36.69
+S pairs within 45 d sep Tcal est -1.009 (-2.085, 0.066) pairs 83933 mean 19.90
+S pairs within 45 d sep10 Tcal est -1.012 (-2.092, 0.069) pairs 83933 mean 20.21
+S pairs within 45 d sumdur Tcal est -1.641 (-7.850, 4.569) pairs 83933 mean 140.94
+S pairs within 45 d sumdur10 Tcal est -2.076 (-7.865, 3.714) pairs 83933 mean 125.64
+S pairs within 45 d, no n control ov Tc est -1.027 (-3.945, 1.891) pairs 83933 mean 37.09
+S pairs within 45 d, + observer season ends ov Tc est -0.249 (-3.105, 2.606) pairs 83933 mean 37.09
+S pairs within 45 d, + observer season ends ov10 Tc est -0.778 (-2.811, 1.255) pairs 83933 mean 29.60
+S share=none ov Tc est 3.428 (-3.545, 10.400) pairs 194 mean 48.55
+S share=low ov Tc est 8.934 (1.850, 16.017) pairs 924 mean 59.14
+S share=high ov Tc est 10.484 (1.547, 19.421) pairs 487 mean 60.18
+S share: low minus none ov diff 5.408 (-0.854, 11.670)
+S share: high minus none ov diff 6.757 (-1.978, 15.492)
+S rel=other ov Tc est -0.394 (-3.347, 2.560) pairs 74668 mean 37.79
+S rel=family ov Tc est 0.306 (-2.262, 2.873) pairs 5887 mean 31.36
+S rel=congener ov Tc est -2.080 (-4.488, 0.328) pairs 1013 mean 33.67
+S rel: family minus other ov diff 0.601 (-0.784, 1.985)
+S rel: congener minus other ov diff -1.605 (-3.460, 0.251)
+S share=none ov10 Tc est -3.666 (-10.034, 2.702) pairs 194 mean 37.83
+S share=low ov10 Tc est 3.775 (-2.211, 9.761) pairs 924 mean 48.10
+S share=high ov10 Tc est 4.437 (-2.823, 11.696) pairs 487 mean 48.72
+S share: low minus none ov10 diff 7.413 (1.465, 13.361)
+S share: high minus none ov10 diff 7.937 (-0.094, 15.967)
+S share: low minus none, cell-year effects ov10 diff 7.499 (2.625, 12.372)
+S share: high minus none, cell-year effects ov10 diff 6.713 (-1.449, 14.874)
+S rel=other ov10 Tc est -0.870 (-2.915, 1.175) pairs 74668 mean 30.16
+S rel=family ov10 Tc est -0.216 (-2.399, 1.968) pairs 5887 mean 25.15
+S rel=congener ov10 Tc est -1.120 (-3.131, 0.891) pairs 1013 mean 26.53
+S rel: family minus other ov10 diff 0.484 (-0.661, 1.629)
+S rel: congener minus other ov10 diff -0.269 (-1.958, 1.420)
+S rel: family minus other, cell-year effects ov10 diff 0.725 (-0.341, 1.792)
+S rel: congener minus other, cell-year effects ov10 diff 0.131 (-1.541, 1.802)
+S share=none sep Tc est 1.363 (-2.541, 5.267) pairs 194 mean 18.29
+S share=low sep Tc est 0.068 (-3.385, 3.521) pairs 924 mean 20.17
+S share=high sep Tc est -3.244 (-6.866, 0.379) pairs 487 mean 20.27
+S share: low minus none sep diff -1.161 (-5.018, 2.696)
+S share: high minus none sep diff -4.694 (-8.849, -0.538)
+S share: low minus none, cell-year effects sep diff -0.332 (-4.419, 3.755)
+S share: high minus none, cell-year effects sep diff -3.667 (-7.725, 0.390)
+S rel=other sep Tc est -0.397 (-2.427, 1.634) pairs 74668 mean 20.02
+S rel=family sep Tc est -0.968 (-2.613, 0.677) pairs 5887 mean 19.27
+S rel=congener sep Tc est -0.904 (-2.657, 0.850) pairs 1013 mean 16.92
+S rel: family minus other sep diff -0.746 (-1.660, 0.167)
+S rel: congener minus other sep diff -0.498 (-2.503, 1.508)
+S rel: family minus other, cell-year effects sep diff -0.760 (-1.756, 0.237)
+S rel: congener minus other, cell-year effects sep diff -0.443 (-2.341, 1.455)
+S share=none sep10 Tc est 3.405 (-1.285, 8.094) pairs 194 mean 18.28
+S share=low sep10 Tc est -0.058 (-4.804, 4.688) pairs 924 mean 20.93
+S share=high sep10 Tc est -0.106 (-3.980, 3.767) pairs 487 mean 20.12
+S share: low minus none sep10 diff -3.592 (-8.714, 1.529)
+S share: high minus none sep10 diff -3.897 (-8.619, 0.825)
+S rel=other sep10 Tc est -0.009 (-2.050, 2.032) pairs 74668 mean 20.33
+S rel=family sep10 Tc est -0.121 (-1.748, 1.505) pairs 5887 mean 19.45
+S rel=congener sep10 Tc est -0.081 (-1.501, 1.338) pairs 1013 mean 17.19
+S rel: family minus other sep10 diff -0.196 (-1.309, 0.918)
+S rel: congener minus other sep10 diff -0.067 (-2.149, 2.014)
+S true SD of pair slopes, rel=other SD 6.54 (0.00, 10.47) n 20101 mean slope 0.12 raw var 284.2 sampling var 241.5
+S true SD of pair slopes, rel=family SD 2.64 (0.00, 5.41) n 1513 mean slope -1.22 raw var 143.1 sampling var 136.1
+S true SD of pair slopes, rel=congener SD 4.06 (0.00, 11.52) n 320 mean slope -0.03 raw var 178.8 sampling var 162.3

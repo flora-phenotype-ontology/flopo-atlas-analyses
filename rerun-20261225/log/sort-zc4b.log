@@ -1,0 +1,21 @@
+tail tests 467
+b classes 2373 selected at 5% 1 smallest p 1.999980000199998e-05
+bs0 classes 2373 selected at 5% 0 smallest p 0.0008199918000819992
+bs1 classes 2373 selected at 5% 0 smallest p 0.0003599964000359996
+bs2 classes 2373 selected at 5% 0 smallest p 4.999950000499995e-05
+                          label        b      z    pa_b  disc_b  regions_same_sign  n_with  families_mixed
+  whole plant evergreen (plant) 0.050117 4.4903 0.00002    True                  3     343              83
+              flower morphology 0.018191 3.9819 0.00006   False                  3    3986             177
+                  branch amount 0.034929 4.1963 0.00007   False                  3     643             102
+                 stem phenotype 0.018891 3.8365 0.00012   False                  3    6537             181
+         leaf lamina coriaceous 0.039433 3.6589 0.00017   False                  3     401              97
+          shoot system position 0.018391 3.6211 0.00018   False                  3    2529             180
+                   corolla size 0.026218 3.6291 0.00020   False                  3    2638              85
+              lamina coriaceous 0.039454 3.8267 0.00021   False                  3     406              98
+               lamina phenotype 0.020600 3.4868 0.00031   False                  3    7158             151
+        whole plant growth form 0.017029 3.5775 0.00041   False                  3    5011             164
+          shoot system terminal 0.023970 3.7039 0.00045   False                  3    1049             127
+                stem morphology 0.015969 3.4537 0.00053   False                  3    6155             185
+shoot system attachment quality 0.029326 3.4628 0.00059   False                  3     775             120
+                   stigma shape 0.031474 3.5191 0.00086   False                  3     630             113
+         inflorescence terminal 0.023303 3.3231 0.00094   False                  3     982             115

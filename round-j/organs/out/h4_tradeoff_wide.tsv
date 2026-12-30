@@ -1,0 +1,16 @@
+test	spearman	lo	hi	traits	interval
+signal between genera against climate share within genus	0.100	-0.057	0.268	267	families and traits resampled
+signal between families against climate share within family	0.158	-0.007	0.299	267	families and traits resampled
+signal between genera against climate share within family	0.270	0.121	0.398	267	families and traits resampled
+signal between genera against noise-corrected climate share within genus	0.089	-0.027	0.212	257	traits resampled
+noise ceiling against climate share within genus (control)	0.281	0.114	0.408	267	families and traits resampled
+  within quality type colour: genera signal against climate within family	0.004	-0.384	0.451	31	families and traits resampled
+  within quality type habit: genera signal against climate within family	0.006	-0.594	0.850	10	families and traits resampled
+  within quality type other: genera signal against climate within family	-0.399	-0.825	0.581	12	families and traits resampled
+  within quality type position: genera signal against climate within family	0.494	-0.079	0.902	16	families and traits resampled
+  within quality type shape: genera signal against climate within family	0.174	-0.079	0.361	111	families and traits resampled
+  within quality type size: genera signal against climate within family	0.065	-0.387	0.518	32	families and traits resampled
+  within quality type structure: genera signal against climate within family	0.405	-0.848	0.988	8	families and traits resampled
+  within quality type surface: genera signal against climate within family	0.082	-0.265	0.456	47	families and traits resampled
+  vegetative traits only	0.437	0.173	0.591	117	families and traits resampled
+  reproductive traits only	0.194	-0.049	0.371	150	families and traits resampled

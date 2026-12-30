@@ -1,0 +1,11 @@
+model	effects	term	pairs	species	regions	mean_established	coef	se_twoway	z	rel_change_pct	lo_blocks	hi_blocks
+M14 primary + flexible home climate x regional temperature	species and region	form	116033	4367	218	0.2586	-0.02463	0.004336	-5.68	-9.522		
+M14 primary + flexible home climate x regional temperature	species and region	home	116033	4367	218	0.2586	-0.08627	0.01331	-6.482	-33.35		
+M14 primary + flexible home climate x regional temperature	species and region	other	116033	4367	218	0.2586	-0.2021	0.03505	-5.766	-78.13		
+M15 M14 + woody and annual x regional temperature	species and region	form	116033	4367	218	0.2586	-0.02238	0.004371	-5.119	-8.651		
+M15 M14 + woody and annual x regional temperature	species and region	home	116033	4367	218	0.2586	-0.0863	0.01337	-6.456	-33.37		
+M15 M14 + woody and annual x regional temperature	species and region	other	116033	4367	218	0.2586	-0.2019	0.03494	-5.778	-78.06		
+M16 form mismatch with the mismatch of the genus mean in the model	species and region	form	116033	4367	218	0.2586	-0.02076	0.005002	-4.15	-8.026		
+M16 form mismatch with the mismatch of the genus mean in the model	species and region	form_genus	116033	4367	218	0.2586	-0.03462	0.009758	-3.548	-13.38		
+M16 form mismatch with the mismatch of the genus mean in the model	species and region	home	116033	4367	218	0.2586	-0.1014	0.007237	-14.02	-39.22		
+M16 form mismatch with the mismatch of the genus mean in the model	species and region	other	116033	4367	218	0.2586	-0.2132	0.03408	-6.255	-82.42		

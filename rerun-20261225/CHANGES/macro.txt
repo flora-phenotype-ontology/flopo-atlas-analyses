@@ -1,0 +1,31 @@
+/mnt/data2/leechuck/paper-g/cmp.py:18: RuntimeWarning: invalid value encountered in subtract
+  x, y = A.to_numpy(float), B.to_numpy(float); ok = np.isfinite(x) & np.isfinite(y); rel = np.where(ok, np.abs(x - y) / np.maximum(np.maximum(np.abs(x), np.abs(y)), 1e-9), 0)
+out/composition_height.tsv: 18 rows, 144 numbers, 0 moved, 0 by more than 5%
+out/coverage_band.tsv: 7 rows, 238 numbers, 17 moved, 0 by more than 5%
+out/coverage_continent.tsv: 10 rows, 340 numbers, 18 moved, 0 by more than 5%
+out/coverage_family.tsv: 162 rows, 5508 numbers, 59 moved, 10 by more than 5%
+out/coverage_global.tsv: 1 rows, 34 numbers, 4 moved, 0 by more than 5%
+out/coverage_lifeform.tsv: 10 rows, 340 numbers, 20 moved, 1 by more than 5%
+out/coverage_range.tsv: 5 rows, 170 numbers, 15 moved, 0 by more than 5%
+out/coverage_region.tsv: 52 rows, 1768 numbers, 69 moved, 3 by more than 5%
+out/coverage_trop_lifeform.tsv: 40 rows, 1360 numbers, 52 moved, 4 by more than 5%
+out/coverage_tropical.tsv: 4 rows, 136 numbers, 11 moved, 0 by more than 5%
+out/dark_band.tsv: 7 rows, 42 numbers, 6 moved, 0 by more than 5%
+out/dark_continent.tsv: 10 rows, 60 numbers, 7 moved, 0 by more than 5%
+out/dark_family.tsv: paired 457 of 457/457 rows by text columns
+out/dark_family.tsv: 457 rows, 2742 numbers, 5 moved, 0 by more than 5%
+out/dark_lfclass.tsv: 10 rows, 60 numbers, 4 moved, 0 by more than 5%
+out/dark_rangeclass.tsv: 5 rows, 30 numbers, 2 moved, 0 by more than 5%
+out/dark_region.tsv: 52 rows, 312 numbers, 11 moved, 0 by more than 5%
+out/dark_trop.tsv: 4 rows, 24 numbers, 4 moved, 0 by more than 5%
+out/layer_counts.tsv: 13 rows, 78 numbers, 6 moved, 0 by more than 5%
+out/pattern_diffs.tsv: 668 rows, 4670 numbers, 743 moved, 84 by more than 5%
+   zero: woody | climate | per log10 MAP | flora only, reweighted | curated, reweighted  [-0.182, -0.0036] -> [-0.173, 0.0022]
+out/patterns.tsv: 1605 rows, 9402 numbers, 1787 moved, 45 by more than 5%
+out/shrinkage.tsv: 42 rows, 758 numbers, 96 moved, 13 by more than 5%
+   zero: compound | flora | photo DINOv3 leak_mat [-0.0485, -0.0005] -> [-0.0468, 0.0017]
+out/spectrum_pca.tsv: 10 rows, 273 numbers, 4 moved, 0 by more than 5%
+out/spectrum_space.tsv: 10 rows, 170 numbers, 86 moved, 0 by more than 5%
+out/weight_sensitivity.tsv: 99 rows, 792 numbers, 51 moved, 0 by more than 5%
+out/weights.tsv: 92 rows, 828 numbers, 88 moved, 1 by more than 5%
+out/woody_share_of_samples.tsv: 6 rows, 120 numbers, 3 moved, 0 by more than 5%

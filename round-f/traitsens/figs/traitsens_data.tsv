@@ -1,0 +1,38 @@
+panel	row	series	est	lo	hi	n_class	n_reference
+a	Annual against perennial herbs (flora)	photographs	0.819	0.335	1.302	201	603
+a	Annual against perennial herbs (flora)	photographs, within family	0.793	0.349	1.237	201	603
+a	Annual against perennial herbs (flora)	herbarium sheets	-0.294	-1.088	0.5	421	831
+a	Annual against perennial herbs (WCVP)	photographs	0.447	-0.023	0.917	788	2521
+a	Annual against perennial herbs (WCVP)	photographs, within family	0.429	-0.001	0.858	788	2521
+a	Annual against perennial herbs (WCVP)	herbarium sheets	0.282	-0.176	0.739	1814	3831
+a	Woody against herbaceous (flora)	photographs	-0.337	-0.86	0.185	487	1066
+a	Woody against herbaceous (flora)	photographs, within family	-0.349	-1.075	0.378	487	1066
+a	Woody against herbaceous (flora)	herbarium sheets	-0.551	-1.164	0.062	991	1750
+a	Deciduous against evergreen woody species	photographs	-0.64	-2.621	1.341	140	67
+a	Deciduous against evergreen woody species	photographs, within family	-0.481	-2.172	1.211	140	67
+a	Deciduous against evergreen woody species	herbarium sheets	-1.43	-2.683	-0.178	282	108
+a	Bulb, corm or tuber against other herbs	photographs	0.025	-0.364	0.413	232	2281
+a	Bulb, corm or tuber against other herbs	photographs, within family	0.212	-0.196	0.621	232	2281
+a	Bulb, corm or tuber against other herbs	herbarium sheets	-0.557	-1.021	-0.093	235	4329
+a	Rhizome against none	photographs	0.338	0.118	0.557	684	1597
+a	Rhizome against none	photographs, within family	0.363	0.144	0.582	684	1597
+a	Rhizome against none	herbarium sheets	0.079	-0.327	0.484	1318	3011
+a	Wind- against animal-pollinated	photographs	0.416	0.019	0.813	120	5311
+a	Wind- against animal-pollinated	photographs, within family	0.42	-0.167	1.008	120	5311
+a	Wind- against animal-pollinated	herbarium sheets	0.236	-0.197	0.668	1453	8414
+a	Tubular against open corolla	photographs	0.217	-0.225	0.66	345	231
+a	Tubular against open corolla	photographs, within family	0.273	-0.246	0.791	345	231
+a	Tubular against open corolla	herbarium sheets	0.69	-0.019	1.399	463	322
+a	Bilateral against radial (family-level)	photographs	-0.171	-0.412	0.07	900	2377
+a	Bilateral against radial (family-level)	herbarium sheets	0.031	-0.35	0.413	1065	3691
+a	Red, blue, purple against white, yellow	photographs	-0.042	-0.298	0.214	366	1077
+a	Red, blue, purple against white, yellow	photographs, within family	-0.166	-0.48	0.148	366	1077
+a	Red, blue, purple against white, yellow	herbarium sheets	-0.085	-0.683	0.514	469	1864
+b	Bees	tubular or bilateral	-0.114	-0.487	0.259	683	1157
+b	Bees	red, blue or purple	-0.172	-0.708	0.365	214	659
+b	Bees, within 30 days	tubular or bilateral	-0.248	-0.496	-0.0	541	925
+b	Bees, within 30 days	red, blue or purple	-0.179	-0.575	0.217	180	548
+b	Hoverflies	tubular or bilateral	-0.019	-0.475	0.437	314	685
+b	Hoverflies	red, blue or purple	-0.108	-0.584	0.368	119	431
+b	Butterflies and moths at flowers	tubular or bilateral	-0.104	-0.445	0.236	568	920
+b	Butterflies and moths at flowers	red, blue or purple	0.027	-0.332	0.385	187	565

@@ -1,0 +1,24 @@
+share onsets 8687 292 plants
+  measure                                plant_onset  birds  plants  pairs  units  interval  interval_lo  interval_hi  bird  bird_lo  bird_hi  plant  plant_lo  plant_hi
+0     a50                 10th percentile, all units     64     231   3522  24428      3.06         1.62         4.50 -0.38    -0.58    -0.17  -3.43     -4.85     -2.02
+1     a50  10th percentile, units with a share onset     52      96    839   5417      2.28        -1.33         5.89 -0.10    -0.42     0.23  -2.38     -5.98      1.22
+2     a50             share of flowering photographs     52      96    839   5417     -1.89        -5.63         1.85 -0.10    -0.42     0.23   1.79     -2.06      5.65
+3    alog                 10th percentile, all units     62     231   3472  24058      3.11         1.64         4.58 -0.29    -0.53    -0.05  -3.40     -4.78     -2.02
+4    alog  10th percentile, units with a share onset     50      96    811   5241      2.17        -1.46         5.81 -0.29    -0.60     0.03  -2.46     -5.94      1.02
+5    alog             share of flowering photographs     50      96    811   5241     -1.84        -5.68         2.01 -0.29    -0.60     0.03   1.55     -2.24      5.34
+6    sq10                 10th percentile, all units     67     233   3593  24952      3.30         1.75         4.85 -0.08    -0.58     0.41  -3.38     -4.80     -1.97
+7    sq10  10th percentile, units with a share onset     55      99    858   5548      2.26        -1.38         5.90 -0.09    -1.07     0.89  -2.35     -5.90      1.20
+8    sq10             share of flowering photographs     55      99    858   5548     -1.92        -5.78         1.94 -0.09    -1.07     0.89   1.83     -2.00      5.66
+                                            units         lw
+species                 mig      migration                  
+Archilochus alexandri   long     3.0          470  29.428855
+Archilochus colubris    long     3.0        15605  29.186765
+Basilinna leucotis      resident 1.0           11  24.079755
+Calypte anna            partial  2.0         4312  39.162291
+Calypte costae          short    3.0         1564  32.754484
+Cynanthus latirostris   resident 1.0          116  31.042495
+Saucerottia beryllina   resident 1.0           21  27.080614
+Selasphorus calliope    long     3.0          609  31.819366
+Selasphorus platycercus resident 1.0          666  30.366542
+Selasphorus rufus       resident 1.0         2439  31.726094
+Selasphorus sasin       resident 1.0          632  33.744806

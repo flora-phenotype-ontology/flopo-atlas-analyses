@@ -1,0 +1,80 @@
+test	trait	outcome	n	genera	b	se	z
+base	petal_length	log2 countries	28687	2317	-0.06554	0.01508	-4.347
++ height, leaf length	petal_length	log2 countries	16652	1601	-0.12	0.02208	-5.434
+same species, without height and leaf	petal_length	log2 countries	16652	1601	-0.09208	0.02135	-4.314
+relative size: flower minus leaf length	petal_length	log2 countries	23594	2042	-0.09738	0.01584	-6.147
+relative size: flower minus height	petal_length	log2 countries	19742	1818	-0.1348	0.01378	-9.78
++ annual (floras)	petal_length	log2 countries	6992	626	-0.1273	0.02659	-4.786
+same species without annual	petal_length	log2 countries	6992	626	-0.1334	0.02649	-5.037
+annuals (floras)	petal_length	log2 countries	2005	270	-0.1762	0.04022	-4.38
+perennials (floras)	petal_length	log2 countries	4759	472	-0.05238	0.03743	-1.399
+WCVP annual	petal_length	log2 countries	2314	283	-0.232	0.03879	-5.98
+WCVP not annual, herb	petal_length	log2 countries	10276	825	-0.01505	0.01311	-1.148
+WCVP woody	petal_length	log2 countries	13708	1381	-0.05457	0.01845	-2.957
+without hybrid-rich and apomictic genera	petal_length	log2 countries	27920	2305	-0.07145	0.0159	-4.494
+hybrid-rich and apomictic genera only	petal_length	log2 countries	767	12	0.09977	0.07034	1.418
+wind-pollinated families (control)	petal_length	log2 countries	17	0			
+all other families	petal_length	log2 countries	28670	2315	-0.06551	0.01508	-4.343
+latitude <23.5	petal_length	log2 countries	15770	1582	-0.07136	0.01511	-4.723
+latitude 23.5-40	petal_length	log2 countries	9935	922	-0.0143	0.02211	-0.6469
+latitude >=40	petal_length	log2 countries	2368	269	-0.144	0.05931	-2.429
+continent: AFRICA	petal_length	log2 countries	6508	696	-0.0583	0.01618	-3.603
+continent: ASIA-TEMPERATE	petal_length	log2 countries	4298	395	-0.008225	0.01091	-0.7538
+continent: ASIA-TROPICAL	petal_length	log2 countries	896	163	-0.02619	0.02408	-1.088
+continent: AUSTRALASIA	petal_length	log2 countries	37	3	-0.006533	0.00299	-2.185
+continent: EUROPE	petal_length	log2 countries	40	16	-0.4538	0.3386	-1.34
+continent: NORTHERN AMERICA	petal_length	log2 countries	3954	392	-0.06378	0.03458	-1.845
+continent: PACIFIC	petal_length	log2 countries	8	0			
+continent: SOUTHERN AMERICA	petal_length	log2 countries	5864	547	-0.01044	0.01995	-0.5233
+described before 1850	petal_length	log2 countries	7060	1107	-0.1519	0.02519	-6.028
+1850-1949	petal_length	log2 countries	13925	1477	-0.0575	0.01609	-3.573
+from 1950	petal_length	log2 countries	6134	805	-0.009393	0.01171	-0.8018
++ year of description	petal_length	log2 countries	28687	2317	-0.07798	0.01488	-5.24
++ specimens (log2)	petal_length	log2 countries	28687	2317	-0.06347	0.01236	-5.137
+family effects instead of genus	petal_length	log2 countries	30260	307	-0.03268	0.02361	-1.384
+errors clustered by genus	petal_length	log2 countries	28687	2317	-0.06554	0.01357	-4.831
+base	flower_diameter	log2 countries	8586	850	-0.02977	0.02228	-1.336
++ height, leaf length	flower_diameter	log2 countries	5320	585	-0.06434	0.03607	-1.784
+same species, without height and leaf	flower_diameter	log2 countries	5320	585	-0.04921	0.03168	-1.553
+relative size: flower minus leaf length	flower_diameter	log2 countries	7201	752	-0.0431	0.02005	-2.15
+relative size: flower minus height	flower_diameter	log2 countries	6045	648	-0.1313	0.01433	-9.161
++ annual (floras)	flower_diameter	log2 countries	2181	272	-0.06741	0.04113	-1.639
+same species without annual	flower_diameter	log2 countries	2181	272	-0.07837	0.04323	-1.813
+annuals (floras)	flower_diameter	log2 countries	568	107	-0.1878	0.09951	-1.887
+perennials (floras)	flower_diameter	log2 countries	1524	211	0.0179	0.03967	0.4512
+WCVP annual	flower_diameter	log2 countries	664	116	-0.2013	0.0792	-2.541
+WCVP not annual, herb	flower_diameter	log2 countries	2440	300	0.02513	0.03689	0.6813
+WCVP woody	flower_diameter	log2 countries	4640	511	-0.01065	0.02343	-0.4544
+without hybrid-rich and apomictic genera	flower_diameter	log2 countries	7775	837	-0.04269	0.02324	-1.837
+hybrid-rich and apomictic genera only	flower_diameter	log2 countries	811	13	0.1302	0.05887	2.211
+wind-pollinated families (control)	flower_diameter	log2 countries	2	0			
+all other families	flower_diameter	log2 countries	8584	849	-0.02976	0.02228	-1.336
+latitude <23.5	flower_diameter	log2 countries	3367	434	-0.0428	0.02724	-1.571
+latitude 23.5-40	flower_diameter	log2 countries	4015	430	-0.04489	0.0323	-1.39
+latitude >=40	flower_diameter	log2 countries	908	139	-0.0633	0.05718	-1.107
+continent: AFRICA	flower_diameter	log2 countries	1455	209	-0.001748	0.04658	-0.03754
+continent: ASIA-TEMPERATE	flower_diameter	log2 countries	1701	162	-0.04742	0.02337	-2.029
+continent: ASIA-TROPICAL	flower_diameter	log2 countries	249	44	0.04296	0.06471	0.6639
+continent: AUSTRALASIA	flower_diameter	log2 countries	71	4	0.003849	0.001917	2.008
+continent: EUROPE	flower_diameter	log2 countries	13	0			
+continent: NORTHERN AMERICA	flower_diameter	log2 countries	999	128	-0.03329	0.06899	-0.4825
+continent: PACIFIC	flower_diameter	log2 countries	5	0			
+continent: SOUTHERN AMERICA	flower_diameter	log2 countries	1502	136	-0.01506	0.01908	-0.7891
+described before 1850	flower_diameter	log2 countries	2608	448	-0.1552	0.03595	-4.317
+1850-1949	flower_diameter	log2 countries	3727	442	-0.03232	0.02905	-1.113
+from 1950	flower_diameter	log2 countries	1655	216	-0.001319	0.02051	-0.06428
++ year of description	flower_diameter	log2 countries	8586	850	-0.06139	0.01763	-3.483
++ specimens (log2)	flower_diameter	log2 countries	8586	850	-0.04038	0.01811	-2.23
+family effects instead of genus	flower_diameter	log2 countries	9409	202	-0.03535	0.02059	-1.717
+errors clustered by genus	flower_diameter	log2 countries	8586	850	-0.02977	0.02505	-1.188
+petal and number of flowers jointly	petal_length	log2 countries	10355	984	-0.0422	0.03158	-1.336
+petal and number of flowers jointly	n_flowers	log2 countries	10355	984	0.09178	0.01996	4.599
+petal, number of flowers, height, leaf jointly	petal_length	log2 countries	6384	656	-0.1109	0.03961	-2.8
+petal, number of flowers, height, leaf jointly	n_flowers	log2 countries	6384	656	0.04642	0.01848	2.512
+petal, number of flowers, height, leaf jointly	height	log2 countries	6384	656	0.1351	0.01929	7.003
+petal, number of flowers, height, leaf jointly	leaf_length	log2 countries	6384	656	0.00525	0.01933	0.2716
+five sizes jointly	petal_length	log2 countries	4085	540	-0.2301	0.03166	-7.269
+five sizes jointly	height	log2 countries	4085	540	0.1215	0.01966	6.18
+five sizes jointly	leaf_length	log2 countries	4085	540	0.05645	0.03994	1.413
+five sizes jointly	fruit_length	log2 countries	4085	540	0.0733	0.03743	1.958
+five sizes jointly	seed_length	log2 countries	4085	540	-0.2036	0.04754	-4.284

@@ -1,0 +1,25 @@
+measured	score	slope	z	slope_in_sd
+height	height	0.0254	7.6	0.46
+height	leaf_length	0.0182	9.0	0.421
+height	leaf_width	0.0174	6.7	0.315
+height	seed_length	0.0064	3.9	0.212
+height	petal_length	0.0028	1.7	0.084
+height	fruit_length	0.0039	1.8	0.095
+leaf_length	height	0.0542	2.4	0.855
+leaf_length	leaf_length	0.0944	4.4	1.956
+leaf_length	leaf_width	0.0755	3.1	1.456
+leaf_length	seed_length	0.0127	0.9	0.36
+leaf_length	petal_length	0.0067	0.4	0.156
+leaf_length	fruit_length	-0.0115	-0.6	-0.27
+leaf_length, TraitID 144	height	0.0686	3.8	1.438
+leaf_length, TraitID 144	leaf_length	0.0714	2.2	1.371
+leaf_length, TraitID 144	leaf_width	0.0748	3.5	1.51
+leaf_length, TraitID 144	seed_length	0.0364	2.0	1.002
+leaf_length, TraitID 144	petal_length	-0.0002	-0.0	-0.005
+leaf_length, TraitID 144	fruit_length	0.0281	1.3	0.699
+leaf_width	height	0.0186	0.8	0.284
+leaf_width	leaf_length	0.0372	1.7	0.731
+leaf_width	leaf_width	0.0695	2.3	1.269
+leaf_width	seed_length	-0.0099	-0.8	-0.274
+leaf_width	petal_length	-0.0024	-0.1	-0.054
+leaf_width	fruit_length	-0.0181	-1.4	-0.409

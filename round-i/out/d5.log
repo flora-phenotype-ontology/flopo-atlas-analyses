@@ -1,0 +1,28 @@
+       photographs  specimens  wikipedia   sequence   redlist  discovery
+count    106111.00  106111.00  103410.00  106111.00  99418.00  106109.00
+mean          3.64       6.82       2.58       0.32      0.21      -1.42
+std           4.04       3.00       0.89       0.47      0.41       0.68
+min           0.00       0.00       0.00       0.00      0.00      -2.73
+25%           0.00       4.81       2.32       0.00      0.00      -1.95
+50%           2.32       6.87       2.58       0.00      0.00      -1.46
+75%           6.07       8.89       3.00       1.00      0.00      -0.89
+max          21.06      17.12       7.97       1.00      1.00      -0.00
+curated columns ['cu_height', 'cu_leaf_length', 'cu_leaf_area', 'cu_seed_mass', 'cu_seed_length', 'cu_fruit_length']
+curated height ~ height                      n= 60905 +0.024 (+12.3)
+  equal specimens                            n= 60905 +0.017 (+8.5)
+  equal photographs                          n= 60905 +0.019 (+10.0)
+curated height ~ flower, height, leaf        n= 19544 +0.007 (+1.9)  +0.028 (+8.6)  -0.000 (-0.1)
+  equal specimens                            n= 19544 +0.005 (+1.5)  +0.020 (+6.5)  +0.001 (+0.2)
+specimens at equal photographs               n= 19544 -0.057 (-2.9)  +0.173 (+12.6)  -0.012 (-0.7)
+AFRICA                                       n= 13611 +0.023 (+7.3)
+ASIA-TEMPERATE                               n= 11147 +0.010 (+4.0)
+NORTHERN AMERICA                             n=  8456 +0.025 (+7.5)
+SOUTHERN AMERICA                             n=  9118 +0.035 (+7.0)
+ASIA-TROPICAL                                n=  2126 +0.022 (+3.2)
+            mean   size
+height                 
+1.0     0.251764  10065
+2.0     0.290896  11083
+3.0     0.310396  11437
+4.0     0.341813  11085
+5.0     0.389475  11934

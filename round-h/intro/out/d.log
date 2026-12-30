@@ -1,0 +1,5 @@
+species 8385 classes 1488
+same species: r(T_nat slope, T_int slope) 0.777 slope 0.827 ; at fixed native climate 0.233
+disjoint halves of species: T_nat slope in one, T_int slope in other 0.492 fixed native climate 0.123 0.162
+reference: species never introduced 93976 : r with T_int slopes 0.542 ; at fixed native climate 0.248
+permuted within family: mean 0.004 sd 0.06 p 0.004975124378109453

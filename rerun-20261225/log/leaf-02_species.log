@@ -1,0 +1,16 @@
+flora margin 28714 matched to WCVP accepted 28472
+predicted margin 72009 matched 71755
+(365809, 94) with climate 356430 corr with macro mat 0.9993320027403421
+flora margin & climate 28419
+dicot         False         True        
+fl_untoothed  False True    False  True 
+woody                                   
+-1.0          10133   256   51824   1026
+ 0.0          79165  2507   80702  11906
+ 1.0           6944   392  108569  12385
+woody_src
+wcvp       198545
+none        63239
+curated     54766
+flora       49259
+Name: count, dtype: int64

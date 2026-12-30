@@ -1,0 +1,72 @@
+/mnt/data1/leechuck/paper-f/community/scripts/clib.py:21: RuntimeWarning: Mean of empty slice
+  G = np.load(SENS + 'cru2_tmp.npy'); clim = np.nanmean(G[12:372].reshape(30, 12, 90, 180), 0); i = (g.cy.values.astype(int) + 45).clip(0, 89); j = (g.cx.values.astype(int) + 90).clip(0, 179)
+N + observer timing 30 en end window -3.47 (-3.98, -2.95) sp 1564
+N + observer timing 30 dur end window -3.39 (-4.42, -2.35) sp 1564
+N + observer timing 90 en end window -2.31 (-2.92, -1.70) sp 1958
+N + observer timing 90 dur end window -2.21 (-2.97, -1.46) sp 1958
+N + observer timing 120 en end window -2.28 (-2.81, -1.75) sp 2004
+N + observer timing 120 dur end window -2.18 (-2.70, -1.66) sp 2004
+N + observer timing 150 en end window -1.64 (-2.20, -1.07) sp 1900
+N + observer timing 150 dur end window -1.60 (-2.22, -0.99) sp 1900
+N + observer timing 180 en end window -0.24 (-0.76, 0.27) sp 1312
+N + observer timing 180 dur end window -0.31 (-0.90, 0.28) sp 1312
+N + observer timing 210 en end window 0.74 (-0.11, 1.60) sp 500
+N + observer timing 210 dur end window 1.52 (0.37, 2.68) sp 500
+N + observer timing 240 en end window 1.45 (0.42, 2.48) sp 234
+N + observer timing 240 dur end window 2.96 (1.58, 4.35) sp 234
+N 2008-2021 30 en end window -3.79 (-4.82, -2.77) sp 1538
+N 2008-2021 30 dur end window -4.26 (-6.25, -2.26) sp 1538
+N 2008-2021 90 en end window -2.07 (-2.98, -1.16) sp 1888
+N 2008-2021 90 dur end window -1.18 (-2.11, -0.24) sp 1888
+N 2008-2021 120 en end window -3.19 (-4.13, -2.24) sp 1941
+N 2008-2021 120 dur end window -2.80 (-3.83, -1.77) sp 1941
+N 2008-2021 150 en end window -2.47 (-3.27, -1.67) sp 1836
+N 2008-2021 150 dur end window -2.82 (-3.76, -1.87) sp 1836
+N 2008-2021 180 en end window -0.16 (-1.11, 0.78) sp 1256
+N 2008-2021 180 dur end window -0.88 (-1.99, 0.24) sp 1256
+N 2008-2021 210 en end window 1.10 (-0.33, 2.54) sp 476
+N 2008-2021 210 dur end window 1.37 (-0.17, 2.92) sp 476
+N 2008-2021 240 en end window 1.10 (-0.86, 3.06) sp 229
+N 2008-2021 240 dur end window 2.72 (0.81, 4.64) sp 229
+N 2022-2025 30 en end window -4.29 (-5.18, -3.41) sp 1564
+N 2022-2025 30 dur end window -2.65 (-4.12, -1.17) sp 1564
+N 2022-2025 90 en end window -2.48 (-3.56, -1.40) sp 1957
+N 2022-2025 90 dur end window -2.53 (-3.61, -1.46) sp 1957
+N 2022-2025 120 en end window -2.62 (-3.27, -1.98) sp 2004
+N 2022-2025 120 dur end window -2.26 (-2.91, -1.61) sp 2004
+N 2022-2025 150 en end window -1.61 (-2.45, -0.78) sp 1899
+N 2022-2025 150 dur end window -0.70 (-1.44, 0.05) sp 1899
+N 2022-2025 180 en end window -0.46 (-1.17, 0.25) sp 1309
+N 2022-2025 180 dur end window 0.61 (-0.27, 1.50) sp 1309
+N 2022-2025 210 en end window 1.53 (0.67, 2.40) sp 500
+N 2022-2025 210 dur end window 2.58 (1.28, 3.88) sp 500
+N 2022-2025 240 en end window 2.52 (1.36, 3.67) sp 234
+N 2022-2025 240 dur end window 4.44 (2.78, 6.11) sp 234
+N classes by mean end day 60 en end window -3.94 (-4.40, -3.47) sp 2173
+N classes by mean end day 60 dur end window -3.55 (-4.46, -2.64) sp 2173
+N classes by mean end day 150 en end window -3.43 (-4.09, -2.77) sp 1756
+N classes by mean end day 150 dur end window -3.33 (-4.19, -2.47) sp 1756
+N classes by mean end day 180 en end window -3.16 (-3.89, -2.42) sp 1752
+N classes by mean end day 180 dur end window -3.35 (-4.03, -2.67) sp 1752
+N classes by mean end day 210 en end window -1.71 (-2.34, -1.08) sp 1856
+N classes by mean end day 210 dur end window -1.95 (-2.52, -1.37) sp 1856
+N classes by mean end day 240 en end window -0.47 (-1.22, 0.28) sp 1451
+N classes by mean end day 240 dur end window -0.15 (-0.90, 0.59) sp 1451
+N classes by mean end day 270 en end window 0.31 (-0.36, 0.97) sp 855
+N classes by mean end day 270 dur end window 1.24 (0.27, 2.21) sp 855
+N classes by mean end day 300 en end window 2.07 (0.58, 3.57) sp 355
+N classes by mean end day 300 dur end window 2.84 (0.54, 5.14) sp 355
+N + rain of the end window 30 en end window -3.91 (-4.41, -3.41) sp 1564
+N + rain of the end window 30 dur end window -3.73 (-4.73, -2.72) sp 1564
+N + rain of the end window 90 en end window -2.82 (-3.45, -2.20) sp 1958
+N + rain of the end window 90 dur end window -2.62 (-3.38, -1.86) sp 1958
+N + rain of the end window 120 en end window -2.27 (-2.78, -1.75) sp 2004
+N + rain of the end window 120 dur end window -2.00 (-2.52, -1.49) sp 2004
+N + rain of the end window 150 en end window -1.66 (-2.23, -1.09) sp 1900
+N + rain of the end window 150 dur end window -1.43 (-2.01, -0.85) sp 1900
+N + rain of the end window 180 en end window -0.31 (-0.86, 0.25) sp 1312
+N + rain of the end window 180 dur end window -0.11 (-0.73, 0.51) sp 1312
+N + rain of the end window 210 en end window 0.81 (-0.03, 1.65) sp 500
+N + rain of the end window 210 dur end window 1.91 (0.77, 3.06) sp 500
+N + rain of the end window 240 en end window 1.18 (0.25, 2.11) sp 234
+N + rain of the end window 240 dur end window 3.00 (1.66, 4.33) sp 234

@@ -1,0 +1,88 @@
+outcome	term	n	n_pos	families	clusters	coef	se	se_genus	OR	OR_lo	OR_hi	model
+cw_spiny	z_pn10_union	55968	3452	131	49	0.0242	0.0796	0.0828	1.0245	0.8764	1.1975	no family effect, source effect
+cw_spiny	logmap	55968	3452	131	49	-0.7526	0.1798	0.3790	0.4712	0.3312	0.6703	no family effect, source effect
+cw_spiny	mat	55968	3452	131	49	0.0358	0.0108	0.0216	1.0365	1.0147	1.0587	no family effect, source effect
+cw_spiny	lognveg	55968	3452	131	49	1.1668	0.2831	0.4147	3.2117	1.8439	5.5943	no family effect, source effect
+cw_spiny	z_pn10_union	55992	3454	131	49	0.0422	0.0848	0.0783	1.0431	0.8835	1.2316	no family effect, no climate
+cw_spiny	z_cur10_union	55968	3452	131	49	-0.0428	0.0883	0.1084	0.9581	0.8059	1.1391	no family effect, legacy
+cw_spiny	z_lost	55968	3452	131	49	0.1171	0.0912	0.1164	1.1242	0.9402	1.3442	no family effect, legacy
+cw_spiny	logmap	55968	3452	131	49	-0.8290	0.1934	0.3776	0.4365	0.2988	0.6376	no family effect, legacy
+cw_spiny	mat	55968	3452	131	49	0.0382	0.0117	0.0222	1.0389	1.0155	1.0630	no family effect, legacy
+cw_spiny	lognveg	55968	3452	131	49	1.2048	0.2802	0.4114	3.3362	1.9266	5.7773	no family effect, legacy
+ph_spiny	z_pn10_union	138700	34315	278	51	0.1524	0.0616	0.0264	1.1647	1.0323	1.3140	no family effect
+ph_spiny	logmap	138700	34315	278	51	-0.0406	0.2953	0.1199	0.9602	0.5382	1.7130	no family effect
+ph_spiny	mat	138700	34315	278	51	0.0157	0.0080	0.0068	1.0158	1.0000	1.0318	no family effect
+ph_spiny	z_cur10_union	138700	34315	278	51	-0.0044	0.0656	0.0386	0.9957	0.8755	1.1323	no family effect, legacy
+ph_spiny	z_lost	138700	34315	278	51	0.3291	0.0750	0.0397	1.3897	1.1996	1.6098	no family effect, legacy
+ph_spiny	logmap	138700	34315	278	51	-0.0900	0.2480	0.1179	0.9139	0.5620	1.4861	no family effect, legacy
+ph_spiny	mat	138700	34315	278	51	0.0183	0.0085	0.0069	1.0184	1.0016	1.0355	no family effect, legacy
+cw_spiny	z_pn10_union	28904	2004	101	48	-0.1406	0.0686	0.0878	0.8688	0.7595	0.9938	WFO source only, family effect
+cw_spiny	logmap	28904	2004	101	48	-1.4169	0.2882	0.4196	0.2425	0.1378	0.4266	WFO source only, family effect
+cw_spiny	mat	28904	2004	101	48	0.0595	0.0130	0.0246	1.0613	1.0346	1.0887	WFO source only, family effect
+cw_spiny	lognveg	28904	2004	101	48	1.4436	0.4085	0.3552	4.2361	1.9021	9.4340	WFO source only, family effect
+cw_spiny	z_cur10_union	28904	2004	101	48	-0.1322	0.0754	0.1131	0.8762	0.7558	1.0157	WFO source only, family effect, legacy
+cw_spiny	z_lost	28904	2004	101	48	-0.1432	0.0803	0.1499	0.8666	0.7404	1.0143	WFO source only, family effect, legacy
+cw_spiny	logmap	28904	2004	101	48	-1.4217	0.2878	0.3308	0.2413	0.1373	0.4242	WFO source only, family effect, legacy
+cw_spiny	mat	28904	2004	101	48	0.0590	0.0128	0.0223	1.0608	1.0345	1.0879	WFO source only, family effect, legacy
+cw_spiny	lognveg	28904	2004	101	48	1.4788	0.3977	0.3526	4.3876	2.0124	9.5662	WFO source only, family effect, legacy
+cw_spiny	z_pn10_union	28904	2004	101	48	-0.0155	0.1101	0.1023	0.9846	0.7936	1.2218	WFO source only, no family effect
+cw_spiny	logmap	28904	2004	101	48	-0.8396	0.2786	0.4346	0.4319	0.2502	0.7456	WFO source only, no family effect
+cw_spiny	mat	28904	2004	101	48	0.0311	0.0176	0.0307	1.0316	0.9966	1.0677	WFO source only, no family effect
+cw_spiny	lognveg	28904	2004	101	48	1.1129	0.4274	0.5140	3.0432	1.3169	7.0329	WFO source only, no family effect
+cw_spiny	z_cur10_union	7726	660	57	9	-0.0117	0.1032	0.1751	0.9884	0.8073	1.2100	post hoc: Africa, current richness
+cw_spiny	logmap	7726	660	57	9	-2.0176	0.3340	0.6136	0.1330	0.0691	0.2559	post hoc: Africa, current richness
+cw_spiny	mat	7726	660	57	9	0.0214	0.0400	0.0393	1.0216	0.9445	1.1050	post hoc: Africa, current richness
+cw_spiny	lognveg	7726	660	57	9	1.7796	0.7077	0.5942	5.9274	1.4805	23.7307	post hoc: Africa, current richness
+cw_spiny	z_cur10_union	4189	506	47	8	-0.0838	0.0654	0.1449	0.9196	0.8090	1.0454	post hoc: Africa, woody, current richness
+cw_spiny	logmap	4189	506	47	8	-1.8439	0.3894	0.6397	0.1582	0.0738	0.3393	post hoc: Africa, woody, current richness
+cw_spiny	mat	4189	506	47	8	0.0190	0.0397	0.0536	1.0192	0.9429	1.1017	post hoc: Africa, woody, current richness
+cw_spiny	lognveg	4189	506	47	8	1.7053	0.8129	0.5634	5.5029	1.1185	27.0736	post hoc: Africa, woody, current richness
+cw_spiny	z_cur10_union	4192	508	47	8	-0.3161	0.1469	0.1880	0.7290	0.5466	0.9723	post hoc: Africa, woody, current richness, no climate
+cw_spiny	lognveg	4192	508	47	8	1.9445	0.6911	0.5614	6.9899	1.8039	27.0859	post hoc: Africa, woody, current richness, no climate
+cw_spiny	z_cur10_union	4189	506	47	8	-0.3091	0.2627	0.2027	0.7341	0.4387	1.2285	post hoc: Africa, woody, current richness, no family effect
+cw_spiny	logmap	4189	506	47	8	-1.7420	0.6827	0.5845	0.1752	0.0460	0.6678	post hoc: Africa, woody, current richness, no family effect
+cw_spiny	mat	4189	506	47	8	0.1340	0.0290	0.0764	1.1434	1.0801	1.2103	post hoc: Africa, woody, current richness, no family effect
+cw_spiny	lognveg	4189	506	47	8	2.0340	0.3695	0.7623	7.6446	3.7054	15.7719	post hoc: Africa, woody, current richness, no family effect
+ph_spiny	z_cur10_union	24298	4914	155	10	0.1002	0.0613	0.0410	1.1054	0.9802	1.2466	post hoc: Africa, current richness
+ph_spiny	logmap	24298	4914	155	10	-0.5116	0.3234	0.1648	0.5995	0.3181	1.1300	post hoc: Africa, current richness
+ph_spiny	mat	24298	4914	155	10	0.0853	0.0175	0.0158	1.0890	1.0523	1.1271	post hoc: Africa, current richness
+ph_spiny	z_cur10_union	9836	1691	99	9	0.1152	0.0714	0.0615	1.1221	0.9755	1.2907	post hoc: Africa, woody, current richness
+ph_spiny	logmap	9836	1691	99	9	-0.7846	0.2094	0.2576	0.4563	0.3027	0.6878	post hoc: Africa, woody, current richness
+ph_spiny	mat	9836	1691	99	9	0.0830	0.0184	0.0257	1.0866	1.0480	1.1265	post hoc: Africa, woody, current richness
+ph_spiny	z_cur10_union	9993	1723	101	10	0.1543	0.0528	0.0580	1.1669	1.0521	1.2942	post hoc: Africa, woody, current richness, no climate
+ph_spiny	z_cur10_union	9836	1691	99	9	0.0664	0.1038	0.0601	1.0686	0.8718	1.3098	post hoc: Africa, woody, current richness, no family effect
+ph_spiny	logmap	9836	1691	99	9	-0.5468	0.4212	0.2654	0.5788	0.2535	1.3216	post hoc: Africa, woody, current richness, no family effect
+ph_spiny	mat	9836	1691	99	9	0.1254	0.0205	0.0275	1.1336	1.0890	1.1800	post hoc: Africa, woody, current richness, no family effect
+cw_spiny	z_cur10_union	10232	875	54	6	-1.6186	0.6331	0.6207	0.1982	0.0573	0.6854	post hoc: South America, legacy
+cw_spiny	z_lost	10232	875	54	6	0.3369	0.1734	0.2040	1.4006	0.9971	1.9675	post hoc: South America, legacy
+cw_spiny	logmap	10232	875	54	6	0.1833	0.6195	0.4438	1.2011	0.3567	4.0449	post hoc: South America, legacy
+cw_spiny	mat	10232	875	54	6	-0.0343	0.0216	0.0351	0.9663	0.9262	1.0081	post hoc: South America, legacy
+cw_spiny	lognveg	10232	875	54	6	0.6749	0.2611	0.4225	1.9639	1.1773	3.2760	post hoc: South America, legacy
+cw_spiny	z_cur10_union	5895	480	35	6	-1.7327	0.6862	0.7034	0.1768	0.0461	0.6786	post hoc: South America, woody, legacy
+cw_spiny	z_lost	5895	480	35	6	0.2728	0.2071	0.2422	1.3136	0.8754	1.9712	post hoc: South America, woody, legacy
+cw_spiny	logmap	5895	480	35	6	-0.3744	0.6271	0.5801	0.6877	0.2012	2.3509	post hoc: South America, woody, legacy
+cw_spiny	mat	5895	480	35	6	-0.0682	0.0469	0.0481	0.9341	0.8520	1.0240	post hoc: South America, woody, legacy
+cw_spiny	lognveg	5895	480	35	6	0.5920	0.2465	0.5197	1.8076	1.1150	2.9303	post hoc: South America, woody, legacy
+ph_spiny	z_cur10_union	29448	9367	171	6	0.1337	0.1512	0.1671	1.1430	0.8498	1.5374	post hoc: South America, legacy
+ph_spiny	z_lost	29448	9367	171	6	0.0869	0.0928	0.0759	1.0908	0.9093	1.3085	post hoc: South America, legacy
+ph_spiny	logmap	29448	9367	171	6	-0.0190	0.1303	0.1417	0.9812	0.7600	1.2667	post hoc: South America, legacy
+ph_spiny	mat	29448	9367	171	6	-0.0113	0.0087	0.0102	0.9888	0.9721	1.0057	post hoc: South America, legacy
+ph_spiny	z_cur10_union	11242	2650	108	6	-0.3529	0.4561	0.2381	0.7026	0.2874	1.7176	post hoc: South America, woody, legacy
+ph_spiny	z_lost	11242	2650	108	6	0.2368	0.1909	0.1066	1.2672	0.8716	1.8423	post hoc: South America, woody, legacy
+ph_spiny	logmap	11242	2650	108	6	-0.2949	0.1646	0.2105	0.7446	0.5393	1.0281	post hoc: South America, woody, legacy
+ph_spiny	mat	11242	2650	108	6	-0.0228	0.0159	0.0190	0.9775	0.9475	1.0084	post hoc: South America, woody, legacy
+cw_spiny	z_pn10_union	13050	1014	74	34	-0.0586	0.0847	0.0979	0.9431	0.7988	1.1135	rainfall class: dry (under 630 mm)
+cw_spiny	mat	13050	1014	74	34	0.0644	0.0115	0.0179	1.0666	1.0428	1.0909	rainfall class: dry (under 630 mm)
+cw_spiny	lognveg	13050	1014	74	34	1.6310	0.3994	0.4158	5.1090	2.3353	11.1773	rainfall class: dry (under 630 mm)
+ph_spiny	z_pn10_union	50526	12147	183	40	-0.1939	0.1487	0.0558	0.8238	0.6155	1.1025	rainfall class: dry (under 630 mm)
+ph_spiny	mat	50526	12147	183	40	0.0177	0.0094	0.0057	1.0179	0.9994	1.0367	rainfall class: dry (under 630 mm)
+cw_spiny	z_pn10_union	14849	1150	86	39	-0.0988	0.0424	0.0851	0.9059	0.8336	0.9844	rainfall class: middle
+cw_spiny	mat	14849	1150	86	39	0.0427	0.0128	0.0162	1.0436	1.0177	1.0702	rainfall class: middle
+cw_spiny	lognveg	14849	1150	86	39	1.2743	0.4279	0.5145	3.5762	1.5459	8.2734	rainfall class: middle
+ph_spiny	z_pn10_union	35888	9457	196	46	0.0755	0.0709	0.0369	1.0784	0.9384	1.2393	rainfall class: middle
+ph_spiny	mat	35888	9457	196	46	0.0293	0.0111	0.0062	1.0298	1.0077	1.0523	rainfall class: middle
+cw_spiny	z_pn10_union	21549	1284	89	27	-0.2000	0.0951	0.0850	0.8187	0.6794	0.9865	rainfall class: wet (over 1260 mm)
+cw_spiny	mat	21549	1284	89	27	-0.0107	0.0257	0.0300	0.9894	0.9408	1.0405	rainfall class: wet (over 1260 mm)
+cw_spiny	lognveg	21549	1284	89	27	1.2880	0.2094	0.3221	3.6254	2.4050	5.4650	rainfall class: wet (over 1260 mm)
+ph_spiny	z_pn10_union	50588	12661	224	29	0.2036	0.0559	0.0259	1.2258	1.0986	1.3678	rainfall class: wet (over 1260 mm)
+ph_spiny	mat	50588	12661	224	29	0.0312	0.0102	0.0087	1.0317	1.0112	1.0526	rainfall class: wet (over 1260 mm)

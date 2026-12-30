@@ -1,0 +1,30 @@
+                                  0                                   1                                   2                                 3      4
+set                    tropics, all  |lat| <= 5, rain seasonality < 0.2  |lat| <= 5, rain seasonality < 0.3  tropics, rain seasonality >= 0.6  23-30
+units                          1540                                 188                                 279                               409   4273
+species                         825                                 157                                 223                               295   2452
+blocks                           58                                   8                                  11                                12     25
+flowering_excess              0.269                               0.112                               0.144                             0.441  0.501
+nonflowering_excess           0.145                               0.119                               0.134                             0.227  0.204
+net                           0.124                              -0.008                               0.009                             0.213  0.297
+net_lo                        0.074                              -0.041                              -0.029                             0.131  0.268
+net_hi                        0.174                               0.061                               0.056                             0.235  0.322
+flowering_sig                 0.665                               0.436                               0.498                             0.858  0.924
+nonflowering_sig              0.529                               0.436                               0.487                             0.714  0.697
+sig_diff_lo                   0.095                              -0.077                              -0.058                             0.109  0.195
+sig_diff_hi                   0.173                               0.148                               0.119                             0.187  0.275
+net_gt_0_2                    0.327                               0.106                               0.151                             0.509  0.619
+phase_diff_abs_median         1.487                               1.767                               1.739                             1.412  1.677
+both_seasonal                   652                                  37                                  79                               274   2703
+                                      test   term    est     lo     hi     n  species  clusters
+0                   family FE, outcome net  lat10  0.054  0.023  0.085  1473      773        58
+1                   family FE, outcome net  pseas  0.193  0.114  0.273  1473      773        58
+2     species FE (>= 2 cells), outcome net  lat10  0.075  0.043  0.106  1006      291        52
+3     species FE (>= 2 cells), outcome net  pseas  0.130  0.072  0.187  1006      291        52
+4                    family FE, outcome ex  lat10  0.060  0.019  0.101  1473      773        58
+5                    family FE, outcome ex  pseas  0.394  0.256  0.533  1473      773        58
+6      species FE (>= 2 cells), outcome ex  lat10  0.053  0.031  0.075  1006      291        52
+7      species FE (>= 2 cells), outcome ex  pseas  0.148  0.082  0.214  1006      291        52
+8                 family FE, outcome nf_ex  lat10  0.006 -0.019  0.031  1473      773        58
+9                 family FE, outcome nf_ex  pseas  0.201  0.103  0.299  1473      773        58
+10  species FE (>= 2 cells), outcome nf_ex  lat10 -0.021 -0.049  0.006  1006      291        52
+11  species FE (>= 2 cells), outcome nf_ex  pseas  0.018 -0.061  0.098  1006      291        52

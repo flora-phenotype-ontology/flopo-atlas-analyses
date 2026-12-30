@@ -1,0 +1,11 @@
+subset	phase	threshold	observations	species	annotated_share	auc	recall	false_positive_rate	precision
+all annotated observations	flowering	0.5000	5813786	82343	0.6695	0.9624	0.9012	0.0789	0.9585
+all annotated observations	fruiting	0.5500	5813786	82343	0.2051	0.8626	0.6723	0.1078	0.6167
+observations in the training annotations	flowering	0.5000	68476	19872	0.7036	0.9604	0.9044	0.0943	0.9579
+observations in the training annotations	fruiting	0.5500	68476	19872	0.2372	0.8727	0.7344	0.1407	0.6188
+observations outside the training annotations	flowering	0.5000	5745310	76086	0.6691	0.9624	0.9012	0.0788	0.9586
+observations outside the training annotations	fruiting	0.5500	5745310	76086	0.2047	0.8625	0.6714	0.1074	0.6166
+outside training, genus without a training annotation	flowering	0.5000	552462	18257	0.7571	0.9601	0.9269	0.1149	0.9618
+outside training, genus without a training annotation	fruiting	0.5500	552462	18257	0.1581	0.8308	0.5852	0.0957	0.5347
+outside training, observed 2025 or later	flowering	0.5000	1029497	41007	0.6582	0.9628	0.9018	0.0801	0.9559
+outside training, observed 2025 or later	fruiting	0.5500	1029497	41007	0.2049	0.8661	0.6852	0.1118	0.6124

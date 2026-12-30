@@ -1,0 +1,6 @@
+fti countries 267 regions 44 introduced slope 0.176 [0.146, 0.206] ratio 0.84 [0.763, 0.925]
+   within continents: introduced slope 0.1345 [0.098, 0.173] native 0.1235 ratio 1.09 [0.92, 1.33]
+   leave one continent out, ratio {'AFRICA': np.float64(0.84), 'ASIA-TEMPERATE': np.float64(0.83), 'ASIA-TROPICAL': np.float64(0.8), 'AUSTRALASIA': np.float64(0.84), 'EUROPE': np.float64(0.88), 'NORTHERN AMERICA': np.float64(0.81), 'PACIFIC': np.float64(0.84), 'SOUTHERN AMERICA': np.float64(0.9)}
+w countries 267 regions 44 introduced slope 0.109 [0.092, 0.128] ratio 0.89 [0.767, 1.03]
+   within continents: introduced slope 0.0848 [0.063, 0.106] native 0.0694 ratio 1.22 [0.933, 1.71]
+   leave one continent out, ratio {'AFRICA': np.float64(0.91), 'ASIA-TEMPERATE': np.float64(0.85), 'ASIA-TROPICAL': np.float64(0.81), 'AUSTRALASIA': np.float64(0.89), 'EUROPE': np.float64(0.93), 'NORTHERN AMERICA': np.float64(0.91), 'PACIFIC': np.float64(0.88), 'SOUTHERN AMERICA': np.float64(0.97)}

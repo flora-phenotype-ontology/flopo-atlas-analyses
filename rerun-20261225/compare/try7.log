@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/mnt/data2/leechuck/paper-g/compare/compare_try.py", line 157, in <module>
+    main(*sys.argv[1:6])
+  File "/mnt/data2/leechuck/paper-g/compare/compare_try.py", line 110, in main
+    skip = frozenset(Path(skip_file).read_text().split()) if skip_file else frozenset()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/leechuck/.local/share/uv/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'try7'

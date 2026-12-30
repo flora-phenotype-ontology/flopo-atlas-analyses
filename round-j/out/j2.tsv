@@ -1,0 +1,16 @@
+species set	outcome	regions used	regions	median species	slope per C	lo	hi
+native (WCVP)	form index	regions with a cultivation list	228	1881	0.1871	0.1654	0.2074
+native (WCVP)	form index within family	regions with a cultivation list	228	1881	0.1104	0.09628	0.1234
+native (WCVP)	home temperature	regions with a cultivation list	228	1881	0.6897	0.6438	0.7315
+introduced (WCVP)	form index	regions with a cultivation list	227	421	0.1525	0.1363	0.1683
+introduced (WCVP)	form index within family	regions with a cultivation list	227	421	0.0905	0.08153	0.09946
+introduced (WCVP)	home temperature	regions with a cultivation list	227	421	0.4058	0.3682	0.4456
+introduced (WCVP), not on a cultivation list there	form index	regions with a cultivation list	226	229	0.1312	0.1186	0.144
+introduced (WCVP), not on a cultivation list there	form index within family	regions with a cultivation list	226	229	0.07243	0.06647	0.07949
+introduced (WCVP), not on a cultivation list there	home temperature	regions with a cultivation list	226	229	0.3937	0.3535	0.433
+cultivated only	form index	regions with a cultivation list	222	1001	0.09771	0.08675	0.1118
+cultivated only	form index within family	regions with a cultivation list	222	1001	0.04514	0.03821	0.05323
+cultivated only	home temperature	regions with a cultivation list	222	1001	0.2776	0.2458	0.3147
+cultivated and introduced	form index	regions with a cultivation list	210	159	0.2058	0.1788	0.232
+cultivated and introduced	form index within family	regions with a cultivation list	210	159	0.1272	0.1128	0.1416
+cultivated and introduced	home temperature	regions with a cultivation list	210	159	0.469	0.4269	0.5172

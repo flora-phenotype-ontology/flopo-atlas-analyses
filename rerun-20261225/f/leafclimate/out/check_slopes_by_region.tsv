@@ -1,0 +1,88 @@
+growth	estimator	region	units	mat_range	slope	lo	hi	r
+woody	F	north extratropics	158	-13.5 to 27.7	0.0046	0.0019	0.0070	0.3339
+woody	F	tropics	114	17.2 to 28.4	0.0089	0.0039	0.0132	0.3438
+woody	F	south extratropics	12	11.7 to 22.7	0.0127	0.0055	0.0233	0.4880
+woody	F	Africa	56	11.7 to 28.4	0.0060	0.0031	0.0086	0.4512
+woody	F	Asia-Temperate	47	-12.1 to 27.7	0.0050	0.0028	0.0073	0.5360
+woody	F	Asia-Tropical	33	4.0 to 26.8	0.0106	0.0082	0.0231	0.7075
+woody	F	Europe	36	-0.6 to 15.8	0.0005	-0.0037	0.0048	0.0467
+woody	F	Northern America	70	-13.5 to 25.1	0.0069	0.0020	0.0113	0.4373
+woody	F	Southern America	38	14.8 to 28.0	0.0163	0.0115	0.0219	0.6784
+woody	C	north extratropics	168	-17.9 to 27.7	0.0114	0.0081	0.0142	0.4758
+woody	C	tropics	125	17.2 to 28.4	0.0137	0.0090	0.0178	0.4772
+woody	C	south extratropics	24	6.2 to 22.7	0.0096	-0.0032	0.0190	0.3744
+woody	C	Africa	63	11.7 to 28.4	0.0094	0.0065	0.0135	0.5200
+woody	C	Asia-Temperate	50	-12.1 to 27.7	0.0104	0.0074	0.0132	0.6515
+woody	C	Asia-Tropical	39	4.0 to 27.7	0.0122	0.0094	0.0216	0.7195
+woody	C	Australasia	11	8.7 to 25.1	0.0106	0.0019	0.0196	0.6607
+woody	C	Europe	38	-0.6 to 16.3	0.0262	0.0190	0.0347	0.7711
+woody	C	Northern America	72	-17.9 to 25.1	0.0092	0.0045	0.0134	0.4068
+woody	C	Southern America	44	6.2 to 28.0	0.0087	0.0035	0.0140	0.6084
+woody	PH	north extratropics	168	-17.9 to 27.7	0.0130	0.0096	0.0160	0.4856
+woody	PH	tropics	125	17.2 to 28.4	0.0130	0.0080	0.0171	0.4254
+woody	PH	south extratropics	24	6.2 to 22.7	0.0089	-0.0048	0.0190	0.3244
+woody	PH	Africa	63	11.7 to 28.4	0.0086	0.0056	0.0133	0.4411
+woody	PH	Asia-Temperate	50	-12.1 to 27.7	0.0115	0.0080	0.0150	0.6203
+woody	PH	Asia-Tropical	39	4.0 to 27.7	0.0133	0.0105	0.0214	0.7219
+woody	PH	Australasia	11	8.7 to 25.1	0.0104	0.0015	0.0195	0.6531
+woody	PH	Europe	38	-0.6 to 16.3	0.0311	0.0229	0.0403	0.7826
+woody	PH	Northern America	72	-17.9 to 25.1	0.0102	0.0052	0.0148	0.3910
+woody	PH	Southern America	44	6.2 to 28.0	0.0082	0.0026	0.0142	0.5346
+tree	F	north extratropics	114	-2.5 to 25.9	0.0145	0.0092	0.0193	0.6968
+tree	F	tropics	111	17.2 to 28.4	0.0090	0.0031	0.0147	0.3197
+tree	F	south extratropics	11	11.7 to 22.7	0.0146	0.0059	0.0265	0.5826
+tree	F	Africa	52	11.7 to 28.4	0.0050	0.0016	0.0084	0.3563
+tree	F	Asia-Temperate	25	-2.5 to 27.3	0.0119	0.0061	0.0201	0.7692
+tree	F	Asia-Tropical	31	4.0 to 26.8	0.0124	0.0105	0.0324	0.7551
+tree	F	Europe	23	2.6 to 15.8	0.0081	0.0050	0.0117	0.6948
+tree	F	Northern America	64	-2.3 to 25.1	0.0212	0.0154	0.0244	0.8590
+tree	F	Southern America	38	14.8 to 28.0	0.0167	0.0112	0.0233	0.6518
+tree	C	north extratropics	149	-12.1 to 25.9	0.0196	0.0138	0.0250	0.6930
+tree	C	tropics	124	17.2 to 28.4	0.0118	0.0069	0.0163	0.4590
+tree	C	south extratropics	22	6.2 to 22.7	0.0250	0.0070	0.0387	0.6189
+tree	C	Africa	60	11.7 to 28.4	0.0151	0.0118	0.0185	0.6693
+tree	C	Asia-Temperate	41	-12.1 to 27.3	0.0154	0.0095	0.0220	0.7387
+tree	C	Asia-Tropical	39	4.0 to 27.7	0.0134	0.0110	0.0207	0.7409
+tree	C	Australasia	10	8.7 to 25.1	0.0158	0.0002	0.0321	0.6290
+tree	C	Europe	36	1.6 to 16.2	0.0160	0.0122	0.0203	0.7963
+tree	C	Northern America	66	-3.9 to 25.1	0.0284	0.0229	0.0326	0.8543
+tree	C	Southern America	43	6.2 to 28.0	0.0176	0.0106	0.0240	0.7581
+tree	PH	north extratropics	149	-12.1 to 25.9	0.0244	0.0181	0.0304	0.7419
+tree	PH	tropics	124	17.2 to 28.4	0.0130	0.0078	0.0179	0.4313
+tree	PH	south extratropics	22	6.2 to 22.7	0.0252	0.0047	0.0404	0.5734
+tree	PH	Africa	60	11.7 to 28.4	0.0182	0.0142	0.0219	0.7018
+tree	PH	Asia-Temperate	41	-12.1 to 27.3	0.0183	0.0120	0.0257	0.7548
+tree	PH	Asia-Tropical	39	4.0 to 27.7	0.0141	0.0110	0.0207	0.7426
+tree	PH	Australasia	10	8.7 to 25.1	0.0166	0.0016	0.0324	0.6534
+tree	PH	Europe	36	1.6 to 16.2	0.0293	0.0240	0.0358	0.8172
+tree	PH	Northern America	66	-3.9 to 25.1	0.0334	0.0285	0.0375	0.8917
+tree	PH	Southern America	43	6.2 to 28.0	0.0194	0.0122	0.0259	0.7474
+herb	F	north extratropics	172	-17.9 to 27.7	-0.0009	-0.0021	0.0002	-0.1217
+herb	F	tropics	111	17.2 to 28.4	0.0033	-0.0004	0.0073	0.1548
+herb	F	south extratropics	18	6.2 to 22.7	0.0031	-0.0010	0.0069	0.2928
+herb	F	Africa	62	11.7 to 28.4	-0.0004	-0.0026	0.0019	-0.0326
+herb	F	Asia-Temperate	50	-12.1 to 27.7	0.0002	-0.0012	0.0014	0.0373
+herb	F	Asia-Tropical	27	4.0 to 26.8	0.0024	0.0000	0.0156	0.2536
+herb	F	Europe	41	-8.2 to 16.3	-0.0032	-0.0062	-0.0004	-0.4335
+herb	F	Northern America	72	-17.9 to 25.1	-0.0018	-0.0034	0.0001	-0.1799
+herb	F	Southern America	43	6.2 to 28.0	-0.0008	-0.0032	0.0013	-0.0834
+herb	C	north extratropics	172	-17.9 to 27.7	0.0007	-0.0006	0.0021	0.0789
+herb	C	tropics	122	17.2 to 28.4	0.0084	0.0031	0.0137	0.2438
+herb	C	south extratropics	26	6.2 to 22.7	-0.0028	-0.0135	0.0059	-0.1457
+herb	C	Africa	63	11.7 to 28.4	0.0072	0.0046	0.0109	0.4817
+herb	C	Asia-Temperate	50	-12.1 to 27.7	0.0021	0.0001	0.0040	0.2753
+herb	C	Asia-Tropical	37	4.0 to 26.8	0.0061	0.0016	0.0165	0.3054
+herb	C	Australasia	12	6.9 to 25.1	0.0094	0.0056	0.0133	0.8449
+herb	C	Europe	41	-8.2 to 16.3	-0.0016	-0.0048	0.0022	-0.1715
+herb	C	Northern America	72	-17.9 to 25.1	-0.0009	-0.0024	0.0009	-0.0893
+herb	C	Southern America	44	6.2 to 28.0	-0.0045	-0.0075	0.0002	-0.3758
+herb	PH	north extratropics	172	-17.9 to 27.7	0.0000	-0.0020	0.0022	0.0031
+herb	PH	tropics	121	17.2 to 28.4	0.0052	-0.0013	0.0117	0.1309
+herb	PH	south extratropics	26	6.2 to 22.7	-0.0048	-0.0170	0.0054	-0.2116
+herb	PH	Africa	63	11.7 to 28.4	0.0006	-0.0026	0.0042	0.0325
+herb	PH	Asia-Temperate	50	-12.1 to 27.7	0.0021	-0.0006	0.0047	0.2197
+herb	PH	Asia-Tropical	36	4.0 to 26.8	0.0046	-0.0006	0.0148	0.2003
+herb	PH	Australasia	12	6.9 to 25.1	0.0087	0.0053	0.0125	0.8377
+herb	PH	Europe	41	-8.2 to 16.3	0.0009	-0.0043	0.0060	0.0778
+herb	PH	Northern America	72	-17.9 to 25.1	-0.0044	-0.0066	-0.0013	-0.2753
+herb	PH	Southern America	44	6.2 to 28.0	-0.0089	-0.0124	-0.0041	-0.6012

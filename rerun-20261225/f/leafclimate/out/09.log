@@ -1,0 +1,12 @@
+  group    n share_untoothed glm_logodds_per_C      glm_se phylo_logodds_per_C
+1 woody 9673       0.5234157         0.1076687 0.004254294          0.09210496
+     phylo_se      phylo_p      alpha
+1 0.004833982 6.128833e-81 0.02818071
+  group    n share_untoothed glm_logodds_per_C      glm_se phylo_logodds_per_C
+1  tree 5061       0.5876309         0.1603792 0.006915718           0.1409477
+    phylo_se      phylo_p      alpha
+1 0.00764715 7.355496e-76 0.02577282
+  group    n share_untoothed glm_logodds_per_C      glm_se phylo_logodds_per_C
+1  herb 8401       0.4036424      -0.009237996 0.003126394         -0.02947994
+     phylo_se      phylo_p     alpha
+1 0.003196634 2.911197e-20 0.0308777

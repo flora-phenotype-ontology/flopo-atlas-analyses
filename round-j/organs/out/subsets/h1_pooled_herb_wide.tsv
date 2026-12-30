@@ -1,0 +1,13 @@
+quality_type	reproductive	vegetative	n_repro	n_veg	measure
+position	0.515	0.551	7	28	r_G/r_S
+shape	0.483	0.463	95	87	r_G/r_S
+size	0.678	0.682	16	10	r_G/r_S
+surface	0.510	0.518	14	41	r_G/r_S
+position	0.203	0.309	7	28	r_F/r_S
+shape	0.221	0.195	95	87	r_F/r_S
+size	0.337	0.299	16	10	r_F/r_S
+surface	0.218	0.226	14	41	r_F/r_S
+position	0.394	0.561	7	28	r_F/r_G
+shape	0.457	0.421	95	87	r_F/r_G
+size	0.497	0.438	16	10	r_F/r_G
+surface	0.428	0.436	14	41	r_F/r_G

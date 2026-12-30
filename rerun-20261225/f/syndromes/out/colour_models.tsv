@@ -1,0 +1,365 @@
+outcome	term	n	n_pos	families	clusters	coef	se	se_genus	OR	OR_lo	OR_hi	model	subset
+fl_white	lat10	57311	22123	250	48	-0.0932	0.0315	0.0303	0.9110	0.8565	0.9691	a1 latitude	all
+fl_white	lat10	57311	22123	250	48	-0.0046	0.0308	0.0308	0.9954	0.9370	1.0574	a2 latitude + rain	all
+fl_white	logmap	57311	22123	250	48	0.4851	0.1750	0.1048	1.6243	1.1527	2.2889	a2 latitude + rain	all
+fl_white	lat10	57311	22123	250	48	-0.0534	0.0314	0.0321	0.9480	0.8914	1.0081	a3 latitude + rain + elevation	all
+fl_white	logmap	57311	22123	250	48	0.1039	0.1426	0.1154	1.1095	0.8389	1.4673	a3 latitude + rain + elevation	all
+fl_white	elev	57311	22123	250	48	-0.2619	0.0275	0.0343	0.7696	0.7292	0.8121	a3 latitude + rain + elevation	all
+fl_white	lat10	57311	22123	250	48	0.0365	0.0344	0.0283	1.0372	0.9695	1.1096	a4 no family effect	all
+fl_white	logmap	57311	22123	250	48	0.5937	0.2075	0.1135	1.8107	1.2056	2.7195	a4 no family effect	all
+fl_white	lat10	30339	10589	158	48	0.0640	0.0386	0.0357	1.0661	0.9883	1.1499	a2 latitude + rain	herbaceous
+fl_white	logmap	30339	10589	158	48	0.3112	0.2219	0.1211	1.3651	0.8837	2.1087	a2 latitude + rain	herbaceous
+fl_white	lat10	37011	14782	225	44	-0.0089	0.0314	0.0352	0.9912	0.9319	1.0541	a2 latitude + rain	northern hemisphere
+fl_white	logmap	37011	14782	225	44	0.8565	0.1280	0.1105	2.3548	1.8323	3.0263	a2 latitude + rain	northern hemisphere
+fl_white	lat10	20141	7294	168	24	-0.0216	0.0439	0.0519	0.9786	0.8979	1.0666	a2 latitude + rain	southern hemisphere
+fl_white	logmap	20141	7294	168	24	-0.2240	0.1535	0.2369	0.7993	0.5916	1.0798	a2 latitude + rain	southern hemisphere
+fl_white	lat10	15084	5938	146	9	-0.0858	0.0609	0.0596	0.9178	0.8145	1.0342	a2 latitude + rain	AFRICA
+fl_white	logmap	15084	5938	146	9	0.0794	0.2545	0.2223	1.0826	0.6574	1.7828	a2 latitude + rain	AFRICA
+fl_white	lat10	8705	2947	107	8	0.0899	0.0409	0.0806	1.0940	1.0097	1.1854	a2 latitude + rain	ASIA-TEMPERATE
+fl_white	logmap	8705	2947	107	8	1.0531	0.0587	0.1906	2.8666	2.5548	3.2164	a2 latitude + rain	ASIA-TEMPERATE
+fl_white	lat10	1895	742	73	4	0.0633	0.1090	0.1777	1.0654	0.8605	1.3191	a2 latitude + rain	ASIA-TROPICAL
+fl_white	logmap	1895	742	73	4	0.7411	0.2322	0.5619	2.0983	1.3312	3.3076	a2 latitude + rain	ASIA-TROPICAL
+fl_white	lat10	6917	2906	91	10	0.1498	0.0322	0.0668	1.1616	1.0906	1.2371	a2 latitude + rain	NORTHERN AMERICA
+fl_white	logmap	6917	2906	91	10	0.4128	0.1282	0.2745	1.5110	1.1754	1.9425	a2 latitude + rain	NORTHERN AMERICA
+fl_white	lat10	11065	3978	124	6	0.0412	0.0762	0.0762	1.0421	0.8975	1.2099	a2 latitude + rain	SOUTHERN AMERICA
+fl_white	logmap	11065	3978	124	6	0.8651	0.1714	0.3083	2.3754	1.6975	3.3240	a2 latitude + rain	SOUTHERN AMERICA
+fl_yellow	lat10	57238	19702	245	48	0.0661	0.0226	0.0300	1.0683	1.0221	1.1166	a1 latitude	all
+fl_yellow	lat10	57238	19702	245	48	0.0124	0.0254	0.0296	1.0125	0.9634	1.0641	a2 latitude + rain	all
+fl_yellow	logmap	57238	19702	245	48	-0.2951	0.1068	0.1232	0.7445	0.6038	0.9178	a2 latitude + rain	all
+fl_yellow	lat10	57238	19702	245	48	0.0088	0.0270	0.0303	1.0088	0.9569	1.0636	a3 latitude + rain + elevation	all
+fl_yellow	logmap	57238	19702	245	48	-0.3459	0.1009	0.1244	0.7076	0.5806	0.8623	a3 latitude + rain + elevation	all
+fl_yellow	elev	57238	19702	245	48	-0.0332	0.0169	0.0446	0.9673	0.9357	1.0000	a3 latitude + rain + elevation	all
+fl_yellow	lat10	57238	19702	245	48	-0.0179	0.0249	0.0341	0.9823	0.9356	1.0313	a4 no family effect	all
+fl_yellow	logmap	57238	19702	245	48	-0.4743	0.0909	0.1260	0.6223	0.5208	0.7436	a4 no family effect	all
+fl_yellow	lat10	30341	10556	151	48	-0.0059	0.0270	0.0375	0.9941	0.9429	1.0480	a2 latitude + rain	herbaceous
+fl_yellow	logmap	30341	10556	151	48	-0.0712	0.1351	0.1574	0.9313	0.7146	1.2137	a2 latitude + rain	herbaceous
+fl_yellow	lat10	36914	12133	216	44	0.0086	0.0288	0.0318	1.0086	0.9532	1.0673	a2 latitude + rain	northern hemisphere
+fl_yellow	logmap	36914	12133	216	44	-0.1734	0.0784	0.1343	0.8408	0.7211	0.9804	a2 latitude + rain	northern hemisphere
+fl_yellow	lat10	20123	7502	172	24	0.0746	0.0842	0.0658	1.0774	0.9135	1.2707	a2 latitude + rain	southern hemisphere
+fl_yellow	logmap	20123	7502	172	24	-0.4407	0.2117	0.2833	0.6436	0.4250	0.9746	a2 latitude + rain	southern hemisphere
+fl_yellow	lat10	15050	6005	149	9	0.0594	0.0353	0.0722	1.0612	0.9903	1.1372	a2 latitude + rain	AFRICA
+fl_yellow	logmap	15050	6005	149	9	-0.6448	0.1022	0.2786	0.5248	0.4295	0.6412	a2 latitude + rain	AFRICA
+fl_yellow	lat10	8564	2415	99	8	-0.0698	0.0578	0.0881	0.9325	0.8326	1.0445	a2 latitude + rain	ASIA-TEMPERATE
+fl_yellow	logmap	8564	2415	99	8	-0.5021	0.1514	0.2026	0.6053	0.4499	0.8144	a2 latitude + rain	ASIA-TEMPERATE
+fl_yellow	lat10	1851	593	61	4	-0.1077	0.0908	0.1223	0.8979	0.7514	1.0728	a2 latitude + rain	ASIA-TROPICAL
+fl_yellow	logmap	1851	593	61	4	-0.9218	0.3068	0.5176	0.3978	0.2180	0.7258	a2 latitude + rain	ASIA-TROPICAL
+fl_yellow	lat10	6915	2708	100	10	0.0737	0.0485	0.0751	1.0765	0.9789	1.1838	a2 latitude + rain	NORTHERN AMERICA
+fl_yellow	logmap	6915	2708	100	10	-0.1418	0.0849	0.3464	0.8678	0.7348	1.0249	a2 latitude + rain	NORTHERN AMERICA
+fl_yellow	lat10	10991	3370	116	6	0.0408	0.1136	0.0808	1.0416	0.8337	1.3013	a2 latitude + rain	SOUTHERN AMERICA
+fl_yellow	logmap	10991	3370	116	6	-0.6210	0.5126	0.3690	0.5374	0.1968	1.4677	a2 latitude + rain	SOUTHERN AMERICA
+fl_bluepurple	lat10	55551	13700	185	48	0.2005	0.0235	0.0310	1.2220	1.1671	1.2794	a1 latitude	all
+fl_bluepurple	lat10	55551	13700	185	48	0.1361	0.0278	0.0305	1.1458	1.0852	1.2099	a2 latitude + rain	all
+fl_bluepurple	logmap	55551	13700	185	48	-0.3720	0.1010	0.1231	0.6894	0.5656	0.8403	a2 latitude + rain	all
+fl_bluepurple	lat10	55551	13700	185	48	0.1827	0.0373	0.0328	1.2005	1.1158	1.2916	a3 latitude + rain + elevation	all
+fl_bluepurple	logmap	55551	13700	185	48	-0.0370	0.1272	0.1409	0.9637	0.7511	1.2364	a3 latitude + rain + elevation	all
+fl_bluepurple	elev	55551	13700	185	48	0.2069	0.0325	0.0382	1.2299	1.1540	1.3107	a3 latitude + rain + elevation	all
+fl_bluepurple	lat10	55551	13700	185	48	0.0921	0.0332	0.0394	1.0965	1.0273	1.1704	a4 no family effect	all
+fl_bluepurple	logmap	55551	13700	185	48	-0.4437	0.1858	0.1368	0.6416	0.4458	0.9236	a4 no family effect	all
+fl_bluepurple	lat10	29883	9398	129	48	0.0635	0.0301	0.0346	1.0656	1.0045	1.1303	a2 latitude + rain	herbaceous
+fl_bluepurple	logmap	29883	9398	129	48	-0.2997	0.1179	0.1349	0.7410	0.5882	0.9336	a2 latitude + rain	herbaceous
+fl_bluepurple	lat10	35644	9208	160	44	0.1593	0.0267	0.0323	1.1727	1.1129	1.2356	a2 latitude + rain	northern hemisphere
+fl_bluepurple	logmap	35644	9208	160	44	-0.3854	0.1074	0.1304	0.6802	0.5511	0.8396	a2 latitude + rain	northern hemisphere
+fl_bluepurple	lat10	19245	4477	119	24	-0.0013	0.0600	0.0653	0.9987	0.8879	1.1232	a2 latitude + rain	southern hemisphere
+fl_bluepurple	logmap	19245	4477	119	24	-0.6698	0.1789	0.2560	0.5118	0.3604	0.7268	a2 latitude + rain	southern hemisphere
+fl_bluepurple	lat10	14177	3407	105	9	0.0827	0.0423	0.0712	1.0862	0.9998	1.1801	a2 latitude + rain	AFRICA
+fl_bluepurple	logmap	14177	3407	105	9	0.2183	0.3153	0.2875	1.2440	0.6705	2.3079	a2 latitude + rain	AFRICA
+fl_bluepurple	lat10	8339	2666	80	8	0.0946	0.0356	0.0717	1.0993	1.0252	1.1786	a2 latitude + rain	ASIA-TEMPERATE
+fl_bluepurple	logmap	8339	2666	80	8	-0.2462	0.1315	0.1840	0.7817	0.6041	1.0116	a2 latitude + rain	ASIA-TEMPERATE
+fl_bluepurple	lat10	1558	255	52	4	0.4131	0.1003	0.2140	1.5115	1.2418	1.8399	a2 latitude + rain	ASIA-TROPICAL
+fl_bluepurple	logmap	1558	255	52	4	0.4776	0.5867	0.6790	1.6123	0.5105	5.0914	a2 latitude + rain	ASIA-TROPICAL
+fl_bluepurple	lat10	6662	1988	74	10	0.1345	0.0675	0.0896	1.1439	1.0021	1.3058	a2 latitude + rain	NORTHERN AMERICA
+fl_bluepurple	logmap	6662	1988	74	10	-0.2792	0.1548	0.3331	0.7564	0.5584	1.0246	a2 latitude + rain	NORTHERN AMERICA
+fl_bluepurple	lat10	10338	1988	80	6	0.0865	0.0579	0.0866	1.0903	0.9734	1.2213	a2 latitude + rain	SOUTHERN AMERICA
+fl_bluepurple	logmap	10338	1988	80	6	-0.0670	0.0752	0.3372	0.9352	0.8071	1.0836	a2 latitude + rain	SOUTHERN AMERICA
+fl_pink	lat10	56280	9408	199	48	0.1591	0.0423	0.0285	1.1724	1.0791	1.2737	a1 latitude	all
+fl_pink	lat10	56280	9408	199	48	0.0960	0.0376	0.0287	1.1007	1.0225	1.1849	a2 latitude + rain	all
+fl_pink	logmap	56280	9408	199	48	-0.3551	0.1672	0.1221	0.7011	0.5052	0.9729	a2 latitude + rain	all
+fl_pink	lat10	56280	9408	199	48	0.0792	0.0370	0.0301	1.0824	1.0067	1.1639	a3 latitude + rain + elevation	all
+fl_pink	logmap	56280	9408	199	48	-0.4813	0.1620	0.1314	0.6180	0.4499	0.8489	a3 latitude + rain + elevation	all
+fl_pink	elev	56280	9408	199	48	-0.0861	0.0287	0.0425	0.9175	0.8673	0.9705	a3 latitude + rain + elevation	all
+fl_pink	lat10	56280	9408	199	48	0.0709	0.0357	0.0319	1.0734	1.0009	1.1513	a4 no family effect	all
+fl_pink	logmap	56280	9408	199	48	-0.5761	0.2841	0.1689	0.5621	0.3221	0.9810	a4 no family effect	all
+fl_pink	lat10	29829	4876	126	48	0.0870	0.0389	0.0345	1.0909	1.0109	1.1773	a2 latitude + rain	herbaceous
+fl_pink	logmap	29829	4876	126	48	-0.1587	0.1595	0.1570	0.8533	0.6242	1.1664	a2 latitude + rain	herbaceous
+fl_pink	lat10	36210	5956	173	44	0.1064	0.0338	0.0328	1.1123	1.0410	1.1884	a2 latitude + rain	northern hemisphere
+fl_pink	logmap	36210	5956	173	44	0.0979	0.0895	0.1343	1.1028	0.9253	1.3144	a2 latitude + rain	northern hemisphere
+fl_pink	lat10	19588	3441	127	23	0.0611	0.1077	0.0595	1.0630	0.8607	1.3127	a2 latitude + rain	southern hemisphere
+fl_pink	logmap	19588	3441	127	23	-0.9685	0.3695	0.2332	0.3796	0.1840	0.7833	a2 latitude + rain	southern hemisphere
+fl_red	lat10	56138	7245	192	48	-0.0956	0.0307	0.0377	0.9088	0.8557	0.9651	a1 latitude	all
+fl_red	lat10	56138	7245	192	48	-0.1337	0.0377	0.0378	0.8749	0.8126	0.9419	a2 latitude + rain	all
+fl_red	logmap	56138	7245	192	48	-0.1963	0.1342	0.1351	0.8217	0.6317	1.0689	a2 latitude + rain	all
+fl_red	lat10	56138	7245	192	48	-0.1240	0.0358	0.0382	0.8834	0.8236	0.9476	a3 latitude + rain + elevation	all
+fl_red	logmap	56138	7245	192	48	-0.1092	0.1241	0.1475	0.8965	0.7030	1.1434	a3 latitude + rain + elevation	all
+fl_red	elev	56138	7245	192	48	0.0612	0.0333	0.0415	1.0631	0.9960	1.1349	a3 latitude + rain + elevation	all
+fl_red	lat10	56138	7245	192	48	-0.1490	0.0313	0.0373	0.8615	0.8102	0.9161	a4 no family effect	all
+fl_red	logmap	56138	7245	192	48	-0.4254	0.2025	0.1642	0.6535	0.4394	0.9720	a4 no family effect	all
+fl_red	lat10	30059	3514	133	48	-0.1451	0.0443	0.0472	0.8650	0.7930	0.9434	a2 latitude + rain	herbaceous
+fl_red	logmap	30059	3514	133	48	-0.1404	0.1458	0.1820	0.8690	0.6529	1.1565	a2 latitude + rain	herbaceous
+fl_red	lat10	36185	4449	169	44	-0.1609	0.0386	0.0431	0.8514	0.7894	0.9183	a2 latitude + rain	northern hemisphere
+fl_red	logmap	36185	4449	169	44	-0.0939	0.1774	0.1574	0.9104	0.6430	1.2889	a2 latitude + rain	northern hemisphere
+fl_red	lat10	19384	2780	124	23	0.0166	0.0793	0.0693	1.0168	0.8704	1.1877	a2 latitude + rain	southern hemisphere
+fl_red	logmap	19384	2780	124	23	0.1455	0.2228	0.2929	1.1566	0.7473	1.7901	a2 latitude + rain	southern hemisphere
+fl_green	lat10	56241	6470	209	48	-0.0936	0.0319	0.0363	0.9106	0.8554	0.9695	a1 latitude	all
+fl_green	lat10	56241	6470	209	48	-0.0403	0.0383	0.0359	0.9605	0.8911	1.0352	a2 latitude + rain	all
+fl_green	logmap	56241	6470	209	48	0.2925	0.1427	0.1609	1.3398	1.0128	1.7722	a2 latitude + rain	all
+fl_green	lat10	56241	6470	209	48	-0.0289	0.0401	0.0373	0.9715	0.8981	1.0510	a3 latitude + rain + elevation	all
+fl_green	logmap	56241	6470	209	48	0.3492	0.1401	0.1776	1.4179	1.0775	1.8658	a3 latitude + rain + elevation	all
+fl_green	elev	56241	6470	209	48	0.0157	0.0359	0.0550	1.0159	0.9469	1.0898	a3 latitude + rain + elevation	all
+fl_green	lat10	56241	6470	209	48	-0.1086	0.0354	0.0362	0.8971	0.8369	0.9615	a4 no family effect	all
+fl_green	logmap	56241	6470	209	48	0.8636	0.1422	0.1675	2.3718	1.7948	3.1343	a4 no family effect	all
+fl_green	lat10	28561	3438	122	48	-0.0087	0.0520	0.0472	0.9913	0.8952	1.0977	a2 latitude + rain	herbaceous
+fl_green	logmap	28561	3438	122	48	0.0881	0.1395	0.2331	1.0921	0.8309	1.4355	a2 latitude + rain	herbaceous
+fl_green	lat10	35867	4040	179	44	0.0079	0.0386	0.0407	1.0080	0.9345	1.0872	a2 latitude + rain	northern hemisphere
+fl_green	logmap	35867	4040	179	44	0.4656	0.1575	0.1616	1.5930	1.1698	2.1692	a2 latitude + rain	northern hemisphere
+fl_green	lat10	19368	2400	131	24	-0.0912	0.0865	0.0674	0.9128	0.7704	1.0815	a2 latitude + rain	southern hemisphere
+fl_green	logmap	19368	2400	131	24	-0.2084	0.3100	0.2687	0.8119	0.4422	1.4908	a2 latitude + rain	southern hemisphere
+ph_white	lat10	139893	31355	317	51	-0.0646	0.0378	0.0210	0.9375	0.8705	1.0096	a1 latitude	all
+ph_white	lat10	139893	31355	317	51	0.0217	0.0437	0.0235	1.0220	0.9381	1.1134	a2 latitude + rain	all
+ph_white	logmap	139893	31355	317	51	0.7187	0.1646	0.0894	2.0517	1.4859	2.8330	a2 latitude + rain	all
+ph_white	lat10	139893	31355	317	51	0.0060	0.0410	0.0236	1.0061	0.9283	1.0903	a3 latitude + rain + elevation	all
+ph_white	logmap	139893	31355	317	51	0.6052	0.1680	0.0913	1.8315	1.3177	2.5458	a3 latitude + rain + elevation	all
+ph_white	elev	139893	31355	317	51	-0.2230	0.0554	0.0401	0.8001	0.7178	0.8919	a3 latitude + rain + elevation	all
+ph_white	lat10	71367	14096	196	51	0.0112	0.0343	0.0272	1.0112	0.9456	1.0815	a2 latitude + rain	herbaceous
+ph_white	logmap	71367	14096	196	51	0.5015	0.1726	0.1026	1.6512	1.1773	2.3159	a2 latitude + rain	herbaceous
+ph_white	lat10	78385	17392	258	48	-0.0338	0.0275	0.0269	0.9667	0.9160	1.0203	a2 latitude + rain	northern hemisphere
+ph_white	logmap	78385	17392	258	48	0.6490	0.1189	0.0920	1.9135	1.5159	2.4155	a2 latitude + rain	northern hemisphere
+ph_white	lat10	60700	13923	246	29	0.2011	0.0575	0.0331	1.2227	1.0924	1.3686	a2 latitude + rain	southern hemisphere
+ph_white	logmap	60700	13923	246	29	0.9628	0.2043	0.1225	2.6189	1.7549	3.9084	a2 latitude + rain	southern hemisphere
+ph_white	lat10	24441	5110	173	10	0.0152	0.0332	0.0432	1.0154	0.9514	1.0836	a2 latitude + rain	AFRICA
+ph_white	logmap	24441	5110	173	10	0.6680	0.0704	0.1566	1.9503	1.6990	2.2389	a2 latitude + rain	AFRICA
+ph_white	lat10	11428	2378	126	9	-0.0286	0.0337	0.0608	0.9718	0.9096	1.0382	a2 latitude + rain	ASIA-TEMPERATE
+ph_white	logmap	11428	2378	126	9	1.0386	0.1483	0.1621	2.8254	2.1127	3.7785	a2 latitude + rain	ASIA-TEMPERATE
+ph_white	lat10	6817	1752	131	4	-0.1283	0.0383	0.0825	0.8796	0.8160	0.9481	a2 latitude + rain	ASIA-TROPICAL
+ph_white	logmap	6817	1752	131	4	-0.4280	0.3119	0.3856	0.6518	0.3537	1.2012	a2 latitude + rain	ASIA-TROPICAL
+ph_white	lat10	4763	1131	42	5	0.1380	0.0940	0.1441	1.1480	0.9549	1.3802	a2 latitude + rain	EUROPE
+ph_white	logmap	4763	1131	42	5	1.2944	0.7629	0.8865	3.6490	0.8181	16.2753	a2 latitude + rain	EUROPE
+ph_white	lat10	18898	4227	129	10	0.0337	0.0244	0.0531	1.0343	0.9860	1.0849	a2 latitude + rain	NORTHERN AMERICA
+ph_white	logmap	18898	4227	129	10	0.5427	0.1590	0.2271	1.7207	1.2600	2.3499	a2 latitude + rain	NORTHERN AMERICA
+ph_white	lat10	30028	6476	198	6	0.0687	0.0339	0.0366	1.0711	1.0022	1.1448	a2 latitude + rain	SOUTHERN AMERICA
+ph_white	logmap	30028	6476	198	6	0.3629	0.1169	0.1471	1.4376	1.1432	1.8078	a2 latitude + rain	SOUTHERN AMERICA
+ph_white	lat10	14788	4059	125	2	-0.1187	0.0024	0.1026	0.8881	0.8840	0.8922	a2 latitude + rain	AUSTRALASIA
+ph_white	logmap	14788	4059	125	2	1.8130	0.0101	0.3317	6.1287	6.0082	6.2516	a2 latitude + rain	AUSTRALASIA
+ph_yellow	lat10	138875	24874	263	51	0.0982	0.0232	0.0330	1.1032	1.0543	1.1544	a1 latitude	all
+ph_yellow	lat10	138875	24874	263	51	0.0158	0.0291	0.0363	1.0159	0.9596	1.0756	a2 latitude + rain	all
+ph_yellow	logmap	138875	24874	263	51	-0.6973	0.0960	0.1179	0.4979	0.4125	0.6010	a2 latitude + rain	all
+ph_yellow	lat10	138875	24874	263	51	0.0173	0.0285	0.0379	1.0174	0.9621	1.0759	a3 latitude + rain + elevation	all
+ph_yellow	logmap	138875	24874	263	51	-0.6973	0.0943	0.1337	0.4979	0.4139	0.5990	a3 latitude + rain + elevation	all
+ph_yellow	elev	138875	24874	263	51	0.0049	0.0382	0.0769	1.0049	0.9324	1.0831	a3 latitude + rain + elevation	all
+ph_yellow	lat10	70966	12213	171	51	-0.0081	0.0279	0.0433	0.9919	0.9392	1.0476	a2 latitude + rain	herbaceous
+ph_yellow	logmap	70966	12213	171	51	-0.3293	0.1070	0.1299	0.7195	0.5833	0.8874	a2 latitude + rain	herbaceous
+ph_yellow	lat10	77693	14099	220	48	0.0467	0.0271	0.0394	1.0479	0.9936	1.1050	a2 latitude + rain	northern hemisphere
+ph_yellow	logmap	77693	14099	220	48	-0.5308	0.0819	0.1253	0.5881	0.5009	0.6905	a2 latitude + rain	northern hemisphere
+ph_yellow	lat10	60382	10753	206	29	-0.0418	0.0641	0.0408	0.9591	0.8458	1.0875	a2 latitude + rain	southern hemisphere
+ph_yellow	logmap	60382	10753	206	29	-0.9587	0.1808	0.1612	0.3834	0.2690	0.5464	a2 latitude + rain	southern hemisphere
+ph_yellow	lat10	23254	4822	129	10	0.0916	0.0571	0.0786	1.0959	0.9798	1.2258	a2 latitude + rain	AFRICA
+ph_yellow	logmap	23254	4822	129	10	-0.9541	0.2947	0.1989	0.3851	0.2162	0.6862	a2 latitude + rain	AFRICA
+ph_yellow	lat10	11004	2245	99	9	0.0045	0.0270	0.0675	1.0046	0.9527	1.0592	a2 latitude + rain	ASIA-TEMPERATE
+ph_yellow	logmap	11004	2245	99	9	-0.8522	0.1349	0.1620	0.4265	0.3274	0.5555	a2 latitude + rain	ASIA-TEMPERATE
+ph_yellow	lat10	6280	660	94	4	0.1398	0.0709	0.1316	1.1501	1.0008	1.3216	a2 latitude + rain	ASIA-TROPICAL
+ph_yellow	logmap	6280	660	94	4	0.2235	0.3976	0.6982	1.2505	0.5736	2.7262	a2 latitude + rain	ASIA-TROPICAL
+ph_yellow	lat10	4859	1386	41	5	0.1356	0.1165	0.2795	1.1452	0.9114	1.4390	a2 latitude + rain	EUROPE
+ph_yellow	logmap	4859	1386	41	5	-0.5040	0.6678	0.7944	0.6041	0.1632	2.2366	a2 latitude + rain	EUROPE
+ph_yellow	lat10	17572	4120	102	10	0.0866	0.0315	0.0801	1.0905	1.0252	1.1599	a2 latitude + rain	NORTHERN AMERICA
+ph_yellow	logmap	17572	4120	102	10	-0.8217	0.1425	0.3396	0.4397	0.3325	0.5813	a2 latitude + rain	NORTHERN AMERICA
+ph_yellow	lat10	29399	4579	161	6	0.0301	0.0510	0.0482	1.0305	0.9324	1.1389	a2 latitude + rain	SOUTHERN AMERICA
+ph_yellow	logmap	29399	4579	161	6	-0.7103	0.0539	0.1533	0.4915	0.4422	0.5463	a2 latitude + rain	SOUTHERN AMERICA
+ph_yellow	lat10	14183	2709	89	2	-0.0399	0.0365	0.1036	0.9609	0.8945	1.0323	a2 latitude + rain	AUSTRALASIA
+ph_yellow	logmap	14183	2709	89	2	-1.0314	0.2144	0.4007	0.3565	0.2342	0.5427	a2 latitude + rain	AUSTRALASIA
+ph_bluepurple	lat10	133131	19555	177	51	0.2076	0.0300	0.0350	1.2308	1.1605	1.3053	a1 latitude	all
+ph_bluepurple	lat10	133131	19555	177	51	0.1769	0.0390	0.0373	1.1935	1.1057	1.2883	a2 latitude + rain	all
+ph_bluepurple	logmap	133131	19555	177	51	-0.2669	0.1843	0.1165	0.7658	0.5336	1.0989	a2 latitude + rain	all
+ph_bluepurple	lat10	133131	19555	177	51	0.1984	0.0418	0.0382	1.2194	1.1235	1.3235	a3 latitude + rain + elevation	all
+ph_bluepurple	logmap	133131	19555	177	51	-0.1099	0.2119	0.1321	0.8960	0.5915	1.3572	a3 latitude + rain + elevation	all
+ph_bluepurple	elev	133131	19555	177	51	0.2767	0.0749	0.0655	1.3187	1.1387	1.5272	a3 latitude + rain + elevation	all
+ph_bluepurple	lat10	68241	12604	127	51	0.1149	0.0410	0.0394	1.1218	1.0352	1.2157	a2 latitude + rain	herbaceous
+ph_bluepurple	logmap	68241	12604	127	51	-0.2671	0.1951	0.1238	0.7656	0.5223	1.1222	a2 latitude + rain	herbaceous
+ph_bluepurple	lat10	73668	12565	142	47	0.2165	0.0273	0.0391	1.2417	1.1771	1.3099	a2 latitude + rain	northern hemisphere
+ph_bluepurple	logmap	73668	12565	142	47	-0.2242	0.1261	0.1132	0.7992	0.6241	1.0233	a2 latitude + rain	northern hemisphere
+ph_bluepurple	lat10	55402	6989	140	29	-0.1209	0.0582	0.0539	0.8862	0.7906	0.9932	a2 latitude + rain	southern hemisphere
+ph_bluepurple	logmap	55402	6989	140	29	-0.5530	0.2064	0.1644	0.5752	0.3839	0.8621	a2 latitude + rain	southern hemisphere
+ph_bluepurple	lat10	19767	3094	83	10	-0.2181	0.0729	0.0785	0.8040	0.6970	0.9275	a2 latitude + rain	AFRICA
+ph_bluepurple	logmap	19767	3094	83	10	-0.6644	0.2547	0.2201	0.5146	0.3123	0.8478	a2 latitude + rain	AFRICA
+ph_bluepurple	lat10	10073	2769	67	9	0.1910	0.0684	0.0758	1.2105	1.0586	1.3841	a2 latitude + rain	ASIA-TEMPERATE
+ph_bluepurple	logmap	10073	2769	67	9	0.2525	0.0894	0.1915	1.2872	1.0803	1.5336	a2 latitude + rain	ASIA-TEMPERATE
+ph_bluepurple	lat10	5193	726	67	4	0.3347	0.1606	0.1314	1.3975	1.0201	1.9146	a2 latitude + rain	ASIA-TROPICAL
+ph_bluepurple	logmap	5193	726	67	4	-1.6512	0.1248	0.5329	0.1918	0.1502	0.2450	a2 latitude + rain	ASIA-TROPICAL
+ph_bluepurple	lat10	4523	1268	35	5	0.0201	0.1220	0.2995	1.0203	0.8034	1.2959	a2 latitude + rain	EUROPE
+ph_bluepurple	logmap	4523	1268	35	5	0.0936	0.7211	0.7444	1.0981	0.2672	4.5124	a2 latitude + rain	EUROPE
+ph_bluepurple	lat10	16399	3331	69	10	0.2173	0.0181	0.0737	1.2427	1.1993	1.2877	a2 latitude + rain	NORTHERN AMERICA
+ph_bluepurple	logmap	16399	3331	69	10	0.0044	0.1556	0.3063	1.0045	0.7404	1.3626	a2 latitude + rain	NORTHERN AMERICA
+ph_bluepurple	lat10	26916	3356	106	6	-0.0265	0.0237	0.0492	0.9738	0.9296	1.0202	a2 latitude + rain	SOUTHERN AMERICA
+ph_bluepurple	logmap	26916	3356	106	6	-0.4515	0.1463	0.1729	0.6367	0.4780	0.8481	a2 latitude + rain	SOUTHERN AMERICA
+ph_bluepurple	lat10	12701	1540	68	2	-0.0847	0.0074	0.1560	0.9188	0.9056	0.9321	a2 latitude + rain	AUSTRALASIA
+ph_bluepurple	logmap	12701	1540	68	2	-1.2177	0.0681	0.4957	0.2959	0.2589	0.3382	a2 latitude + rain	AUSTRALASIA
+ph_pink	lat10	132182	11689	192	51	0.2006	0.0429	0.0295	1.2221	1.1236	1.3293	a1 latitude	all
+ph_pink	lat10	132182	11689	192	51	0.1048	0.0449	0.0317	1.1105	1.0170	1.2125	a2 latitude + rain	all
+ph_pink	logmap	132182	11689	192	51	-0.8342	0.2058	0.1207	0.4342	0.2901	0.6500	a2 latitude + rain	all
+ph_pink	lat10	132182	11689	192	51	0.1060	0.0431	0.0324	1.1119	1.0217	1.2100	a3 latitude + rain + elevation	all
+ph_pink	logmap	132182	11689	192	51	-0.8272	0.1984	0.1250	0.4373	0.2964	0.6451	a3 latitude + rain + elevation	all
+ph_pink	elev	132182	11689	192	51	0.0191	0.0903	0.0539	1.0193	0.8540	1.2167	a3 latitude + rain + elevation	all
+ph_pink	lat10	68366	5591	131	51	0.0971	0.0474	0.0374	1.1020	1.0043	1.2091	a2 latitude + rain	herbaceous
+ph_pink	logmap	68366	5591	131	51	-0.4475	0.1548	0.1276	0.6392	0.4720	0.8658	a2 latitude + rain	herbaceous
+ph_pink	lat10	71511	6248	151	46	0.1232	0.0379	0.0360	1.1311	1.0502	1.2183	a2 latitude + rain	northern hemisphere
+ph_pink	logmap	71511	6248	151	46	-0.7031	0.0898	0.1166	0.4950	0.4151	0.5903	a2 latitude + rain	northern hemisphere
+ph_pink	lat10	56076	5437	143	28	0.0535	0.0984	0.0433	1.0549	0.8699	1.2793	a2 latitude + rain	southern hemisphere
+ph_pink	logmap	56076	5437	143	28	-1.0021	0.3368	0.1665	0.3671	0.1897	0.7103	a2 latitude + rain	southern hemisphere
+ph_red	lat10	137310	8864	238	51	-0.2893	0.0541	0.0332	0.7488	0.6734	0.8325	a1 latitude	all
+ph_red	lat10	137310	8864	238	51	-0.2635	0.0509	0.0346	0.7683	0.6953	0.8490	a2 latitude + rain	all
+ph_red	logmap	137310	8864	238	51	0.1689	0.1149	0.1269	1.1840	0.9453	1.4830	a2 latitude + rain	all
+ph_red	lat10	137310	8864	238	51	-0.2511	0.0440	0.0349	0.7780	0.7137	0.8481	a3 latitude + rain + elevation	all
+ph_red	logmap	137310	8864	238	51	0.3103	0.1244	0.1404	1.3638	1.0688	1.7403	a3 latitude + rain + elevation	all
+ph_red	elev	137310	8864	238	51	0.2672	0.0526	0.0488	1.3063	1.1783	1.4482	a3 latitude + rain + elevation	all
+ph_red	lat10	69349	3232	141	51	-0.2787	0.0437	0.0440	0.7568	0.6947	0.8244	a2 latitude + rain	herbaceous
+ph_red	logmap	69349	3232	141	51	0.0967	0.1541	0.1524	1.1015	0.8143	1.4900	a2 latitude + rain	herbaceous
+ph_red	lat10	76751	4546	197	48	-0.2828	0.0549	0.0401	0.7537	0.6768	0.8393	a2 latitude + rain	northern hemisphere
+ph_red	logmap	76751	4546	197	48	0.0559	0.1792	0.1236	1.0575	0.7443	1.5025	a2 latitude + rain	northern hemisphere
+ph_red	lat10	58559	4313	177	28	-0.2735	0.0728	0.0407	0.7607	0.6595	0.8775	a2 latitude + rain	southern hemisphere
+ph_red	logmap	58559	4313	177	28	0.2335	0.1464	0.1736	1.2630	0.9480	1.6829	a2 latitude + rain	southern hemisphere
+ph_green	lat10	139149	23204	311	51	-0.0862	0.0270	0.0257	0.9174	0.8701	0.9672	a1 latitude	all
+ph_green	lat10	139149	23204	311	51	-0.0028	0.0296	0.0242	0.9972	0.9410	1.0568	a2 latitude + rain	all
+ph_green	logmap	139149	23204	311	51	0.6205	0.1115	0.0923	1.8599	1.4947	2.3143	a2 latitude + rain	all
+ph_green	lat10	139149	23204	311	51	-0.0099	0.0294	0.0239	0.9902	0.9347	1.0489	a3 latitude + rain + elevation	all
+ph_green	logmap	139149	23204	311	51	0.5657	0.1034	0.0969	1.7607	1.4376	2.1563	a3 latitude + rain + elevation	all
+ph_green	elev	139149	23204	311	51	-0.0458	0.0621	0.0467	0.9553	0.8458	1.0789	a3 latitude + rain + elevation	all
+ph_green	lat10	70532	10630	178	51	0.0410	0.0295	0.0313	1.0418	0.9833	1.1039	a2 latitude + rain	herbaceous
+ph_green	logmap	70532	10630	178	51	0.2975	0.1055	0.1419	1.3465	1.0950	1.6556	a2 latitude + rain	herbaceous
+ph_green	lat10	78136	13183	253	48	-0.0205	0.0371	0.0297	0.9797	0.9110	1.0536	a2 latitude + rain	northern hemisphere
+ph_green	logmap	78136	13183	253	48	0.4882	0.1477	0.1079	1.6294	1.2199	2.1764	a2 latitude + rain	northern hemisphere
+ph_green	lat10	60077	9990	254	30	0.0232	0.0344	0.0384	1.0234	0.9567	1.0948	a2 latitude + rain	southern hemisphere
+ph_green	logmap	60077	9990	254	30	0.6488	0.1511	0.1137	1.9132	1.4228	2.5726	a2 latitude + rain	southern hemisphere
+fl_red	lbirds	56167	7245	192	48	0.2018	0.0806	0.0767	1.2236	1.0447	1.4330	b1 flower birds	all
+fl_red	lbirds	56138	7245	192	48	0.2108	0.1273	0.0706	1.2347	0.9621	1.5847	b2 flower birds + climate	all
+fl_red	logmap	56138	7245	192	48	-0.1388	0.1219	0.1383	0.8704	0.6855	1.1053	b2 flower birds + climate	all
+fl_red	mat	56138	7245	192	48	0.0066	0.0086	0.0072	1.0067	0.9898	1.0238	b2 flower birds + climate	all
+fl_red	lbirds	56138	7245	192	48	0.1241	0.1419	0.0887	1.1322	0.8572	1.4953	b3 flower birds + climate + latitude	all
+fl_red	logmap	56138	7245	192	48	-0.1859	0.1269	0.1359	0.8304	0.6475	1.0650	b3 flower birds + climate + latitude	all
+fl_red	mat	56138	7245	192	48	-0.0027	0.0098	0.0096	0.9973	0.9783	1.0167	b3 flower birds + climate + latitude	all
+fl_red	lat10	56138	7245	192	48	-0.1056	0.0737	0.0625	0.8998	0.7788	1.0395	b3 flower birds + climate + latitude	all
+fl_red	lhum	17522	2162	122	16	-0.0557	0.2066	0.1505	0.9458	0.6309	1.4180	b4 hummingbirds + climate	Americas
+fl_red	logmap	17522	2162	122	16	0.0678	0.2487	0.2623	1.0702	0.6573	1.7424	b4 hummingbirds + climate	Americas
+fl_red	mat	17522	2162	122	16	0.0489	0.0133	0.0136	1.0501	1.0230	1.0778	b4 hummingbirds + climate	Americas
+fl_red	lbirds	34837	4755	158	40	0.2883	0.0695	0.0971	1.3341	1.1643	1.5287	b2 flower birds + climate	Old World and Australasia
+fl_red	logmap	34837	4755	158	40	-0.0667	0.1269	0.1598	0.9355	0.7295	1.1997	b2 flower birds + climate	Old World and Australasia
+fl_red	mat	34837	4755	158	40	-0.0068	0.0050	0.0072	0.9932	0.9835	1.0030	b2 flower birds + climate	Old World and Australasia
+fl_red	lbirds	30059	3514	133	48	0.2577	0.1136	0.1038	1.2940	1.0357	1.6167	b2 flower birds + climate	herbaceous
+fl_red	logmap	30059	3514	133	48	-0.0609	0.1576	0.1966	0.9409	0.6908	1.2816	b2 flower birds + climate	herbaceous
+fl_red	mat	30059	3514	133	48	0.0012	0.0080	0.0085	1.0012	0.9855	1.0171	b2 flower birds + climate	herbaceous
+fl_redor	lbirds	56493	8928	203	48	0.2912	0.0839	0.0738	1.3380	1.1351	1.5773	b1 flower birds	all
+fl_redor	lbirds	56464	8927	203	48	0.2831	0.1216	0.0719	1.3272	1.0459	1.6843	b2 flower birds + climate	all
+fl_redor	logmap	56464	8927	203	48	-0.1275	0.1368	0.1395	0.8803	0.6732	1.1510	b2 flower birds + climate	all
+fl_redor	mat	56464	8927	203	48	0.0104	0.0089	0.0067	1.0104	0.9930	1.0281	b2 flower birds + climate	all
+fl_redor	lbirds	56464	8927	203	48	0.1747	0.1423	0.0904	1.1909	0.9012	1.5739	b3 flower birds + climate + latitude	all
+fl_redor	logmap	56464	8927	203	48	-0.1698	0.1363	0.1328	0.8439	0.6460	1.1023	b3 flower birds + climate + latitude	all
+fl_redor	mat	56464	8927	203	48	-0.0038	0.0091	0.0090	0.9962	0.9787	1.0141	b3 flower birds + climate + latitude	all
+fl_redor	lat10	56464	8927	203	48	-0.1338	0.0721	0.0624	0.8748	0.7595	1.0076	b3 flower birds + climate + latitude	all
+fl_redor	lhum	17860	2776	134	16	0.0622	0.2094	0.1509	1.0642	0.7059	1.6042	b4 hummingbirds + climate	Americas
+fl_redor	logmap	17860	2776	134	16	-0.1263	0.1919	0.2549	0.8814	0.6051	1.2838	b4 hummingbirds + climate	Americas
+fl_redor	mat	17860	2776	134	16	0.0483	0.0101	0.0124	1.0495	1.0288	1.0706	b4 hummingbirds + climate	Americas
+fl_redor	lbirds	35121	5722	169	40	0.3226	0.0743	0.0882	1.3807	1.1935	1.5972	b2 flower birds + climate	Old World and Australasia
+fl_redor	logmap	35121	5722	169	40	-0.0334	0.1546	0.1706	0.9671	0.7143	1.3093	b2 flower birds + climate	Old World and Australasia
+fl_redor	mat	35121	5722	169	40	-0.0037	0.0055	0.0066	0.9963	0.9857	1.0071	b2 flower birds + climate	Old World and Australasia
+fl_redor	lbirds	30190	4426	139	48	0.3400	0.0913	0.0973	1.4050	1.1747	1.6804	b2 flower birds + climate	herbaceous
+fl_redor	logmap	30190	4426	139	48	-0.2310	0.1776	0.1876	0.7937	0.5603	1.1243	b2 flower birds + climate	herbaceous
+fl_redor	mat	30190	4426	139	48	0.0063	0.0077	0.0080	1.0063	0.9912	1.0217	b2 flower birds + climate	herbaceous
+fl_tubular	lbirds	11859	4650	82	47	0.3036	0.1395	0.1277	1.3547	1.0307	1.7806	b1 flower birds	all
+fl_tubular	lbirds	11847	4649	82	47	0.0635	0.1459	0.1343	1.0655	0.8005	1.4183	b2 flower birds + climate	all
+fl_tubular	logmap	11847	4649	82	47	0.1910	0.3117	0.2398	1.2105	0.6571	2.2301	b2 flower birds + climate	all
+fl_tubular	mat	11847	4649	82	47	0.0255	0.0105	0.0122	1.0258	1.0049	1.0471	b2 flower birds + climate	all
+fl_tubular	lbirds	11847	4649	82	47	0.0515	0.2090	0.1790	1.0529	0.6989	1.5860	b3 flower birds + climate + latitude	all
+fl_tubular	logmap	11847	4649	82	47	0.2122	0.3528	0.2449	1.2364	0.6192	2.4687	b3 flower birds + climate + latitude	all
+fl_tubular	mat	11847	4649	82	47	0.0217	0.0157	0.0177	1.0220	0.9910	1.0539	b3 flower birds + climate + latitude	all
+fl_tubular	lat10	11847	4649	82	47	-0.0246	0.1385	0.1313	0.9757	0.7438	1.2801	b3 flower birds + climate + latitude	all
+fl_tubular	lhum	4741	2072	49	15	-0.3721	0.0868	0.2503	0.6893	0.5814	0.8172	b4 hummingbirds + climate	Americas
+fl_tubular	logmap	4741	2072	49	15	0.7398	0.3573	0.4656	2.0956	1.0403	4.2213	b4 hummingbirds + climate	Americas
+fl_tubular	mat	4741	2072	49	15	0.0237	0.0238	0.0222	1.0240	0.9772	1.0730	b4 hummingbirds + climate	Americas
+fl_tubular	lbirds	6060	2146	63	34	0.3067	0.2339	0.2209	1.3589	0.8592	2.1491	b2 flower birds + climate	Old World and Australasia
+fl_tubular	logmap	6060	2146	63	34	0.1003	0.3865	0.3323	1.1055	0.5183	2.3582	b2 flower birds + climate	Old World and Australasia
+fl_tubular	mat	6060	2146	63	34	0.0241	0.0088	0.0146	1.0244	1.0068	1.0422	b2 flower birds + climate	Old World and Australasia
+fl_tubular	lbirds	5326	2009	53	45	0.1855	0.2042	0.1686	1.2038	0.8068	1.7962	b2 flower birds + climate	herbaceous
+fl_tubular	logmap	5326	2009	53	45	-0.4551	0.4312	0.3297	0.6344	0.2725	1.4770	b2 flower birds + climate	herbaceous
+fl_tubular	mat	5326	2009	53	45	0.0351	0.0138	0.0157	1.0357	1.0081	1.0640	b2 flower birds + climate	herbaceous
+fl_white	lbirds	57340	22139	250	48	0.0094	0.0645	0.0501	1.0094	0.8895	1.1455	b1 flower birds	all
+fl_white	lbirds	57311	22123	250	48	-0.2876	0.0885	0.0591	0.7501	0.6306	0.8921	b2 flower birds + climate	all
+fl_white	logmap	57311	22123	250	48	0.2871	0.1276	0.1173	1.3325	1.0378	1.7110	b2 flower birds + climate	all
+fl_white	mat	57311	22123	250	48	0.0341	0.0078	0.0061	1.0347	1.0190	1.0507	b2 flower birds + climate	all
+fl_white	lbirds	57311	22123	250	48	-0.2210	0.1132	0.0789	0.8017	0.6422	1.0009	b3 flower birds + climate + latitude	all
+fl_white	logmap	57311	22123	250	48	0.3952	0.1252	0.1115	1.4847	1.1617	1.8976	b3 flower birds + climate + latitude	all
+fl_white	mat	57311	22123	250	48	0.0432	0.0062	0.0065	1.0441	1.0316	1.0568	b3 flower birds + climate + latitude	all
+fl_white	lat10	57311	22123	250	48	0.1050	0.0515	0.0481	1.1107	1.0041	1.2286	b3 flower birds + climate + latitude	all
+fl_white	lhum	18200	6943	156	16	-0.2160	0.0849	0.0921	0.8058	0.6822	0.9518	b4 hummingbirds + climate	Americas
+fl_white	logmap	18200	6943	156	16	0.5944	0.1317	0.1835	1.8119	1.3998	2.3454	b4 hummingbirds + climate	Americas
+fl_white	mat	18200	6943	156	16	-0.0125	0.0064	0.0112	0.9876	0.9753	1.0001	b4 hummingbirds + climate	Americas
+fl_white	lbirds	35679	13637	212	40	-0.3361	0.0871	0.0711	0.7146	0.6025	0.8475	b2 flower birds + climate	Old World and Australasia
+fl_white	logmap	35679	13637	212	40	0.2212	0.1506	0.1430	1.2476	0.9287	1.6760	b2 flower birds + climate	Old World and Australasia
+fl_white	mat	35679	13637	212	40	0.0509	0.0051	0.0051	1.0522	1.0418	1.0627	b2 flower birds + climate	Old World and Australasia
+fl_white	lbirds	30339	10589	158	48	-0.3465	0.1011	0.0725	0.7072	0.5800	0.8622	b2 flower birds + climate	herbaceous
+fl_white	logmap	30339	10589	158	48	0.1283	0.2015	0.1244	1.1369	0.7660	1.6873	b2 flower birds + climate	herbaceous
+fl_white	mat	30339	10589	158	48	0.0259	0.0079	0.0064	1.0263	1.0105	1.0423	b2 flower birds + climate	herbaceous
+ph_red	lbirds	138255	8912	238	51	0.3559	0.1578	0.0715	1.4275	1.0476	1.9451	b1 flower birds	all
+ph_red	lbirds	137310	8864	238	51	0.2239	0.1439	0.0689	1.2509	0.9435	1.6586	b2 flower birds + climate	all
+ph_red	logmap	137310	8864	238	51	0.5309	0.1781	0.1350	1.7005	1.1995	2.4107	b2 flower birds + climate	all
+ph_red	mat	137310	8864	238	51	0.0185	0.0110	0.0073	1.0187	0.9969	1.0410	b2 flower birds + climate	all
+ph_red	lbirds	137310	8864	238	51	0.0294	0.1077	0.0739	1.0298	0.8338	1.2719	b3 flower birds + climate + latitude	all
+ph_red	logmap	137310	8864	238	51	0.1013	0.1364	0.1236	1.1066	0.8471	1.4457	b3 flower birds + climate + latitude	all
+ph_red	mat	137310	8864	238	51	-0.0264	0.0128	0.0088	0.9739	0.9499	0.9986	b3 flower birds + climate + latitude	all
+ph_red	lat10	137310	8864	238	51	-0.3670	0.0838	0.0437	0.6928	0.5879	0.8164	b3 flower birds + climate + latitude	all
+ph_red	lhum	47122	3501	154	16	0.5969	0.3686	0.1272	1.8165	0.8820	3.7407	b4 hummingbirds + climate	Americas
+ph_red	logmap	47122	3501	154	16	-0.0594	0.2840	0.2073	0.9423	0.5400	1.6443	b4 hummingbirds + climate	Americas
+ph_red	mat	47122	3501	154	16	0.0622	0.0245	0.0134	1.0642	1.0144	1.1165	b4 hummingbirds + climate	Americas
+ph_red	lbirds	80316	4975	200	46	0.0117	0.2093	0.0893	1.0118	0.6713	1.5250	b2 flower birds + climate	Old World and Australasia
+ph_red	logmap	80316	4975	200	46	0.3857	0.1648	0.1376	1.4706	1.0647	2.0312	b2 flower birds + climate	Old World and Australasia
+ph_red	mat	80316	4975	200	46	0.0092	0.0113	0.0074	1.0092	0.9870	1.0319	b2 flower birds + climate	Old World and Australasia
+ph_red	lbirds	69349	3232	141	51	0.1953	0.1516	0.1033	1.2156	0.9032	1.6362	b2 flower birds + climate	herbaceous
+ph_red	logmap	69349	3232	141	51	0.3835	0.1947	0.1597	1.4674	1.0019	2.1492	b2 flower birds + climate	herbaceous
+ph_red	mat	69349	3232	141	51	0.0219	0.0104	0.0092	1.0222	1.0015	1.0433	b2 flower birds + climate	herbaceous
+ph_redor	lbirds	140010	15258	279	51	0.5389	0.1168	0.0583	1.7141	1.3633	2.1552	b1 flower birds	all
+ph_redor	lbirds	139056	15167	278	51	0.3813	0.1126	0.0602	1.4641	1.1741	1.8258	b2 flower birds + climate	all
+ph_redor	logmap	139056	15167	278	51	0.3709	0.1488	0.1247	1.4490	1.0825	1.9396	b2 flower birds + climate	all
+ph_redor	mat	139056	15167	278	51	0.0326	0.0101	0.0066	1.0331	1.0128	1.0538	b2 flower birds + climate	all
+ph_redor	lbirds	139056	15167	278	51	0.2335	0.0771	0.0700	1.2630	1.0860	1.4689	b3 flower birds + climate + latitude	all
+ph_redor	logmap	139056	15167	278	51	0.1697	0.1498	0.1131	1.1849	0.8835	1.5892	b3 flower birds + climate + latitude	all
+ph_redor	mat	139056	15167	278	51	-0.0015	0.0109	0.0087	0.9985	0.9774	1.0199	b3 flower birds + climate + latitude	all
+ph_redor	lat10	139056	15167	278	51	-0.2510	0.0614	0.0462	0.7780	0.6897	0.8775	b3 flower birds + climate + latitude	all
+ph_redor	lhum	48727	6272	187	16	0.3928	0.2848	0.0934	1.4811	0.8475	2.5884	b4 hummingbirds + climate	Americas
+ph_redor	logmap	48727	6272	187	16	0.3305	0.2457	0.1650	1.3917	0.8598	2.2527	b4 hummingbirds + climate	Americas
+ph_redor	mat	48727	6272	187	16	0.0504	0.0272	0.0101	1.0517	0.9971	1.1093	b4 hummingbirds + climate	Americas
+ph_redor	lbirds	81948	8187	237	46	0.2593	0.1093	0.1012	1.2961	1.0462	1.6056	b2 flower birds + climate	Old World and Australasia
+ph_redor	logmap	81948	8187	237	46	0.4251	0.1618	0.1380	1.5298	1.1141	2.1005	b2 flower birds + climate	Old World and Australasia
+ph_redor	mat	81948	8187	237	46	0.0240	0.0088	0.0075	1.0243	1.0068	1.0421	b2 flower birds + climate	Old World and Australasia
+ph_redor	lbirds	70549	5818	168	51	0.3725	0.1213	0.0845	1.4513	1.1442	1.8408	b2 flower birds + climate	herbaceous
+ph_redor	logmap	70549	5818	168	51	0.3225	0.1751	0.1407	1.3806	0.9795	1.9460	b2 flower birds + climate	herbaceous
+ph_redor	mat	70549	5818	168	51	0.0320	0.0082	0.0080	1.0325	1.0160	1.0492	b2 flower birds + climate	herbaceous
+ph_tubular	lbirds	141049	36106	314	51	0.3541	0.1190	0.0419	1.4250	1.1286	1.7991	b1 flower birds	all
+ph_tubular	lbirds	140089	35783	313	51	0.1142	0.1145	0.0396	1.1209	0.8956	1.4030	b2 flower birds + climate	all
+ph_tubular	logmap	140089	35783	313	51	0.5891	0.1787	0.0845	1.8023	1.2696	2.5585	b2 flower birds + climate	all
+ph_tubular	mat	140089	35783	313	51	0.0354	0.0101	0.0062	1.0360	1.0157	1.0568	b2 flower birds + climate	all
+ph_tubular	lbirds	140089	35783	313	51	-0.0635	0.0913	0.0446	0.9385	0.7848	1.1223	b3 flower birds + climate + latitude	all
+ph_tubular	logmap	140089	35783	313	51	0.2282	0.1459	0.0869	1.2564	0.9438	1.6724	b3 flower birds + climate + latitude	all
+ph_tubular	mat	140089	35783	313	51	-0.0153	0.0119	0.0078	0.9848	0.9620	1.0081	b3 flower birds + climate + latitude	all
+ph_tubular	lat10	140089	35783	313	51	-0.4001	0.0563	0.0348	0.6703	0.6002	0.7485	b3 flower birds + climate + latitude	all
+ph_tubular	lhum	48996	14843	213	16	0.1837	0.1571	0.0670	1.2016	0.8831	1.6351	b4 hummingbirds + climate	Americas
+ph_tubular	logmap	48996	14843	213	16	0.7860	0.7427	0.1781	2.1946	0.5118	9.4098	b4 hummingbirds + climate	Americas
+ph_tubular	mat	48996	14843	213	16	0.0322	0.0207	0.0073	1.0327	0.9917	1.0754	b4 hummingbirds + climate	Americas
+ph_tubular	lbirds	82378	18780	268	46	0.0080	0.1496	0.0627	1.0080	0.7519	1.3514	b2 flower birds + climate	Old World and Australasia
+ph_tubular	logmap	82378	18780	268	46	0.4412	0.1301	0.0966	1.5546	1.2046	2.0063	b2 flower birds + climate	Old World and Australasia
+ph_tubular	mat	82378	18780	268	46	0.0452	0.0136	0.0078	1.0463	1.0187	1.0746	b2 flower birds + climate	Old World and Australasia
+ph_tubular	lbirds	71142	15775	186	51	0.2462	0.1246	0.0550	1.2792	1.0020	1.6331	b2 flower birds + climate	herbaceous
+ph_tubular	logmap	71142	15775	186	51	0.3456	0.1752	0.1064	1.4128	1.0022	1.9916	b2 flower birds + climate	herbaceous
+ph_tubular	mat	71142	15775	186	51	0.0157	0.0103	0.0072	1.0158	0.9956	1.0364	b2 flower birds + climate	herbaceous
+ph_white	lbirds	140848	31598	317	51	0.0897	0.0759	0.0406	1.0939	0.9426	1.2694	b1 flower birds	all
+ph_white	lbirds	139893	31355	317	51	-0.0269	0.1034	0.0439	0.9734	0.7948	1.1922	b2 flower birds + climate	all
+ph_white	logmap	139893	31355	317	51	0.6526	0.1598	0.0825	1.9205	1.4041	2.6268	b2 flower birds + climate	all
+ph_white	mat	139893	31355	317	51	0.0077	0.0075	0.0046	1.0077	0.9930	1.0226	b2 flower birds + climate	all
+ph_white	lbirds	139893	31355	317	51	0.1123	0.0801	0.0484	1.1189	0.9562	1.3091	b3 flower birds + climate + latitude	all
+ph_white	logmap	139893	31355	317	51	0.8137	0.1778	0.0919	2.2562	1.5922	3.1972	b3 flower birds + climate + latitude	all
+ph_white	mat	139893	31355	317	51	0.0295	0.0104	0.0063	1.0299	1.0091	1.0512	b3 flower birds + climate + latitude	all
+ph_white	lat10	139893	31355	317	51	0.1917	0.0693	0.0375	1.2114	1.0575	1.3876	b3 flower birds + climate + latitude	all
+ph_white	lhum	49339	10789	224	16	-0.2964	0.1591	0.0604	0.7435	0.5443	1.0156	b4 hummingbirds + climate	Americas
+ph_white	logmap	49339	10789	224	16	0.2908	0.1001	0.1165	1.3375	1.0993	1.6273	b4 hummingbirds + climate	Americas
+ph_white	mat	49339	10789	224	16	0.0103	0.0089	0.0066	1.0103	0.9928	1.0281	b4 hummingbirds + climate	Americas
+ph_white	lbirds	82472	18749	273	46	0.1957	0.1016	0.0602	1.2162	0.9967	1.4841	b2 flower birds + climate	Old World and Australasia
+ph_white	logmap	82472	18749	273	46	0.8968	0.1873	0.1034	2.4517	1.6984	3.5393	b2 flower birds + climate	Old World and Australasia
+ph_white	mat	82472	18749	273	46	0.0020	0.0094	0.0052	1.0020	0.9838	1.0206	b2 flower birds + climate	Old World and Australasia
+ph_white	lbirds	71367	14096	196	51	0.0273	0.0896	0.0616	1.0277	0.8622	1.2248	b2 flower birds + climate	herbaceous
+ph_white	logmap	71367	14096	196	51	0.4267	0.1662	0.0983	1.5322	1.1061	2.1223	b2 flower birds + climate	herbaceous
+ph_white	mat	71367	14096	196	51	0.0064	0.0060	0.0058	1.0064	0.9946	1.0184	b2 flower birds + climate	herbaceous

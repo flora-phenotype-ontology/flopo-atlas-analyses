@@ -1,0 +1,113 @@
+scanned flora-guianas 26048
+scanned eflora-other 31020
+scanned flora-zimbabwe 40249
+scanned powo-fz 18651
+scanned illinois-wildflowers 28826
+scanned smithsonian-botany 11802
+scanned eflora-fop 60205
+scanned flora-gabon 46910
+scanned phytokeys 8104
+scanned plazi 11437
+scanned flora-malesiana 59555
+scanned powo-ftea 14634
+scanned plants-tibet 9321
+scanned feis-plants 8692
+scanned powo-tong 155
+scanned collenette 9057
+scanned powo-fsom 3983
+scanned powo-kew 3615
+scanned usda-plants 8725
+scanned africa-tree-db 10614
+scanned powo-cayman 2250
+scanned powo-cate 1976
+scanned powo-grassbase 1756
+scanned korup-flora 2934
+scanned ncvc 3597
+scanned powo-ildis 1064
+scanned eflora-andes 21
+scanned eflora-fom 594
+scanned silvics-na 980
+scanned powo-fiq 1499
+scanned powo-fwta 1530
+scanned powo-neotropical 5853
+scanned fdac 131975
+scanned nybg-naf 188213
+scanned eflora-fna 208544
+scanned kew-african 205415
+scanned eflora-foc 611313
+scanned wfo 1196534
+aliases to the photograph names 556
+scanned africa-tree-db 8251
+scanned collenette 1353
+scanned eflora-andes 6
+scanned eflora-fna 122873
+scanned eflora-foc 384526
+scanned eflora-fom 374
+scanned eflora-fop 31691
+scanned eflora-mfoc 487
+scanned eflora-other 18851
+scanned fdac 98454
+scanned feis-plants 2307
+scanned flora-gabon 36927
+scanned flora-guianas 16944
+scanned flora-malesiana 40109
+scanned flora-zimbabwe 22439
+scanned illinois-wildflowers 15242
+scanned kew-african 138146
+scanned korup-flora 1659
+scanned ncvc 1160
+scanned nybg-naf 130208
+scanned phytokeys 5161
+scanned plants-tibet 6006
+scanned plazi 8430
+scanned powo-cate 1408
+scanned powo-cayman 1103
+scanned powo-fiq 865
+scanned powo-fsom 2050
+scanned powo-ftea 8798
+scanned powo-fwta 191
+scanned powo-fz 11357
+scanned powo-grassbase 505
+scanned powo-ildis 0
+scanned powo-kew 1570
+scanned powo-neotropical 0
+scanned powo-tong 1373
+scanned silvics-na 59
+scanned smithsonian-botany 8397
+scanned usda-plants 3518
+scanned wfo 766492
+labels-v6 rows 993336 measure rows 547789 count statements 244458 fix drops {'leaf_hair: young/immature/caducous': 748, 'leaf_apex: entity is not the leaf or its lamina (leaflet)': 16983, 'fruit_colour: not the fruit': 437, 'fruit_colour: young/immature/caducous': 110, 'leaf_apex: words name another part (lobe, tooth, bract, ...)': 684, 'leaf_attachment: upper/lower/basal/cauline leaves': 1051, 'tier-1 sets not needed': 17687, 'tier-1 sets used': 7121}
+trait                      v5       v6    gain    lost   v5 ph   v6 ph     chg
+absent_bracts               0    50492   50492       0       0   16891       0
+absent_leaves               0   104947  104947       0       0   30148       0
+absent_pappus               0     5712    5712       0       0    2279       0
+absent_petals               0    43611   43611       0       0   14604       0
+absent_petiole              0    57579   57579       0       0   18362       0
+absent_spines               0     6212    6212       0       0    2268       0
+absent_stipules             0    20140   20140       0       0    6345       0
+branching               13361    13506     763     618    5987    6247     447
+corolla_shape           12338    12364     507     481    3783    3874     153
+flower_colour           53821    57846    5933    1908   19989   21868    3208
+flower_position         21757    22366    1417     808    7175    7534    1216
+fruit_colour            18292    19351    2183    1124    8122    8909     866
+fruit_shape             40334    40636    1892    1590   16223   16685    1476
+fruit_type              26755    26596     893    1052   11075   11300      14
+habit                   57257    57079    1734    1912   20154   20325     306
+inflorescence           35581    35563    1069    1087   13393   13595     128
+leaf_apex               48058    41401    3060    9717   16853   14496    4803
+leaf_arrangement        12341    12368     379     352    4717    4801      15
+leaf_attachment         11886    11848     951     989    4719    4850     495
+leaf_base               36025    37781    3391    1635   12890   13838    2553
+leaf_complexity         21270    21261     716     725    7426    7539      24
+leaf_hair               49378    50729    4097    2746   16462   17615    2580
+leaf_margin             25817    28714    3774     877   10004   11398     465
+leaf_persistence         5290     5288     160     162    2637    2679      66
+leaf_position            5042     5130     258     170    2238    2321      31
+leaf_shape              61732    63353    4628    3007   20517   21542    8485
+leaf_texture            33481    32488    1373    2366    9900    9858     750
+life_span               27194    26495    1112    1811   11997   12069     389
+posture                 35619    35446    1777    1950   13385   13710    2912
+spines                   5634     5587     134     181    2099    2128       0
+stem_hair               26147    26955    2444    1636   10246   10936    1071
+stem_shape              10306    10435     544     415    3721    3856     123
+substrate                4030     4057     186     159    1075    1130      89

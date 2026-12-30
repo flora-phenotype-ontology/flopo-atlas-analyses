@@ -1,0 +1,29 @@
+trait	model	coef	set	est	lo	hi	n	n_genera	ess
+height	latitude	per 10 deg latitude	curated	-0.3306	-0.349	-0.3127	69804	7509	69804
+height	latitude	per 10 deg latitude	curated+flora	-0.2661	-0.284	-0.2489	114114	9590	114114
+height	latitude	per 10 deg latitude	all layers	-0.2073	-0.2246	-0.1902	201340	12618	201340
+height	latitude	per 10 deg latitude	flora only	-0.2099	-0.2301	-0.1873	66388	6990	66388
+height	latitude	per 10 deg latitude	flora, species without curated value	-0.1682	-0.1911	-0.1455	44310	5147	44310
+height	latitude	per 10 deg latitude	predicted only	-0.1457	-0.1626	-0.1283	87226	8336	87226
+height	latitude	per 10 deg latitude	flora+predicted (no curated values)	-0.1865	-0.2033	-0.1695	189551	12372	189551
+height	latitude	per 10 deg latitude	curated+flora+DINOv3 photo	-0.2085	-0.2272	-0.1899	185206	12406	185206
+height	latitude	per 10 deg latitude	curated, reweighted	-0.2267	-0.2479	-0.202	69804	7509	3161
+height	latitude	per 10 deg latitude	curated, reweighted with life form	-0.2261	-0.2533	-0.1971	69804	7509	2566
+height	latitude	per 10 deg latitude	curated, within genus	-0.0592	-0.0727	-0.0485	67029	4734	67029
+height	latitude	per 10 deg latitude	curated+flora, reweighted	-0.1909	-0.2141	-0.1665	114114	9590	13646
+height	latitude	per 10 deg latitude	curated+flora, reweighted with life form	-0.1928	-0.2154	-0.1695	114114	9590	10132
+height	latitude	per 10 deg latitude	curated+flora, within genus	-0.0461	-0.0546	-0.0373	110818	6294	110818
+height	latitude	per 10 deg latitude	all layers, reweighted	-0.1668	-0.1906	-0.1452	201340	12618	63013
+height	latitude	per 10 deg latitude	all layers, reweighted with life form	-0.1591	-0.1836	-0.1371	201340	12618	53976
+height	latitude	per 10 deg latitude	all layers, within genus	-0.0442	-0.0508	-0.0381	197477	8755	197477
+height	latitude	per 10 deg latitude	flora only, reweighted	-0.16	-0.1882	-0.1377	66388	6990	3194
+height	latitude	per 10 deg latitude	flora only, reweighted with life form	-0.1724	-0.2026	-0.1382	66388	6990	3895
+height	latitude	per 10 deg latitude	flora only, within genus	-0.0431	-0.055	-0.0322	63739	4341	63739
+height	latitude	per 10 deg latitude	same species curated&flora: curated	-0.3	-0.3206	-0.2777	22078	4414	22078
+height	latitude	per 10 deg latitude	same species curated&flora: flora	-0.2934	-0.3153	-0.2705	22078	4414	22078
+height	latitude	per 10 deg latitude	same species flora&photo: flora	-0.2002	-0.2197	-0.1807	39557	5967	39557
+height	latitude	per 10 deg latitude	same species flora&photo: photo	-0.1836	-0.2016	-0.1652	39557	5967	39557
+height	latitude	per 10 deg latitude	same species curated&photo: curated	-0.3058	-0.324	-0.2886	50766	6819	50766
+height	latitude	per 10 deg latitude	same species curated&photo: photo	-0.2632	-0.2807	-0.2478	50766	6819	50766
+height	latitude	per 10 deg latitude	same species flora&DINOv3 photo: flora	-0.2002	-0.2197	-0.1807	39557	5967	39557
+height	latitude	per 10 deg latitude	same species flora&DINOv3 photo: DINOv3 photo	-0.1808	-0.1987	-0.1626	39557	5967	39557

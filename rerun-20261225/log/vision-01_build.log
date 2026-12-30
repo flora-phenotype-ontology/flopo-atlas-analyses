@@ -1,0 +1,20 @@
+reference rows 1172308 760931 pairs 1743054
+photo bulk1dec-s0 581858 357518
+d3 bulk1d3dec-s0 581858 357518
+sheet herb-d-cat-mlp-cal 709857 502900
+gate gate1dec-s0 581858 357518
+photoraw bulk1-s0 581858 357518
+sheetraw herb-d-cat-mlp-cal-raw 709857 502900
+set
+austraits      62622
+flora         642484
+gift          172286
+indep          19625
+try            47078
+westafrica      3814
+dtype: int64 set
+austraits     67222
+flora        495229
+gift          66722
+try           37102
+dtype: int64

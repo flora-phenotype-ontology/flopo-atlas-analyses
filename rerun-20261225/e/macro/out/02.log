@@ -1,0 +1,19 @@
+universe (WCVP accepted species with a native range and climate): 362368
+height done
+leaf_area done
+leaf_length done
+seed_length done
+fruit_length done
+flower_diameter done
+woody done
+annual done
+/mnt/data1/leechuck/paper-e/macro/02_patterns.py:61: RuntimeWarning: divide by zero encountered in scalar divide
+  drows.append(dict(trait=t, model=mname, coef=lab, a=a, b=b, diff=e, lo=lo, hi=hi, p_boot=p, ratio=res[a]['est'][j] / res[b]['est'][j], n_a=res[a]['n'], n_b=res[b]['n']))
+spiny done
+/mnt/data1/leechuck/paper-e/macro/02_patterns.py:61: RuntimeWarning: divide by zero encountered in scalar divide
+  drows.append(dict(trait=t, model=mname, coef=lab, a=a, b=b, diff=e, lo=lo, hi=hi, p_boot=p, ratio=res[a]['est'][j] / res[b]['est'][j], n_a=res[a]['n'], n_b=res[b]['n']))
+fleshy done
+/mnt/data1/leechuck/paper-e/macro/02_patterns.py:61: RuntimeWarning: divide by zero encountered in scalar divide
+  drows.append(dict(trait=t, model=mname, coef=lab, a=a, b=b, diff=e, lo=lo, hi=hi, p_boot=p, ratio=res[a]['est'][j] / res[b]['est'][j], n_a=res[a]['n'], n_b=res[b]['n']))
+compound done
+seed_mass done

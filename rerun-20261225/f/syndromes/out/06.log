@@ -1,0 +1,220 @@
+a1 latitude all fl_white 57311 lat10=0.91(0.86,0.97)
+a2 latitude + rain all fl_white 57311 lat10=1.00(0.94,1.06) logmap=1.62(1.15,2.29)
+a3 latitude + rain + elevation all fl_white 57311 lat10=0.95(0.89,1.01) logmap=1.11(0.84,1.47) elev=0.77(0.73,0.81)
+a4 no family effect all fl_white 57311 lat10=1.04(0.97,1.11) logmap=1.81(1.21,2.72)
+a2 latitude + rain herbaceous fl_white 30360 lat10=1.07(0.99,1.15) logmap=1.37(0.88,2.11)
+a2 latitude + rain northern hemisphere fl_white 37011 lat10=0.99(0.93,1.05) logmap=2.35(1.83,3.03)
+a2 latitude + rain southern hemisphere fl_white 20141 lat10=0.98(0.90,1.07) logmap=0.80(0.59,1.08)
+a2 latitude + rain AFRICA fl_white 15084 lat10=0.92(0.81,1.03) logmap=1.08(0.66,1.78)
+a2 latitude + rain ASIA-TEMPERATE fl_white 8705 lat10=1.09(1.01,1.19) logmap=2.86(2.55,3.21)
+a2 latitude + rain ASIA-TROPICAL fl_white 1895 lat10=1.07(0.86,1.32) logmap=2.10(1.33,3.31)
+a2 latitude + rain EUROPE fl_white 0 
+a2 latitude + rain NORTHERN AMERICA fl_white 6917 lat10=1.16(1.09,1.24) logmap=1.51(1.18,1.94)
+a2 latitude + rain SOUTHERN AMERICA fl_white 11065 lat10=1.04(0.90,1.21) logmap=2.38(1.70,3.32)
+a2 latitude + rain AUSTRALASIA fl_white 0 
+a1 latitude all fl_yellow 57238 lat10=1.07(1.02,1.12)
+a2 latitude + rain all fl_yellow 57238 lat10=1.01(0.96,1.06) logmap=0.74(0.60,0.92)
+a3 latitude + rain + elevation all fl_yellow 57238 lat10=1.01(0.95,1.06) logmap=0.71(0.58,0.87) elev=0.97(0.94,1.00)
+a4 no family effect all fl_yellow 57238 lat10=0.98(0.94,1.03) logmap=0.62(0.52,0.74)
+a2 latitude + rain herbaceous fl_yellow 30362 lat10=0.99(0.94,1.05) logmap=0.93(0.71,1.22)
+a2 latitude + rain northern hemisphere fl_yellow 36914 lat10=1.01(0.95,1.07) logmap=0.84(0.72,0.98)
+a2 latitude + rain southern hemisphere fl_yellow 20123 lat10=1.08(0.91,1.27) logmap=0.64(0.42,0.97)
+a2 latitude + rain AFRICA fl_yellow 15050 lat10=1.06(0.99,1.14) logmap=0.53(0.43,0.64)
+a2 latitude + rain ASIA-TEMPERATE fl_yellow 8564 lat10=0.93(0.83,1.04) logmap=0.61(0.45,0.81)
+a2 latitude + rain ASIA-TROPICAL fl_yellow 1851 lat10=0.90(0.75,1.07) logmap=0.40(0.22,0.73)
+a2 latitude + rain EUROPE fl_yellow 0 
+a2 latitude + rain NORTHERN AMERICA fl_yellow 6915 lat10=1.08(0.98,1.18) logmap=0.87(0.73,1.02)
+a2 latitude + rain SOUTHERN AMERICA fl_yellow 10991 lat10=1.04(0.83,1.30) logmap=0.54(0.20,1.47)
+a2 latitude + rain AUSTRALASIA fl_yellow 0 
+a1 latitude all fl_bluepurple 55551 lat10=1.22(1.17,1.28)
+a2 latitude + rain all fl_bluepurple 55551 lat10=1.14(1.08,1.21) logmap=0.69(0.57,0.84)
+a3 latitude + rain + elevation all fl_bluepurple 55551 lat10=1.19(1.11,1.29) logmap=0.95(0.74,1.21) elev=1.23(1.15,1.31)
+a4 no family effect all fl_bluepurple 55551 lat10=1.10(1.03,1.17) logmap=0.64(0.45,0.92)
+a2 latitude + rain herbaceous fl_bluepurple 29907 lat10=1.07(1.01,1.13) logmap=0.74(0.59,0.93)
+a2 latitude + rain northern hemisphere fl_bluepurple 35644 lat10=1.17(1.11,1.23) logmap=0.68(0.55,0.84)
+a2 latitude + rain southern hemisphere fl_bluepurple 19245 lat10=1.00(0.89,1.12) logmap=0.51(0.36,0.73)
+a2 latitude + rain AFRICA fl_bluepurple 14177 lat10=1.09(1.00,1.18) logmap=1.24(0.67,2.31)
+a2 latitude + rain ASIA-TEMPERATE fl_bluepurple 8339 lat10=1.10(1.03,1.18) logmap=0.78(0.60,1.01)
+a2 latitude + rain ASIA-TROPICAL fl_bluepurple 1558 lat10=1.51(1.24,1.84) logmap=1.61(0.51,5.09)
+a2 latitude + rain EUROPE fl_bluepurple 0 
+a2 latitude + rain NORTHERN AMERICA fl_bluepurple 6662 lat10=1.14(1.00,1.31) logmap=0.76(0.56,1.02)
+a2 latitude + rain SOUTHERN AMERICA fl_bluepurple 10338 lat10=1.09(0.97,1.22) logmap=0.93(0.80,1.08)
+a2 latitude + rain AUSTRALASIA fl_bluepurple 0 
+a1 latitude all fl_pink 56280 lat10=1.17(1.08,1.27)
+a2 latitude + rain all fl_pink 56280 lat10=1.10(1.02,1.19) logmap=0.70(0.51,0.97)
+a3 latitude + rain + elevation all fl_pink 56280 lat10=1.08(1.01,1.16) logmap=0.62(0.45,0.85) elev=0.92(0.87,0.97)
+a4 no family effect all fl_pink 56280 lat10=1.08(1.00,1.15) logmap=0.57(0.32,0.99)
+a2 latitude + rain herbaceous fl_pink 29854 lat10=1.09(1.01,1.18) logmap=0.85(0.62,1.16)
+a2 latitude + rain northern hemisphere fl_pink 36210 lat10=1.11(1.04,1.19) logmap=1.11(0.93,1.32)
+a2 latitude + rain southern hemisphere fl_pink 19588 lat10=1.06(0.86,1.31) logmap=0.38(0.18,0.78)
+a1 latitude all fl_red 56138 lat10=0.91(0.86,0.97)
+a2 latitude + rain all fl_red 56138 lat10=0.88(0.81,0.94) logmap=0.82(0.63,1.07)
+a3 latitude + rain + elevation all fl_red 56138 lat10=0.88(0.82,0.95) logmap=0.90(0.71,1.15) elev=1.06(1.00,1.14)
+a4 no family effect all fl_red 56138 lat10=0.86(0.81,0.92) logmap=0.65(0.44,0.97)
+a2 latitude + rain herbaceous fl_red 30083 lat10=0.87(0.79,0.94) logmap=0.87(0.65,1.15)
+a2 latitude + rain northern hemisphere fl_red 36185 lat10=0.85(0.79,0.92) logmap=0.91(0.64,1.29)
+a2 latitude + rain southern hemisphere fl_red 19384 lat10=1.02(0.87,1.19) logmap=1.17(0.75,1.81)
+a1 latitude all fl_green 56241 lat10=0.91(0.86,0.97)
+a2 latitude + rain all fl_green 56241 lat10=0.96(0.89,1.03) logmap=1.36(1.03,1.78)
+a3 latitude + rain + elevation all fl_green 56241 lat10=0.97(0.89,1.04) logmap=1.37(1.04,1.80) elev=1.01(0.94,1.08)
+a4 no family effect all fl_green 56241 lat10=0.90(0.84,0.96) logmap=2.37(1.80,3.14)
+a2 latitude + rain herbaceous fl_green 28583 lat10=0.99(0.90,1.10) logmap=1.09(0.83,1.44)
+a2 latitude + rain northern hemisphere fl_green 35867 lat10=1.01(0.93,1.09) logmap=1.60(1.18,2.18)
+a2 latitude + rain southern hemisphere fl_green 19368 lat10=0.91(0.77,1.08) logmap=0.82(0.45,1.50)
+a1 latitude all ph_white 139893 lat10=0.94(0.87,1.01)
+a2 latitude + rain all ph_white 139893 lat10=1.02(0.94,1.11) logmap=2.06(1.49,2.84)
+a3 latitude + rain + elevation all ph_white 139893 lat10=1.00(0.93,1.09) logmap=1.82(1.31,2.53) elev=0.80(0.72,0.89)
+a2 latitude + rain herbaceous ph_white 71389 lat10=1.01(0.94,1.08) logmap=1.65(1.17,2.31)
+a2 latitude + rain northern hemisphere ph_white 78385 lat10=0.97(0.92,1.02) logmap=1.92(1.52,2.43)
+a2 latitude + rain southern hemisphere ph_white 60700 lat10=1.22(1.09,1.37) logmap=2.62(1.76,3.91)
+a2 latitude + rain AFRICA ph_white 24441 lat10=1.02(0.95,1.08) logmap=1.95(1.70,2.24)
+a2 latitude + rain ASIA-TEMPERATE ph_white 11428 lat10=0.97(0.91,1.04) logmap=2.83(2.11,3.78)
+a2 latitude + rain ASIA-TROPICAL ph_white 6817 lat10=0.88(0.82,0.95) logmap=0.65(0.35,1.20)
+a2 latitude + rain EUROPE ph_white 4763 lat10=1.15(0.95,1.38) logmap=3.65(0.82,16.28)
+a2 latitude + rain NORTHERN AMERICA ph_white 18898 lat10=1.03(0.99,1.09) logmap=1.72(1.26,2.35)
+a2 latitude + rain SOUTHERN AMERICA ph_white 30028 lat10=1.07(1.00,1.15) logmap=1.44(1.14,1.81)
+a2 latitude + rain AUSTRALASIA ph_white 14788 lat10=0.89(0.88,0.89) logmap=6.10(5.98,6.23)
+a1 latitude all ph_yellow 138875 lat10=1.10(1.05,1.15)
+a2 latitude + rain all ph_yellow 138875 lat10=1.02(0.96,1.08) logmap=0.50(0.41,0.60)
+a3 latitude + rain + elevation all ph_yellow 138875 lat10=1.02(0.96,1.07) logmap=0.50(0.41,0.60) elev=1.01(0.93,1.08)
+a2 latitude + rain herbaceous ph_yellow 70991 lat10=0.99(0.94,1.05) logmap=0.71(0.58,0.87)
+a2 latitude + rain northern hemisphere ph_yellow 77693 lat10=1.05(0.99,1.11) logmap=0.59(0.50,0.69)
+a2 latitude + rain southern hemisphere ph_yellow 60382 lat10=0.96(0.84,1.09) logmap=0.38(0.27,0.55)
+a2 latitude + rain AFRICA ph_yellow 23254 lat10=1.10(0.98,1.23) logmap=0.39(0.22,0.69)
+a2 latitude + rain ASIA-TEMPERATE ph_yellow 11004 lat10=1.00(0.95,1.06) logmap=0.43(0.33,0.56)
+a2 latitude + rain ASIA-TROPICAL ph_yellow 6280 lat10=1.15(1.00,1.32) logmap=1.25(0.57,2.73)
+a2 latitude + rain EUROPE ph_yellow 4859 lat10=1.15(0.91,1.44) logmap=0.60(0.16,2.24)
+a2 latitude + rain NORTHERN AMERICA ph_yellow 17572 lat10=1.09(1.02,1.16) logmap=0.44(0.33,0.58)
+a2 latitude + rain SOUTHERN AMERICA ph_yellow 29399 lat10=1.03(0.93,1.14) logmap=0.49(0.44,0.55)
+a2 latitude + rain AUSTRALASIA ph_yellow 14183 lat10=0.96(0.89,1.03) logmap=0.36(0.24,0.54)
+a1 latitude all ph_bluepurple 133131 lat10=1.23(1.16,1.31)
+a2 latitude + rain all ph_bluepurple 133131 lat10=1.19(1.11,1.29) logmap=0.78(0.55,1.12)
+a3 latitude + rain + elevation all ph_bluepurple 133131 lat10=1.22(1.12,1.32) logmap=0.89(0.59,1.35) elev=1.31(1.14,1.52)
+a2 latitude + rain herbaceous ph_bluepurple 68267 lat10=1.12(1.04,1.22) logmap=0.77(0.52,1.13)
+a2 latitude + rain northern hemisphere ph_bluepurple 73668 lat10=1.24(1.18,1.31) logmap=0.80(0.62,1.02)
+a2 latitude + rain southern hemisphere ph_bluepurple 55402 lat10=0.89(0.79,0.99) logmap=0.58(0.38,0.86)
+a2 latitude + rain AFRICA ph_bluepurple 19767 lat10=0.80(0.70,0.93) logmap=0.51(0.31,0.85)
+a2 latitude + rain ASIA-TEMPERATE ph_bluepurple 10073 lat10=1.21(1.06,1.39) logmap=1.29(1.08,1.53)
+a2 latitude + rain ASIA-TROPICAL ph_bluepurple 5193 lat10=1.40(1.02,1.91) logmap=0.19(0.15,0.24)
+a2 latitude + rain EUROPE ph_bluepurple 4523 lat10=1.02(0.80,1.30) logmap=1.10(0.27,4.51)
+a2 latitude + rain NORTHERN AMERICA ph_bluepurple 16399 lat10=1.24(1.20,1.29) logmap=1.01(0.74,1.36)
+a2 latitude + rain SOUTHERN AMERICA ph_bluepurple 26916 lat10=0.97(0.93,1.02) logmap=0.64(0.48,0.85)
+a2 latitude + rain AUSTRALASIA ph_bluepurple 12701 lat10=0.92(0.90,0.93) logmap=0.30(0.26,0.34)
+a1 latitude all ph_pink 132182 lat10=1.22(1.12,1.33)
+a2 latitude + rain all ph_pink 132182 lat10=1.11(1.02,1.21) logmap=0.43(0.29,0.65)
+a3 latitude + rain + elevation all ph_pink 132182 lat10=1.11(1.02,1.21) logmap=0.44(0.30,0.65) elev=1.02(0.85,1.22)
+a2 latitude + rain herbaceous ph_pink 68390 lat10=1.10(1.00,1.21) logmap=0.64(0.47,0.87)
+a2 latitude + rain northern hemisphere ph_pink 71511 lat10=1.13(1.05,1.22) logmap=0.49(0.42,0.59)
+a2 latitude + rain southern hemisphere ph_pink 56076 lat10=1.05(0.87,1.28) logmap=0.37(0.19,0.71)
+a1 latitude all ph_red 137310 lat10=0.75(0.67,0.83)
+a2 latitude + rain all ph_red 137310 lat10=0.77(0.69,0.85) logmap=1.18(0.94,1.48)
+a3 latitude + rain + elevation all ph_red 137310 lat10=0.78(0.71,0.85) logmap=1.36(1.07,1.73) elev=1.30(1.17,1.44)
+a2 latitude + rain herbaceous ph_red 69374 lat10=0.76(0.69,0.82) logmap=1.11(0.82,1.49)
+a2 latitude + rain northern hemisphere ph_red 76751 lat10=0.75(0.68,0.84) logmap=1.06(0.74,1.50)
+a2 latitude + rain southern hemisphere ph_red 58559 lat10=0.76(0.66,0.88) logmap=1.26(0.95,1.68)
+a1 latitude all ph_green 139149 lat10=0.92(0.87,0.97)
+a2 latitude + rain all ph_green 139149 lat10=1.00(0.94,1.06) logmap=1.86(1.50,2.32)
+a3 latitude + rain + elevation all ph_green 139149 lat10=1.00(0.94,1.06) logmap=1.81(1.48,2.21) elev=0.95(0.84,1.07)
+a2 latitude + rain herbaceous ph_green 70557 lat10=1.04(0.99,1.11) logmap=1.34(1.09,1.65)
+a2 latitude + rain northern hemisphere ph_green 78136 lat10=0.98(0.91,1.06) logmap=1.65(1.23,2.20)
+a2 latitude + rain southern hemisphere ph_green 60077 lat10=1.02(0.95,1.09) logmap=1.91(1.42,2.56)
+b1 flower birds all fl_red 56167 lbirds=1.22(1.04,1.43)
+b2 flower birds + climate all fl_red 56138 lbirds=1.22(0.96,1.56) logmap=0.88(0.69,1.11) mat=1.01(0.99,1.02)
+b3 flower birds + climate + latitude all fl_red 56138 lbirds=1.11(0.85,1.47) logmap=0.85(0.66,1.09) mat=1.00(0.98,1.02) lat10=0.89(0.77,1.03)
+b4 hummingbirds + climate Americas fl_red 17522 lhum=0.90(0.61,1.34) logmap=1.01(0.64,1.60) mat=1.06(1.03,1.08)
+b2 flower birds + climate Old World and Australasia fl_red 34837 lbirds=1.36(1.19,1.54) logmap=0.92(0.72,1.18) mat=0.99(0.98,1.00)
+b2 flower birds + climate herbaceous fl_red 30083 lbirds=1.30(1.04,1.62) logmap=0.93(0.69,1.27) mat=1.00(0.99,1.02)
+b1 flower birds all fl_redor 56493 lbirds=1.34(1.13,1.58)
+b2 flower birds + climate all fl_redor 56464 lbirds=1.33(1.05,1.67) logmap=0.90(0.69,1.19) mat=1.01(0.99,1.03)
+b3 flower birds + climate + latitude all fl_redor 56464 lbirds=1.20(0.91,1.58) logmap=0.82(0.64,1.06) mat=1.00(0.98,1.02) lat10=0.88(0.76,1.02)
+b4 hummingbirds + climate Americas fl_redor 17860 lhum=1.10(0.71,1.71) logmap=0.83(0.57,1.22) mat=1.05(1.03,1.07)
+b2 flower birds + climate Old World and Australasia fl_redor 35121 lbirds=1.39(1.20,1.61) logmap=0.95(0.70,1.28) mat=1.00(0.99,1.01)
+b2 flower birds + climate herbaceous fl_redor 30214 lbirds=1.37(1.15,1.64) logmap=0.80(0.57,1.13) mat=1.01(0.99,1.02)
+b1 flower birds all fl_tubular 11859 lbirds=1.35(1.03,1.78)
+b2 flower birds + climate all fl_tubular 11847 lbirds=1.05(0.79,1.41) logmap=1.27(0.68,2.38) mat=1.03(1.00,1.05)
+b3 flower birds + climate + latitude all fl_tubular 11847 lbirds=1.02(0.68,1.54) logmap=1.23(0.62,2.44) mat=1.02(0.99,1.05) lat10=0.96(0.73,1.26)
+b4 hummingbirds + climate Americas fl_tubular 4741 lhum=0.69(0.58,0.82) logmap=2.10(1.04,4.22) mat=1.02(0.98,1.07)
+b2 flower birds + climate Old World and Australasia fl_tubular 6060 lbirds=1.36(0.86,2.15) logmap=1.11(0.52,2.36) mat=1.02(1.01,1.04)
+b2 flower birds + climate herbaceous fl_tubular 5351 lbirds=1.18(0.79,1.77) logmap=0.63(0.27,1.48) mat=1.04(1.01,1.06)
+b1 flower birds all fl_white 57340 lbirds=1.01(0.89,1.15)
+b2 flower birds + climate all fl_white 57311 lbirds=0.75(0.63,0.89) logmap=1.32(1.02,1.71) mat=1.03(1.02,1.05)
+b3 flower birds + climate + latitude all fl_white 57311 lbirds=0.80(0.64,1.00) logmap=1.48(1.16,1.90) mat=1.04(1.03,1.06) lat10=1.11(1.00,1.23)
+b4 hummingbirds + climate Americas fl_white 18200 lhum=0.81(0.69,0.96) logmap=1.74(1.36,2.23) mat=0.99(0.98,1.00)
+b2 flower birds + climate Old World and Australasia fl_white 35679 lbirds=0.71(0.60,0.85) logmap=1.25(0.93,1.68) mat=1.05(1.04,1.06)
+b2 flower birds + climate herbaceous fl_white 30360 lbirds=0.71(0.58,0.86) logmap=1.14(0.77,1.70) mat=1.03(1.01,1.04)
+b1 flower birds all ph_red 138255 lbirds=1.43(1.05,1.95)
+b2 flower birds + climate all ph_red 137310 lbirds=1.26(0.96,1.67) logmap=1.66(1.17,2.35) mat=1.02(1.00,1.04)
+b3 flower birds + climate + latitude all ph_red 137310 lbirds=1.04(0.85,1.29) logmap=1.15(0.88,1.50) mat=0.98(0.95,1.00) lat10=0.70(0.59,0.83)
+b4 hummingbirds + climate Americas ph_red 47122 lhum=1.71(0.86,3.42) logmap=0.95(0.54,1.68) mat=1.07(1.02,1.12)
+b2 flower birds + climate Old World and Australasia ph_red 80316 lbirds=1.01(0.67,1.51) logmap=1.48(1.07,2.04) mat=1.01(0.99,1.03)
+b2 flower birds + climate herbaceous ph_red 69374 lbirds=1.21(0.90,1.63) logmap=1.48(1.01,2.16) mat=1.02(1.00,1.04)
+b1 flower birds all ph_redor 140010 lbirds=1.71(1.36,2.16)
+b2 flower birds + climate all ph_redor 139056 lbirds=1.42(1.15,1.77) logmap=1.50(1.11,2.01) mat=1.03(1.01,1.05)
+b3 flower birds + climate + latitude all ph_redor 139056 lbirds=1.26(1.09,1.47) logmap=1.18(0.88,1.59) mat=1.00(0.98,1.02) lat10=0.78(0.69,0.88)
+b4 hummingbirds + climate Americas ph_redor 48727 lhum=1.50(0.86,2.64) logmap=1.28(0.80,2.05) mat=1.06(1.00,1.12)
+b2 flower birds + climate Old World and Australasia ph_redor 81948 lbirds=1.31(1.05,1.64) logmap=1.54(1.12,2.12) mat=1.02(1.01,1.04)
+b2 flower birds + climate herbaceous ph_redor 70576 lbirds=1.45(1.14,1.83) logmap=1.39(0.99,1.96) mat=1.03(1.02,1.05)
+b1 flower birds all ph_tubular 141049 lbirds=1.42(1.13,1.80)
+b2 flower birds + climate all ph_tubular 140089 lbirds=1.13(0.90,1.41) logmap=1.79(1.26,2.53) mat=1.04(1.02,1.06)
+b3 flower birds + climate + latitude all ph_tubular 140089 lbirds=0.94(0.78,1.12) logmap=1.30(0.97,1.75) mat=0.98(0.96,1.01) lat10=0.67(0.60,0.75)
+b4 hummingbirds + climate Americas ph_tubular 48996 lhum=1.20(0.88,1.65) logmap=2.06(0.50,8.58) mat=1.03(0.99,1.08)
+b2 flower birds + climate Old World and Australasia ph_tubular 82378 lbirds=1.00(0.75,1.34) logmap=1.55(1.20,2.00) mat=1.05(1.02,1.08)
+b2 flower birds + climate herbaceous ph_tubular 71167 lbirds=1.30(1.01,1.66) logmap=1.38(0.98,1.94) mat=1.02(1.00,1.04)
+b1 flower birds all ph_white 140848 lbirds=1.09(0.94,1.27)
+b2 flower birds + climate all ph_white 139893 lbirds=0.98(0.80,1.20) logmap=1.85(1.36,2.53) mat=1.01(0.99,1.02)
+b3 flower birds + climate + latitude all ph_white 139893 lbirds=1.06(0.92,1.24) logmap=2.23(1.58,3.15) mat=1.04(1.02,1.05) lat10=1.23(1.08,1.40)
+b4 hummingbirds + climate Americas ph_white 49339 lhum=0.74(0.54,1.02) logmap=1.37(1.11,1.70) mat=1.01(0.99,1.03)
+b2 flower birds + climate Old World and Australasia ph_white 82472 lbirds=1.23(1.00,1.50) logmap=2.54(1.76,3.67) mat=1.00(0.98,1.02)
+b2 flower birds + climate herbaceous ph_white 71389 lbirds=1.04(0.87,1.24) logmap=1.53(1.10,2.12) mat=1.01(0.99,1.02)
+all latitudes fl_red genus {'strata': 251, 'n_1': 2727, 'n_0': 4923, 'mean_1': 0.069, 'mean_0': 0.143, 'OR': np.float64(0.679), 'OR_lo': np.float64(0.421), 'OR_hi': np.float64(1.096), 'p_perm': np.float64(0.001)}
+all latitudes fl_red family {'strata': 117, 'n_1': 6691, 'n_0': 8967, 'mean_1': 0.096, 'mean_0': 0.121, 'OR': np.float64(0.754), 'OR_lo': np.float64(0.568), 'OR_hi': np.float64(1.123), 'p_perm': np.float64(0.001)}
+all latitudes fl_redor genus {'strata': 251, 'n_1': 2727, 'n_0': 4923, 'mean_1': 0.092, 'mean_0': 0.153, 'OR': np.float64(0.838), 'OR_lo': np.float64(0.522), 'OR_hi': np.float64(1.345), 'p_perm': np.float64(0.071)}
+all latitudes fl_redor family {'strata': 117, 'n_1': 6691, 'n_0': 8967, 'mean_1': 0.124, 'mean_0': 0.131, 'OR': np.float64(0.921), 'OR_lo': np.float64(0.705), 'OR_hi': np.float64(1.293), 'p_perm': np.float64(0.152)}
+all latitudes fl_tubular genus {'strata': 45, 'n_1': 329, 'n_0': 706, 'mean_1': 0.243, 'mean_0': 0.174, 'OR': np.float64(1.287), 'OR_lo': np.float64(0.643), 'OR_hi': np.float64(2.735), 'p_perm': np.float64(0.273)}
+all latitudes fl_tubular family {'strata': 42, 'n_1': 1154, 'n_0': 1853, 'mean_1': 0.291, 'mean_0': 0.273, 'OR': np.float64(1.342), 'OR_lo': np.float64(1.004), 'OR_hi': np.float64(3.126), 'p_perm': np.float64(0.001)}
+all latitudes fl_white genus {'strata': 251, 'n_1': 2727, 'n_0': 4923, 'mean_1': 0.485, 'mean_0': 0.308, 'OR': np.float64(1.924), 'OR_lo': np.float64(1.332), 'OR_hi': np.float64(2.561), 'p_perm': np.float64(0.001)}
+all latitudes fl_white family {'strata': 117, 'n_1': 6691, 'n_0': 8967, 'mean_1': 0.423, 'mean_0': 0.337, 'OR': np.float64(1.562), 'OR_lo': np.float64(1.035), 'OR_hi': np.float64(2.195), 'p_perm': np.float64(0.001)}
+all latitudes fl_yellow genus {'strata': 251, 'n_1': 2727, 'n_0': 4923, 'mean_1': 0.35, 'mean_0': 0.275, 'OR': np.float64(1.133), 'OR_lo': np.float64(0.798), 'OR_hi': np.float64(1.722), 'p_perm': np.float64(0.079)}
+all latitudes fl_yellow family {'strata': 117, 'n_1': 6691, 'n_0': 8967, 'mean_1': 0.386, 'mean_0': 0.286, 'OR': np.float64(1.404), 'OR_lo': np.float64(1.118), 'OR_hi': np.float64(1.91), 'p_perm': np.float64(0.001)}
+all latitudes fl_bluepurple genus {'strata': 251, 'n_1': 2727, 'n_0': 4923, 'mean_1': 0.283, 'mean_0': 0.324, 'OR': np.float64(0.926), 'OR_lo': np.float64(0.696), 'OR_hi': np.float64(1.163), 'p_perm': np.float64(0.334)}
+all latitudes fl_bluepurple family {'strata': 117, 'n_1': 6691, 'n_0': 8967, 'mean_1': 0.287, 'mean_0': 0.302, 'OR': np.float64(0.971), 'OR_lo': np.float64(0.759), 'OR_hi': np.float64(1.259), 'p_perm': np.float64(0.495)}
+all latitudes ph_red genus {'strata': 492, 'n_1': 8189, 'n_0': 11149, 'mean_1': 0.039, 'mean_0': 0.037, 'OR': np.float64(1.041), 'OR_lo': np.float64(0.665), 'OR_hi': np.float64(1.548), 'p_perm': np.float64(0.682)}
+all latitudes ph_red family {'strata': 171, 'n_1': 18157, 'n_0': 19263, 'mean_1': 0.042, 'mean_0': 0.04, 'OR': np.float64(1.021), 'OR_lo': np.float64(0.717), 'OR_hi': np.float64(1.502), 'p_perm': np.float64(0.718)}
+all latitudes ph_redor genus {'strata': 492, 'n_1': 8189, 'n_0': 11149, 'mean_1': 0.059, 'mean_0': 0.049, 'OR': np.float64(1.247), 'OR_lo': np.float64(0.879), 'OR_hi': np.float64(1.739), 'p_perm': np.float64(0.005)}
+all latitudes ph_redor family {'strata': 171, 'n_1': 18157, 'n_0': 19263, 'mean_1': 0.072, 'mean_0': 0.051, 'OR': np.float64(1.407), 'OR_lo': np.float64(1.03), 'OR_hi': np.float64(1.921), 'p_perm': np.float64(0.001)}
+all latitudes ph_tubular genus {'strata': 492, 'n_1': 8189, 'n_0': 11149, 'mean_1': 0.156, 'mean_0': 0.127, 'OR': np.float64(1.11), 'OR_lo': np.float64(0.9), 'OR_hi': np.float64(1.456), 'p_perm': np.float64(0.09)}
+all latitudes ph_tubular family {'strata': 171, 'n_1': 18157, 'n_0': 19263, 'mean_1': 0.187, 'mean_0': 0.156, 'OR': np.float64(1.032), 'OR_lo': np.float64(0.855), 'OR_hi': np.float64(1.563), 'p_perm': np.float64(0.348)}
+all latitudes ph_white genus {'strata': 492, 'n_1': 8189, 'n_0': 11149, 'mean_1': 0.23, 'mean_0': 0.196, 'OR': np.float64(1.387), 'OR_lo': np.float64(1.072), 'OR_hi': np.float64(1.721), 'p_perm': np.float64(0.001)}
+all latitudes ph_white family {'strata': 171, 'n_1': 18157, 'n_0': 19263, 'mean_1': 0.231, 'mean_0': 0.207, 'OR': np.float64(1.469), 'OR_lo': np.float64(1.16), 'OR_hi': np.float64(1.83), 'p_perm': np.float64(0.001)}
+all latitudes ph_yellow genus {'strata': 492, 'n_1': 8189, 'n_0': 11149, 'mean_1': 0.166, 'mean_0': 0.195, 'OR': np.float64(0.676), 'OR_lo': np.float64(0.477), 'OR_hi': np.float64(0.987), 'p_perm': np.float64(0.001)}
+all latitudes ph_yellow family {'strata': 171, 'n_1': 18157, 'n_0': 19263, 'mean_1': 0.212, 'mean_0': 0.219, 'OR': np.float64(0.882), 'OR_lo': np.float64(0.615), 'OR_hi': np.float64(1.114), 'p_perm': np.float64(0.001)}
+all latitudes ph_bluepurple genus {'strata': 492, 'n_1': 8189, 'n_0': 11149, 'mean_1': 0.176, 'mean_0': 0.244, 'OR': np.float64(1.011), 'OR_lo': np.float64(0.655), 'OR_hi': np.float64(1.379), 'p_perm': np.float64(0.858)}
+all latitudes ph_bluepurple family {'strata': 171, 'n_1': 18157, 'n_0': 19263, 'mean_1': 0.18, 'mean_0': 0.236, 'OR': np.float64(0.719), 'OR_lo': np.float64(0.494), 'OR_hi': np.float64(1.06), 'p_perm': np.float64(0.001)}
+all latitudes fl_opposite genus {'strata': 55, 'n_1': 327, 'n_0': 610, 'mean_1': 0.443, 'mean_0': 0.346, 'OR': np.float64(1.412), 'OR_lo': np.float64(0.189), 'OR_hi': np.float64(3.934), 'p_perm': np.float64(0.107)}
+all latitudes fl_opposite family {'strata': 64, 'n_1': 1170, 'n_0': 1180, 'mean_1': 0.416, 'mean_0': 0.366, 'OR': np.float64(1.259), 'OR_lo': np.float64(0.514), 'OR_hi': np.float64(2.296), 'p_perm': np.float64(0.107)}
+range centre above 30 deg fl_red genus {'strata': 216, 'n_1': 2255, 'n_0': 2731, 'mean_1': 0.066, 'mean_0': 0.134, 'OR': np.float64(0.601), 'OR_lo': np.float64(0.346), 'OR_hi': np.float64(1.084), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_red family {'strata': 101, 'n_1': 5038, 'n_0': 4686, 'mean_1': 0.086, 'mean_0': 0.12, 'OR': np.float64(0.596), 'OR_lo': np.float64(0.418), 'OR_hi': np.float64(0.896), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_redor genus {'strata': 216, 'n_1': 2255, 'n_0': 2731, 'mean_1': 0.089, 'mean_0': 0.143, 'OR': np.float64(0.763), 'OR_lo': np.float64(0.455), 'OR_hi': np.float64(1.317), 'p_perm': np.float64(0.01)}
+range centre above 30 deg fl_redor family {'strata': 101, 'n_1': 5038, 'n_0': 4686, 'mean_1': 0.114, 'mean_0': 0.131, 'OR': np.float64(0.752), 'OR_lo': np.float64(0.569), 'OR_hi': np.float64(1.107), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_tubular genus {'strata': 29, 'n_1': 240, 'n_0': 287, 'mean_1': 0.229, 'mean_0': 0.209, 'OR': np.float64(1.559), 'OR_lo': np.float64(0.614), 'OR_hi': np.float64(4.394), 'p_perm': np.float64(0.111)}
+range centre above 30 deg fl_tubular family {'strata': 35, 'n_1': 780, 'n_0': 754, 'mean_1': 0.26, 'mean_0': 0.259, 'OR': np.float64(1.321), 'OR_lo': np.float64(0.831), 'OR_hi': np.float64(5.593), 'p_perm': np.float64(0.04)}
+range centre above 30 deg fl_white genus {'strata': 216, 'n_1': 2255, 'n_0': 2731, 'mean_1': 0.507, 'mean_0': 0.312, 'OR': np.float64(1.956), 'OR_lo': np.float64(1.327), 'OR_hi': np.float64(2.586), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_white family {'strata': 101, 'n_1': 5038, 'n_0': 4686, 'mean_1': 0.447, 'mean_0': 0.323, 'OR': np.float64(1.807), 'OR_lo': np.float64(1.144), 'OR_hi': np.float64(2.551), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_yellow genus {'strata': 216, 'n_1': 2255, 'n_0': 2731, 'mean_1': 0.362, 'mean_0': 0.286, 'OR': np.float64(1.223), 'OR_lo': np.float64(0.899), 'OR_hi': np.float64(1.794), 'p_perm': np.float64(0.012)}
+range centre above 30 deg fl_yellow family {'strata': 101, 'n_1': 5038, 'n_0': 4686, 'mean_1': 0.399, 'mean_0': 0.301, 'OR': np.float64(1.518), 'OR_lo': np.float64(1.193), 'OR_hi': np.float64(2.131), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_bluepurple genus {'strata': 216, 'n_1': 2255, 'n_0': 2731, 'mean_1': 0.269, 'mean_0': 0.357, 'OR': np.float64(0.889), 'OR_lo': np.float64(0.695), 'OR_hi': np.float64(1.092), 'p_perm': np.float64(0.197)}
+range centre above 30 deg fl_bluepurple family {'strata': 101, 'n_1': 5038, 'n_0': 4686, 'mean_1': 0.29, 'mean_0': 0.338, 'OR': np.float64(0.899), 'OR_lo': np.float64(0.695), 'OR_hi': np.float64(1.148), 'p_perm': np.float64(0.045)}
+range centre above 30 deg ph_red genus {'strata': 428, 'n_1': 5853, 'n_0': 9689, 'mean_1': 0.022, 'mean_0': 0.033, 'OR': np.float64(0.677), 'OR_lo': np.float64(0.457), 'OR_hi': np.float64(0.966), 'p_perm': np.float64(0.001)}
+range centre above 30 deg ph_red family {'strata': 140, 'n_1': 11375, 'n_0': 16599, 'mean_1': 0.022, 'mean_0': 0.036, 'OR': np.float64(0.622), 'OR_lo': np.float64(0.418), 'OR_hi': np.float64(0.953), 'p_perm': np.float64(0.001)}
+range centre above 30 deg ph_redor genus {'strata': 428, 'n_1': 5853, 'n_0': 9689, 'mean_1': 0.04, 'mean_0': 0.044, 'OR': np.float64(0.941), 'OR_lo': np.float64(0.654), 'OR_hi': np.float64(1.304), 'p_perm': np.float64(0.558)}
+range centre above 30 deg ph_redor family {'strata': 140, 'n_1': 11375, 'n_0': 16599, 'mean_1': 0.04, 'mean_0': 0.046, 'OR': np.float64(0.879), 'OR_lo': np.float64(0.62), 'OR_hi': np.float64(1.285), 'p_perm': np.float64(0.051)}
+range centre above 30 deg ph_tubular genus {'strata': 428, 'n_1': 5853, 'n_0': 9689, 'mean_1': 0.162, 'mean_0': 0.13, 'OR': np.float64(1.073), 'OR_lo': np.float64(0.855), 'OR_hi': np.float64(1.397), 'p_perm': np.float64(0.292)}
+range centre above 30 deg ph_tubular family {'strata': 140, 'n_1': 11375, 'n_0': 16599, 'mean_1': 0.171, 'mean_0': 0.157, 'OR': np.float64(0.9), 'OR_lo': np.float64(0.788), 'OR_hi': np.float64(1.201), 'p_perm': np.float64(0.004)}
+range centre above 30 deg ph_white genus {'strata': 428, 'n_1': 5853, 'n_0': 9689, 'mean_1': 0.244, 'mean_0': 0.194, 'OR': np.float64(1.409), 'OR_lo': np.float64(1.09), 'OR_hi': np.float64(1.742), 'p_perm': np.float64(0.001)}
+range centre above 30 deg ph_white family {'strata': 140, 'n_1': 11375, 'n_0': 16599, 'mean_1': 0.244, 'mean_0': 0.203, 'OR': np.float64(1.594), 'OR_lo': np.float64(1.276), 'OR_hi': np.float64(2.042), 'p_perm': np.float64(0.001)}
+range centre above 30 deg ph_yellow genus {'strata': 428, 'n_1': 5853, 'n_0': 9689, 'mean_1': 0.182, 'mean_0': 0.204, 'OR': np.float64(0.761), 'OR_lo': np.float64(0.544), 'OR_hi': np.float64(1.133), 'p_perm': np.float64(0.001)}
+range centre above 30 deg ph_yellow family {'strata': 140, 'n_1': 11375, 'n_0': 16599, 'mean_1': 0.225, 'mean_0': 0.233, 'OR': np.float64(0.925), 'OR_lo': np.float64(0.594), 'OR_hi': np.float64(1.237), 'p_perm': np.float64(0.018)}
+range centre above 30 deg ph_bluepurple genus {'strata': 428, 'n_1': 5853, 'n_0': 9689, 'mean_1': 0.167, 'mean_0': 0.253, 'OR': np.float64(1.052), 'OR_lo': np.float64(0.637), 'OR_hi': np.float64(1.484), 'p_perm': np.float64(0.446)}
+range centre above 30 deg ph_bluepurple family {'strata': 140, 'n_1': 11375, 'n_0': 16599, 'mean_1': 0.19, 'mean_0': 0.247, 'OR': np.float64(0.777), 'OR_lo': np.float64(0.508), 'OR_hi': np.float64(1.196), 'p_perm': np.float64(0.001)}
+range centre above 30 deg fl_opposite genus {'strata': 48, 'n_1': 247, 'n_0': 238, 'mean_1': 0.445, 'mean_0': 0.399, 'OR': np.float64(1.286), 'OR_lo': np.float64(0.117), 'OR_hi': np.float64(4.123), 'p_perm': np.float64(0.393)}
+range centre above 30 deg fl_opposite family {'strata': 56, 'n_1': 816, 'n_0': 450, 'mean_1': 0.336, 'mean_0': 0.362, 'OR': np.float64(1.168), 'OR_lo': np.float64(0.423), 'OR_hi': np.float64(2.654), 'p_perm': np.float64(0.375)}

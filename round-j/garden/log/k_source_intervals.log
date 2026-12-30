@@ -1,0 +1,55 @@
+========================================================================
+1. CHECK FIGURE 4c: INVASIVE THRESHOLD minsp=10 vs minsp=20
+========================================================================
+
+minsp(invasive)=10: n_countries=67, blocks=27, countries_with_<20_invasive=14, min_inv=11, median_inv=38.0
+  grown_neither   : 0.115 (0.101 to 0.130)
+  wcvp_only       : 0.191 (0.143 to 0.221)
+  naturalised     : 0.221 (0.189 to 0.257)
+  invasive        : 0.313 (0.270 to 0.355)
+  native          : 0.224 (0.193 to 0.259)
+
+minsp(invasive)=20: n_countries=53, blocks=24, countries_with_<20_invasive=0, min_inv=20, median_inv=48.0
+  grown_neither   : 0.106 (0.090 to 0.124)
+  wcvp_only       : 0.185 (0.136 to 0.217)
+  naturalised     : 0.225 (0.196 to 0.254)
+  invasive        : 0.312 (0.272 to 0.352)
+  native          : 0.221 (0.187 to 0.255)
+
+========================================================================
+2. REBUILD SOURCE-CONTROLLED FTI (fti_ctrl) & RUN FULL BOOTSTRAP CIs
+========================================================================
+
+--- 2a. Fig 3a (Other-continent introductions) with block bootstrap ---
+  fti       : n=267 blocks=44 nat=0.2075 int=0.1724 ratio=0.831 (block 95% CI 0.753 to 0.912)
+  fti_ctrl  : n=267 blocks=44 nat=0.1058 int=0.0788 ratio=0.744 (block 95% CI 0.650 to 0.837)
+
+--- 2b. Fig 4a-b (Garden slopes) with fti_ctrl & block bootstrap ---
+  All 187, raw fti                : n=187 grown=+0.1372 rec=+0.2274 nat=+0.2121 gap=+0.0902 (blk +0.0551 to +0.1207) ratio=0.603 (blk 0.543 to 0.706)
+  All 187, fti_ctrl               : n=187 grown=+0.0685 rec=+0.1046 nat=+0.1073 gap=+0.0361 (blk +0.0182 to +0.0501) ratio=0.655 (blk 0.574 to 0.791)
+  All 187, fti_ctrl within-family : n=187 grown=+0.0327 rec=+0.0590 nat=+0.0554 gap=+0.0262 (blk +0.0158 to +0.0364) ratio=0.555 (blk 0.470 to 0.682)
+  All 187, fti_ctrl within-genus  : n=187 grown=+0.0173 rec=+0.0340 nat=+0.0232 gap=+0.0167 (blk +0.0090 to +0.0239) ratio=0.508 (blk 0.413 to 0.667)
+  MAT < 15, raw fti               : n= 90 grown=+0.0949 rec=+0.0785 nat=+0.0720 gap=-0.0164 (blk -0.0606 to +0.0535) ratio=1.209 (blk 0.637 to 3.326)
+  MAT >= 15, raw fti              : n= 97 grown=+0.1298 rec=+0.2831 nat=+0.2838 gap=+0.1533 (blk +0.1024 to +0.1950) ratio=0.459 (blk 0.306 to 0.581)
+  MAT < 15, fti_ctrl              : n= 90 grown=+0.0545 rec=+0.0510 nat=+0.0377 gap=-0.0035 (blk -0.0362 to +0.0406) ratio=1.068 (blk 0.505 to 2.514)
+  MAT >= 15, fti_ctrl             : n= 97 grown=+0.0654 rec=+0.1145 nat=+0.1593 gap=+0.0492 (blk +0.0263 to +0.0766) ratio=0.571 (blk 0.357 to 0.752)
+  Continent FE, fti_ctrl          : n=187 grown=+0.0599 rec=+0.0820 nat=+0.0620 gap=+0.0222 (blk -0.0048 to +0.0477)
+
+--- 2c. Fig 4c (Status continuum) with fti_ctrl (inv_min=10 and inv_min=20) ---
+  fti_ctrl, minsp(inv)=10 (n=67):
+    grown_neither   : 0.058 (0.049 to 0.070)
+    wcvp_only       : 0.096 (0.061 to 0.113)
+    naturalised     : 0.109 (0.094 to 0.126)
+    invasive        : 0.133 (0.109 to 0.153)
+    native          : 0.122 (0.105 to 0.143)
+  fti_ctrl, minsp(inv)=20 (n=53):
+    grown_neither   : 0.059 (0.049 to 0.068)
+    wcvp_only       : 0.093 (0.061 to 0.110)
+    naturalised     : 0.113 (0.098 to 0.127)
+    invasive        : 0.132 (0.108 to 0.152)
+    native          : 0.118 (0.098 to 0.137)
+
+--- 2d. Fig 3d (FirstRecords) with fti_ctrl + location bootstrap ---
+  fti            (n_loc=60): <1900=0.2132, >=1950=0.1372, diff=+0.0760 (95% CI +0.0384 to +0.1116), ratio=1.55
+  fti_ctrl       (n_loc=60): <1900=0.1056, >=1950=0.0732, diff=+0.0324 (95% CI +0.0127 to +0.0520), ratio=1.44
+  fti_ctrl_fam   (n_loc=60): <1900=0.0508, >=1950=0.0383, diff=+0.0125 (95% CI -0.0014 to +0.0259), ratio=1.33

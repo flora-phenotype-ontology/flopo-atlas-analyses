@@ -1,0 +1,2 @@
+test	observed	placebo_mean	placebo_lo	placebo_hi	share_placebo_as_negative	species	classes	share_classes_with_2plus	species_in_classes_2plus
+form index shuffled among species of the same family and home class	-0.03423	-0.02109	-0.02745	-0.0144	0	4367	924	0.5855	3984

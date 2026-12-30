@@ -1,0 +1,9 @@
+subset	birds	units	interval	lo	hi
+all 64 birds with an arrival step	64	24428	3.057	1.616	4.499
+AVONET migrants	50	21401	2.953	1.518	4.388
+AVONET migrants and three Selasphorus	53	23669	3.047	1.704	4.389
+AVONET sedentary	10	2436	4.294	3.013	5.575
+AVONET sedentary without Selasphorus	7	168	2.826	-0.201	5.853
+AVONET partial migrants	4	591	3.449	-1.339	8.236
+winters south of 22 N (AVONET migrants)	26	16206	3.135	2.140	4.130
+winters south of 22 N, with three Selasphorus	29	18474	3.186	2.248	4.125

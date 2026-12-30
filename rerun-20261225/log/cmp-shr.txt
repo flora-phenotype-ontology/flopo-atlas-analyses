@@ -1,0 +1,4 @@
+posthoc.tsv: 92 rows, 3504 numbers, 0 moved, 0 by more than 5%
+results_A.tsv: 122 rows, 4022 numbers, 640 moved, 143 by more than 5%
+results_B.tsv: 122 rows, 4022 numbers, 640 moved, 132 by more than 5%
+   zero: B | H4 aT6 x woody (within family; family mean separately) | len aP6 [-0.000802, 0.0115] -> [8.25e-05, 0.0123]

@@ -1,0 +1,213 @@
+WCVP accepted species 358113
+atlas taxa 138062 with IPNI 132402 accepted WCVP name 132372 accepted species 120919 distinct accepted species 120919
+{'wcvp_species': 358113, 'atlas_species': 120919, 'share': np.float64(0.33765599126532686)}
+                 wcvp_species  atlas_species   records  coverage  share_of_world  share_of_atlas  over_representation  records_per_species
+family                                                                                                                                    
+Asteraceae              34825           9995  470226.0  0.287006        0.097246        0.082659             0.849997            47.046123
+Orchidaceae             30849           5245  246778.0  0.170022        0.086143        0.043376             0.503535            47.050143
+Fabaceae                22671           9625  544624.0  0.424551        0.063307        0.079599             1.257348            56.584312
+Rubiaceae               14351           3604  206878.0  0.251132        0.040074        0.029805             0.743752            57.402331
+Poaceae                 12134           4719  191966.0  0.388907        0.033883        0.039026             1.151785            40.679381
+Lamiaceae                7919           2253   85884.0  0.284506        0.022113        0.018632             0.842590            38.119840
+Apocynaceae              6737           2089  104861.0  0.310079        0.018812        0.017276             0.918327            50.196745
+Euphorbiaceae            6539           2423  120172.0  0.370546        0.018260        0.020038             1.097407            49.596368
+Myrtaceae                6292           1406   47994.0  0.223458        0.017570        0.011628             0.661793            34.135135
+Melastomataceae          6031           1498   46537.0  0.248383        0.016841        0.012388             0.735611            31.066088
+Cyperaceae               5788           2640  137839.0  0.456116        0.016162        0.021833             1.350831            52.211742
+Acanthaceae              5603           1400   69235.0  0.249866        0.015646        0.011578             0.740002            49.453571
+Malvaceae                5571           1925   96313.0  0.345539        0.015557        0.015920             1.023347            50.032727
+Rosaceae                 5516           1803  111588.0  0.326867        0.015403        0.014911             0.968048            61.890183
+Araceae                  4868           1039   37493.0  0.213435        0.013593        0.008593             0.632107            36.085659
+Ericaceae                4646           2394  128564.0  0.515282        0.012974        0.019798             1.526056            53.702590
+Polypodiaceae            4334           1837   53049.0  0.423858        0.012102        0.015192             1.255295            28.878062
+Brassicaceae             4158           1425   99122.0  0.342713        0.011611        0.011785             1.014976            69.559298
+Gesneriaceae             4025           1064   47773.0  0.264348        0.011239        0.008799             0.782891            44.899436
+Apiaceae                 3977           1467   57017.0  0.368871        0.011105        0.012132             1.092446            38.866394
+Ranunculaceae            3966           1298   56971.0  0.327282        0.011075        0.010734             0.969276            43.891371
+Piperaceae               3891            742   23925.0  0.190696        0.010865        0.006136             0.564766            32.243935
+Bromeliaceae             3748           2425   92505.0  0.647012        0.010466        0.020055             1.916186            38.146392
+Asparagaceae             3596            778   30938.0  0.216352        0.010042        0.006434             0.640745            39.766067
+Boraginaceae             3473            853   37698.0  0.245609        0.009698        0.007054             0.727394            44.194607
+Lauraceae                3421            931   47869.0  0.272143        0.009553        0.007699             0.805976            51.416756
+Primulaceae              3365           1330   63216.0  0.395245        0.009396        0.010999             1.170556            47.530827
+Caryophyllaceae          3325            842   48507.0  0.253233        0.009285        0.006963             0.749974            57.609264
+Aspleniaceae             3210           1125   39396.0  0.350467        0.008964        0.009304             1.037942            35.018667
+Solanaceae               2879           1280   84504.0  0.444599        0.008039        0.010586             1.316721            66.018750
+families: n 457 with any atlas species 401 ; coverage quartiles among families >=100 spp {'count': 195.0, 'mean': 0.389, 'std': 0.163, 'min': 0.006, '25%': 0.265, '50%': 0.387, '75%': 0.502, 'max': 0.787}
+lowest coverage, families >= 500 spp:
+                   wcvp_species  atlas_species  coverage
+family                                                 
+Pandanaceae                934             20  0.021413
+Dipterocarpaceae           540             28  0.051852
+Plumbaginaceae            1115            102  0.091480
+Dilleniaceae               617             77  0.124797
+Elaeocarpaceae             790            113  0.143038
+Zingiberaceae             2037            314  0.154148
+Orchidaceae              30849           5245  0.170022
+Piperaceae                3891            742  0.190696
+Cyatheaceae                797            154  0.193225
+Araceae                   4868           1039  0.213435
+Asparagaceae              3596            778  0.216352
+Plantaginaceae            2127            469  0.220498
+highest:
+                   wcvp_species  atlas_species  coverage
+family                                                 
+Onagraceae                 703            423  0.601707
+Meliaceae                  776            469  0.604381
+Bromeliaceae              3748           2425  0.647012
+Bignoniaceae               888            592  0.666667
+Moraceae                  1315            917  0.697338
+Chrysobalanaceae           548            392  0.715328
+Aizoaceae                 1803           1328  0.736550
+Myristicaceae              547            418  0.764168
+                    wcvp_species  atlas_species    records  coverage  share_of_world  share_of_atlas  over_representation  records_per_species
+lifeform                                                                                                                                      
+not stated                 85427          18019   660796.0  0.210929        0.238548        0.149017             0.624685            36.672179
+shrub or subshrub          59724          23589  1043975.0  0.394967        0.166774        0.195081             1.169731            44.256857
+tree                       56276          22092  1227907.0  0.392565        0.157146        0.182701             1.162619            55.581523
+perennial herb             50288          18038   840014.0  0.358694        0.140425        0.149174             1.062306            46.569132
+epiphyte                   31991           7942   323882.0  0.248257        0.089332        0.065680             0.735237            40.780912
+geophyte                   30382          11599   501594.0  0.381772        0.084839        0.095924             1.130654            43.244590
+climber                    21527           9457   520125.0  0.439309        0.060112        0.078209             1.301054            54.998943
+annual or biennial         17828           8113   458986.0  0.455071        0.049783        0.067095             1.347735            56.574140
+other                       2842           1291    47141.0  0.454258        0.007936        0.010677             1.345327            36.515105
+aquatic                      961            438    21246.0  0.455775        0.002684        0.003622             1.349821            48.506849
+succulent                    867            341    11760.0  0.393310        0.002421        0.002820             1.164825            34.486804
+                         wcvp_species  atlas_species    records  coverage  share_of_world  share_of_atlas  over_representation  records_per_species
+climate                                                                                                                                            
+wet tropical                   133839          35777  1678227.0  0.267314        0.373734        0.295876             0.791675            46.907986
+temperate                       65135          23517  1241138.0  0.361050        0.181884        0.194486             1.069284            52.776204
+subtropical                     51538          21508   794205.0  0.417323        0.143915        0.177871             1.235942            36.926028
+seasonally dry tropical         51487          20866  1099476.0  0.405267        0.143773        0.172562             1.200237            52.692227
+not stated                      26759           9019   358413.0  0.337045        0.074722        0.074587             0.998192            39.739772
+desert or dry shrubland         17421           5341   227808.0  0.306584        0.048647        0.044170             0.907977            42.652687
+subalpine or subarctic           7991           4115   213480.0  0.514954        0.022314        0.034031             1.525086            51.878493
+montane tropical                 3918            759    43173.0  0.193721        0.010941        0.006277             0.573724            56.881423
+subtropical or tropical            25             17     1506.0  0.680000        0.000070        0.000141             2.013884            88.588235/mnt/data1/leechuck/paper-g/atlas/09_coverage.py:106: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  bf = O.groupby(["source", "organ_group"]).n.sum().unstack(fill_value=0); bf = bf.div(bf.sum(1), axis=0)
+/mnt/data1/leechuck/paper-g/atlas/09_coverage.py:110: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  comp = (tx.reindex(columns=CORE, fill_value=0) > 0).sum(1)
+/mnt/data1/leechuck/paper-g/atlas/09_coverage.py:112: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  T["leaf_flower_fruit"] = T.taxon.str.rsplit("/", n=1).str[-1].map(((tx.reindex(columns=["organ-leaf", "organ-flower", "organ-fruit"], fill_value=0) > 0).sum(1) == 3))
+
+            continent                  region area_code_l3                area  native_species  atlas_species  coverage
+172       AUSTRALASIA               Australia          WAU   Western Australia           10735            616  0.057382
+177       AUSTRALASIA             New Zealand          NZS   New Zealand South            1875            109  0.058133
+169       AUSTRALASIA               Australia          SOA     South Australia            3206            259  0.080786
+170       AUSTRALASIA               Australia          TAS            Tasmania            1792            148  0.082589
+176       AUSTRALASIA             New Zealand          NZN   New Zealand North            1442            120  0.083218
+171       AUSTRALASIA               Australia          VIC            Victoria            3347            301  0.089931
+166       AUSTRALASIA               Australia          NSW     New South Wales            6007            640  0.106542
+311           PACIFIC    Southwestern Pacific          NWC       New Caledonia            3354            422  0.125820
+292           PACIFIC   North-Central Pacific          HAW              Hawaii            1164            161  0.138316
+67             AFRICA    Western Indian Ocean          MDG          Madagascar           11890           1646  0.138436
+356  SOUTHERN AMERICA  Southern South America          CLC       Chile Central            2996            462  0.154206
+168       AUSTRALASIA               Australia          QLD          Queensland            8370           1308  0.156272
+167       AUSTRALASIA               Australia          NTA  Northern Territory            4158            672  0.161616
+357  SOUTHERN AMERICA  Southern South America          CLN         Chile North            1756            301  0.171412
+354  SOUTHERN AMERICA  Southern South America          AGS     Argentina South            2081            371  0.178280
+            continent                region area_code_l3                  area  native_species  atlas_species  coverage
+247  NORTHERN AMERICA   Northeastern U.S.A.          MIC              Michigan            1945           1863  0.957841
+243  NORTHERN AMERICA   Northeastern U.S.A.          CNT           Connecticut            1682           1612  0.958383
+254  NORTHERN AMERICA   Northeastern U.S.A.          VER               Vermont            1573           1508  0.958678
+233  NORTHERN AMERICA  North-Central U.S.A.          ILL              Illinois            2223           2133  0.959514
+271  NORTHERN AMERICA   Southeastern U.S.A.          MRY              Maryland            2180           2092  0.959633
+248  NORTHERN AMERICA   Northeastern U.S.A.          NWH         New Hampshire            1491           1431  0.959759
+242  NORTHERN AMERICA  North-Central U.S.A.          WIS             Wisconsin            1841           1767  0.959804
+236  NORTHERN AMERICA  North-Central U.S.A.          MIN             Minnesota            1807           1736  0.960708
+255  NORTHERN AMERICA   Northeastern U.S.A.          WVA         West Virginia            1784           1719  0.963565
+251  NORTHERN AMERICA   Northeastern U.S.A.          OHI                  Ohio            1956           1888  0.965235
+253  NORTHERN AMERICA   Northeastern U.S.A.          RHO              Rhode I.            1315           1270  0.965779
+234  NORTHERN AMERICA  North-Central U.S.A.          IOW                  Iowa            1562           1510  0.966709
+266  NORTHERN AMERICA   Southeastern U.S.A.          DEL              Delaware            1517           1467  0.967040
+244  NORTHERN AMERICA   Northeastern U.S.A.          INI               Indiana            1980           1917  0.968182
+277  NORTHERN AMERICA   Southeastern U.S.A.          WDC  District of Columbia            1072           1045  0.974813
+countries 368 median coverage 0.704385548492261 with coverage >= 0.5: 274 ; < 0.2: 23
+                  native_species  atlas_species  coverage
+continent                                                
+AFRICA                     62874          30370  0.483030
+ANTARCTICA                   322             71  0.220497
+ASIA-TEMPERATE             64814          33221  0.512559
+ASIA-TROPICAL              71381          18838  0.263908
+AUSTRALASIA                23747           1613  0.067924
+EUROPE                     23537           3926  0.166801
+NORTHERN AMERICA           36679          20347  0.554732
+PACIFIC                     8046           1104  0.137211
+SOUTHERN AMERICA          107551          41321  0.384199
+                wcvp_species  atlas_species    records  coverage  share_of_world  share_of_atlas  over_representation  records_per_species
+rangeclass                                                                                                                                
+1 country             201783          42109  1525721.0  0.208685        0.563462        0.348241             0.618039            36.232658
+2-3                    80928          29912  1289144.0  0.369612        0.225985        0.247372             1.094642            43.097887
+4-10                   53113          30788  1558583.0  0.579670        0.148314        0.254617             1.716747            50.623067
+more than 10           21186          17868  1276080.0  0.843387        0.059160        0.147768             2.497770            71.417058
+no native area          1103            242     7898.0  0.219402        0.003080        0.002001             0.649779            32.636364
+135663 taxa with statements
+                     statements  share_of_statements  taxa_with_statement  share_of_taxa  median_statements_where_described
+organ_group                                                                                                                
+organ-leaf              1909283             0.311589               127930       0.942998                               12.0
+organ-flower            1477341             0.241098               112316       0.827904                               10.0
+organ-stem               572590             0.093445               105953       0.781001                                4.0
+organ-other              516174             0.084238                91520       0.674613                                3.0
+organ-inflorescence      453720             0.074046                95748       0.705778                                3.0
+organ-fruit              435367             0.071051                81531       0.600982                                4.0
+organ-plant              417988             0.068214               106297       0.783537                                3.0
+organ-seed               153483             0.025048                36638       0.270066                                3.0
+organ-spikelet            85839             0.014009                10166       0.074936                                6.0
+organ-spore               48531             0.007920                 5992       0.044168                                4.0
+organ-root                32431             0.005293                17441       0.128561                                1.0
+organ-surface             24819             0.004050                 8454       0.062316                                2.0
+{'trait-colour': 0.068, 'trait-habit': 0.035, 'trait-other': 0.03, 'trait-position': 0.066, 'trait-presence': 0.08, 'trait-scent': 0.001, 'trait-shape': 0.259, 'trait-size': 0.292, 'trait-structure': 0.037, 'trait-surface': 0.131}
+completeness distribution (0-7 core parts): {0: 0.003, 1: 0.038, 2: 0.07, 3: 0.106, 4: 0.124, 5: 0.21, 6: 0.275, 7: 0.174} all of leaf, flower, fruit: 0.5538503497637528
+           continent                        region  atlas_species  mean_parts_of_7 leaf_flower_fruit  median_records  native_species  coverage
+45  SOUTHERN AMERICA                        Brazil          24787         4.298780          0.447759            17.0           36875  0.672190
+6             AFRICA               Southern Africa          16036         4.309438          0.404736            19.0           21001  0.763583
+2             AFRICA         Middle Atlantic Ocean             43         4.380952          0.380952            63.0              99  0.434343
+10        ANTARCTICA          Subantarctic Islands             71         4.450704          0.464789            46.0             322  0.220497
+49  SOUTHERN AMERICA        Southern South America           5106         4.757702          0.547804            24.0           13875  0.368000
+27            EUROPE                 Middle Europe           2479         4.848214          0.524351            35.0            6115  0.405397
+50  SOUTHERN AMERICA         Western South America          15893         4.859991          0.542527            35.0           50942  0.311982
+48  SOUTHERN AMERICA        Northern South America          10211         4.889386          0.564409            35.0           18861  0.541382
+30            EUROPE           Southwestern Europe           2737         4.923532           0.54082            35.0            8864  0.308777
+29            EUROPE           Southeastern Europe           3087         4.946114          0.548661            35.0           10556  0.292440
+25       AUSTRALASIA                   New Zealand            147         4.986395          0.578231            49.0            2367  0.062104
+43           PACIFIC         South-Central Pacific            332         5.000000          0.547401            51.0            1095  0.303196
+44           PACIFIC          Southwestern Pacific            733         5.118294          0.570839            53.0            5659  0.129528
+41           PACIFIC         North-Central Pacific            161         5.198758          0.583851            52.0            1164  0.138316
+47  SOUTHERN AMERICA               Central America          11925         5.201360          0.598725            38.0           19122  0.623627
+28            EUROPE               Northern Europe           1661         5.268248          0.639294            48.0            7518  0.220936
+46  SOUTHERN AMERICA                     Caribbean           5422         5.283001          0.649414            44.0           12110  0.447729
+42           PACIFIC          Northwestern Pacific            528         5.331429           0.64381            57.0            1195  0.441841
+26            EUROPE                Eastern Europe           2754         5.331747          0.645917            44.0            5736  0.480126
+4             AFRICA               Northern Africa           2003         5.349319          0.638062            47.0            5826  0.343804
+12    ASIA-TEMPERATE                      Caucasus           2357         5.356376          0.647488            44.0            6405  0.367994
+9             AFRICA          Western Indian Ocean           1846         5.379913          0.633188            76.0           13124  0.140658
+23     ASIA-TROPICAL                      Papuasia           2521         5.386545          0.641322            51.0           14599  0.172683
+22     ASIA-TROPICAL                       Malesia           6113         5.389410          0.669791            49.0           30412  0.201006
+19    ASIA-TEMPERATE                  Western Asia           4654         5.406515           0.67101            43.0           19090  0.243793
+15    ASIA-TEMPERATE                  Eastern Asia           5966         5.409781          0.693592            46.0            9567  0.623602
+14    ASIA-TEMPERATE                         China          27660         5.477785          0.691037            43.0           33426  0.827500
+32  NORTHERN AMERICA                        Mexico          11747         5.489193          0.685869            45.0           24989  0.470087
+24       AUSTRALASIA                     Australia           1574         5.513496          0.683805            51.0           21812  0.072162
+21     ASIA-TROPICAL                    Indo-China          10985         5.551986          0.713344            47.0           23089  0.475768
+11    ASIA-TEMPERATE             Arabian Peninsula           2182         5.565117          0.681546            58.0            3243  0.672834
+20     ASIA-TROPICAL           Indian Subcontinent          10760         5.591969          0.720584            48.0           21296  0.505259
+1             AFRICA                   Macaronesia            993         5.618515          0.690743            63.0            2337  0.424904
+13    ASIA-TEMPERATE                  Central Asia           3843         5.646194          0.742257            43.0            9168  0.419175
+18    ASIA-TEMPERATE                       Siberia           2763         5.648727          0.749091            45.0            4711  0.586500
+17    ASIA-TEMPERATE              Russian Far East           2344         5.661960          0.781772            47.0            3628  0.646086
+7             AFRICA          West Tropical Africa           4675         5.671952          0.686737            76.0            7274  0.642700
+37  NORTHERN AMERICA           Southeastern U.S.A.           4738         5.715796          0.758088            62.0            5459  0.867925
+16    ASIA-TEMPERATE                      Mongolia           2281         5.723395          0.773527            44.0            3001  0.760080
+39  NORTHERN AMERICA             Subarctic America           1490         5.741240          0.768868            70.0            1770  0.841808
+34  NORTHERN AMERICA           Northeastern U.S.A.           3032         5.750495          0.760726            67.0            3259  0.930347
+40  NORTHERN AMERICA                Western Canada           2427         5.773647          0.774886            69.0            2861  0.848305
+33  NORTHERN AMERICA          North-Central U.S.A.           3605         5.775958          0.772071            66.0            3976  0.906690
+31  NORTHERN AMERICA                Eastern Canada           2261         5.791759          0.781125            72.0            2427  0.931603
+5             AFRICA         South Tropical Africa           9188         5.801359          0.721991            71.0           12530  0.733280
+38  NORTHERN AMERICA           Southwestern U.S.A.           6267         5.809127          0.794716            62.0            8513  0.736168
+8             AFRICA  West-Central Tropical Africa           9659         5.824974          0.713264            83.0           14608  0.661213
+36  NORTHERN AMERICA          South-Central U.S.A.           5199         5.825323          0.783826            62.0            6262  0.830246
+35  NORTHERN AMERICA           Northwestern U.S.A.           4210         5.843646          0.798667            67.0            5481  0.768108
+3             AFRICA     Northeast Tropical Africa           5249         5.854473          0.741942            74.0            8617  0.609145
+0             AFRICA          East Tropical Africa           9474         5.915804          0.741918            69.0           11924  0.794532
+correlation coverage x completeness across regions (Spearman): 0.6195475113122172 n regions 51

@@ -1,0 +1,20 @@
+results/families.tsv: 96 rows, 576 numbers, 35 moved, 0 by more than 5%
+results/lagprofile.tsv: 252 rows, 1512 numbers, 0 moved, 0 by more than 5%
+results/seasons.tsv: 772 rows, 2735 numbers, 700 moved, 211 by more than 5%
+   zero: N | cold-season mean 0 to 5 C | woody (flora value) | P_aut  [-2.43, 0.0799] -> [-2.54, -0.0672]
+   zero: N | cold-season mean 10 to 40 C | perennial herb (flora value) | T_sum  [-5.1, 0.216] -> [-5.38, -0.0579]
+results/species_slopes.tsv: paired 8121 of 8232/8232 rows by text columns
+results/species_slopes.tsv: 8121 rows, 76275 numbers, 0 moved, 0 by more than 5%
+results/winter.tsv: 472 rows, 1730 numbers, 420 moved, 82 by more than 5%
+   zero: N | cold-season mean 5 to 10 C | annual herb | anomT  [-2.24, -0.0634] -> [-2.18, 0.0148]
+   zero: both | cold-season mean 10 to 15 C | woody (flora value) | anomT  [-4.76, 0.0374] -> [-4.88, -0.231]
+results_by/cross.tsv: 105 rows, 861 numbers, 387 moved, 85 by more than 5%
+   zero: N 30-65 | herb (flora value) | across species and cells | both | Tpre  [0.002, 0.0758] -> [-0.00303, 0.0711]
+results_by/lagprofile.tsv: 252 rows, 1512 numbers, 0 moved, 0 by more than 5%
+results_by/power.tsv: 6 rows, 30 numbers, 0 moved, 0 by more than 5%
+results_by/seasons.tsv: 772 rows, 2735 numbers, 700 moved, 195 by more than 5%
+   zero: N | cold-season mean 5 to 10 C | woody (flora value) | T_win  [-1.97, -0.00968] -> [-1.9, 0.000179]
+   zero: N | cold-season mean 10 to 40 C | woody (flora value) | P_sum  [-6.65, 0.168] -> [-6.74, -0.304]
+results_by/winter.tsv: 472 rows, 1730 numbers, 420 moved, 87 by more than 5%
+   zero: S | cold-season mean 10 to 15 C | herb (flora value) | anomT  [0.256, 7.39] -> [-0.205, 6.97]
+   zero: both | cold-season mean 10 to 15 C | woody (flora value) | anomT  [-4.94, 0.221] -> [-5.06, -0.0529]

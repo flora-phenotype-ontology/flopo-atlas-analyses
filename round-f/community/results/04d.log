@@ -1,0 +1,40 @@
+/mnt/data1/leechuck/paper-f/community/scripts/clib.py:21: RuntimeWarning: Mean of empty slice
+  G = np.load(SENS + 'cru2_tmp.npy'); clim = np.nanmean(G[12:372].reshape(30, 12, 90, 180), 0); i = (g.cy.values.astype(int) + 45).clip(0, 89); j = (g.cx.values.astype(int) + 90).clip(0, 179)
+share {'high': 1956382, 'low': 2291794, 'none': 186400} mean median day by class {'high': 176.5, 'low': 168.8000030517578, 'none': 155.0} mean season length {'high': 63.0, 'low': 56.29999923706055, 'none': 48.0}
+N share: low minus none, cell-year effects ov diff 0.138 (-0.179, 0.455) n 4434576
+N share: high minus none, cell-year effects ov diff 0.569 (0.094, 1.043) n 4434576
+N share: low minus none, cell-year effects + T x season position and length ov diff -0.240 (-0.557, 0.077) n 4434576
+N share: high minus none, cell-year effects + T x season position and length ov diff -0.044 (-0.401, 0.314) n 4434576
+    Txmd ov 0.042 (-0.177, 0.261)
+    Txdu ov 1.085 (0.522, 1.649)
+N share: low minus none, cell-year effects ov10 diff 0.001 (-0.287, 0.289) n 4434576
+N share: high minus none, cell-year effects ov10 diff 0.411 (0.018, 0.805) n 4434576
+N share: low minus none, cell-year effects + T x season position and length ov10 diff -0.309 (-0.617, -0.002) n 4434576
+N share: high minus none, cell-year effects + T x season position and length ov10 diff -0.087 (-0.411, 0.237) n 4434576
+    Txmd ov10 0.097 (-0.096, 0.290)
+    Txdu ov10 0.894 (0.366, 1.422)
+N share: low minus none, cell-year effects sep diff 0.254 (0.109, 0.399) n 4434576
+N share: high minus none, cell-year effects sep diff 0.341 (0.158, 0.524) n 4434576
+N share: low minus none, cell-year effects + T x season position and length sep diff 0.179 (0.022, 0.335) n 4434576
+N share: high minus none, cell-year effects + T x season position and length sep diff 0.214 (0.051, 0.377) n 4434576
+    Txmd sep 0.253 (0.091, 0.416)
+    Txdu sep -0.033 (-0.182, 0.117)
+rel {'congener': 55534, 'family': 396677, 'other': 6352351} mean median day by class {'congener': 164.8000030517578, 'family': 183.39999389648438, 'other': 164.39999389648438} mean season length {'congener': 56.599998474121094, 'family': 59.20000076293945, 'other': 56.29999923706055}
+N rel: family minus other, cell-year effects ov diff 0.299 (0.056, 0.542) n 6804562
+N rel: congener minus other, cell-year effects ov diff 0.328 (0.071, 0.585) n 6804562
+N rel: family minus other, cell-year effects + T x season position and length ov diff 0.108 (-0.109, 0.326) n 6804562
+N rel: congener minus other, cell-year effects + T x season position and length ov diff 0.287 (0.024, 0.550) n 6804562
+    Txmd ov 0.129 (-0.058, 0.315)
+    Txdu ov 0.870 (0.356, 1.384)
+N rel: family minus other, cell-year effects ov10 diff 0.174 (-0.054, 0.402) n 6804562
+N rel: congener minus other, cell-year effects ov10 diff 0.304 (0.050, 0.558) n 6804562
+N rel: family minus other, cell-year effects + T x season position and length ov10 diff 0.005 (-0.208, 0.217) n 6804562
+N rel: congener minus other, cell-year effects + T x season position and length ov10 diff 0.290 (0.038, 0.542) n 6804562
+    Txmd ov10 0.151 (-0.015, 0.318)
+    Txdu ov10 0.779 (0.327, 1.230)
+N rel: family minus other, cell-year effects sep diff 0.146 (-0.001, 0.293) n 6804562
+N rel: congener minus other, cell-year effects sep diff 0.127 (-0.100, 0.354) n 6804562
+N rel: family minus other, cell-year effects + T x season position and length sep diff 0.023 (-0.107, 0.153) n 6804562
+N rel: congener minus other, cell-year effects + T x season position and length sep diff 0.118 (-0.108, 0.343) n 6804562
+    Txmd sep 0.231 (0.091, 0.371)
+    Txdu sep 0.026 (-0.095, 0.147)

@@ -1,0 +1,52 @@
+panel	reg	outcome	window	lo_day	hi_day	est	lo	hi	species	n
+a	N	en	end window	30.000	90.000	-4.162	-4.735	-3.590	1564.000	36489
+a	N	en	end window	90.000	120.000	-2.969	-3.609	-2.329	1958.000	49612
+a	N	en	end window	120.000	150.000	-2.653	-3.191	-2.114	2004.000	50671
+a	N	en	end window	150.000	180.000	-1.809	-2.364	-1.254	1900.000	63850
+a	N	en	end window	180.000	210.000	-0.308	-0.860	0.243	1312.000	41843
+a	N	en	end window	210.000	240.000	0.812	-0.026	1.651	500.000	11933
+a	N	en	end window	240.000	336.000	1.070	0.111	2.030	234.000	4415
+a	NAm	en	end window	30.000	90.000	-3.755	-4.454	-3.056	1151.000	24160
+a	NAm	en	end window	90.000	120.000	-2.488	-3.332	-1.644	1456.000	32358
+a	NAm	en	end window	120.000	150.000	-2.030	-2.643	-1.417	1434.000	29368
+a	NAm	en	end window	150.000	180.000	-1.525	-2.274	-0.775	1294.000	35771
+a	NAm	en	end window	180.000	210.000	-0.231	-0.964	0.501	917.000	26155
+a	NAm	en	end window	210.000	240.000	1.020	0.025	2.016	409.000	10324
+a	NAm	en	end window	240.000	336.000	0.949	-0.052	1.951	192.000	3837
+a	Eur	en	end window	30.000	90.000	-4.475	-5.335	-3.614	493.000	12194
+a	Eur	en	end window	90.000	120.000	-3.569	-4.530	-2.608	618.000	16688
+a	Eur	en	end window	120.000	150.000	-3.269	-4.141	-2.397	671.000	20119
+a	Eur	en	end window	150.000	180.000	-2.612	-3.405	-1.819	708.000	25775
+a	Eur	en	end window	180.000	210.000	-0.875	-1.670	-0.080	427.000	14096
+a	Eur	en	end window	210.000	240.000	0.530	-0.665	1.724	93.000	1484
+a	Eur	en	end window	240.000	336.000	4.186	0.377	7.996	40.000	545
+b	N	dur	both windows	30.000	90.000	-1.128	-2.252	-0.005	1564.000	36489
+b	N	dur	both windows	90.000	120.000	-0.470	-1.019	0.080	1958.000	49612
+b	N	dur	both windows	120.000	150.000	0.051	-0.409	0.511	2004.000	50671
+b	N	dur	both windows	150.000	180.000	0.571	-0.040	1.181	1900.000	63850
+b	N	dur	both windows	180.000	210.000	0.536	-0.053	1.125	1312.000	41843
+b	N	dur	both windows	210.000	240.000	2.129	1.033	3.224	500.000	11933
+b	N	dur	both windows	240.000	336.000	1.146	-0.588	2.880	234.000	4415
+b	NAm	dur	both windows	30.000	90.000	-1.331	-2.642	-0.020	1151.000	24160
+b	NAm	dur	both windows	90.000	120.000	-0.810	-1.571	-0.049	1456.000	32358
+b	NAm	dur	both windows	120.000	150.000	-0.002	-0.631	0.627	1434.000	29368
+b	NAm	dur	both windows	150.000	180.000	0.647	-0.160	1.454	1294.000	35771
+b	NAm	dur	both windows	180.000	210.000	0.037	-0.889	0.963	917.000	26155
+b	NAm	dur	both windows	210.000	240.000	2.438	1.036	3.840	409.000	10324
+b	NAm	dur	both windows	240.000	336.000	1.404	-0.679	3.487	192.000	3837
+b	Eur	dur	both windows	30.000	90.000	-0.106	-0.959	0.746	493.000	12194
+b	Eur	dur	both windows	90.000	120.000	0.173	-0.509	0.855	618.000	16688
+b	Eur	dur	both windows	120.000	150.000	-0.131	-0.896	0.634	671.000	20119
+b	Eur	dur	both windows	150.000	180.000	0.258	-0.692	1.208	708.000	25775
+b	Eur	dur	both windows	180.000	210.000	0.629	-0.230	1.488	427.000	14096
+b	Eur	dur	both windows	210.000	240.000	1.362	-0.104	2.828	93.000	1484
+b	Eur	dur	both windows	240.000	336.000	0.429	-2.041	2.898	40.000	545
+c	N frost-exposed	F30_mean	uniform degree			-1.468	-1.592	-1.343	1842.000	60908
+c	N frost-exposed	cost	uniform degree			0.938	0.836	1.039	1842.000	60908
+c	N frost-exposed	F30_act	uniform degree			-0.530	-0.661	-0.399	1842.000	60908
+c	NAm frost-exposed	F30_mean	uniform degree			-1.275	-1.435	-1.115	1405.000	39115
+c	NAm frost-exposed	cost	uniform degree			1.006	0.867	1.145	1405.000	39115
+c	NAm frost-exposed	F30_act	uniform degree			-0.269	-0.425	-0.113	1405.000	39115
+c	Eur frost-exposed	F30_mean	uniform degree			-1.848	-2.013	-1.684	499.000	20592
+c	Eur frost-exposed	cost	uniform degree			0.881	0.749	1.014	499.000	20592
+c	Eur frost-exposed	F30_act	uniform degree			-0.967	-1.121	-0.814	499.000	20592

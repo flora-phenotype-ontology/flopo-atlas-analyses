@@ -1,0 +1,11 @@
+{'rows': 2518235, 'kept': 2101368, 'plant not a WCVP species': 314876, 'insect not a species': 101991}
+212691 edges; 5225 insects; 11544 plants
+              edges  insects  plants
+family                              
+Andrenidae    20538      652    3583
+Apidae        51001     1470    9319
+Colletidae    40300      376    2489
+Halictidae    42583      845    5285
+Megachilidae  22682      823    4235
+Melittidae     1341       87     988
+Syrphidae     34246      972    4575

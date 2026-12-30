@@ -1,0 +1,4 @@
+                           set  onset   est    lo    hi  species  units
+0  all units of visited plants    q10 -3.34 -3.66 -3.03      236  36344
+1     units with a share onset    q10 -3.58 -4.16 -2.99      126   5378
+2     units with a share onset  share -3.12 -4.14 -2.09      126   5378

@@ -1,0 +1,28 @@
+raw T_int~fti {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.5509), 'se': np.float64(0.0526), 'z': np.float64(10.4752), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0953)}
+G2 T_int~fti {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0847), 'se': np.float64(0.0142), 'z': np.float64(5.9509), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0041)}
+G2 genus effects T_int~fti {'n': 7101, 'fam': np.int64(262), 'b': np.float64(0.0444), 'se': np.float64(0.0189), 'z': np.float64(2.351), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.001)}
+Old World T_int~fti {'n': 4898, 'fam': np.int64(169), 'b': np.float64(0.0393), 'se': np.float64(0.0182), 'z': np.float64(2.163), 'p_perm': np.float64(0.0365), 'partial_r2': np.float64(0.0009)}
+New World T_int~fti {'n': 3195, 'fam': np.int64(149), 'b': np.float64(0.1445), 'se': np.float64(0.0202), 'z': np.float64(7.1529), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0122)}
+n_int>=3 T_int~fti {'n': 4833, 'fam': np.int64(167), 'b': np.float64(0.0758), 'se': np.float64(0.0165), 'z': np.float64(4.6002), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0064)}
+n_int<=2 T_int~fti {'n': 3450, 'fam': np.int64(170), 'b': np.float64(0.1068), 'se': np.float64(0.0249), 'z': np.float64(4.2882), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0036)}
+n_nat>=5 T_int~fti {'n': 6832, 'fam': np.int64(193), 'b': np.float64(0.0728), 'se': np.float64(0.017), 'z': np.float64(4.2874), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0032)}
+C1 source dummies T_int~fti {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0786), 'se': np.float64(0.0126), 'z': np.float64(6.2331), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0032)}
+C3 life form T_int~fti {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0703), 'se': np.float64(0.0138), 'z': np.float64(5.0843), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0028)}
+C1+C3 T_int~fti {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0627), 'se': np.float64(0.0124), 'z': np.float64(5.0416), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.002)}
+raw P_int~fri {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.2737), 'se': np.float64(0.0304), 'z': np.float64(9.0011), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0309)}
+G2 P_int~fri {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0401), 'se': np.float64(0.0208), 'z': np.float64(1.9235), 'p_perm': np.float64(0.0066), 'partial_r2': np.float64(0.0007)}
+G2 genus effects P_int~fri {'n': 7101, 'fam': np.int64(262), 'b': np.float64(0.0244), 'se': np.float64(0.022), 'z': np.float64(1.1068), 'p_perm': np.float64(0.2591), 'partial_r2': np.float64(0.0002)}
+Old World P_int~fri {'n': 4898, 'fam': np.int64(169), 'b': np.float64(0.0079), 'se': np.float64(0.0234), 'z': np.float64(0.3384), 'p_perm': np.float64(0.7243), 'partial_r2': np.float64(0.0)}
+New World P_int~fri {'n': 3195, 'fam': np.int64(149), 'b': np.float64(0.0677), 'se': np.float64(0.0312), 'z': np.float64(2.1676), 'p_perm': np.float64(0.0133), 'partial_r2': np.float64(0.0021)}
+n_int>=3 P_int~fri {'n': 4833, 'fam': np.int64(167), 'b': np.float64(0.0543), 'se': np.float64(0.0204), 'z': np.float64(2.656), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0031)}
+n_int<=2 P_int~fri {'n': 3450, 'fam': np.int64(170), 'b': np.float64(0.0089), 'se': np.float64(0.0429), 'z': np.float64(0.2074), 'p_perm': np.float64(0.8306), 'partial_r2': np.float64(0.0)}
+n_nat>=5 P_int~fri {'n': 6832, 'fam': np.int64(193), 'b': np.float64(0.0326), 'se': np.float64(0.0185), 'z': np.float64(1.7633), 'p_perm': np.float64(0.0664), 'partial_r2': np.float64(0.0005)}
+C1 source dummies P_int~fri {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0363), 'se': np.float64(0.0237), 'z': np.float64(1.5318), 'p_perm': np.float64(0.01), 'partial_r2': np.float64(0.0005)}
+C3 life form P_int~fri {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0378), 'se': np.float64(0.0193), 'z': np.float64(1.9542), 'p_perm': np.float64(0.0066), 'partial_r2': np.float64(0.0006)}
+C1+C3 P_int~fri {'n': 8333, 'fam': np.int64(211), 'b': np.float64(0.0336), 'se': np.float64(0.0213), 'z': np.float64(1.5781), 'p_perm': np.float64(0.0199), 'partial_r2': np.float64(0.0004)}
+C4 other native half mat1~fti {'n': 7532, 'fam': np.int64(202), 'b': np.float64(0.0693), 'se': np.float64(0.0096), 'z': np.float64(7.1934), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0065)}
+C4 same species, half native as control T_int~fti {'n': 7532, 'fam': np.int64(202), 'b': np.float64(0.1004), 'se': np.float64(0.0153), 'z': np.float64(6.5565), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0057)}
+C4b both halves controlled T_int~fti {'n': 7532, 'fam': np.int64(202), 'b': np.float64(0.0782), 'se': np.float64(0.0142), 'z': np.float64(5.5172), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0036)}
+C4 other native half logmap1~fri {'n': 7532, 'fam': np.int64(202), 'b': np.float64(0.1127), 'se': np.float64(0.0118), 'z': np.float64(9.5835), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0112)}
+C4 same species, half native as control P_int~fri {'n': 7532, 'fam': np.int64(202), 'b': np.float64(0.0581), 'se': np.float64(0.02), 'z': np.float64(2.913), 'p_perm': np.float64(0.0033), 'partial_r2': np.float64(0.0015)}
+C4b both halves controlled P_int~fri {'n': 7532, 'fam': np.int64(202), 'b': np.float64(0.0395), 'se': np.float64(0.0189), 'z': np.float64(2.084), 'p_perm': np.float64(0.0133), 'partial_r2': np.float64(0.0007)}

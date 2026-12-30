@@ -1,0 +1,69 @@
+                                      records  individuals  species
+datasetkey                                                         
+0e7ec47d-6247-4fdd-bfb7-96281e0b5ebe   526856     526856.0       61
+18cd7e06-40e8-49da-919f-66e553dda347   142149     520219.0       32
+1e266c3d-92ef-4d5a-8e4a-c04742c772c3  6847137    6847137.0       69
+81b909c7-5612-4148-8e70-99fea2cdb572    54982     105758.0       45
+be77e203-486c-4651-91b9-8347968b728c   189494     948599.0      144
+records: all 24736237 transect 7760618 opportunistic 16975619 transect days missing from our download 0
+                                                  subset        quantity                                            test    est  species  units     lo     hi
+                                               all units 10th percentile             year-to-year anomalies: correlation  0.400       82  11284    NaN    NaN
+                                               all units 10th percentile      slope of opportunistic on transect anomaly  0.357       82  11284  0.288  0.427
+                                               all units 10th percentile                     transect: days per degree C -5.433       82  11284 -6.261 -4.605
+                                               all units 10th percentile                opportunistic: days per degree C -5.298       82  11284 -6.191 -4.405
+                                               all units 10th percentile opportunistic minus transect: days per degree C  0.129       82  11284 -0.399  0.657
+                                               all units      median day             year-to-year anomalies: correlation  0.466       82  11284    NaN    NaN
+                                               all units      median day      slope of opportunistic on transect anomaly  0.485       82  11284  0.435  0.536
+                                               all units      median day                     transect: days per degree C -4.895       82  11284 -5.536 -4.253
+                                               all units      median day                opportunistic: days per degree C -5.271       82  11284 -6.048 -4.495
+                                               all units      median day opportunistic minus transect: days per degree C -0.368       82  11284 -0.839  0.103
+transect onset after 1 May (not cut by the count season) 10th percentile             year-to-year anomalies: correlation  0.400       81   9860    NaN    NaN
+transect onset after 1 May (not cut by the count season) 10th percentile      slope of opportunistic on transect anomaly  0.349       81   9860  0.280  0.417
+transect onset after 1 May (not cut by the count season) 10th percentile                     transect: days per degree C -5.809       81   9860 -6.707 -4.912
+transect onset after 1 May (not cut by the count season) 10th percentile                opportunistic: days per degree C -5.106       81   9860 -5.992 -4.219
+transect onset after 1 May (not cut by the count season) 10th percentile opportunistic minus transect: days per degree C  0.701       81   9860  0.187  1.214
+transect onset after 1 May (not cut by the count season)      median day             year-to-year anomalies: correlation  0.437       81   9860    NaN    NaN
+transect onset after 1 May (not cut by the count season)      median day      slope of opportunistic on transect anomaly  0.475       81   9860  0.426  0.525
+transect onset after 1 May (not cut by the count season)      median day                     transect: days per degree C -4.734       81   9860 -5.322 -4.146
+transect onset after 1 May (not cut by the count season)      median day                opportunistic: days per degree C -5.065       81   9860 -5.760 -4.371
+transect onset after 1 May (not cut by the count season)      median day opportunistic minus transect: days per degree C -0.331       81   9860 -0.801  0.139
+                             transect onset before 1 May 10th percentile             year-to-year anomalies: correlation  0.408       13   1424    NaN    NaN
+                             transect onset before 1 May 10th percentile      slope of opportunistic on transect anomaly  0.431       13   1424  0.290  0.573
+                             transect onset before 1 May 10th percentile                     transect: days per degree C -3.981       13   1424 -4.868 -3.095
+                             transect onset before 1 May 10th percentile                opportunistic: days per degree C -6.192       13   1424 -7.314 -5.070
+                             transect onset before 1 May 10th percentile opportunistic minus transect: days per degree C -2.155       13   1424 -3.074 -1.235
+                             transect onset before 1 May      median day             year-to-year anomalies: correlation  0.524       13   1424    NaN    NaN
+                             transect onset before 1 May      median day      slope of opportunistic on transect anomaly  0.502       13   1424  0.420  0.584
+                             transect onset before 1 May      median day                     transect: days per degree C -5.406       13   1424 -7.189 -3.623
+                             transect onset before 1 May      median day                opportunistic: days per degree C -6.154       13   1424 -7.853 -4.455
+                             transect onset before 1 May      median day opportunistic minus transect: days per degree C -0.653       13   1424 -1.783  0.477
+                       at least 50 opportunistic records 10th percentile             year-to-year anomalies: correlation  0.450       81   9602    NaN    NaN
+                       at least 50 opportunistic records 10th percentile      slope of opportunistic on transect anomaly  0.365       81   9602  0.289  0.440
+                       at least 50 opportunistic records 10th percentile                     transect: days per degree C -5.505       81   9602 -6.360 -4.650
+                       at least 50 opportunistic records 10th percentile                opportunistic: days per degree C -5.455       81   9602 -6.419 -4.491
+                       at least 50 opportunistic records 10th percentile opportunistic minus transect: days per degree C  0.056       81   9602 -0.478  0.590
+                       at least 50 opportunistic records      median day             year-to-year anomalies: correlation  0.491       81   9602    NaN    NaN
+                       at least 50 opportunistic records      median day      slope of opportunistic on transect anomaly  0.482       81   9602  0.430  0.534
+                       at least 50 opportunistic records      median day                     transect: days per degree C -4.984       81   9602 -5.657 -4.311
+                       at least 50 opportunistic records      median day                opportunistic: days per degree C -5.303       81   9602 -6.127 -4.478
+                       at least 50 opportunistic records      median day opportunistic minus transect: days per degree C -0.295       81   9602 -0.765  0.175
+                          Ireland and west Britain cells 10th percentile             year-to-year anomalies: correlation  0.377       35   2001    NaN    NaN
+                          Ireland and west Britain cells 10th percentile      slope of opportunistic on transect anomaly  0.393       35   2001  0.279  0.506
+                          Ireland and west Britain cells 10th percentile                     transect: days per degree C -7.352       35   2001 -9.256 -5.449
+                          Ireland and west Britain cells 10th percentile                opportunistic: days per degree C -6.600       35   2001 -8.500 -4.700
+                          Ireland and west Britain cells 10th percentile opportunistic minus transect: days per degree C  0.713       35   2001 -1.141  2.566
+                          Ireland and west Britain cells      median day             year-to-year anomalies: correlation  0.427       35   2001    NaN    NaN
+                          Ireland and west Britain cells      median day      slope of opportunistic on transect anomaly  0.476       35   2001  0.390  0.562
+                          Ireland and west Britain cells      median day                     transect: days per degree C -6.004       35   2001 -7.449 -4.559
+                          Ireland and west Britain cells      median day                opportunistic: days per degree C -5.222       35   2001 -6.755 -3.689
+                          Ireland and west Britain cells      median day opportunistic minus transect: days per degree C  0.804       35   2001 -0.251  1.860
+                                            Sweden cells 10th percentile             year-to-year anomalies: correlation  0.322       61   4062    NaN    NaN
+                                            Sweden cells 10th percentile      slope of opportunistic on transect anomaly  0.181       61   4062  0.143  0.219
+                                            Sweden cells 10th percentile                     transect: days per degree C -4.296       61   4062 -5.400 -3.191
+                                            Sweden cells 10th percentile                opportunistic: days per degree C -3.855       61   4062 -4.458 -3.252
+                                            Sweden cells 10th percentile opportunistic minus transect: days per degree C  0.434       61   4062 -0.461  1.330
+                                            Sweden cells      median day             year-to-year anomalies: correlation  0.382       61   4062    NaN    NaN
+                                            Sweden cells      median day      slope of opportunistic on transect anomaly  0.355       61   4062  0.295  0.414
+                                            Sweden cells      median day                     transect: days per degree C -4.150       61   4062 -5.012 -3.289
+                                            Sweden cells      median day                opportunistic: days per degree C -4.415       61   4062 -5.671 -3.159
+                                            Sweden cells      median day opportunistic minus transect: days per degree C -0.318       61   4062 -1.135  0.499

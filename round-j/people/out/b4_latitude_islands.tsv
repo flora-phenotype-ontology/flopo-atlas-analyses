@@ -1,0 +1,41 @@
+test	trait	outcome	n	genera	b	se	z
+B4a interaction with latitude	petal_length	log2 countries	28687	2317	-0.0657	0.01512	-4.344
+B4a interaction with latitude	petal_length x latitude (per 10 deg)	log2 countries	28687	2317	-0.002314	0.01058	-0.2187
+B4a outcome: highest latitude reached (deg)	petal_length	max abs latitude	28687	2317	-0.2818	0.06703	-4.204
+B4a interaction with latitude	flower_diameter	log2 countries	8586	850	-0.03237	0.02351	-1.377
+B4a interaction with latitude	flower_diameter x latitude (per 10 deg)	log2 countries	8586	850	-0.02324	0.0162	-1.434
+B4a outcome: highest latitude reached (deg)	flower_diameter	max abs latitude	8586	850	0.1374	0.1726	0.7957
+B4a interaction with latitude	leaf_length	log2 countries	69679	4478	0.08595	0.009019	9.53
+B4a interaction with latitude	leaf_length x latitude (per 10 deg)	log2 countries	69679	4478	-0.0033	0.006102	-0.5407
+B4a outcome: highest latitude reached (deg)	leaf_length	max abs latitude	69679	4478	0.2635	0.06301	4.182
+B4a interaction with latitude	height	log2 countries	60905	4177	0.1657	0.009878	16.78
+B4a interaction with latitude	height x latitude (per 10 deg)	log2 countries	60905	4177	-0.00434	0.006407	-0.6773
+B4a outcome: highest latitude reached (deg)	height	max abs latitude	60905	4177	0.5518	0.07755	7.116
+B4b island endemic against mainland-only congeners; y = size (doublings)	petal_length	size	24436	2016	0.001029	0.03594	0.02863
+B4b small-island endemic against mainland-only congeners	petal_length	size	23432	1944	-0.02838	0.07546	-0.3761
+B4b island endemic, no climate or latitude in model	petal_length	size	24436	2016	-0.009252	0.0318	-0.2909
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	petal_length	size	27396	2248	-0.05493	0.01782	-3.082
+B4b island endemic against mainland-only congeners; y = size (doublings)	flower_diameter	size	6964	707	-0.1005	0.1039	-0.9671
+B4b small-island endemic against mainland-only congeners	flower_diameter	size	6650	672	-0.1933	0.2481	-0.7791
+B4b island endemic, no climate or latitude in model	flower_diameter	size	6964	707	-0.1293	0.103	-1.256
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	flower_diameter	size	8199	819	-0.006563	0.02701	-0.243
+B4b island endemic against mainland-only congeners; y = size (doublings)	leaf_length	size	58264	3909	-0.2923	0.04006	-7.296
+B4b small-island endemic against mainland-only congeners	leaf_length	size	54982	3795	-0.06539	0.05665	-1.154
+B4b island endemic, no climate or latitude in model	leaf_length	size	58264	3909	-0.134	0.03831	-3.497
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	leaf_length	size	65488	4344	-0.07589	0.0164	-4.626
+B4b island endemic against mainland-only congeners; y = size (doublings)	height	size	50977	3652	-0.1367	0.06067	-2.254
+B4b small-island endemic against mainland-only congeners	height	size	48957	3568	0.08092	0.05737	1.411
+B4b island endemic, no climate or latitude in model	height	size	50977	3652	0.03427	0.04312	0.7948
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	height	size	58232	4082	0.01784	0.01692	1.054
+B4b island endemic against mainland-only congeners; y = size (doublings)	n_flowers	size	23258	1892	-0.1996	0.06695	-2.981
+B4b small-island endemic against mainland-only congeners	n_flowers	size	22166	1837	0.1061	0.1364	0.7774
+B4b island endemic, no climate or latitude in model	n_flowers	size	23258	1892	-0.1258	0.06146	-2.048
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	n_flowers	size	25564	2090	-0.07855	0.02945	-2.667
+B4b island endemic against mainland-only congeners; y = size (doublings)	seed_length	size	16327	1579	-0.139	0.04976	-2.792
+B4b small-island endemic against mainland-only congeners	seed_length	size	15380	1520	-0.009085	0.06839	-0.1328
+B4b island endemic, no climate or latitude in model	seed_length	size	16327	1579	-0.1445	0.05053	-2.861
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	seed_length	size	18810	1793	-0.05897	0.01867	-3.159
+B4b island endemic against mainland-only congeners; y = size (doublings)	fruit_length	size	29739	2617	0.008137	0.09446	0.08615
+B4b small-island endemic against mainland-only congeners	fruit_length	size	28057	2512	-0.02507	0.0474	-0.5288
+B4b island endemic, no climate or latitude in model	fruit_length	size	29739	2617	0.0339	0.1012	0.3348
+B4c reaches islands and mainland, against mainland-only at equal mainland countries	fruit_length	size	34136	2961	-0.04072	0.01548	-2.631

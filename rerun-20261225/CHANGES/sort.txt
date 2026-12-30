@@ -1,0 +1,39 @@
+out/e1.tsv: 48 rows, 288 numbers, 0 moved, 0 by more than 5%
+out/e2.tsv: 42 rows, 336 numbers, 222 moved, 36 by more than 5%
+   zero: hairy leaves | warm edge Eur  [0.0031, 0.0514] -> [-0.00326, 0.0452]
+out/e3_scan_main.tsv: shape (2453, 26) -> (2458, 26)
+out/e3_scan_main.tsv: paired 2448 of 2453/2458 rows by text columns
+out/e3_scan_main.tsv: 2448 rows, 58752 numbers, 33141 moved, 2585 by more than 5%
+out/e3_scan_shuf0.tsv: shape (2453, 10) -> (2458, 10)
+out/e3_scan_shuf0.tsv: paired 2448 of 2453/2458 rows by text columns
+out/e3_scan_shuf0.tsv: 2448 rows, 19584 numbers, 14162 moved, 982 by more than 5%
+out/e3_scan_shuf1.tsv: shape (2453, 10) -> (2458, 10)
+out/e3_scan_shuf1.tsv: paired 2448 of 2453/2458 rows by text columns
+out/e3_scan_shuf1.tsv: 2448 rows, 19584 numbers, 14191 moved, 918 by more than 5%
+out/e3_scan_shuf2.tsv: shape (2453, 10) -> (2458, 10)
+out/e3_scan_shuf2.tsv: paired 2448 of 2453/2458 rows by text columns
+out/e3_scan_shuf2.tsv: 2448 rows, 19584 numbers, 14514 moved, 910 by more than 5%
+out/f1.tsv: 40 rows, 120 numbers, 108 moved, 50 by more than 5%
+out/p_timing.tsv: 28 rows, 168 numbers, 0 moved, 0 by more than 5%
+out/r_checks.tsv: 73 rows, 479 numbers, 369 moved, 75 by more than 5%
+   zero: R4 D < -3 | hairy leaves  [0.00265, 0.0287] -> [-0.000403, 0.0255]
+   zero: R8 four classes in one model | hairy leaves  [0.000753, 0.024] -> [-0.00202, 0.0209]
+out/s1_scan.tsv: shape (2453, 35) -> (2458, 35)
+out/s1_scan.tsv: paired 2448 of 2453/2458 rows by text columns
+out/s1_scan.tsv: 2448 rows, 79748 numbers, 58149 moved, 25744 by more than 5%
+out/s1b_scan.tsv: shape (2368, 32) -> (2373, 32)
+out/s1b_scan.tsv: paired 2363 of 2368/2373 rows by text columns
+out/s1b_scan.tsv: 2363 rows, 70890 numbers, 49689 moved, 18460 by more than 5%
+out/t1.tsv: 8 rows, 32 numbers, 32 moved, 12 by more than 5%
+out/v_leaf.tsv: 48 rows, 327 numbers, 165 moved, 16 by more than 5%
+out/v_leaf_trend.tsv: 6 rows, 42 numbers, 24 moved, 2 by more than 5%
+out/y_classes.tsv: shape (3408, 13) -> (3409, 13)
+out/y_classes.tsv: paired 3400 of 3408/3409 rows by text columns
+out/y_classes.tsv: 3400 rows, 37400 numbers, 29518 moved, 1694 by more than 5%
+out/y_main.tsv: 204 rows, 1188 numbers, 836 moved, 351 by more than 5%
+   zero: region NAm | fti_res | aP  [-0.0853, -0.00165] -> [-0.0811, 0.000841]
+   zero: cold cells (<10 C) | fri | aT  [-0.00129, -1.52e-05] -> [-0.00127, 3.19e-06]
+   zero: flowering photographs | fri | aT  [-0.00123, -3.66e-05] -> [-0.00111, 8.95e-05]
+   zero: flowering photographs | fri_res | aT  [-0.00106, -4.59e-06] -> [-0.00094, 0.000123]
+   zero: herbs only | fti_res | aT  [-0.0279, 0.00126] -> [-0.0292, -0.000272]
+out/z_main.tsv: 66 rows, 454 numbers, 24 moved, 5 by more than 5%

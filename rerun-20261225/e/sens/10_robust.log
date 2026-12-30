@@ -1,0 +1,120 @@
+N 30-65 {2008: 13, 2009: 29, 2010: 85, 2011: 108, 2012: 119, 2013: 301, 2014: 509, 2015: 970, 2016: 2714, 2017: 5559, 2018: 9394, 2019: 20720, 2020: 32553, 2021: 37133, 2022: 38085, 2023: 38881, 2024: 38959, 2025: 38579}
+S 23-60 {2008: 14, 2009: 12, 2010: 20, 2011: 23, 2012: 26, 2013: 58, 2014: 67, 2015: 128, 2016: 149, 2017: 211, 2018: 681, 2019: 1663, 2020: 2935, 2021: 3714, 2022: 3838, 2023: 3869, 2024: 3909, 2025: 3861}
+N 23-30 {2010: 2, 2011: 1, 2012: 5, 2013: 3, 2014: 7, 2015: 12, 2016: 74, 2017: 173, 2018: 621, 2019: 1181, 2020: 1555, 2021: 1702, 2022: 1814, 2023: 1872, 2024: 1855, 2025: 1835}
+              N 30-65 | slope, errors clustered by species (5512 clusters) anomT -3.36 -3.45 -3.27 5512 264711
+                          N 30-65 | curvature, errors clustered by species  d_sq -0.04 -0.10  0.01 5512 264711
+N 30-65 | slope, errors clustered by 6-degree block x year (1150 clusters) anomT -3.36 -3.64 -3.07 5512 264711
+            N 30-65 | curvature, errors clustered by 6-degree block x year  d_sq -0.04 -0.24  0.16 5512 264711
+        N 30-65 | slope, errors clustered by 6-degree block (114 clusters) anomT -3.36 -3.65 -3.07 5512 264711
+                   N 30-65 | curvature, errors clustered by 6-degree block  d_sq -0.04 -0.17  0.08 5512 264711
+            N 30-65 | slope, errors clustered by season year (18 clusters) anomT -3.36 -3.62 -3.10 5512 264711
+                      N 30-65 | curvature, errors clustered by season year  d_sq -0.04 -0.19  0.11 5512 264711
+         N 30-65 | slope without season year 2013 (errors by block x year) anomT -3.36 -3.64 -3.07 5512 264410
+                              N 30-65 | curvature without season year 2013  d_sq -0.05 -0.25  0.15 5512 264410
+         N 30-65 | slope without season year 2014 (errors by block x year) anomT -3.37 -3.66 -3.09 5512 264202
+                              N 30-65 | curvature without season year 2014  d_sq -0.04 -0.24  0.16 5512 264202
+         N 30-65 | slope without season year 2015 (errors by block x year) anomT -3.35 -3.63 -3.07 5512 263741
+                              N 30-65 | curvature without season year 2015  d_sq  0.00 -0.20  0.20 5512 263741
+         N 30-65 | slope without season year 2016 (errors by block x year) anomT -3.33 -3.62 -3.04 5512 261997
+                              N 30-65 | curvature without season year 2016  d_sq -0.05 -0.25  0.16 5512 261997
+         N 30-65 | slope without season year 2017 (errors by block x year) anomT -3.34 -3.64 -3.05 5512 259152
+                              N 30-65 | curvature without season year 2017  d_sq -0.04 -0.24  0.16 5512 259152
+         N 30-65 | slope without season year 2018 (errors by block x year) anomT -3.43 -3.70 -3.16 5512 255317
+                              N 30-65 | curvature without season year 2018  d_sq -0.07 -0.26  0.12 5512 255317
+         N 30-65 | slope without season year 2019 (errors by block x year) anomT -3.37 -3.67 -3.06 5512 243991
+                              N 30-65 | curvature without season year 2019  d_sq  0.00 -0.22  0.22 5512 243991
+         N 30-65 | slope without season year 2020 (errors by block x year) anomT -3.42 -3.73 -3.10 5512 232158
+                              N 30-65 | curvature without season year 2020  d_sq -0.07 -0.28  0.15 5512 232158
+         N 30-65 | slope without season year 2021 (errors by block x year) anomT -3.41 -3.74 -3.08 5512 227578
+                              N 30-65 | curvature without season year 2021  d_sq -0.04 -0.33  0.25 5512 227578
+         N 30-65 | slope without season year 2022 (errors by block x year) anomT -3.40 -3.69 -3.10 5512 226626
+                              N 30-65 | curvature without season year 2022  d_sq -0.12 -0.32  0.09 5512 226626
+         N 30-65 | slope without season year 2023 (errors by block x year) anomT -3.33 -3.59 -3.06 5512 225830
+                              N 30-65 | curvature without season year 2023  d_sq  0.02 -0.13  0.18 5512 225830
+         N 30-65 | slope without season year 2024 (errors by block x year) anomT -3.20 -3.53 -2.87 5512 225752
+                              N 30-65 | curvature without season year 2024  d_sq  0.01 -0.28  0.29 5512 225752
+         N 30-65 | slope without season year 2025 (errors by block x year) anomT -3.29 -3.58 -3.00 5512 226132
+                              N 30-65 | curvature without season year 2025  d_sq -0.04 -0.24  0.16 5512 226132
+              S 23-60 | slope, errors clustered by species (2257 clusters) anomT -3.80 -4.46 -3.13 2257  25178
+                          S 23-60 | curvature, errors clustered by species  d_sq -1.61 -2.58 -0.65 2257  25178
+ S 23-60 | slope, errors clustered by 6-degree block x year (315 clusters) anomT -3.80 -5.98 -1.61 2257  25178
+            S 23-60 | curvature, errors clustered by 6-degree block x year  d_sq -1.61 -3.75  0.53 2257  25178
+         S 23-60 | slope, errors clustered by 6-degree block (34 clusters) anomT -3.80 -5.12 -2.47 2257  25178
+                   S 23-60 | curvature, errors clustered by 6-degree block  d_sq -1.61 -4.23  1.01 2257  25178
+            S 23-60 | slope, errors clustered by season year (18 clusters) anomT -3.80 -5.03 -2.56 2257  25178
+                      S 23-60 | curvature, errors clustered by season year  d_sq -1.61 -4.76  1.54 2257  25178
+         S 23-60 | slope without season year 2018 (errors by block x year) anomT -3.89 -6.10 -1.68 2257  24497
+                              S 23-60 | curvature without season year 2018  d_sq -1.49 -3.72  0.74 2257  24497
+         S 23-60 | slope without season year 2019 (errors by block x year) anomT -3.45 -5.72 -1.19 2257  23515
+                              S 23-60 | curvature without season year 2019  d_sq -0.40 -2.52  1.72 2257  23515
+         S 23-60 | slope without season year 2020 (errors by block x year) anomT -4.01 -6.04 -1.97 2257  22243
+                              S 23-60 | curvature without season year 2020  d_sq -0.51 -2.66  1.64 2257  22243
+         S 23-60 | slope without season year 2021 (errors by block x year) anomT -3.94 -6.18 -1.70 2257  21464
+                              S 23-60 | curvature without season year 2021  d_sq -1.24 -3.83  1.35 2257  21464
+         S 23-60 | slope without season year 2022 (errors by block x year) anomT -3.64 -6.74 -0.54 2257  21340
+                              S 23-60 | curvature without season year 2022  d_sq -3.06 -5.77 -0.34 2257  21340
+         S 23-60 | slope without season year 2023 (errors by block x year) anomT -4.38 -6.16 -2.61 2257  21309
+                              S 23-60 | curvature without season year 2023  d_sq -1.77 -3.83  0.29 2257  21309
+         S 23-60 | slope without season year 2024 (errors by block x year) anomT -3.64 -5.93 -1.35 2257  21269
+                              S 23-60 | curvature without season year 2024  d_sq -3.12 -5.54 -0.71 2257  21269
+         S 23-60 | slope without season year 2025 (errors by block x year) anomT -3.38 -5.77 -0.99 2257  21317
+                              S 23-60 | curvature without season year 2025  d_sq -2.13 -4.69  0.43 2257  21317
+              N 23-30 | slope, errors clustered by species (1111 clusters) anomT -3.50 -4.06 -2.94 1111  12712
+                          N 23-30 | curvature, errors clustered by species  d_sq  0.76  0.16  1.35 1111  12712
+ N 23-30 | slope, errors clustered by 6-degree block x year (141 clusters) anomT -3.50 -4.25 -2.75 1111  12712
+            N 23-30 | curvature, errors clustered by 6-degree block x year  d_sq  0.76 -0.04  1.55 1111  12712
+         N 23-30 | slope, errors clustered by 6-degree block (15 clusters) anomT -3.50 -4.16 -2.84 1111  12712
+                   N 23-30 | curvature, errors clustered by 6-degree block  d_sq  0.76  0.17  1.34 1111  12712
+            N 23-30 | slope, errors clustered by season year (16 clusters) anomT -3.50 -4.40 -2.61 1111  12712
+                      N 23-30 | curvature, errors clustered by season year  d_sq  0.76  0.14  1.37 1111  12712
+         N 23-30 | slope without season year 2018 (errors by block x year) anomT -3.24 -4.00 -2.48 1111  12091
+                              N 23-30 | curvature without season year 2018  d_sq  0.95  0.08  1.82 1111  12091
+         N 23-30 | slope without season year 2019 (errors by block x year) anomT -3.56 -4.36 -2.77 1111  11531
+                              N 23-30 | curvature without season year 2019  d_sq  0.35 -0.50  1.20 1111  11531
+         N 23-30 | slope without season year 2020 (errors by block x year) anomT -3.64 -4.41 -2.88 1111  11157
+                              N 23-30 | curvature without season year 2020  d_sq  0.76  0.00  1.52 1111  11157
+         N 23-30 | slope without season year 2021 (errors by block x year) anomT -3.01 -3.84 -2.18 1111  11010
+                              N 23-30 | curvature without season year 2021  d_sq  0.37 -0.63  1.38 1111  11010
+         N 23-30 | slope without season year 2022 (errors by block x year) anomT -3.78 -4.54 -3.03 1111  10898
+                              N 23-30 | curvature without season year 2022  d_sq  0.77 -0.11  1.65 1111  10898
+         N 23-30 | slope without season year 2023 (errors by block x year) anomT -3.39 -4.28 -2.51 1111  10840
+                              N 23-30 | curvature without season year 2023  d_sq  0.78  0.11  1.45 1111  10840
+         N 23-30 | slope without season year 2024 (errors by block x year) anomT -3.62 -4.47 -2.77 1111  10857
+                              N 23-30 | curvature without season year 2024  d_sq  0.85  0.07  1.64 1111  10857
+         N 23-30 | slope without season year 2025 (errors by block x year) anomT -3.49 -4.25 -2.73 1111  10877
+                              N 23-30 | curvature without season year 2025  d_sq  0.96  0.25  1.67 1111  10877
+                                Australia | slope (errors by block x year) anomT -5.35 -7.94 -2.77  977  11961
+                Australia | slope (errors by block x year) | equal numbers anomT -5.59 -8.21 -2.96  977  11961
+                                          Australia | slope + effort onset anomT -5.60 -8.04 -3.15  977  11961
+                            Australia | curvature (errors by block x year)  d_sq -0.98 -3.99  2.03  977  11961
+                   Australia | within-unit SD of preseason temperature (C)    sd  0.49   NaN   NaN  977  11961
+                              New Zealand | slope (errors by block x year) anomT -4.09 -7.33 -0.84  215   2388
+              New Zealand | slope (errors by block x year) | equal numbers anomT -4.58 -7.90 -1.26  215   2388
+                                        New Zealand | slope + effort onset anomT -4.38 -7.70 -1.06  215   2388
+                          New Zealand | curvature (errors by block x year)  d_sq -0.40 -6.74  5.94  215   2388
+                 New Zealand | within-unit SD of preseason temperature (C)    sd  0.37   NaN   NaN  215   2388
+                          southern Africa | slope (errors by block x year) anomT -4.06 -8.36  0.23  976   9320
+          southern Africa | slope (errors by block x year) | equal numbers anomT -3.13 -7.35  1.09  976   9320
+                                    southern Africa | slope + effort onset anomT -3.42 -7.33  0.49  976   9320
+                      southern Africa | curvature (errors by block x year)  d_sq -4.34 -8.21 -0.48  976   9320
+             southern Africa | within-unit SD of preseason temperature (C)    sd  0.52   NaN   NaN  976   9320
+                            South America | slope (errors by block x year) anomT -0.47 -3.13  2.19  221   1498
+            South America | slope (errors by block x year) | equal numbers anomT  0.52 -2.73  3.76  221   1498
+                                      South America | slope + effort onset anomT -0.90 -2.76  0.96  221   1498
+                        South America | curvature (errors by block x year)  d_sq  2.29 -1.46  6.03  221   1498
+               South America | within-unit SD of preseason temperature (C)    sd  0.54   NaN   NaN  221   1498
+                            North America | slope (errors by block x year) anomT -3.19 -3.61 -2.78 3995 165769
+            North America | slope (errors by block x year) | equal numbers anomT -3.10 -3.51 -2.70 3995 165769
+                                      North America | slope + effort onset anomT -3.18 -3.58 -2.77 3995 165769
+                        North America | curvature (errors by block x year)  d_sq -0.03 -0.38  0.31 3995 165769
+               North America | within-unit SD of preseason temperature (C)    sd  0.79   NaN   NaN 3995 165769
+                  Europe and western Asia | slope (errors by block x year) anomT -3.50 -3.81 -3.19 1783  92959
+  Europe and western Asia | slope (errors by block x year) | equal numbers anomT -3.40 -3.72 -3.09 1783  92959
+                            Europe and western Asia | slope + effort onset anomT -3.50 -3.81 -3.19 1783  92959
+              Europe and western Asia | curvature (errors by block x year)  d_sq -0.10 -0.28  0.07 1783  92959
+     Europe and western Asia | within-unit SD of preseason temperature (C)    sd  0.87   NaN   NaN 1783  92959
+                             eastern Asia | slope (errors by block x year) anomT -2.97 -3.51 -2.44  408   5983
+             eastern Asia | slope (errors by block x year) | equal numbers anomT -2.88 -3.44 -2.31  408   5983
+                                       eastern Asia | slope + effort onset anomT -2.79 -3.28 -2.30  408   5983
+                         eastern Asia | curvature (errors by block x year)  d_sq  0.01 -0.38  0.40  408   5983
+                eastern Asia | within-unit SD of preseason temperature (C)    sd  0.99   NaN   NaN  408   5983

@@ -1,0 +1,314 @@
+{
+ "plant_growth_form": {
+  "reference_species": 24828,
+  "floras": {
+   "n": 2584,
+   "precision": 0.8930564166150031,
+   "recall": 0.8633503146538807,
+   "f1": 0.8779521560262076,
+   "macro_f1": 0.8589694630692443
+  },
+  "photographs": {
+   "n": 2849,
+   "in_reference_set": 0.9392769392769392,
+   "balanced_accuracy": 0.893620873290134,
+   "classes": 4
+  }
+ },
+ "life_history": {
+  "reference_species": 24705,
+  "floras": {
+   "n": 1970,
+   "precision": 0.8933506044905009,
+   "recall": 0.8262779552715654,
+   "f1": 0.85850622406639,
+   "macro_f1": 0.7629419079025271
+  },
+  "photographs": {
+   "n": 2906,
+   "in_reference_set": 0.8898830006882312,
+   "balanced_accuracy": 0.8807471357136695,
+   "classes": 3
+  }
+ },
+ "fruit_type": {
+  "reference_species": 20843,
+  "floras": {
+   "n": 1305,
+   "precision": 0.9121522693997072,
+   "recall": 0.875,
+   "f1": 0.8931899641577061,
+   "macro_f1": 0.8119285938962255
+  },
+  "photographs": {
+   "n": 2283,
+   "in_reference_set": 0.7091546211125712,
+   "balanced_accuracy": 0.6435971018098677,
+   "classes": 12
+  }
+ },
+ "leaf_compoundness": {
+  "reference_species": 16652,
+  "floras": {
+   "n": 732,
+   "precision": 0.9067567567567567,
+   "recall": 0.8680465717981889,
+   "f1": 0.8869795109054858,
+   "macro_f1": 0.8563526995305165
+  },
+  "photographs": {
+   "n": 2079,
+   "in_reference_set": 0.8177008177008177,
+   "balanced_accuracy": 0.8606509315775324,
+   "classes": 2
+  }
+ },
+ "leaf_shape": {
+  "reference_species": 13847,
+  "floras": {
+   "n": 1618,
+   "precision": 0.6125965537730244,
+   "recall": 0.6031003217315004,
+   "f1": 0.6078113485630066,
+   "macro_f1": 0.5466653764145669
+  },
+  "photographs": {
+   "n": 1880,
+   "in_reference_set": 0.7042553191489361,
+   "balanced_accuracy": 0.49123055190274956,
+   "classes": 8
+  }
+ },
+ "leaf_margin": {
+  "reference_species": 10984,
+  "floras": {
+   "n": 817,
+   "precision": 0.8418803418803419,
+   "recall": 0.7710371819960861,
+   "f1": 0.804902962206333,
+   "macro_f1": 0.8374196113922141
+  },
+  "photographs": {
+   "n": 1668,
+   "in_reference_set": 0.7122302158273381,
+   "balanced_accuracy": 0.6886871543021554,
+   "classes": 2
+  }
+ },
+ "leaf_phyllotaxis": {
+  "reference_species": 10050,
+  "floras": {
+   "n": 491,
+   "precision": 0.9518304431599229,
+   "recall": 0.8933092224231465,
+   "f1": 0.9216417910447761,
+   "macro_f1": 0.8528218694885362
+  },
+  "photographs": {
+   "n": 1702,
+   "in_reference_set": 0.800235017626322,
+   "balanced_accuracy": 0.7752786272356875,
+   "classes": 3
+  }
+ },
+ "leaf_phenology": {
+  "reference_species": 6145,
+  "floras": {
+   "n": 71,
+   "precision": 0.8493150684931506,
+   "recall": 0.7654320987654321,
+   "f1": 0.8051948051948052,
+   "macro_f1": 0.7869532428355959
+  },
+  "photographs": {
+   "n": 510,
+   "in_reference_set": 0.6470588235294118,
+   "balanced_accuracy": 0.7120535714285714,
+   "classes": 2
+  }
+ },
+ "flower_colour": {
+  "reference_species": 6263,
+  "floras": {
+   "n": 948,
+   "precision": 0.6780518659076534,
+   "recall": 0.6841097638800255,
+   "f1": 0.6810673443456163,
+   "macro_f1": 0.6037331842529085
+  },
+  "photographs": {
+   "n": 1102,
+   "in_reference_set": 0.7413793103448276,
+   "balanced_accuracy": 0.664335666629687,
+   "classes": 6
+  }
+ },
+ "fruit_colour": {
+  "reference_species": 4399,
+  "floras": {
+   "n": 607,
+   "precision": 0.6718576195773082,
+   "recall": 0.571969696969697,
+   "f1": 0.6179028132992328,
+   "macro_f1": 0.5302067071457804
+  },
+  "photographs": {
+   "n": 920,
+   "in_reference_set": 0.5423913043478261,
+   "balanced_accuracy": 0.2710362650623228,
+   "classes": 8
+  }
+ },
+ "leaf_base_shape": {
+  "reference_species": 4250,
+  "floras": {
+   "n": 540,
+   "precision": 0.7367724867724867,
+   "recall": 0.7233766233766233,
+   "f1": 0.730013106159895,
+   "macro_f1": 0.6686149037270543
+  },
+  "photographs": {
+   "n": 847,
+   "in_reference_set": 0.743801652892562,
+   "balanced_accuracy": 0.5439291734085613,
+   "classes": 4
+  }
+ },
+ "leaf_hairs_adult_leaves": {
+  "reference_species": 1424,
+  "floras": {
+   "n": 64,
+   "precision": 0.7236842105263158,
+   "recall": 0.7971014492753623,
+   "f1": 0.7586206896551724,
+   "macro_f1": 0.7555385790679907
+  },
+  "photographs": {
+   "n": 95,
+   "in_reference_set": 0.8526315789473684,
+   "balanced_accuracy": 0.812037037037037,
+   "classes": 2
+  }
+ },
+ "plant_growth_substrate": {
+  "reference_species": 1873,
+  "floras": {
+   "n": 22,
+   "precision": 0.8695652173913043,
+   "recall": 0.8695652173913043,
+   "f1": 0.8695652173913043,
+   "macro_f1": 0.8685714285714285
+  },
+  "photographs": {
+   "n": 111,
+   "in_reference_set": 0.8828828828828829,
+   "balanced_accuracy": 0.8350840336134454,
+   "classes": 2
+  }
+ },
+ "plant_physical_defence_structures": {
+  "reference_species": 6600,
+  "floras": {
+   "n": 39,
+   "precision": 0.6410256410256411,
+   "recall": 0.6410256410256411,
+   "f1": 0.6410256410256411,
+   "macro_f1": 0.6388888888888888
+  },
+  "photographs": {
+   "n": 436,
+   "in_reference_set": 0.6192660550458715,
+   "balanced_accuracy": 0.6520833333333333,
+   "classes": 2
+  }
+ },
+ "stem_growth_habit": {
+  "reference_species": 9951,
+  "floras": {
+   "n": 1118,
+   "precision": 0.7899045020463847,
+   "recall": 0.7380497131931166,
+   "f1": 0.7630971993410215,
+   "macro_f1": 0.7294403661097523
+  },
+  "photographs": {
+   "n": 1247,
+   "in_reference_set": 0.7698476343223737,
+   "balanced_accuracy": 0.6451538586069913,
+   "classes": 4
+  }
+ },
+ "plant_height": {
+  "reference_species": 19524,
+  "floras": {
+   "n": 2216,
+   "spearman": 0.9125907689264816,
+   "median_factor": 1.3333064979126068
+  },
+  "photographs": {
+   "n": 2056,
+   "spearman": 0.9173500546697239
+  }
+ },
+ "leaf_length": {
+  "reference_species": 18855,
+  "floras": {
+   "n": 2351,
+   "spearman": 0.8266161533981992,
+   "median_factor": 1.2818463826747895
+  },
+  "photographs": {
+   "n": 2251,
+   "spearman": 0.8036358542312226
+  }
+ },
+ "leaf_width": {
+  "reference_species": 17843,
+  "floras": {
+   "n": 2084,
+   "spearman": 0.9071952117981043,
+   "median_factor": 1.2649784415950618
+  },
+  "photographs": {
+   "n": 2146,
+   "spearman": 0.8797509748347323
+  }
+ },
+ "fruit_length": {
+  "reference_species": 12186,
+  "floras": {
+   "n": 1476,
+   "spearman": 0.9608699988403325,
+   "median_factor": 1.1546481976515997
+  },
+  "photographs": {
+   "n": 1870,
+   "spearman": 0.8728468038419245
+  }
+ },
+ "fruit_width": {
+  "reference_species": 8096,
+  "floras": {
+   "n": 1105,
+   "spearman": 0.9451335053305011,
+   "median_factor": 1.1402148003512949
+  },
+  "photographs": {
+   "n": 1262,
+   "spearman": 0.8775682837598504
+  }
+ },
+ "seed_length": {
+  "reference_species": 9332,
+  "floras": {
+   "n": 721,
+   "spearman": 0.9557284562965922,
+   "median_factor": 1.1546772982231814
+  },
+  "photographs": {
+   "n": 1139,
+   "spearman": 0.7516469543872534
+  }
+ }
+}

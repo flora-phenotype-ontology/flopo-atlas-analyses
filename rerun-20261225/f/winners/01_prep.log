@@ -1,0 +1,8 @@
+mask done
+species 147480 with WCVP id 140431
+{nan: 121296, 'LC': 16970, 'VU': 2900, 'EN': 2615, 'NT': 1433, 'CR': 1115, 'DD': 787, 'LR/nt': 163, 'LR/lc': 149, 'LR/cd': 40, 'EW': 9, 'EX': 3}
+0 62
+20 62
+40 62
+60 62
+1828454 species x cell; 4607 cells; {'n_all': 54291783, 'nat': 38730528, 'intro': 7633729, 'unl': 7927526}

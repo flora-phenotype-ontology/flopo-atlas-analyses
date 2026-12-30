@@ -1,0 +1,9 @@
+<string>:9: RuntimeWarning: Mean of empty slice
+rows 900132 species 9554 r cold-warm season anomaly 0.066 r year-cold 0.715 r year-warm 0.386 sd 0.61 1.44 0.63
+{'L1 evergreen against deciduous': (1672, 1669), 'L2 coriaceous lamina': (4227, 50451), 'L3 evergreen against other described species': (1723, 53214)}
+{'check': 'V9 trends per species and cell removed', 'contrast': 'L1 evergreen against deciduous', 'est': 0.017, 'sd_null': 0.0082, 'z': 2.0601, 'p': 0.045, 'species_with': 552, 'species_without': 573, 'families_mixed': 64}
+{'check': 'V9 calendar year in place of the anomaly (per year)', 'contrast': 'L1 evergreen against deciduous', 'est': 0.0112, 'sd_null': 0.0033, 'z': 3.4127, 'p': 0.002, 'species_with': 552, 'species_without': 573, 'families_mixed': 64}
+{'check': 'V9 trends per species and cell removed', 'contrast': 'L2 coriaceous lamina', 'est': 0.0181, 'sd_null': 0.0067, 'z': 2.6969, 'p': 0.011, 'species_with': 618, 'species_without': 8808, 'families_mixed': 124}
+{'check': 'V9 calendar year in place of the anomaly (per year)', 'contrast': 'L2 coriaceous lamina', 'est': 0.0045, 'sd_null': 0.0025, 'z': 1.8397, 'p': 0.0629, 'species_with': 618, 'species_without': 8808, 'families_mixed': 124}
+{'check': 'V9 trends per species and cell removed', 'contrast': 'L3 evergreen against other described species', 'est': 0.0154, 'sd_null': 0.0067, 'z': 2.2938, 'p': 0.024, 'species_with': 576, 'species_without': 8929, 'families_mixed': 107}
+{'check': 'V9 calendar year in place of the anomaly (per year)', 'contrast': 'L3 evergreen against other described species', 'est': 0.0129, 'sd_null': 0.0025, 'z': 5.2147, 'p': 0.001, 'species_with': 576, 'species_without': 8929, 'families_mixed': 107}

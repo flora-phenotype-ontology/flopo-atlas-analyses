@@ -1,0 +1,161 @@
+N 30-65
+N 23-30
+N 0-23
+S 0-23
+S 23-30
+S 30-60
+tropics
+subtropics 23-30 N+S
+                     band                         subset                                   test   term    est      lo      hi    units  species  clusters
+0                 N 30-65        seasonal (excess > 0.1)                                  shift    TxS -3.624  -4.077  -3.170   354600   2503.0    1072.0
+1                 N 30-65        seasonal (excess > 0.1)                                  shift     aT -0.004  -0.006  -0.003   354600   2503.0    1072.0
+2                 N 30-65        seasonal (excess > 0.1)                                  shift    PxS  1.581   0.182   2.980   354600   2503.0    1072.0
+4                 N 30-65              all species-cells                                  shift    TxS -3.124  -3.448  -2.801  1170641   9501.0    1703.0
+5                 N 30-65              all species-cells                                  shift     aT -0.003  -0.004  -0.002  1170641   9501.0    1703.0
+6                 N 30-65              all species-cells                                  shift    PxS  1.804   0.822   2.787  1170641   9501.0    1703.0
+8                 N 30-65              all species-cells                shift, temperature only    TxS -3.189  -3.510  -2.868  1170641   9501.0    1703.0
+9                 N 30-65              all species-cells                shift, temperature only     aT -0.004  -0.005  -0.003  1170641   9501.0    1703.0
+10                N 30-65              all species-cells          shift, no region-year effects    TxS -3.151  -3.471  -2.831  1170641   9501.0    1703.0
+11                N 30-65              all species-cells          shift, no region-year effects     aT -0.004  -0.005  -0.003  1170641   9501.0    1703.0
+12                N 30-65              all species-cells             shift, minimum temperature  TmnxS -2.849  -3.192  -2.507  1170641   9501.0    1703.0
+14                N 30-65                          woody                                  shift    TxS -3.984  -4.495  -3.473   360907   2004.0    1349.0
+15                N 30-65                          woody                                  shift     aT -0.003  -0.004  -0.002   360907   2004.0    1349.0
+16                N 30-65                           herb                                  shift    TxS -2.982  -3.290  -2.674   770378   6988.0    1588.0
+17                N 30-65                           herb                                  shift     aT -0.003  -0.004  -0.002   770378   6988.0    1588.0
+18                N 30-65              all species-cells  placebo: climate shuffled among years    TxS -0.036  -0.061  -0.004  1170641      NaN       NaN
+19                N 30-65  slope from >= 20 observations                                  shift    TxS -3.416  -3.826  -3.007   723607   6276.0    1440.0
+20                N 30-65  slope from >= 20 observations                                  shift     aT -0.003  -0.004  -0.002   723607   6276.0    1440.0
+21                N 30-65  slope from >= 20 observations                                  shift    PxS  1.573   0.324   2.822   723607   6276.0    1440.0
+23                N 23-30        seasonal (excess > 0.1)                                  shift    TxS -3.877  -4.928  -2.826    56146   1208.0     189.0
+24                N 23-30        seasonal (excess > 0.1)                                  shift     aT -0.002  -0.009   0.005    56146   1208.0     189.0
+25                N 23-30        seasonal (excess > 0.1)                                  shift    PxS -2.372  -4.333  -0.411    56146   1208.0     189.0
+27                N 23-30              all species-cells                                  shift    TxS -3.655  -4.637  -2.672   127507   3021.0     239.0
+28                N 23-30              all species-cells                                  shift     aT -0.002  -0.005   0.002   127507   3021.0     239.0
+29                N 23-30              all species-cells                                  shift    PxS -2.284  -4.125  -0.444   127507   3021.0     239.0
+31                N 23-30              all species-cells                shift, temperature only    TxS -3.518  -4.579  -2.457   127507   3021.0     239.0
+32                N 23-30              all species-cells                shift, temperature only     aT -0.002  -0.005   0.002   127507   3021.0     239.0
+33                N 23-30              all species-cells          shift, no region-year effects    TxS -3.725  -4.707  -2.742   127507   3021.0     239.0
+34                N 23-30              all species-cells          shift, no region-year effects     aT  0.000  -0.004   0.005   127507   3021.0     239.0
+35                N 23-30              all species-cells             shift, minimum temperature  TmnxS -3.499  -4.207  -2.791   127507   3021.0     239.0
+37                N 23-30                          woody                                  shift    TxS -4.170  -5.703  -2.637    52708   1091.0     224.0
+38                N 23-30                          woody                                  shift     aT -0.001  -0.006   0.004    52708   1091.0     224.0
+39                N 23-30                           herb                                  shift    TxS -3.112  -4.147  -2.077    69366   1701.0     197.0
+40                N 23-30                           herb                                  shift     aT -0.002  -0.005   0.001    69366   1701.0     197.0
+41                N 23-30              all species-cells  placebo: climate shuffled among years    TxS  0.053  -0.277   0.453   127507      NaN       NaN
+42                N 23-30  slope from >= 20 observations                                  shift    TxS -4.049  -5.140  -2.957    93651   2005.0     204.0
+43                N 23-30  slope from >= 20 observations                                  shift     aT -0.002  -0.006   0.002    93651   2005.0     204.0
+44                N 23-30  slope from >= 20 observations                                  shift    PxS -3.031  -5.121  -0.940    93651   2005.0     204.0
+46                 N 0-23        seasonal (excess > 0.1)                                  shift    TxS -0.251  -3.402   2.899     4646    209.0     162.0
+47                 N 0-23        seasonal (excess > 0.1)                                  shift     aT -0.001  -0.012   0.011     4646    209.0     162.0
+48                 N 0-23        seasonal (excess > 0.1)                                  shift    PxS  0.829  -2.301   3.960     4646    209.0     162.0
+50                 N 0-23              all species-cells                                  shift    TxS -0.645  -2.881   1.592    18221    879.0     279.0
+51                 N 0-23              all species-cells                                  shift     aT  0.000  -0.006   0.006    18221    879.0     279.0
+52                 N 0-23              all species-cells                                  shift    PxS  0.461  -1.724   2.646    18221    879.0     279.0
+54                 N 0-23              all species-cells                shift, temperature only    TxS -0.788  -3.071   1.495    18221    879.0     279.0
+55                 N 0-23              all species-cells                shift, temperature only     aT -0.002  -0.007   0.004    18221    879.0     279.0
+56                 N 0-23              all species-cells          shift, no region-year effects    TxS -0.646  -2.924   1.631    18221    879.0     279.0
+57                 N 0-23              all species-cells          shift, no region-year effects     aT -0.005  -0.010  -0.000    18221    879.0     279.0
+58                 N 0-23              all species-cells             shift, minimum temperature  TmnxS  0.151  -1.742   2.044    18221    879.0     279.0
+60                 N 0-23                          woody                                  shift    TxS -1.539  -4.382   1.303     8619    346.0     239.0
+61                 N 0-23                          woody                                  shift     aT  0.001  -0.010   0.011     8619    346.0     239.0
+62                 N 0-23                           herb                                  shift    TxS  0.922  -2.194   4.037     8509    473.0     228.0
+63                 N 0-23                           herb                                  shift     aT -0.000  -0.005   0.005     8509    473.0     228.0
+64                 N 0-23              all species-cells  placebo: climate shuffled among years    TxS -0.322  -1.480   1.447    18221      NaN       NaN
+65                 N 0-23  slope from >= 20 observations                                  shift    TxS -0.402  -3.494   2.690    10802    423.0     195.0
+66                 N 0-23  slope from >= 20 observations                                  shift     aT -0.002  -0.009   0.006    10802    423.0     195.0
+67                 N 0-23  slope from >= 20 observations                                  shift    PxS  0.727  -2.441   3.896    10802    423.0     195.0
+69                 S 0-23        seasonal (excess > 0.1)                                  shift    TxS -9.914 -22.850   3.021      469     40.0      81.0
+70                 S 0-23        seasonal (excess > 0.1)                                  shift     aT  0.009  -0.026   0.043      469     40.0      81.0
+71                 S 0-23        seasonal (excess > 0.1)                                  shift    PxS  0.339  -6.986   7.664      469     40.0      81.0
+73                 S 0-23              all species-cells                                  shift    TxS  3.487  -2.580   9.554     2979    237.0     127.0
+74                 S 0-23              all species-cells                                  shift     aT -0.010  -0.026   0.006     2979    237.0     127.0
+75                 S 0-23              all species-cells                                  shift    PxS -1.660  -4.981   1.661     2979    237.0     127.0
+77                 S 0-23              all species-cells                shift, temperature only    TxS  1.918  -3.204   7.040     2979    237.0     127.0
+78                 S 0-23              all species-cells                shift, temperature only     aT -0.013  -0.031   0.004     2979    237.0     127.0
+79                 S 0-23              all species-cells          shift, no region-year effects    TxS  2.557  -3.984   9.099     2979    237.0     127.0
+80                 S 0-23              all species-cells          shift, no region-year effects     aT  0.004  -0.011   0.019     2979    237.0     127.0
+81                 S 0-23              all species-cells             shift, minimum temperature  TmnxS  4.569  -1.103  10.241     2979    237.0     127.0
+83                 S 0-23                          woody                                  shift    TxS  4.067  -5.423  13.558     1674    125.0     110.0
+84                 S 0-23                          woody                                  shift     aT -0.013  -0.033   0.007     1674    125.0     110.0
+85                 S 0-23                           herb                                  shift    TxS  7.616  -0.397  15.630     1127    104.0      67.0
+86                 S 0-23                           herb                                  shift     aT -0.005  -0.022   0.012     1127    104.0      67.0
+87                 S 0-23              all species-cells  placebo: climate shuffled among years    TxS -0.099  -2.972   3.507     2979      NaN       NaN
+88                 S 0-23  slope from >= 20 observations                                  shift    TxS  7.594  -4.012  19.200     1742    110.0      78.0
+89                 S 0-23  slope from >= 20 observations                                  shift     aT -0.015  -0.039   0.008     1742    110.0      78.0
+90                 S 0-23  slope from >= 20 observations                                  shift    PxS -5.735 -14.851   3.382     1742    110.0      78.0
+92                S 23-30        seasonal (excess > 0.1)                                  shift    TxS -5.574  -7.600  -3.548     9045    413.0      92.0
+93                S 23-30        seasonal (excess > 0.1)                                  shift     aT  0.013   0.004   0.022     9045    413.0      92.0
+94                S 23-30        seasonal (excess > 0.1)                                  shift    PxS  0.761  -2.797   4.319     9045    413.0      92.0
+96                S 23-30              all species-cells                                  shift    TxS -5.274  -6.992  -3.556    19549   1126.0     152.0
+97                S 23-30              all species-cells                                  shift     aT  0.006  -0.000   0.012    19549   1126.0     152.0
+98                S 23-30              all species-cells                                  shift    PxS  0.340  -2.870   3.551    19549   1126.0     152.0
+100               S 23-30              all species-cells                shift, temperature only    TxS -5.274  -6.965  -3.583    19549   1126.0     152.0
+101               S 23-30              all species-cells                shift, temperature only     aT  0.006  -0.000   0.012    19549   1126.0     152.0
+102               S 23-30              all species-cells          shift, no region-year effects    TxS -5.296  -7.025  -3.567    19549   1126.0     152.0
+103               S 23-30              all species-cells          shift, no region-year effects     aT  0.006   0.002   0.011    19549   1126.0     152.0
+104               S 23-30              all species-cells             shift, minimum temperature  TmnxS -3.296  -5.054  -1.537    19549   1126.0     152.0
+106               S 23-30                          woody                                  shift    TxS -5.044  -6.756  -3.331    11674    586.0     130.0
+107               S 23-30                          woody                                  shift     aT  0.000  -0.006   0.006    11674    586.0     130.0
+108               S 23-30                           herb                                  shift    TxS -5.518  -8.558  -2.477     7205    494.0      74.0
+109               S 23-30                           herb                                  shift     aT  0.012   0.005   0.019     7205    494.0      74.0
+110               S 23-30              all species-cells  placebo: climate shuffled among years    TxS -0.108  -0.821   1.554    19549      NaN       NaN
+111               S 23-30  slope from >= 20 observations                                  shift    TxS -4.510  -6.585  -2.434    11699    570.0     101.0
+112               S 23-30  slope from >= 20 observations                                  shift     aT  0.008   0.003   0.013    11699    570.0     101.0
+113               S 23-30  slope from >= 20 observations                                  shift    PxS  1.242  -1.806   4.290    11699    570.0     101.0
+115               S 30-60        seasonal (excess > 0.1)                                  shift    TxS -6.280  -7.795  -4.765    57533   1620.0     256.0
+116               S 30-60        seasonal (excess > 0.1)                                  shift     aT -0.007  -0.012  -0.003    57533   1620.0     256.0
+117               S 30-60        seasonal (excess > 0.1)                                  shift    PxS  0.255  -1.721   2.232    57533   1620.0     256.0
+119               S 30-60              all species-cells                                  shift    TxS -5.346  -6.754  -3.938   116646   4268.0     344.0
+120               S 30-60              all species-cells                                  shift     aT -0.006  -0.010  -0.003   116646   4268.0     344.0
+121               S 30-60              all species-cells                                  shift    PxS  0.409  -1.463   2.282   116646   4268.0     344.0
+123               S 30-60              all species-cells                shift, temperature only    TxS -5.498  -6.858  -4.139   116646   4268.0     344.0
+124               S 30-60              all species-cells                shift, temperature only     aT -0.008  -0.012  -0.005   116646   4268.0     344.0
+125               S 30-60              all species-cells          shift, no region-year effects    TxS -5.488  -7.025  -3.951   116646   4268.0     344.0
+126               S 30-60              all species-cells          shift, no region-year effects     aT -0.012  -0.016  -0.007   116646   4268.0     344.0
+127               S 30-60              all species-cells             shift, minimum temperature  TmnxS -5.455  -7.143  -3.767   116646   4268.0     344.0
+129               S 30-60                          woody                                  shift    TxS -6.348  -7.816  -4.880    61514   1998.0     289.0
+130               S 30-60                          woody                                  shift     aT -0.009  -0.014  -0.004    61514   1998.0     289.0
+131               S 30-60                           herb                                  shift    TxS -4.026  -5.784  -2.268    48461   2029.0     309.0
+132               S 30-60                           herb                                  shift     aT -0.002  -0.005   0.000    48461   2029.0     309.0
+133               S 30-60              all species-cells  placebo: climate shuffled among years    TxS  0.038  -0.365   0.441   116646      NaN       NaN
+134               S 30-60  slope from >= 20 observations                                  shift    TxS -5.963  -7.513  -4.413    71672   2487.0     273.0
+135               S 30-60  slope from >= 20 observations                                  shift     aT -0.007  -0.010  -0.003    71672   2487.0     273.0
+136               S 30-60  slope from >= 20 observations                                  shift    PxS -0.042  -2.320   2.236    71672   2487.0     273.0
+138               tropics        seasonal (excess > 0.1)                                  shift    TxS -1.054  -4.193   2.084     5115    245.0     243.0
+139               tropics        seasonal (excess > 0.1)                                  shift     aT -0.000  -0.011   0.010     5115    245.0     243.0
+140               tropics        seasonal (excess > 0.1)                                  shift    PxS  0.351  -2.597   3.299     5115    245.0     243.0
+142               tropics              all species-cells                                  shift    TxS -0.500  -2.530   1.530    21200   1025.0     406.0
+143               tropics              all species-cells                                  shift     aT -0.002  -0.008   0.004    21200   1025.0     406.0
+144               tropics              all species-cells                                  shift    PxS  0.164  -1.623   1.952    21200   1025.0     406.0
+146               tropics              all species-cells                shift, temperature only    TxS -0.513  -2.587   1.562    21200   1025.0     406.0
+147               tropics              all species-cells                shift, temperature only     aT -0.002  -0.008   0.004    21200   1025.0     406.0
+148               tropics              all species-cells          shift, no region-year effects    TxS -0.413  -2.523   1.696    21200   1025.0     406.0
+149               tropics              all species-cells          shift, no region-year effects     aT -0.005  -0.011   0.000    21200   1025.0     406.0
+150               tropics              all species-cells             shift, minimum temperature  TmnxS  0.368  -1.395   2.130    21200   1025.0     406.0
+152               tropics                          woody                                  shift    TxS -1.413  -4.078   1.252    10293    430.0     349.0
+153               tropics                          woody                                  shift     aT -0.002  -0.011   0.007    10293    430.0     349.0
+154               tropics                           herb                                  shift    TxS  1.362  -1.436   4.159     9636    529.0     295.0
+155               tropics                           herb                                  shift     aT -0.001  -0.006   0.004     9636    529.0     295.0
+156               tropics              all species-cells  placebo: climate shuffled among years    TxS  0.127  -2.268   1.310    21200      NaN       NaN
+157               tropics  slope from >= 20 observations                                  shift    TxS  0.168  -2.943   3.279    12544    497.0     273.0
+158               tropics  slope from >= 20 observations                                  shift     aT -0.002  -0.010   0.005    12544    497.0     273.0
+159               tropics  slope from >= 20 observations                                  shift    PxS  0.377  -2.668   3.421    12544    497.0     273.0
+161  subtropics 23-30 N+S        seasonal (excess > 0.1)                                  shift    TxS -3.896  -4.898  -2.895    65191   1572.0     281.0
+162  subtropics 23-30 N+S        seasonal (excess > 0.1)                                  shift     aT  0.001  -0.006   0.008    65191   1572.0     281.0
+163  subtropics 23-30 N+S        seasonal (excess > 0.1)                                  shift    PxS -1.796  -3.671   0.079    65191   1572.0     281.0
+165  subtropics 23-30 N+S              all species-cells                                  shift    TxS -3.702  -4.640  -2.763   147056   3991.0     391.0
+166  subtropics 23-30 N+S              all species-cells                                  shift     aT -0.000  -0.004   0.003   147056   3991.0     391.0
+167  subtropics 23-30 N+S              all species-cells                                  shift    PxS -1.828  -3.551  -0.105   147056   3991.0     391.0
+169  subtropics 23-30 N+S              all species-cells                shift, temperature only    TxS -3.599  -4.603  -2.595   147056   3991.0     391.0
+170  subtropics 23-30 N+S              all species-cells                shift, temperature only     aT -0.000  -0.004   0.003   147056   3991.0     391.0
+171  subtropics 23-30 N+S              all species-cells          shift, no region-year effects    TxS -3.775  -4.715  -2.836   147056   3991.0     391.0
+172  subtropics 23-30 N+S              all species-cells          shift, no region-year effects     aT  0.001  -0.004   0.005   147056   3991.0     391.0
+173  subtropics 23-30 N+S              all species-cells             shift, minimum temperature  TmnxS -3.424  -4.127  -2.721   147056   3991.0     391.0
+175  subtropics 23-30 N+S                          woody                                  shift    TxS -4.205  -5.637  -2.774    64382   1614.0     354.0
+176  subtropics 23-30 N+S                          woody                                  shift     aT  0.000  -0.004   0.005    64382   1614.0     354.0
+177  subtropics 23-30 N+S                           herb                                  shift    TxS -3.139  -4.150  -2.128    76571   2105.0     271.0
+178  subtropics 23-30 N+S                           herb                                  shift     aT -0.001  -0.004   0.003    76571   2105.0     271.0
+179  subtropics 23-30 N+S              all species-cells  placebo: climate shuffled among years    TxS  0.022  -0.314   0.671   147056      NaN       NaN
+180  subtropics 23-30 N+S  slope from >= 20 observations                                  shift    TxS -4.021  -5.080  -2.961   105350   2489.0     305.0
+181  subtropics 23-30 N+S  slope from >= 20 observations                                  shift     aT -0.000  -0.004   0.003   105350   2489.0     305.0
+182  subtropics 23-30 N+S  slope from >= 20 observations                                  shift    PxS -2.296  -4.312  -0.280   105350   2489.0     305.0

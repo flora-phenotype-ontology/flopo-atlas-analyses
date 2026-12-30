@@ -1,0 +1,1 @@
+strata 46; weighted slope 1.009, intercept 3.671; plant sensitivity mean -3.66, sd 0.23; correlation plant with consumer sensitivity -0.07

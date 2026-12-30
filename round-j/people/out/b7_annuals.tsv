@@ -1,0 +1,49 @@
+test	n	genera	b	se	z
+WCVP annuals: log2 countries on petal length	2314	283	-0.232	0.03879	-5.98
+WCVP annuals: log2 countries on printed high petal length	2314	283	-0.1436	0.03928	-3.656
+WCVP annuals: log2 summed area on petal length	2314	283	-0.1762	0.04283	-4.114
+WCVP annuals: log2 summed area on printed high petal length	2314	283	-0.09461	0.04239	-2.232
+WCVP annuals: latitudinal extent (deg) on petal length	2314	283	-2.581	0.4491	-5.748
+WCVP annuals: latitudinal extent (deg) on printed high petal length	2314	283	-1.779	0.4617	-3.854
+WCVP annuals: highest latitude (deg) on petal length	2314	283	-0.8536	0.1774	-4.813
+WCVP annuals: highest latitude (deg) on printed high petal length	2314	283	-0.5726	0.1756	-3.262
+WCVP annuals: countries on petal, + height, leaf length	1603	223	-0.314	0.04355	-7.211
+WCVP annuals: countries on petal, + specimens	2314	283	-0.2036	0.02785	-7.309
+WCVP annuals: countries on petal, errors by genus	2314	283	-0.232	0.03879	-5.98
+WCVP annuals: countries on height	5341	652	0.2343	0.02382	9.836
+WCVP annuals: countries on leaf_length	5260	645	0.1054	0.02829	3.726
+WCVP annuals: countries on n_flowers	1751	267	0.05519	0.05577	0.9896
+WCVP annuals: countries on seed_length	2775	315	-0.06766	0.06807	-0.9939
+WCVP annuals: countries on fruit_length	3724	481	0.03366	0.03483	0.9665
+WCVP annuals: countries on petal, latitude <23.5	841	125	-0.1673	0.06126	-2.732
+WCVP annuals: countries on petal, latitude 23.5-40	1077	135	-0.1412	0.0555	-2.543
+WCVP annuals: countries on petal, latitude >=40	235	56	-0.2164	0.136	-1.591
+WCVP annuals: introduced anywhere (0/1) on petal, native range in model	2314	283	0.02541	0.01238	2.053
+not annual: log2 countries on petal length	26193	2178	-0.03715	0.01228	-3.025
+not annual: log2 countries on printed high petal length	26193	2178	0.02117	0.01121	1.888
+not annual: log2 summed area on petal length	26193	2178	-0.02398	0.01805	-1.328
+not annual: log2 summed area on printed high petal length	26193	2178	0.0308	0.01728	1.783
+not annual: latitudinal extent (deg) on petal length	26193	2178	-0.4284	0.09615	-4.455
+not annual: latitudinal extent (deg) on printed high petal length	26193	2178	0.0124	0.09803	0.1265
+not annual: highest latitude (deg) on petal length	26193	2178	-0.1596	0.04363	-3.658
+not annual: highest latitude (deg) on printed high petal length	26193	2178	0.01954	0.04125	0.4737
+not annual: countries on petal, + height, leaf length	14918	1483	-0.08472	0.0194	-4.367
+not annual: countries on petal, + specimens	26193	2178	-0.04766	0.01048	-4.548
+not annual: countries on petal, errors by genus	26193	2178	-0.03715	0.01228	-3.025
+not annual: countries on height	55182	3871	0.1618	0.009716	16.65
+not annual: countries on leaf_length	64043	4183	0.08582	0.009361	9.168
+not annual: countries on n_flowers	24973	2012	0.08649	0.01097	7.884
+not annual: countries on seed_length	17027	1699	-0.05581	0.02474	-2.255
+not annual: countries on fruit_length	32200	2830	0.003323	0.01487	0.2235
+not annual: countries on petal, latitude <23.5	14817	1519	-0.05767	0.0137	-4.211
+not annual: countries on petal, latitude 23.5-40	8737	834	0.01261	0.02248	0.5611
+not annual: countries on petal, latitude >=40	2094	239	-0.0973	0.05939	-1.638
+not annual: introduced anywhere (0/1) on petal, native range in model	26193	2178	0.01139	0.003277	3.476
+WCVP annuals without Brassicaceae (393 species)	1974	230	-0.2081	0.03967	-5.246
+WCVP annuals without Gentianaceae (254 species)	2068	266	-0.2355	0.04261	-5.527
+WCVP annuals without Fabaceae (169 species)	2161	273	-0.2422	0.03896	-6.217
+WCVP annuals without Balsaminaceae (158 species)	2156	282	-0.225	0.04181	-5.382
+WCVP annuals without Onagraceae (140 species)	2178	273	-0.2283	0.04241	-5.383
+WCVP annuals without  (101 species)	2219	279	-0.2465	0.03588	-6.872
+WCVP annuals without Rubiaceae (81 species)	2239	271	-0.2254	0.04101	-5.495
+WCVP annuals without Papilionaceae (80 species)	2239	281	-0.2382	0.03841	-6.201

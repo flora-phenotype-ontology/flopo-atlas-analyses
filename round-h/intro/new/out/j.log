@@ -1,0 +1,12 @@
+vascular plant records 55194 locations 178
+unmatched locations 66 records 2424 {'Bermuda': 323, 'Tristan da Cunha': 194, 'Lord Howe Islands': 169, 'Kermadec Islands': 149, 'Liechtenstein': 142, 'Singapore': 122, 'Crozet Islands': 106, 'Slovenia': 102, 'Svalbard and Jan Mayen': 100, 'Macao': 88, 'Socotra Island': 88, 'Papua New Guinea': 87, 'Malta': 79, 'Turkey': 77, 'Antarctica': 56}
+records used 35061 species 5748 locations 111
+fti [('1500-1799', 41, 4663, np.float64(0.195), [0.148, 0.226]), ('1800-1899', 58, 10565, np.float64(0.203), [0.168, 0.24]), ('1900-1949', 70, 8819, np.float64(0.149), [0.12, 0.176]), ('1950-1979', 64, 5198, np.float64(0.131), [0.097, 0.168]), ('1980-2025', 66, 5635, np.float64(0.128), [0.1, 0.155])]
+w [('1500-1799', 41, 4663, np.float64(0.106), [0.068, 0.13]), ('1800-1899', 58, 10565, np.float64(0.12), [0.094, 0.148]), ('1900-1949', 70, 8819, np.float64(0.084), [0.063, 0.107]), ('1950-1979', 64, 5198, np.float64(0.077), [0.049, 0.104]), ('1980-2025', 66, 5635, np.float64(0.071), [0.05, 0.091])]
+tn [('1500-1799', 41, 4663, np.float64(0.439), [0.338, 0.527]), ('1800-1899', 58, 10565, np.float64(0.498), [0.436, 0.561]), ('1900-1949', 70, 8819, np.float64(0.467), [0.403, 0.537]), ('1950-1979', 64, 5198, np.float64(0.441), [0.37, 0.509]), ('1980-2025', 66, 5635, np.float64(0.395), [0.326, 0.483])]
+T x century fti b -0.0231 se 0.0091 z -2.53
+T x century w b -0.0073 se 0.0072 z -1.02
+T x century tn b 0.0022 se 0.0175 z 0.13
+same locations fti 60 before 1900 0.213 after 1950 0.135 difference 0.078 [0.041, 0.113] share<=0 0.0
+same locations w 60 before 1900 0.123 after 1950 0.076 difference 0.047 [0.019, 0.074] share<=0 0.0005
+same locations tn 60 before 1900 0.51 after 1950 0.467 difference 0.043 [-0.001, 0.093] share<=0 0.0275

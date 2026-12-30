@@ -1,0 +1,5 @@
+part	word	root	direct	literal	hierarchy	added	outside	villous_only
+leaf	hairy	PATO:0000454	8422	8446	52027	43581	0	1042
+leaf	lobed	PATO:0001979	2854	4206	6421	2215	0	0
+leaf	pinnate	PATO:0000410	4434	8431	6865	0	1566	0
+flower	yellow	FLOPO:0988004	20250	28222	26247	0	1975	0

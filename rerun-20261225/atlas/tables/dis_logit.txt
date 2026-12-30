@@ -1,0 +1,3 @@
+mark only: odds ratio of disagreement, Qwen-only against both = 1.85 (1.76-1.95); n = 290192, species = 55621
+mark + trait-by-reference + flora + several values: odds ratio of disagreement, Qwen-only against both = 2.12 (2.01-2.25); n = 290192, species = 55621
+outcome unexplained contradiction, same covariates: OR = 1.19 (1.05-1.35)

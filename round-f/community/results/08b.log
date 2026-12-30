@@ -1,0 +1,192 @@
+N frost-exposed units 60908 species 1842 gids 9149
+N frost-exposed T30c anomT est 0.352 (0.264, 0.441) n 60908 sp 1842 mean 4.75
+N frost-exposed, daily preseason T30c Tpre90 est 0.089 (-0.000, 0.178) n 60908 sp 1842 mean 4.75
+N frost-exposed F30_act anomT est 0.638 (0.540, 0.736) n 60908 sp 1842 mean 4.67
+N frost-exposed F30_act T30c est -1.168 (-1.254, -1.082) n 60908 sp 1842 mean 4.67
+N frost-exposed F30_act UNIFORM degree est -0.530 (-0.661, -0.399)
+N frost-exposed F30_mean anomT est 0.037 (-0.061, 0.134) n 60908 sp 1842 mean 4.87
+N frost-exposed F30_mean T30c est -1.504 (-1.593, -1.415) n 60908 sp 1842 mean 4.87
+N frost-exposed F30_mean UNIFORM degree est -1.467 (-1.592, -1.343)
+N frost-exposed cost anomT est 0.601 (0.507, 0.695) n 60908 sp 1842 mean -0.20
+N frost-exposed cost T30c est 0.336 (0.289, 0.384) n 60908 sp 1842 mean -0.20
+N frost-exposed cost UNIFORM degree est 0.938 (0.836, 1.039)
+N frost-exposed F30_pred anomT est 0.686 (0.597, 0.775) n 60908 sp 1842 mean 4.77
+N frost-exposed F30_pred T30c est -1.451 (-1.544, -1.359) n 60908 sp 1842 mean 4.77
+N frost-exposed F30_pred UNIFORM degree est -0.766 (-0.890, -0.641)
+N frost-exposed H30_act anomT est 0.339 (0.279, 0.400) n 60908 sp 1842 mean 2.02
+N frost-exposed H30_act T30c est -0.584 (-0.639, -0.528) n 60908 sp 1842 mean 2.02
+N frost-exposed H30_act UNIFORM degree est -0.244 (-0.327, -0.162)
+N frost-exposed H30_mean anomT est 0.010 (-0.055, 0.074) n 60908 sp 1842 mean 2.10
+N frost-exposed H30_mean T30c est -0.814 (-0.878, -0.749) n 60908 sp 1842 mean 2.10
+N frost-exposed H30_mean UNIFORM degree est -0.804 (-0.891, -0.717)
+N frost-exposed, equal numbers F30_act10 anomT est 0.239 (0.098, 0.380) n 60908 sp 1842 mean 4.35
+N frost-exposed, + observer onset F30_act anomT est 0.221 (0.071, 0.370) n 60908 sp 1842 mean 4.67
+N frost-exposed, daily preseason (90 d before mean onset, CPC) F30_act Tpre90 est 0.390 (0.262, 0.517) n 60908 sp 1842 mean 4.67
+N frost-exposed, daily preseason (90 d before mean onset, CPC) F30_mean Tpre90 est -0.079 (-0.208, 0.050) n 60908 sp 1842 mean 4.87
+N frost-exposed, daily preseason (90 d before mean onset, CPC) q10 Tpre90 est -2.508 (-2.866, -2.150) n 60908 sp 1842 mean -23.84
+NAm frost-exposed units 39115 species 1405 gids 5580
+NAm frost-exposed T30c anomT est 0.316 (0.208, 0.424) n 39115 sp 1405 mean 5.04
+NAm frost-exposed, daily preseason T30c Tpre90 est 0.040 (-0.070, 0.149) n 39115 sp 1405 mean 5.04
+NAm frost-exposed F30_act anomT est 0.751 (0.618, 0.884) n 39115 sp 1405 mean 4.53
+NAm frost-exposed F30_act T30c est -1.020 (-1.121, -0.918) n 39115 sp 1405 mean 4.53
+NAm frost-exposed F30_act UNIFORM degree est -0.269 (-0.425, -0.113)
+NAm frost-exposed F30_mean anomT est 0.050 (-0.076, 0.176) n 39115 sp 1405 mean 4.69
+NAm frost-exposed F30_mean T30c est -1.325 (-1.435, -1.216) n 39115 sp 1405 mean 4.69
+NAm frost-exposed F30_mean UNIFORM degree est -1.275 (-1.435, -1.115)
+NAm frost-exposed cost anomT est 0.701 (0.575, 0.827) n 39115 sp 1405 mean -0.16
+NAm frost-exposed cost T30c est 0.305 (0.241, 0.370) n 39115 sp 1405 mean -0.16
+NAm frost-exposed cost UNIFORM degree est 1.006 (0.867, 1.145)
+NAm frost-exposed F30_pred anomT est 0.735 (0.617, 0.853) n 39115 sp 1405 mean 4.60
+NAm frost-exposed F30_pred T30c est -1.262 (-1.371, -1.152) n 39115 sp 1405 mean 4.60
+NAm frost-exposed F30_pred UNIFORM degree est -0.527 (-0.676, -0.377)
+NAm frost-exposed H30_act anomT est 0.387 (0.306, 0.468) n 39115 sp 1405 mean 2.00
+NAm frost-exposed H30_act T30c est -0.494 (-0.552, -0.437) n 39115 sp 1405 mean 2.00
+NAm frost-exposed H30_act UNIFORM degree est -0.108 (-0.203, -0.012)
+NAm frost-exposed H30_mean anomT est -0.012 (-0.099, 0.075) n 39115 sp 1405 mean 2.06
+NAm frost-exposed H30_mean T30c est -0.715 (-0.789, -0.641) n 39115 sp 1405 mean 2.06
+NAm frost-exposed H30_mean UNIFORM degree est -0.727 (-0.841, -0.613)
+NAm frost-exposed, equal numbers F30_act10 anomT est 0.416 (0.262, 0.570) n 39115 sp 1405 mean 4.20
+NAm frost-exposed, + observer onset F30_act anomT est 0.423 (0.257, 0.588) n 39115 sp 1405 mean 4.53
+NAm frost-exposed, daily preseason (90 d before mean onset, CPC) F30_act Tpre90 est 0.489 (0.340, 0.637) n 39115 sp 1405 mean 4.53
+NAm frost-exposed, daily preseason (90 d before mean onset, CPC) F30_mean Tpre90 est 0.001 (-0.143, 0.145) n 39115 sp 1405 mean 4.69
+NAm frost-exposed, daily preseason (90 d before mean onset, CPC) q10 Tpre90 est -2.276 (-2.721, -1.831) n 39115 sp 1405 mean -23.00
+Eur frost-exposed units 20592 species 499 gids 3368
+Eur frost-exposed T30c anomT est 0.318 (0.171, 0.464) n 20592 sp 499 mean 4.16
+Eur frost-exposed, daily preseason T30c Tpre90 est 0.076 (-0.061, 0.212) n 20592 sp 499 mean 4.16
+Eur frost-exposed F30_act anomT est 0.469 (0.347, 0.591) n 20592 sp 499 mean 4.92
+Eur frost-exposed F30_act T30c est -1.436 (-1.552, -1.321) n 20592 sp 499 mean 4.92
+Eur frost-exposed F30_act UNIFORM degree est -0.967 (-1.121, -0.814)
+Eur frost-exposed F30_mean anomT est 0.025 (-0.128, 0.177) n 20592 sp 499 mean 5.20
+Eur frost-exposed F30_mean T30c est -1.873 (-1.982, -1.764) n 20592 sp 499 mean 5.20
+Eur frost-exposed F30_mean UNIFORM degree est -1.848 (-2.013, -1.684)
+Eur frost-exposed cost anomT est 0.445 (0.333, 0.556) n 20592 sp 499 mean -0.28
+Eur frost-exposed cost T30c est 0.437 (0.368, 0.505) n 20592 sp 499 mean -0.28
+Eur frost-exposed cost UNIFORM degree est 0.881 (0.749, 1.014)
+Eur frost-exposed F30_pred anomT est 0.606 (0.481, 0.731) n 20592 sp 499 mean 5.08
+Eur frost-exposed F30_pred T30c est -1.823 (-1.937, -1.708) n 20592 sp 499 mean 5.08
+Eur frost-exposed F30_pred UNIFORM degree est -1.216 (-1.363, -1.069)
+Eur frost-exposed H30_act anomT est 0.265 (0.177, 0.353) n 20592 sp 499 mean 2.04
+Eur frost-exposed H30_act T30c est -0.755 (-0.853, -0.658) n 20592 sp 499 mean 2.04
+Eur frost-exposed H30_act UNIFORM degree est -0.491 (-0.620, -0.361)
+Eur frost-exposed H30_mean anomT est 0.044 (-0.046, 0.133) n 20592 sp 499 mean 2.17
+Eur frost-exposed H30_mean T30c est -1.034 (-1.142, -0.927) n 20592 sp 499 mean 2.17
+Eur frost-exposed H30_mean UNIFORM degree est -0.991 (-1.127, -0.854)
+Eur frost-exposed, equal numbers F30_act10 anomT est 0.068 (-0.173, 0.309) n 20592 sp 499 mean 4.61
+Eur frost-exposed, + observer onset F30_act anomT est 0.012 (-0.236, 0.260) n 20592 sp 499 mean 4.92
+Eur frost-exposed, daily preseason (90 d before mean onset, CPC) F30_act Tpre90 est 0.354 (0.140, 0.568) n 20592 sp 499 mean 4.92
+Eur frost-exposed, daily preseason (90 d before mean onset, CPC) F30_mean Tpre90 est -0.061 (-0.301, 0.178) n 20592 sp 499 mean 5.20
+Eur frost-exposed, daily preseason (90 d before mean onset, CPC) q10 Tpre90 est -3.158 (-3.700, -2.617) n 20592 sp 499 mean -25.83
+N frost-exposed >= 3 units 33993 species 1054 gids 5149
+N frost-exposed >= 3 T30c anomT est 0.342 (0.244, 0.441) n 33993 sp 1054 mean 3.37
+N frost-exposed >= 3, daily preseason T30c Tpre90 est 0.086 (0.000, 0.173) n 33993 sp 1054 mean 3.37
+N frost-exposed >= 3 F30_act anomT est 0.832 (0.705, 0.959) n 33993 sp 1054 mean 6.84
+N frost-exposed >= 3 F30_act T30c est -1.515 (-1.616, -1.414) n 33993 sp 1054 mean 6.84
+N frost-exposed >= 3 F30_act UNIFORM degree est -0.683 (-0.844, -0.522)
+N frost-exposed >= 3 F30_mean anomT est 0.040 (-0.056, 0.137) n 33993 sp 1054 mean 7.25
+N frost-exposed >= 3 F30_mean T30c est -1.977 (-2.064, -1.890) n 33993 sp 1054 mean 7.25
+N frost-exposed >= 3 F30_mean UNIFORM degree est -1.936 (-2.056, -1.817)
+N frost-exposed >= 3 cost anomT est 0.791 (0.671, 0.911) n 33993 sp 1054 mean -0.41
+N frost-exposed >= 3 cost T30c est 0.462 (0.398, 0.526) n 33993 sp 1054 mean -0.41
+N frost-exposed >= 3 cost UNIFORM degree est 1.253 (1.117, 1.389)
+N frost-exposed >= 3 F30_pred anomT est 0.838 (0.738, 0.937) n 33993 sp 1054 mean 7.12
+N frost-exposed >= 3 F30_pred T30c est -1.937 (-2.032, -1.841) n 33993 sp 1054 mean 7.12
+N frost-exposed >= 3 F30_pred UNIFORM degree est -1.099 (-1.230, -0.968)
+N frost-exposed >= 3 H30_act anomT est 0.488 (0.403, 0.573) n 33993 sp 1054 mean 3.21
+N frost-exposed >= 3 H30_act T30c est -0.849 (-0.921, -0.778) n 33993 sp 1054 mean 3.21
+N frost-exposed >= 3 H30_act UNIFORM degree est -0.361 (-0.471, -0.251)
+N frost-exposed >= 3 H30_mean anomT est -0.007 (-0.084, 0.070) n 33993 sp 1054 mean 3.41
+N frost-exposed >= 3 H30_mean T30c est -1.199 (-1.270, -1.127) n 33993 sp 1054 mean 3.41
+N frost-exposed >= 3 H30_mean UNIFORM degree est -1.206 (-1.306, -1.106)
+N frost-exposed >= 3, equal numbers F30_act10 anomT est 0.338 (0.137, 0.538) n 33993 sp 1054 mean 6.39
+N frost-exposed >= 3, + observer onset F30_act anomT est 0.299 (0.084, 0.515) n 33993 sp 1054 mean 6.84
+N frost-exposed >= 3, daily preseason (90 d before mean onset, CPC) F30_act Tpre90 est 0.518 (0.349, 0.686) n 33993 sp 1054 mean 6.84
+N frost-exposed >= 3, daily preseason (90 d before mean onset, CPC) F30_mean Tpre90 est -0.102 (-0.270, 0.066) n 33993 sp 1054 mean 7.25
+N frost-exposed >= 3, daily preseason (90 d before mean onset, CPC) q10 Tpre90 est -2.788 (-3.140, -2.435) n 33993 sp 1054 mean -24.67
+N all units 264261 species 5484 gids 39837
+N all T30c anomT est 0.371 (0.325, 0.418) n 263924 sp 5474 mean 10.91
+N all, daily preseason T30c Tpre90 est 0.088 (0.025, 0.152) n 263924 sp 5474 mean 10.91
+N all F30_act anomT est 0.240 (0.189, 0.291) n 263924 sp 5474 mean 1.18
+N all F30_act T30c est -0.430 (-0.475, -0.385) n 263924 sp 5474 mean 1.18
+N all F30_act UNIFORM degree est -0.190 (-0.254, -0.126)
+N all F30_mean anomT est 0.001 (-0.043, 0.046) n 263924 sp 5474 mean 1.20
+N all F30_mean T30c est -0.545 (-0.597, -0.494) n 263924 sp 5474 mean 1.20
+N all F30_mean UNIFORM degree est -0.544 (-0.609, -0.479)
+N all cost anomT est 0.239 (0.200, 0.277) n 263924 sp 5474 mean -0.02
+N all cost T30c est 0.116 (0.095, 0.136) n 263924 sp 5474 mean -0.02
+N all cost UNIFORM degree est 0.354 (0.314, 0.394)
+N all F30_pred anomT est 0.259 (0.213, 0.306) n 263924 sp 5474 mean 1.18
+N all F30_pred T30c est -0.519 (-0.566, -0.471) n 263924 sp 5474 mean 1.18
+N all F30_pred UNIFORM degree est -0.259 (-0.323, -0.196)
+N all H30_act anomT est 0.114 (0.087, 0.142) n 263924 sp 5474 mean 0.49
+N all H30_act T30c est -0.201 (-0.225, -0.176) n 263924 sp 5474 mean 0.49
+N all H30_act UNIFORM degree est -0.086 (-0.122, -0.051)
+N all H30_mean anomT est -0.003 (-0.027, 0.021) n 263924 sp 5474 mean 0.50
+N all H30_mean T30c est -0.274 (-0.303, -0.245) n 263924 sp 5474 mean 0.50
+N all H30_mean UNIFORM degree est -0.277 (-0.313, -0.241)
+N all, equal numbers F30_act10 anomT est 0.081 (0.030, 0.133) n 263924 sp 5474 mean 1.11
+N all, + observer onset F30_act anomT est 0.078 (0.024, 0.132) n 263924 sp 5474 mean 1.18
+N all, daily preseason (90 d before mean onset, CPC) F30_act Tpre90 est 0.150 (0.093, 0.207) n 263924 sp 5474 mean 1.18
+N all, daily preseason (90 d before mean onset, CPC) F30_mean Tpre90 est -0.032 (-0.086, 0.021) n 263924 sp 5474 mean 1.20
+N all, daily preseason (90 d before mean onset, CPC) q10 Tpre90 est -2.729 (-3.012, -2.446) n 263924 sp 5474 mean -25.74
+S frost-exposed units 2854 species 378 gids 464
+S frost-exposed T30c anomT est 0.603 (0.342, 0.864) n 2854 sp 378 mean 4.74
+S frost-exposed, daily preseason T30c Tpre90 est 0.239 (0.076, 0.402) n 2854 sp 378 mean 4.74
+S frost-exposed F30_act anomT est -0.150 (-0.368, 0.068) n 2854 sp 378 mean 3.42
+S frost-exposed F30_act T30c est -0.524 (-0.650, -0.398) n 2854 sp 378 mean 3.42
+S frost-exposed F30_act UNIFORM degree est -0.674 (-0.904, -0.444)
+S frost-exposed F30_mean anomT est -0.009 (-0.200, 0.183) n 2854 sp 378 mean 3.63
+S frost-exposed F30_mean T30c est -1.057 (-1.164, -0.949) n 2854 sp 378 mean 3.63
+S frost-exposed F30_mean UNIFORM degree est -1.066 (-1.239, -0.892)
+S frost-exposed cost anomT est -0.142 (-0.333, 0.050) n 2854 sp 378 mean -0.21
+S frost-exposed cost T30c est 0.533 (0.396, 0.670) n 2854 sp 378 mean -0.21
+S frost-exposed cost UNIFORM degree est 0.391 (0.172, 0.610)
+S frost-exposed F30_pred anomT est 0.072 (-0.119, 0.262) n 2854 sp 378 mean 3.61
+S frost-exposed F30_pred T30c est -1.029 (-1.137, -0.921) n 2854 sp 378 mean 3.61
+S frost-exposed F30_pred UNIFORM degree est -0.958 (-1.124, -0.791)
+S frost-exposed H30_act anomT est -0.213 (-0.438, 0.013) n 2854 sp 378 mean 1.57
+S frost-exposed H30_act T30c est -0.273 (-0.435, -0.111) n 2854 sp 378 mean 1.57
+S frost-exposed H30_act UNIFORM degree est -0.486 (-0.818, -0.153)
+S frost-exposed H30_mean anomT est -0.188 (-0.375, -0.001) n 2854 sp 378 mean 1.61
+S frost-exposed H30_mean T30c est -0.508 (-0.664, -0.351) n 2854 sp 378 mean 1.61
+S frost-exposed H30_mean UNIFORM degree est -0.696 (-0.991, -0.400)
+S frost-exposed, equal numbers F30_act10 anomT est -0.281 (-0.586, 0.024) n 2854 sp 378 mean 3.25
+S frost-exposed, + observer onset F30_act anomT est -0.464 (-0.744, -0.184) n 2854 sp 378 mean 3.42
+S frost-exposed, daily preseason (90 d before mean onset, CPC) F30_act Tpre90 est -0.222 (-0.402, -0.042) n 2854 sp 378 mean 3.42
+S frost-exposed, daily preseason (90 d before mean onset, CPC) F30_mean Tpre90 est -0.187 (-0.408, 0.035) n 2854 sp 378 mean 3.63
+S frost-exposed, daily preseason (90 d before mean onset, CPC) q10 Tpre90 est 0.434 (-1.814, 2.681) n 2854 sp 378 mean -44.31
+N frost-exposed, mean onset day 30-75 q10 anomT est -2.822 (-3.782, -1.863) n 15452 sp 667 mean -30.88
+N frost-exposed, mean onset day 30-75 F30_act anomT est -0.429 (-0.777, -0.081) n 15452 sp 667 mean 6.03
+N frost-exposed, mean onset day 30-75 F30_mean anomT est -1.124 (-1.479, -0.770) n 15452 sp 667 mean 6.39
+N frost-exposed, mean onset day 30-75 cost anomT est 0.695 (0.522, 0.869) n 15452 sp 667 mean -0.36
+N frost-exposed, mean onset day 75-105 q10 anomT est -3.698 (-4.066, -3.329) n 20242 sp 738 mean -20.15
+N frost-exposed, mean onset day 75-105 F30_act anomT est 0.406 (0.205, 0.608) n 20242 sp 738 mean 5.08
+N frost-exposed, mean onset day 75-105 F30_mean anomT est -0.528 (-0.719, -0.338) n 20242 sp 738 mean 5.25
+N frost-exposed, mean onset day 75-105 cost anomT est 0.935 (0.797, 1.072) n 20242 sp 738 mean -0.17
+N frost-exposed, mean onset day 105-135 q10 anomT est -2.896 (-3.247, -2.545) n 18624 sp 756 mean -17.82
+N frost-exposed, mean onset day 105-135 F30_act anomT est 0.483 (0.300, 0.665) n 18624 sp 756 mean 3.37
+N frost-exposed, mean onset day 105-135 F30_mean anomT est -0.073 (-0.238, 0.091) n 18624 sp 756 mean 3.34
+N frost-exposed, mean onset day 105-135 cost anomT est 0.556 (0.477, 0.635) n 18624 sp 756 mean 0.03
+N frost-exposed, mean onset day 135-200 q10 anomT est -4.132 (-4.696, -3.568) n 3410 sp 301 mean -21.54
+N frost-exposed, mean onset day 135-200 F30_act anomT est 0.303 (0.029, 0.577) n 3410 sp 301 mean 2.55
+N frost-exposed, mean onset day 135-200 F30_mean anomT est -0.372 (-0.703, -0.042) n 3410 sp 301 mean 2.44
+N frost-exposed, mean onset day 135-200 cost anomT est 0.675 (0.530, 0.819) n 3410 sp 301 mean 0.11
+N frost-exposed 2008-2019 F30_act anomT est 0.245 (0.083, 0.407) n 9510 sp 1355 mean 3.66
+N frost-exposed 2008-2019 F30_mean anomT est -0.437 (-0.655, -0.219) n 9510 sp 1355 mean 4.65
+N frost-exposed 2008-2019 cost anomT est 0.682 (0.534, 0.829) n 9510 sp 1355 mean -0.99
+N frost-exposed 2020-2022 F30_act anomT est 0.126 (-0.125, 0.376) n 24585 sp 1841 mean 5.51
+N frost-exposed 2020-2022 F30_mean anomT est -0.442 (-0.701, -0.184) n 24585 sp 1841 mean 5.74
+N frost-exposed 2020-2022 cost anomT est 0.568 (0.461, 0.675) n 24585 sp 1841 mean -0.23
+N frost-exposed 2023-2025 F30_act anomT est 0.475 (0.273, 0.677) n 26813 sp 1841 mean 4.26
+N frost-exposed 2023-2025 F30_mean anomT est -0.282 (-0.423, -0.141) n 26813 sp 1841 mean 4.14
+N frost-exposed 2023-2025 cost anomT est 0.757 (0.616, 0.897) n 26813 sp 1841 mean 0.11
+without 2016 0.235 0.081 0.389
+without 2017 0.236 0.08 0.392
+without 2018 0.22 0.061 0.379
+without 2019 0.184 0.027 0.34
+without 2020 0.278 0.119 0.437
+without 2021 0.296 0.141 0.45
+without 2022 0.236 0.074 0.398
+without 2023 0.136 -0.011 0.283
+without 2024 0.306 0.135 0.478
+without 2025 0.139 -0.015 0.293
+species slopes 568 share positive 0.6109154929577465 median 0.20136539198127534

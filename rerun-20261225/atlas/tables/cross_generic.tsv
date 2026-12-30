@@ -1,0 +1,69 @@
+entity_label	trait_group	species_pairs	species	share_a_value	mean_jaccard
+leaf	trait-colour	360	269	0.361	0.222
+branch	trait-shape	301	208	0.369	0.279
+calyx	trait-shape	439	318	0.383	0.264
+style	trait-shape	317	274	0.385	0.290
+leaf lamina	trait-colour	438	362	0.386	0.242
+achene fruit	trait-shape	351	310	0.399	0.164
+seed	trait-shape	1980	1168	0.420	0.268
+corolla	trait-shape	784	527	0.425	0.256
+anther	trait-shape	320	245	0.434	0.307
+stem	trait-colour	345	268	0.441	0.282
+bark	trait-colour	948	557	0.441	0.269
+leaflet	trait-position	381	225	0.441	0.337
+bract	trait-colour	301	220	0.445	0.283
+leaf	trait-surface	1592	1187	0.448	0.269
+bract	trait-surface	649	523	0.451	0.309
+plant ovary	trait-shape	622	442	0.460	0.371
+seed	trait-colour	1463	744	0.461	0.367
+inflorescence	trait-surface	329	277	0.462	0.346
+fruit	trait-surface	1983	1295	0.462	0.344
+sepal	trait-surface	865	590	0.465	0.303
+leaf	trait-shape	4464	2677	0.465	0.187
+fruit	trait-shape	6048	3122	0.468	0.251
+inflorescence	trait-shape	1326	896	0.475	0.348
+stipule	trait-shape	1478	938	0.476	0.255
+stem	trait-surface	2988	2026	0.485	0.314
+stem	trait-shape	2488	1619	0.492	0.303
+bracteole	trait-shape	430	319	0.498	0.324
+petiole	trait-surface	980	733	0.501	0.328
+sepal	trait-colour	366	271	0.505	0.316
+calyx	trait-surface	862	625	0.506	0.378
+leaf	trait-other	309	238	0.508	0.390
+bract	trait-shape	2758	1989	0.509	0.254
+leaf	trait-position	1984	1350	0.510	0.406
+corolla	trait-surface	396	306	0.510	0.371
+branch	trait-surface	606	469	0.513	0.307
+pedicel	trait-surface	678	529	0.521	0.412
+glume	trait-shape	318	226	0.525	0.246
+fruit	trait-colour	1920	1068	0.527	0.338
+stipule	trait-surface	411	315	0.538	0.361
+petal	trait-shape	2969	1992	0.541	0.258
+plant ovary	trait-surface	791	579	0.542	0.475
+leaf lamina lobe	trait-shape	363	252	0.543	0.221
+spikelet	trait-shape	407	262	0.543	0.292
+petal	trait-surface	421	298	0.544	0.418
+fruit	trait-structure	592	396	0.551	0.468
+seed	trait-surface	583	362	0.552	0.489
+leaflet	trait-surface	1161	717	0.575	0.302
+stem	trait-structure	342	241	0.576	0.512
+leaf lamina	trait-surface	2846	1853	0.579	0.291
+flower	trait-colour	2248	1334	0.589	0.416
+inflorescence	trait-structure	355	266	0.594	0.498
+sepal	trait-shape	3662	2433	0.601	0.270
+bark	trait-surface	924	520	0.602	0.420
+inflorescence	trait-position	2813	1740	0.625	0.445
+whole plant	trait-surface	704	453	0.655	0.559
+corolla	trait-colour	1542	1044	0.673	0.406
+flower	trait-scent	328	187	0.674	0.660
+whole plant	trait-shape	658	438	0.676	0.594
+stem	trait-position	1467	1040	0.678	0.434
+petal	trait-colour	1692	1075	0.679	0.482
+flower	trait-position	599	378	0.681	0.466
+whole plant	trait-position	3933	2099	0.701	0.562
+leaf	trait-structure	1872	1210	0.701	0.549
+leaflet	trait-shape	2638	1324	0.727	0.233
+leaf lamina	trait-shape	5750	3378	0.751	0.245
+rhizome	trait-position	322	225	0.801	0.701
+whole plant	trait-habit	17823	6740	0.859	0.591
+stipule	trait-habit	516	298	0.891	0.861

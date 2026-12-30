@@ -1,0 +1,15 @@
+	traits	r_S	r_S_median	by
+leaf	8.000	0.418	0.442	organ
+stem	2.000	0.275	0.275	organ
+whole plant	1.000	0.365	0.365	organ
+inflorescence	2.000	0.608	0.608	organ
+flower	1.000	0.717	0.717	organ
+calyx	3.000	0.384	0.274	organ
+corolla	3.000	0.385	0.267	organ
+androecium				organ
+gynoecium				organ
+fruit	1.000	0.346	0.346	organ
+seed				organ
+other	2.000	0.574	0.574	quality type
+shape	11.000	0.308	0.273	quality type
+size	8.000	0.539	0.588	quality type

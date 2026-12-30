@@ -1,0 +1,49 @@
+test	trait	outcome	n	genera	b	rel	z	rate
+range: countries	height	any use	60905	4177	0.02022	0.08011	10.13	0.2524
+range: summed area	height	any use	60905	4177	0.0202	0.08001	10.11	0.2524
+range: latitudinal extent	height	any use	60905	4177	0.02033	0.08055	10.3	0.2524
+one country only	height	any use	17870	1674	0.01045	0.1829	4.915	0.05713
+one country only + all attention	height	any use	17870	1674	0.002097	0.03671	1.118	0.05713
+never introduced	height	any use	54557	3820	0.01622	0.08203	8.664	0.1977
+range: countries	height	medicine	60905	4177	0.01585	0.08257	9.067	0.192
+range: summed area	height	medicine	60905	4177	0.01584	0.08248	9.018	0.192
+range: latitudinal extent	height	medicine	60905	4177	0.01599	0.0833	9.137	0.192
+one country only	height	medicine	17870	1674	0.005975	0.2065	4.776	0.02893
+one country only + all attention	height	medicine	17870	1674	0.0006933	0.02396	0.6557	0.02893
+never introduced	height	medicine	54557	3820	0.01219	0.08345	7.686	0.146
+range: countries	fruit_length	any use	36228	3071	0.02305	0.07942	7.466	0.2902
+range: summed area	fruit_length	any use	36228	3071	0.02305	0.07942	7.431	0.2902
+range: latitudinal extent	fruit_length	any use	36228	3071	0.02291	0.07896	7.464	0.2902
+one country only	fruit_length	any use	8541	1067	0.00807	0.118	2.245	0.06838
+one country only + all attention	fruit_length	any use	8541	1067	0.00381	0.05573	1.078	0.06838
+never introduced	fruit_length	any use	32027	2753	0.01907	0.08253	5.254	0.231
+range: countries	fruit_length	medicine	36228	3071	0.02097	0.09063	7.478	0.2314
+range: summed area	fruit_length	medicine	36228	3071	0.02091	0.09039	7.418	0.2314
+range: latitudinal extent	fruit_length	medicine	36228	3071	0.02077	0.08978	7.451	0.2314
+one country only	fruit_length	medicine	8541	1067	0.004514	0.1197	1.778	0.0377
+one country only + all attention	fruit_length	medicine	8541	1067	0.001528	0.04052	0.5572	0.0377
+never introduced	fruit_length	medicine	32027	2753	0.0157	0.08815	5.241	0.1781
+range: countries	petal_length	any use	28687	2317	0.02544	0.1066	5.482	0.2385
+range: summed area	petal_length	any use	28687	2317	0.02557	0.1072	5.487	0.2385
+range: latitudinal extent	petal_length	any use	28687	2317	0.02542	0.1066	5.448	0.2385
+one country only	petal_length	any use	8083	894	0.00701	0.1628	2.035	0.04305
+one country only + all attention	petal_length	any use	8083	894	0.003274	0.07605	1.127	0.04305
+never introduced	petal_length	any use	26256	2137	0.01937	0.1016	4.25	0.1906
+range: countries	petal_length	medicine	28687	2317	0.01629	0.0867	5.27	0.1879
+range: summed area	petal_length	medicine	28687	2317	0.01639	0.08725	5.287	0.1879
+range: latitudinal extent	petal_length	medicine	28687	2317	0.01626	0.08655	5.231	0.1879
+one country only	petal_length	medicine	8083	894	0.002272	0.1062	1.118	0.0214
+one country only + all attention	petal_length	medicine	8083	894	9.98e-05	0.004663	0.05256	0.0214
+never introduced	petal_length	medicine	26256	2137	0.01061	0.07297	3.524	0.1455
+range: countries	leaf_length	any use	69679	4478	0.01058	0.0457	5.122	0.2315
+range: summed area	leaf_length	any use	69679	4478	0.01066	0.04606	5.167	0.2315
+range: latitudinal extent	leaf_length	any use	69679	4478	0.01049	0.04531	5.101	0.2315
+one country only	leaf_length	any use	21157	1893	0.007409	0.1388	3.412	0.05336
+one country only + all attention	leaf_length	any use	21156	1893	0.005133	0.09619	2.668	0.05337
+never introduced	leaf_length	any use	63536	4134	0.008051	0.04381	3.987	0.1838
+range: countries	leaf_length	medicine	69679	4478	0.007469	0.04233	4.875	0.1764
+range: summed area	leaf_length	medicine	69679	4478	0.007542	0.04274	4.92	0.1764
+range: latitudinal extent	leaf_length	medicine	69679	4478	0.007395	0.04191	4.847	0.1764
+one country only	leaf_length	medicine	21157	1893	0.003027	0.1215	2.151	0.02491
+one country only + all attention	leaf_length	medicine	21156	1893	0.001638	0.06576	1.222	0.02491
+never introduced	leaf_length	medicine	63536	4134	0.005187	0.03813	3.433	0.136

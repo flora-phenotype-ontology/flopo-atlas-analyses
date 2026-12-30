@@ -1,0 +1,61 @@
+11482 plant species with consumers and flora traits
+  consumers        trait                              controls    n     pct      lo      hi     p
+lepidoptera        woody range, photographs, latitude, studies 6720 -18.775 -24.685 -12.402 0.000
+lepidoptera       height range, photographs, latitude, studies 8215  -5.406  -8.647  -2.051 0.002
+lepidoptera    leaf_area range, photographs, latitude, studies 6777   3.318  -0.489   7.270 0.088
+lepidoptera    leaf_area                  same without studies 6777   9.813   4.129  15.807 0.001
+lepidoptera        hairy range, photographs, latitude, studies 4385   4.738  -0.047   9.752 0.052
+lepidoptera        hairy                  same without studies 4385   3.993  -1.859  10.195 0.185
+lepidoptera        spiny range, photographs, latitude, studies  815  -1.030 -13.430  13.147 0.880
+lepidoptera        spiny                  same without studies  815  -7.558 -21.129   8.349 0.332
+lepidoptera    succulent range, photographs, latitude, studies 3208   6.817  -9.198  25.658 0.426
+lepidoptera       annual range, photographs, latitude, studies 2850   2.481  -5.892  11.599 0.573
+lepidoptera fleshy_fruit range, photographs, latitude, studies 3743  -2.970 -13.647   9.027 0.612
+lepidoptera fleshy_fruit                  same without studies 3743   4.936 -10.076  22.454 0.541
+lepidoptera  seed_length range, photographs, latitude, studies 2962   2.357  -1.404   6.263 0.223
+lepidoptera fruit_length range, photographs, latitude, studies 5396   7.747   3.896  11.742 0.000
+    insects        woody range, photographs, latitude, studies 6720 -10.490 -14.991  -5.750 0.000
+    insects       height range, photographs, latitude, studies 8215  -2.874  -5.976   0.331 0.078
+    insects    leaf_area range, photographs, latitude, studies 6777   1.006  -2.256   4.377 0.550
+    insects    leaf_area                  same without studies 6777   9.074   3.113  15.380 0.002
+    insects        hairy range, photographs, latitude, studies 4385  -0.682  -4.855   3.673 0.754
+    insects        hairy                  same without studies 4385  -1.544  -7.244   4.505 0.609
+    insects        spiny range, photographs, latitude, studies  815   3.648  -6.839  15.315 0.510
+    insects        spiny                  same without studies  815  -4.845 -17.765  10.106 0.505
+    insects    succulent range, photographs, latitude, studies 3208  11.779  -0.510  25.587 0.061
+    insects       annual range, photographs, latitude, studies 2850   2.935  -5.769  12.442 0.521
+    insects fleshy_fruit range, photographs, latitude, studies 3743  -4.012 -12.357   5.128 0.378
+    insects fleshy_fruit                  same without studies 3743   5.665  -8.592  22.146 0.456
+    insects  seed_length range, photographs, latitude, studies 2962   3.123  -0.530   6.909 0.095
+    insects fruit_length range, photographs, latitude, studies 5396   7.247   4.226  10.355 0.000
+       bird        woody range, photographs, latitude, studies 6720  -1.765 -10.422   7.729 0.705
+       bird       height range, photographs, latitude, studies 8215  -5.214 -10.703   0.613 0.079
+       bird    leaf_area range, photographs, latitude, studies 6777  -0.705  -5.289   4.102 0.769
+       bird    leaf_area                  same without studies 6777   3.597  -1.521   8.980 0.172
+       bird        hairy range, photographs, latitude, studies 4385  -4.199 -10.957   3.071 0.250
+       bird        hairy                  same without studies 4385  -4.644 -11.993   3.319 0.245
+       bird        spiny range, photographs, latitude, studies  815  -2.486 -19.326  17.868 0.795
+       bird        spiny                  same without studies  815  -6.447 -22.642  13.139 0.492
+       bird    succulent range, photographs, latitude, studies 3208  11.539  -2.905  28.132 0.123
+       bird       annual range, photographs, latitude, studies 2850  20.809  10.414  32.182 0.000
+       bird fleshy_fruit range, photographs, latitude, studies 3743  34.727  16.395  55.946 0.000
+       bird fleshy_fruit                  same without studies 3743  41.935  23.320  63.360 0.000
+       bird  seed_length range, photographs, latitude, studies 2962  -6.670 -14.207   1.529 0.108
+       bird fruit_length range, photographs, latitude, studies 5396  -6.657 -13.254   0.440 0.065
+     mammal        woody range, photographs, latitude, studies 6720   9.019   2.725  15.697 0.004
+     mammal       height range, photographs, latitude, studies 8215   6.777   2.518  11.212 0.002
+     mammal    leaf_area range, photographs, latitude, studies 6777   3.674   0.755   6.679 0.013
+     mammal    leaf_area                  same without studies 6777   5.267   1.969   8.671 0.002
+     mammal        hairy range, photographs, latitude, studies 4385  -2.595  -6.763   1.760 0.239
+     mammal        hairy                  same without studies 4385  -2.763  -7.058   1.729 0.224
+     mammal        spiny range, photographs, latitude, studies  815  -6.585 -14.937   2.586 0.154
+     mammal        spiny                  same without studies  815  -8.403 -17.177   1.301 0.088
+     mammal    succulent range, photographs, latitude, studies 3208  -0.496  -7.429   6.957 0.893
+     mammal       annual range, photographs, latitude, studies 2850   1.713  -0.639   4.122 0.155
+     mammal fleshy_fruit range, photographs, latitude, studies 3743  24.109  15.013  33.924 0.000
+     mammal fleshy_fruit                  same without studies 3743  26.478  16.966  36.765 0.000
+     mammal  seed_length range, photographs, latitude, studies 2962   6.699   2.450  11.125 0.002
+     mammal fruit_length range, photographs, latitude, studies 5396   7.211   3.976  10.547 0.000
+fruiting onset, N 30-65, eaten by 3+ bird species: -1.49 d/C (-2.16, -0.82); 337 species, 16763 units
+fruiting onset, N 30-65, fleshy and eaten by 3+ bird species: -2.32 d/C (-3.64, -1.00); 62 species, 4134 units
+fruiting onset, N 30-65, no bird records: -1.68 d/C (-2.08, -1.28); 1928 species, 70629 units

@@ -1,0 +1,21 @@
+{'bird records': 19140, 'plant unmatched': 4233, 'kept': 13795, 'bird not species': 1112}
+13795 records 5508 pairs 588 birds 2010 plants
+ns
+globalbioticinteractions/inaturalist                              7197
+globalbioticinteractions/ATLANTIC_POLLINATION                     2611
+globalbioticinteractions/web-of-life                              1951
+globalbioticinteractions/dopi                                      490
+globalbioticinteractions/schwarz2021                               468
+millerse/Pollination-Collection                                    416
+fonturbel-lab/pollination_catalogue                                128
+millerse/Hummingbird-and-Flower-Interactions                        82
+globalbioticinteractions/pollinators-of-apocynaceae-database        72
+globalbioticinteractions/european-vertebrate-flower-visitation      68
+globalbioticinteractions/cpc-pollinators                            54
+globalbioticinteractions/AfricaTreeDatabase                         46
+globalbioticinteractions/delrisco2021                               46
+globalbioticinteractions/sabina2022                                 36
+millerse/Lara-C.-2006                                               30
+Name: count, dtype: int64
+1841 pairs with 2+ records 1454 with 2+ studies 5193 with coordinates
+old edges 5574 found here 4855

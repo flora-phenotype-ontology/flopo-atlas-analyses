@@ -1,0 +1,95 @@
+/mnt/data2/leechuck/paper-g/f/sort/c1_edge.py:6: RuntimeWarning: Mean of empty slice
+  Pr = np.load('/mnt/data2/leechuck/paper-g/e/sens/data/cru2_pre.npy'); G['annP'] = np.nanmean(Pr[12:372].reshape(30, 12, 90, 180), 0).sum(0)[i, j]
+                      test model                          term     est      lo      hi       z     rows   n_bin
+0             E1 all cells     A  cell > 4 C warmer than range -0.0167 -0.0317 -0.0018 -2.2003  1095953  142233
+1             E1 all cells     A          cell 2 to 4 C warmer -0.0089 -0.0180  0.0001 -1.9417  1095953  163522
+2             E1 all cells     A          cell 2 to 4 C colder  0.0181  0.0105  0.0257  4.6491  1095953  168753
+3             E1 all cells     A  cell > 4 C colder than range  0.0352  0.0233  0.0470  5.8170  1095953  113000
+4             E1 all cells     B  cell > 4 C warmer than range -0.0208 -0.0351 -0.0065 -2.8553  1095953  142233
+5             E1 all cells     B          cell 2 to 4 C warmer -0.0088 -0.0177  0.0001 -1.9397  1095953  163522
+6             E1 all cells     B          cell 2 to 4 C colder  0.0041 -0.0037  0.0120  1.0282  1095953  168753
+7             E1 all cells     B  cell > 4 C colder than range  0.0107 -0.0012  0.0227  1.7597  1095953  113000
+8   E1 dry cells (<500 mm)     A  cell > 4 C warmer than range  0.0065 -0.0397  0.0527  0.2755   151942   20264
+9   E1 dry cells (<500 mm)     A          cell 2 to 4 C warmer  0.0289  0.0046  0.0533  2.3284   151942   20275
+10  E1 dry cells (<500 mm)     A          cell 2 to 4 C colder  0.0230 -0.0062  0.0521  1.5464   151942   19583
+11  E1 dry cells (<500 mm)     A  cell > 4 C colder than range  0.0425  0.0076  0.0774  2.3885   151942   18832
+12  E1 dry cells (<500 mm)     B  cell > 4 C warmer than range  0.0374 -0.0006  0.0753  1.9296   151942   20264
+13  E1 dry cells (<500 mm)     B          cell 2 to 4 C warmer  0.0286  0.0049  0.0524  2.3647   151942   20275
+14  E1 dry cells (<500 mm)     B          cell 2 to 4 C colder  0.0239  0.0003  0.0476  1.9821   151942   19583
+15  E1 dry cells (<500 mm)     B  cell > 4 C colder than range  0.0551  0.0232  0.0871  3.3875   151942   18832
+16          E1 other cells     A  cell > 4 C warmer than range -0.0200 -0.0355 -0.0044 -2.5136   944011  121969
+17          E1 other cells     A          cell 2 to 4 C warmer -0.0138 -0.0234 -0.0042 -2.8071   944011  143247
+18          E1 other cells     A          cell 2 to 4 C colder  0.0174  0.0098  0.0251  4.4744   944011  149170
+19          E1 other cells     A  cell > 4 C colder than range  0.0342  0.0218  0.0467  5.3977   944011   94168
+20          E1 other cells     B  cell > 4 C warmer than range -0.0207 -0.0364 -0.0051 -2.5983   944011  121969
+21          E1 other cells     B          cell 2 to 4 C warmer -0.0095 -0.0191  0.0000 -1.9504   944011  143247
+22          E1 other cells     B          cell 2 to 4 C colder  0.0037 -0.0044  0.0119  0.8909   944011  149170
+23          E1 other cells     B  cell > 4 C colder than range  0.0073 -0.0054  0.0199  1.1275   944011   94168
+24                  E1 NAm     A  cell > 4 C warmer than range  0.0072 -0.0110  0.0253  0.7760   569558  104221
+25                  E1 NAm     A          cell 2 to 4 C warmer  0.0021 -0.0089  0.0132  0.3814   569558   94430
+26                  E1 NAm     A          cell 2 to 4 C colder  0.0177  0.0081  0.0273  3.6248   569558   77555
+27                  E1 NAm     A  cell > 4 C colder than range  0.0221  0.0074  0.0368  2.9492   569558   51231
+28                  E1 NAm     B  cell > 4 C warmer than range -0.0239 -0.0418 -0.0061 -2.6248   569558  104221
+29                  E1 NAm     B          cell 2 to 4 C warmer -0.0137 -0.0244 -0.0030 -2.5104   569558   94430
+30                  E1 NAm     B          cell 2 to 4 C colder  0.0065 -0.0038  0.0169  1.2375   569558   77555
+31                  E1 NAm     B  cell > 4 C colder than range  0.0089 -0.0067  0.0244  1.1169   569558   51231
+32                  E1 Eur     A  cell > 4 C warmer than range -0.0757 -0.0980 -0.0535 -6.6717   321157   24410
+33                  E1 Eur     A          cell 2 to 4 C warmer -0.0308 -0.0456 -0.0159 -4.0639   321157   49729
+34                  E1 Eur     A          cell 2 to 4 C colder  0.0123  0.0002  0.0243  1.9919   321157   54380
+35                  E1 Eur     A  cell > 4 C colder than range  0.0445  0.0218  0.0671  3.8518   321157   30172
+36                  E1 Eur     B  cell > 4 C warmer than range -0.0416 -0.0668 -0.0164 -3.2367   321157   24410
+37                  E1 Eur     B          cell 2 to 4 C warmer -0.0100 -0.0271  0.0070 -1.1547   321157   49729
+38                  E1 Eur     B          cell 2 to 4 C colder -0.0014 -0.0165  0.0136 -0.1829   321157   54380
+39                  E1 Eur     B  cell > 4 C colder than range  0.0034 -0.0228  0.0296  0.2526   321157   30172
+40                 E1 rest     A  cell > 4 C warmer than range -0.0562 -0.1180  0.0056 -1.7830   205238   13602
+41                 E1 rest     A          cell 2 to 4 C warmer  0.0089 -0.0370  0.0549  0.3817   205238   19363
+42                 E1 rest     A          cell 2 to 4 C colder  0.0313 -0.0033  0.0658  1.7753   205238   36818
+43                 E1 rest     A  cell > 4 C colder than range  0.0680  0.0286  0.1074  3.3808   205238   31597
+44                 E1 rest     B  cell > 4 C warmer than range  0.0058 -0.0505  0.0621  0.2024   205238   13602
+45                 E1 rest     B          cell 2 to 4 C warmer  0.0244 -0.0145  0.0634  1.2304   205238   19363
+46                 E1 rest     B          cell 2 to 4 C colder  0.0024 -0.0221  0.0268  0.1898   205238   36818
+47                 E1 rest     B  cell > 4 C colder than range  0.0347 -0.0007  0.0702  1.9199   205238   31597
+described rows 900132 species 9554
+                                       contrast  predicted            rows_set     est      lo      hi       z    rows  species_with  species_without
+0                                    woody axes          1  warm edge (D < -2)  0.0294  0.0099  0.0489  2.9567  264216           954             3749
+1                                    woody axes          1       warm edge NAm  0.0352  0.0106  0.0598  2.8076  178562           698             2581
+2                                    woody axes          1       warm edge Eur  0.0231 -0.0072  0.0535  1.4937   61043           109              676
+3                                    woody axes          1      warm edge rest -0.0286 -0.0762  0.0191 -1.1746   24611           282              976
+4                                    woody axes          1   cold edge (D > 2) -0.0029 -0.0138  0.0080 -0.5253  232502           887             3087
+5                                    woody axes          1            all rows  0.0099  0.0003  0.0195  2.0270  889632          2099             7247
+6                                     succulent          1  warm edge (D < -2) -0.0064 -0.0394  0.0265 -0.3814  267533            97             4694
+7                                     succulent          1       warm edge NAm -0.0181 -0.0576  0.0215 -0.8957  181298            70             3275
+8                                     succulent          1       warm edge Eur  0.0115 -0.0593  0.0824  0.3192   61198            13              778
+9                                     succulent          1      warm edge rest  0.0490 -0.0564  0.1545  0.9116   25037            40             1236
+10                                    succulent          1   cold edge (D > 2)  0.0560  0.0334  0.0785  4.8677  234353            98             3934
+11                                    succulent          1            all rows  0.0356  0.0196  0.0517  4.3492  899725           214             9323
+12  storage organs (bulb, tuber, corm, rhizome)          1  warm edge (D < -2)  0.0042 -0.0090  0.0175  0.6272  266131          1016             3738
+13  storage organs (bulb, tuber, corm, rhizome)          1       warm edge NAm  0.0022 -0.0146  0.0191  0.2598  180212           718             2602
+14  storage organs (bulb, tuber, corm, rhizome)          1       warm edge Eur  0.0088 -0.0121  0.0296  0.8252   61085           216              571
+15  storage organs (bulb, tuber, corm, rhizome)          1      warm edge rest  0.0121 -0.0399  0.0640  0.4545   24834           234             1033
+16  storage organs (bulb, tuber, corm, rhizome)          1   cold edge (D > 2) -0.0118 -0.0222 -0.0014 -2.2181  233790           919             3082
+17  storage organs (bulb, tuber, corm, rhizome)          1            all rows -0.0035 -0.0109  0.0039 -0.9283  895294          1803             7644
+18                            coriaceous leaves          1  warm edge (D < -2)  0.0233 -0.0025  0.0491  1.7728  264655           281             4453
+19                            coriaceous leaves          1       warm edge NAm  0.0121 -0.0185  0.0426  0.7735  179033           173             3120
+20                            coriaceous leaves          1       warm edge Eur  0.0377 -0.0158  0.0911  1.3819   60616            32              753
+21                            coriaceous leaves          1      warm edge rest  0.1190  0.0323  0.2057  2.6903   25006           105             1167
+22                            coriaceous leaves          1   cold edge (D > 2)  0.0078 -0.0085  0.0242  0.9404  232924           272             3713
+23                            coriaceous leaves          1            all rows  0.0265  0.0143  0.0387  4.2586  892255           618             8808
+24                                 hairy leaves          1  warm edge (D < -2)  0.0134  0.0020  0.0247  2.3071  264655          1090             3644
+25                                 hairy leaves          1       warm edge NAm  0.0047 -0.0084  0.0178  0.7026  179033           807             2486
+26                                 hairy leaves          1       warm edge Eur  0.0210 -0.0033  0.0452  1.6968   60616           180              605
+27                                 hairy leaves          1      warm edge rest  0.1041  0.0539  0.1543  4.0667   25006           298              974
+28                                 hairy leaves          1   cold edge (D > 2)  0.0003 -0.0082  0.0088  0.0680  232924          1066             2919
+29                                 hairy leaves          1            all rows  0.0063  0.0006  0.0121  2.1659  892255          2156             7270
+30                                       thorns          1  warm edge (D < -2)  0.0333  0.0035  0.0631  2.1879  248966           277             4038
+31                                       thorns          1       warm edge NAm  0.0303 -0.0044  0.0650  1.7096  169970           226             2822
+32                                       thorns          1       warm edge Eur  0.0352 -0.0151  0.0856  1.3719   55806            28              662
+33                                       thorns          1      warm edge rest  0.0858 -0.0046  0.1763  1.8601   23190            59             1106
+34                                       thorns          1   cold edge (D > 2)  0.0195 -0.0010  0.0399  1.8669  218663           226             3414
+35                                       thorns          1            all rows  0.0300  0.0149  0.0450  3.9069  830164           519             7875
+36                                       annual         -1  warm edge (D < -2)  0.0164 -0.0157  0.0485  1.0013  247962           569             3736
+37                                       annual         -1       warm edge NAm  0.0136 -0.0259  0.0530  0.6749  167178           448             2571
+38                                       annual         -1       warm edge Eur  0.0382 -0.0065  0.0828  1.6755   57958           100              638
+39                                       annual         -1      warm edge rest -0.0152 -0.0883  0.0580 -0.4063   22826           176              970
+40                                       annual         -1   cold edge (D > 2) -0.0121 -0.0293  0.0052 -1.3725  223240           500             3212
+41                                       annual         -1            all rows -0.0016 -0.0181  0.0149 -0.1944  841548           986             7519

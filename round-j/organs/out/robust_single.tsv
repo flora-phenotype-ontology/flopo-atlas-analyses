@@ -1,0 +1,17 @@
+flora	measure	vegetative	reproductive	diff_equal_type	lo	hi	traits
+Flora of China	same genus, uncorrected	0.337	0.388	0.074	0.043	0.101	260
+Flora of China	same family, uncorrected	0.127	0.149	0.030	0.008	0.052	260
+Flora of North America	same genus, uncorrected	0.376	0.442	0.085	0.045	0.125	174
+Flora of North America	same family, uncorrected	0.114	0.138	0.015	-0.013	0.043	174
+Flora of Tropical East Africa	same genus, uncorrected	0.333	0.389	0.051	0.021	0.081	230
+Flora of Tropical East Africa	same family, uncorrected	0.131	0.141	0.011	-0.011	0.034	230
+North American Flora (NYBG)	same genus, uncorrected	0.313	0.361	0.045	0.011	0.079	155
+North American Flora (NYBG)	same family, uncorrected	0.114	0.131	0.009	-0.020	0.036	155
+Flore d'Afrique centrale	same genus, uncorrected	0.325	0.388	0.044	0.003	0.084	131
+Flore d'Afrique centrale	same family, uncorrected	0.128	0.141	0.003	-0.030	0.035	131
+World Flora Online (aggregator)	same genus, uncorrected	0.312	0.376	0.062	0.036	0.090	266
+World Flora Online (aggregator)	same family, uncorrected	0.105	0.122	0.012	-0.005	0.029	266
+all floras, pairs across floras	same genus, uncorrected	0.191	0.237	0.036	0.008	0.064	267
+all floras, pairs across floras	same family, uncorrected	0.073	0.096	0.022	0.005	0.038	267
+all floras, pairs across floras	same genus, corrected	0.465	0.479	0.003	-0.038	0.041	267
+all floras, pairs across floras	same family, corrected	0.180	0.190	0.010	-0.018	0.038	267

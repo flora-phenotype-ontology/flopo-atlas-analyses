@@ -1,0 +1,39 @@
+trait	model	n	genera	b per doubling	z
+petal_length	native regions	28687	2317	-0.085	-4.6
+petal_length	native regions, life form	28687	2317	-0.069	-4.6
+petal_length	native, life form, height+leaf length	16652	1601	-0.127	-5.8
+petal_length	native, life form, never introduced	26256	2137	-0.061	-4.4
+petal_length	outcome: introduced anywhere (0/1), native range in model	28687	2317	0.011	3.4
+flower_diameter	native regions	8586	850	-0.062	-2.1
+flower_diameter	native regions, life form	8586	850	-0.028	-1.2
+flower_diameter	native, life form, height+leaf length	5320	585	-0.065	-1.8
+flower_diameter	native, life form, never introduced	7356	744	-0.026	-1.2
+flower_diameter	outcome: introduced anywhere (0/1), native range in model	8586	850	0.021	3.8
+leaf_length	native regions	69679	4478	0.1	10.2
+leaf_length	native regions, life form	69679	4478	0.096	10.1
+leaf_length	native, life form, height+leaf length	69679	4478	0.096	10.1
+leaf_length	native, life form, never introduced	63536	4134	0.088	9.3
+leaf_length	outcome: introduced anywhere (0/1), native range in model	69679	4478	0.008	7.1
+height	native regions	60905	4177	0.176	15.8
+height	native regions, life form	60905	4177	0.18	16.6
+height	native, life form, height+leaf length	60905	4177	0.18	16.6
+height	native, life form, never introduced	54557	3820	0.164	15.8
+height	outcome: introduced anywhere (0/1), native range in model	60905	4177	0.011	6.7
+seed_length	native regions	19975	1852	-0.098	-3.7
+seed_length	native regions, life form	19975	1852	-0.077	-3.3
+seed_length	native, life form, height+leaf length	11730	1295	-0.161	-5.8
+seed_length	native, life form, never introduced	17436	1662	-0.057	-2.7
+seed_length	outcome: introduced anywhere (0/1), native range in model	19975	1852	0.002	0.4
+n_flowers	native regions	26942	2156	0.094	7.6
+n_flowers	native regions, life form	26942	2156	0.092	7.8
+n_flowers	native, life form, height+leaf length	15613	1459	0.052	4.0
+n_flowers	native, life form, never introduced	24530	1975	0.078	7.0
+n_flowers	outcome: introduced anywhere (0/1), native range in model	26942	2156	0.005	2.9
+petal_length	same species as leaf	23594	2042	-0.078	-4.6
+leaf_length	same species as petal	23594	2042	0.089	4.6
+petal_length	only species in source wfo	15647	1522	-0.043	-2.3
+petal_length	only species in source eflora-foc	7902	765	0.017	0.7
+petal_length	only species in source eflora-fna	3424	373	-0.168	-3.9
+petal_length	only species in source kew-african	3587	493	-0.152	-5.3
+petal_length	only species in source nybg-naf	2598	269	-0.101	-1.7
+petal_length	only species in source fdac	2448	372	-0.014	-0.3

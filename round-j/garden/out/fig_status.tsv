@@ -1,0 +1,6 @@
+status	slope	lo_blocks	hi_blocks	lo_regions	hi_regions	regions	blocks
+Grown; no record in either source	0.1151	0.1012	0.1298	0.09884	0.1324	67	27
+Introduced (WCVP), not naturalised in GloNAF	0.1911	0.1426	0.2212	0.1655	0.2176	67	27
+Naturalised (GloNAF), not invasive	0.2212	0.1891	0.2572	0.1975	0.2468	67	27
+Invasive (GloNAF)	0.3125	0.2697	0.355	0.2808	0.3485	67	27
+Native species	0.2239	0.1931	0.2593	0.1998	0.2495	67	27

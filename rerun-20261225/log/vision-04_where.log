@@ -1,0 +1,135 @@
+flora photo continent
+flora photo trop
+flora photo climate
+flora photo clade
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+flora photo order_big
+flora photo growth
+flora photo range
+flora photo photos
+flora photo coverage
+flora photo trop_described
+flora sheet continent
+flora sheet trop
+flora sheet climate
+flora sheet clade
+flora sheet order_big
+flora sheet growth
+flora sheet range
+flora sheet coverage
+flora sheet described
+flora sheet trop_described
+indep photo continent
+indep photo trop
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+indep photo climate
+indep photo clade
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+indep photo order_big
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+indep photo growth
+indep photo range
+indep photo photos
+indep photo coverage
+indep photo trop_described
+indep sheet continent
+indep sheet trop
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+indep sheet climate
+indep sheet clade
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+indep sheet order_big
+indep sheet growth
+indep sheet range
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+indep sheet coverage
+indep sheet described
+indep sheet trop_described
+austraits photo continent
+austraits photo trop
+austraits photo climate
+austraits photo clade
+austraits photo order_big
+austraits photo growth
+austraits photo range
+austraits photo photos
+austraits photo coverage
+austraits photo described
+austraits photo trop_described
+austraits sheet continent
+austraits sheet trop
+austraits sheet climate
+austraits sheet clade
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+austraits sheet order_big
+austraits sheet growth
+austraits sheet range
+austraits sheet coverage
+austraits sheet described
+austraits sheet trop_described
+gift photo continent
+gift photo trop
+gift photo climate
+gift photo clade
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+gift photo order_big
+gift photo growth
+gift photo range
+gift photo photos
+gift photo coverage
+gift photo described
+gift photo trop_described
+gift sheet continent
+gift sheet trop
+gift sheet climate
+gift sheet clade
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+gift sheet order_big
+gift sheet growth
+gift sheet range
+gift sheet coverage
+gift sheet described
+gift sheet trop_described
+try photo continent
+try photo trop
+try photo climate
+try photo clade
+try photo order_big
+try photo growth
+try photo range
+try photo photos
+try photo coverage
+try photo described
+try photo trop_described
+try sheet continent
+try sheet trop
+try sheet climate
+/mnt/data2/leechuck/paper-g/e/vision/04_where.py:36: RuntimeWarning: Mean of empty slice
+  bs = S.boot(lambda w: (np.nanmean(list(S.ba(mk, w, traits=tr).values())), np.nanmean(list(S.ba(None, w, traits=tr).values()))), B)
+try sheet clade
+try sheet order_big
+try sheet growth
+try sheet range
+try sheet coverage
+try sheet described
+try sheet trop_described

@@ -1,0 +1,47 @@
+species 6534 with family 6448 with >= 5 visitor species 2328
+rel  congener  family    other  unknown
+reg                                    
+N       10806  104652  1931947   100257
+S        1399    9608   141502     3874
+share    high     low  no data   none
+reg                                  
+N      526911  746158   814977  59616
+S         815    1909   153336    323
+N pairs within 45 d ov Tc est 0.663 (0.211, 1.115) pairs 1178585 mean 29.87
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-f/community/scripts/04_h2h3.py", line 41, in <module>
+    for y in ['ov', 'ov10', 'ovs', 'sep', 'sep10', 'sumdur', 'sumdur10']: run(f'{reg} pairs within 45 d', z, y, T, shuffle=(100 if (y in ('ov', 'ov10', 'sep') and T == 'Tc') else 0))
+                                                                          ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/community/scripts/04_h2h3.py", line 33, in run
+    for _ in range(shuffle): zz[T] = clib.perm_T(zz, T, rng); d.append(clib.fe(zz, y, xs, [grp])[T])
+                                                                       ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/community/scripts/clib.py", line 49, in fe
+    b, se = ols_cl(M[:, 0], M[:, 1:], z[cl].values); r = dict(n=len(z), species=z.sp.nunique() if 'sp' in z else np.nan, clusters=z[cl].nunique())
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/community/scripts/clib.py", line 41, in ols_cl
+    u = pd.factorize(cl)[0]; G = u.max() + 1; S = np.zeros((G, X.shape[1]))
+        ~~~~~~~~~~~~^^^^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/algorithms.py", line 1008, in factorize
+    codes, uniques = factorize_array(
+                     ~~~~~~~~~~~~~~~^
+        values,
+        ^^^^^^^
+        use_na_sentinel=use_na_sentinel,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        size_hint=size_hint,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/algorithms.py", line 774, in factorize_array
+    uniques, codes = table.factorize(
+                     ~~~~~~~~~~~~~~~^
+        values,
+        ^^^^^^^
+    ...<3 lines>...
+        ignore_na=use_na_sentinel,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "pandas/_libs/hashtable_class_helper.pxi", line 5237, in pandas._libs.hashtable.Int32HashTable.factorize
+  File "pandas/_libs/hashtable_class_helper.pxi", line 5072, in pandas._libs.hashtable.Int32HashTable._unique
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 54.3 MiB for an array with shape (7117615,) and data type int64

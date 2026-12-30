@@ -1,0 +1,255 @@
+oceanic ph_spiny none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.078), 'lo': np.float64(-0.102), 'hi': np.float64(-0.056)}
+oceanic ph_spiny rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.069), 'lo': np.float64(-0.093), 'hi': np.float64(-0.043)}
+oceanic ph_spiny rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.076), 'lo': np.float64(-0.105), 'hi': np.float64(-0.051)}
+oceanic ph_spiny rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.068), 'lo': np.float64(-0.1), 'hi': np.float64(-0.039)}
+oceanic ph_spiny_p none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.053), 'lo': np.float64(-0.069), 'hi': np.float64(-0.039)}
+oceanic ph_spiny_p rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.05), 'lo': np.float64(-0.066), 'hi': np.float64(-0.035)}
+oceanic ph_spiny_p rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.055), 'lo': np.float64(-0.072), 'hi': np.float64(-0.038)}
+oceanic ph_spiny_p rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.043), 'lo': np.float64(-0.058), 'hi': np.float64(-0.026)}
+oceanic ph_spiny_hi none {'genera': 392, 'n_island': 1129, 'coef_island': np.float64(-0.058), 'lo': np.float64(-0.08), 'hi': np.float64(-0.036)}
+oceanic ph_spiny_hi rainfall, temperature {'genera': 303, 'n_island': 878, 'coef_island': np.float64(-0.049), 'lo': np.float64(-0.073), 'hi': np.float64(-0.028)}
+oceanic ph_spiny_hi rainfall, temperature, latitude {'genera': 303, 'n_island': 878, 'coef_island': np.float64(-0.055), 'lo': np.float64(-0.084), 'hi': np.float64(-0.031)}
+oceanic ph_spiny_hi rainfall, temperature, woody {'genera': 266, 'n_island': 679, 'coef_island': np.float64(-0.054), 'lo': np.float64(-0.091), 'hi': np.float64(-0.026)}
+oceanic ph_spiny_20 none {'genera': 369, 'n_island': 1080, 'coef_island': np.float64(-0.073), 'lo': np.float64(-0.102), 'hi': np.float64(-0.04)}
+oceanic ph_spiny_20 rainfall, temperature {'genera': 309, 'n_island': 933, 'coef_island': np.float64(-0.064), 'lo': np.float64(-0.095), 'hi': np.float64(-0.03)}
+oceanic ph_spiny_20 rainfall, temperature, latitude {'genera': 309, 'n_island': 933, 'coef_island': np.float64(-0.082), 'lo': np.float64(-0.12), 'hi': np.float64(-0.041)}
+oceanic ph_spiny_20 rainfall, temperature, woody {'genera': 267, 'n_island': 710, 'coef_island': np.float64(-0.07), 'lo': np.float64(-0.109), 'hi': np.float64(-0.029)}
+oceanic ph_spiny_held none {'genera': 562, 'n_island': 2094, 'coef_island': np.float64(-0.077), 'lo': np.float64(-0.102), 'hi': np.float64(-0.054)}
+oceanic ph_spiny_held rainfall, temperature {'genera': 442, 'n_island': 1592, 'coef_island': np.float64(-0.067), 'lo': np.float64(-0.094), 'hi': np.float64(-0.042)}
+oceanic ph_spiny_held rainfall, temperature, latitude {'genera': 442, 'n_island': 1592, 'coef_island': np.float64(-0.074), 'lo': np.float64(-0.099), 'hi': np.float64(-0.049)}
+oceanic ph_spiny_held rainfall, temperature, woody {'genera': 391, 'n_island': 1217, 'coef_island': np.float64(-0.066), 'lo': np.float64(-0.1), 'hi': np.float64(-0.034)}
+oceanic d3_spiny none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.047), 'lo': np.float64(-0.065), 'hi': np.float64(-0.029)}
+oceanic d3_spiny rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.041), 'lo': np.float64(-0.062), 'hi': np.float64(-0.019)}
+oceanic d3_spiny rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.039), 'lo': np.float64(-0.061), 'hi': np.float64(-0.013)}
+oceanic d3_spiny rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.039), 'lo': np.float64(-0.067), 'hi': np.float64(-0.016)}
+oceanic d3_spiny_p none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.056), 'lo': np.float64(-0.071), 'hi': np.float64(-0.043)}
+oceanic d3_spiny_p rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.057), 'lo': np.float64(-0.071), 'hi': np.float64(-0.042)}
+oceanic d3_spiny_p rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.056), 'lo': np.float64(-0.069), 'hi': np.float64(-0.039)}
+oceanic d3_spiny_p rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.055), 'lo': np.float64(-0.074), 'hi': np.float64(-0.036)}
+oceanic cw_spiny none {'genera': 40, 'n_island': 76, 'coef_island': np.float64(-0.026), 'lo': np.float64(-0.081), 'hi': np.float64(0.009)}
+oceanic cw_spiny rainfall, temperature {'genera': 26, 'n_island': 52, 'coef_island': np.float64(-0.035), 'lo': np.float64(-0.106), 'hi': np.float64(0.002)}
+oceanic cw_spiny rainfall, temperature, latitude {'genera': 26, 'n_island': 52, 'coef_island': np.float64(-0.036), 'lo': np.float64(-0.123), 'hi': np.float64(0.001)}
+oceanic cw_spiny rainfall, temperature, woody {'genera': 24, 'n_island': 50, 'coef_island': np.float64(-0.042), 'lo': np.float64(-0.138), 'hi': np.float64(-0.002)}
+oceanic ph_woody none {'genera': 570, 'n_island': 2022, 'coef_island': np.float64(0.124), 'lo': np.float64(0.096), 'hi': np.float64(0.159)}
+oceanic ph_woody rainfall, temperature {'genera': 436, 'n_island': 1538, 'coef_island': np.float64(0.15), 'lo': np.float64(0.111), 'hi': np.float64(0.188)}
+oceanic ph_woody rainfall, temperature, latitude {'genera': 436, 'n_island': 1538, 'coef_island': np.float64(0.14), 'lo': np.float64(0.106), 'hi': np.float64(0.173)}
+oceanic d3_woody none {'genera': 561, 'n_island': 1933, 'coef_island': np.float64(0.136), 'lo': np.float64(0.105), 'hi': np.float64(0.167)}
+oceanic d3_woody rainfall, temperature {'genera': 430, 'n_island': 1483, 'coef_island': np.float64(0.157), 'lo': np.float64(0.12), 'hi': np.float64(0.194)}
+oceanic d3_woody rainfall, temperature, latitude {'genera': 430, 'n_island': 1483, 'coef_island': np.float64(0.148), 'lo': np.float64(0.112), 'hi': np.float64(0.182)}
+oceanic wc_woody none {'genera': 671, 'n_island': 3309, 'coef_island': np.float64(0.058), 'lo': np.float64(0.039), 'hi': np.float64(0.082)}
+oceanic wc_woody rainfall, temperature {'genera': 531, 'n_island': 2447, 'coef_island': np.float64(0.062), 'lo': np.float64(0.041), 'hi': np.float64(0.087)}
+oceanic wc_woody rainfall, temperature, latitude {'genera': 531, 'n_island': 2447, 'coef_island': np.float64(0.065), 'lo': np.float64(0.042), 'hi': np.float64(0.092)}
+oceanic ph_whitegreen none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(0.042), 'lo': np.float64(0.017), 'hi': np.float64(0.071)}
+oceanic ph_whitegreen rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.026), 'lo': np.float64(-0.004), 'hi': np.float64(0.058)}
+oceanic ph_whitegreen rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.034), 'lo': np.float64(0.001), 'hi': np.float64(0.066)}
+oceanic ph_whitegreen rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(0.019), 'lo': np.float64(-0.016), 'hi': np.float64(0.055)}
+oceanic d3_whitegreen none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(0.063), 'lo': np.float64(0.039), 'hi': np.float64(0.089)}
+oceanic d3_whitegreen rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.053), 'lo': np.float64(0.027), 'hi': np.float64(0.079)}
+oceanic d3_whitegreen rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.061), 'lo': np.float64(0.032), 'hi': np.float64(0.089)}
+oceanic d3_whitegreen rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(0.051), 'lo': np.float64(0.018), 'hi': np.float64(0.084)}
+oceanic ph_bluepurple none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.028), 'lo': np.float64(-0.045), 'hi': np.float64(-0.012)}
+oceanic ph_bluepurple rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.025), 'lo': np.float64(-0.044), 'hi': np.float64(-0.006)}
+oceanic ph_bluepurple rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.024), 'lo': np.float64(-0.043), 'hi': np.float64(-0.005)}
+oceanic ph_bluepurple rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.018), 'lo': np.float64(-0.036), 'hi': np.float64(-0.001)}
+oceanic d3_bluepurple none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.023), 'lo': np.float64(-0.04), 'hi': np.float64(-0.009)}
+oceanic d3_bluepurple rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.023), 'lo': np.float64(-0.041), 'hi': np.float64(-0.007)}
+oceanic d3_bluepurple rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(-0.02), 'lo': np.float64(-0.04), 'hi': np.float64(-0.003)}
+oceanic d3_bluepurple rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.023), 'hi': np.float64(0.01)}
+oceanic ph_redorange none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(0.012), 'lo': np.float64(-0.006), 'hi': np.float64(0.028)}
+oceanic ph_redorange rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.01), 'lo': np.float64(-0.011), 'hi': np.float64(0.031)}
+oceanic ph_redorange rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.018), 'hi': np.float64(0.026)}
+oceanic ph_redorange rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(0.012), 'lo': np.float64(-0.011), 'hi': np.float64(0.037)}
+oceanic ph_fleshy none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(0.055), 'lo': np.float64(0.035), 'hi': np.float64(0.073)}
+oceanic ph_fleshy rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.055), 'lo': np.float64(0.036), 'hi': np.float64(0.076)}
+oceanic ph_fleshy rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.055), 'lo': np.float64(0.035), 'hi': np.float64(0.074)}
+oceanic ph_fleshy rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(0.054), 'lo': np.float64(0.035), 'hi': np.float64(0.077)}
+oceanic ph_seed_length none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(0.028), 'lo': np.float64(0.016), 'hi': np.float64(0.039)}
+oceanic ph_seed_length rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.025), 'lo': np.float64(0.012), 'hi': np.float64(0.04)}
+oceanic ph_seed_length rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.024), 'lo': np.float64(0.01), 'hi': np.float64(0.037)}
+oceanic ph_seed_length rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(0.013), 'lo': np.float64(-0.001), 'hi': np.float64(0.027)}
+oceanic ph_flower_diameter none {'genera': 609, 'n_island': 2186, 'coef_island': np.float64(-0.006), 'lo': np.float64(-0.015), 'hi': np.float64(0.003)}
+oceanic ph_flower_diameter rainfall, temperature {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.002), 'lo': np.float64(-0.009), 'hi': np.float64(0.012)}
+oceanic ph_flower_diameter rainfall, temperature, latitude {'genera': 470, 'n_island': 1659, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.009), 'hi': np.float64(0.014)}
+oceanic ph_flower_diameter rainfall, temperature, woody {'genera': 411, 'n_island': 1246, 'coef_island': np.float64(-0.0), 'lo': np.float64(-0.014), 'hi': np.float64(0.011)}
+oceanic ph_opposite none {'genera': 495, 'n_island': 1614, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.028), 'hi': np.float64(0.013)}
+oceanic ph_opposite rainfall, temperature {'genera': 384, 'n_island': 1247, 'coef_island': np.float64(-0.016), 'lo': np.float64(-0.042), 'hi': np.float64(0.009)}
+oceanic ph_opposite rainfall, temperature, latitude {'genera': 384, 'n_island': 1247, 'coef_island': np.float64(-0.019), 'lo': np.float64(-0.042), 'hi': np.float64(0.006)}
+oceanic ph_opposite rainfall, temperature, woody {'genera': 335, 'n_island': 897, 'coef_island': np.float64(-0.022), 'lo': np.float64(-0.048), 'hi': np.float64(-0.002)}
+fragment ph_spiny none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.026), 'lo': np.float64(-0.048), 'hi': np.float64(-0.002)}
+fragment ph_spiny rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.023), 'lo': np.float64(-0.055), 'hi': np.float64(0.008)}
+fragment ph_spiny rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.008), 'lo': np.float64(-0.039), 'hi': np.float64(0.026)}
+fragment ph_spiny rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.021), 'lo': np.float64(-0.051), 'hi': np.float64(0.005)}
+fragment ph_spiny_p none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.027), 'lo': np.float64(-0.042), 'hi': np.float64(-0.012)}
+fragment ph_spiny_p rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.032), 'lo': np.float64(-0.049), 'hi': np.float64(-0.014)}
+fragment ph_spiny_p rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.022), 'lo': np.float64(-0.041), 'hi': np.float64(-0.004)}
+fragment ph_spiny_p rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.023), 'lo': np.float64(-0.041), 'hi': np.float64(-0.005)}
+fragment ph_spiny_hi none {'genera': 529, 'n_island': 2314, 'coef_island': np.float64(-0.017), 'lo': np.float64(-0.04), 'hi': np.float64(0.009)}
+fragment ph_spiny_hi rainfall, temperature {'genera': 493, 'n_island': 2192, 'coef_island': np.float64(-0.001), 'lo': np.float64(-0.033), 'hi': np.float64(0.037)}
+fragment ph_spiny_hi rainfall, temperature, latitude {'genera': 493, 'n_island': 2192, 'coef_island': np.float64(0.008), 'lo': np.float64(-0.029), 'hi': np.float64(0.053)}
+fragment ph_spiny_hi rainfall, temperature, woody {'genera': 449, 'n_island': 1758, 'coef_island': np.float64(-0.002), 'lo': np.float64(-0.029), 'hi': np.float64(0.024)}
+fragment ph_spiny_20 none {'genera': 470, 'n_island': 2015, 'coef_island': np.float64(-0.026), 'lo': np.float64(-0.053), 'hi': np.float64(0.002)}
+fragment ph_spiny_20 rainfall, temperature {'genera': 430, 'n_island': 1879, 'coef_island': np.float64(-0.009), 'lo': np.float64(-0.058), 'hi': np.float64(0.041)}
+fragment ph_spiny_20 rainfall, temperature, latitude {'genera': 430, 'n_island': 1879, 'coef_island': np.float64(0.01), 'lo': np.float64(-0.039), 'hi': np.float64(0.054)}
+fragment ph_spiny_20 rainfall, temperature, woody {'genera': 392, 'n_island': 1515, 'coef_island': np.float64(-0.012), 'lo': np.float64(-0.057), 'hi': np.float64(0.029)}
+fragment ph_spiny_held none {'genera': 632, 'n_island': 3865, 'coef_island': np.float64(-0.022), 'lo': np.float64(-0.044), 'hi': np.float64(0.003)}
+fragment ph_spiny_held rainfall, temperature {'genera': 580, 'n_island': 3629, 'coef_island': np.float64(-0.021), 'lo': np.float64(-0.051), 'hi': np.float64(0.007)}
+fragment ph_spiny_held rainfall, temperature, latitude {'genera': 580, 'n_island': 3629, 'coef_island': np.float64(-0.006), 'lo': np.float64(-0.038), 'hi': np.float64(0.029)}
+fragment ph_spiny_held rainfall, temperature, woody {'genera': 533, 'n_island': 3008, 'coef_island': np.float64(-0.02), 'lo': np.float64(-0.047), 'hi': np.float64(0.011)}
+fragment d3_spiny none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.005), 'lo': np.float64(-0.022), 'hi': np.float64(0.013)}
+fragment d3_spiny rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.012), 'lo': np.float64(-0.015), 'hi': np.float64(0.042)}
+fragment d3_spiny rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.011), 'lo': np.float64(-0.018), 'hi': np.float64(0.041)}
+fragment d3_spiny rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(0.009), 'lo': np.float64(-0.012), 'hi': np.float64(0.029)}
+fragment d3_spiny_p none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.021), 'lo': np.float64(-0.04), 'hi': np.float64(-0.006)}
+fragment d3_spiny_p rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.019), 'lo': np.float64(-0.036), 'hi': np.float64(-0.001)}
+fragment d3_spiny_p rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.021), 'lo': np.float64(-0.04), 'hi': np.float64(-0.001)}
+fragment d3_spiny_p rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.017), 'lo': np.float64(-0.034), 'hi': np.float64(-0.002)}
+fragment cw_spiny none {'genera': 18, 'n_island': 59, 'coef_island': np.float64(0.163), 'lo': np.float64(-0.011), 'hi': np.float64(0.238)}
+fragment cw_spiny rainfall, temperature {'genera': 17, 'n_island': 58, 'coef_island': np.float64(0.198), 'lo': np.float64(-0.021), 'hi': np.float64(0.271)}
+fragment cw_spiny rainfall, temperature, latitude {'genera': 17, 'n_island': 58, 'coef_island': np.float64(0.183), 'lo': np.float64(-0.015), 'hi': np.float64(0.249)}
+fragment cw_spiny rainfall, temperature, woody {'genera': 16, 'n_island': 49, 'coef_island': np.float64(0.215), 'lo': np.float64(-0.03), 'hi': np.float64(0.348)}
+fragment ph_woody none {'genera': 669, 'n_island': 4007, 'coef_island': np.float64(0.071), 'lo': np.float64(0.028), 'hi': np.float64(0.133)}
+fragment ph_woody rainfall, temperature {'genera': 616, 'n_island': 3771, 'coef_island': np.float64(0.105), 'lo': np.float64(0.057), 'hi': np.float64(0.163)}
+fragment ph_woody rainfall, temperature, latitude {'genera': 616, 'n_island': 3771, 'coef_island': np.float64(0.12), 'lo': np.float64(0.074), 'hi': np.float64(0.173)}
+fragment d3_woody none {'genera': 678, 'n_island': 3981, 'coef_island': np.float64(0.084), 'lo': np.float64(0.043), 'hi': np.float64(0.138)}
+fragment d3_woody rainfall, temperature {'genera': 629, 'n_island': 3745, 'coef_island': np.float64(0.11), 'lo': np.float64(0.061), 'hi': np.float64(0.161)}
+fragment d3_woody rainfall, temperature, latitude {'genera': 629, 'n_island': 3745, 'coef_island': np.float64(0.125), 'lo': np.float64(0.074), 'hi': np.float64(0.185)}
+fragment wc_woody none {'genera': 733, 'n_island': 6567, 'coef_island': np.float64(0.032), 'lo': np.float64(0.013), 'hi': np.float64(0.056)}
+fragment wc_woody rainfall, temperature {'genera': 688, 'n_island': 6349, 'coef_island': np.float64(0.023), 'lo': np.float64(0.004), 'hi': np.float64(0.043)}
+fragment wc_woody rainfall, temperature, latitude {'genera': 688, 'n_island': 6349, 'coef_island': np.float64(0.031), 'lo': np.float64(0.01), 'hi': np.float64(0.059)}
+fragment ph_whitegreen none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(0.033), 'lo': np.float64(-0.012), 'hi': np.float64(0.082)}
+fragment ph_whitegreen rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.011), 'lo': np.float64(-0.037), 'hi': np.float64(0.065)}
+fragment ph_whitegreen rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.008), 'lo': np.float64(-0.061), 'hi': np.float64(0.04)}
+fragment ph_whitegreen rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.004), 'lo': np.float64(-0.05), 'hi': np.float64(0.045)}
+fragment d3_whitegreen none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(0.058), 'lo': np.float64(0.021), 'hi': np.float64(0.1)}
+fragment d3_whitegreen rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.047), 'lo': np.float64(0.0), 'hi': np.float64(0.096)}
+fragment d3_whitegreen rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.029), 'lo': np.float64(-0.022), 'hi': np.float64(0.076)}
+fragment d3_whitegreen rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(0.029), 'lo': np.float64(-0.019), 'hi': np.float64(0.073)}
+fragment ph_bluepurple none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.05), 'lo': np.float64(-0.093), 'hi': np.float64(-0.019)}
+fragment ph_bluepurple rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.035), 'lo': np.float64(-0.076), 'hi': np.float64(-0.002)}
+fragment ph_bluepurple rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.04), 'lo': np.float64(-0.08), 'hi': np.float64(-0.007)}
+fragment ph_bluepurple rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.024), 'lo': np.float64(-0.053), 'hi': np.float64(0.008)}
+fragment d3_bluepurple none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.045), 'lo': np.float64(-0.083), 'hi': np.float64(-0.017)}
+fragment d3_bluepurple rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.032), 'lo': np.float64(-0.064), 'hi': np.float64(0.001)}
+fragment d3_bluepurple rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.039), 'lo': np.float64(-0.075), 'hi': np.float64(-0.008)}
+fragment d3_bluepurple rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.02), 'lo': np.float64(-0.046), 'hi': np.float64(0.009)}
+fragment ph_redorange none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(0.004), 'lo': np.float64(-0.012), 'hi': np.float64(0.019)}
+fragment ph_redorange rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.01), 'lo': np.float64(-0.032), 'hi': np.float64(0.009)}
+fragment ph_redorange rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.002), 'lo': np.float64(-0.018), 'hi': np.float64(0.022)}
+fragment ph_redorange rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.009), 'lo': np.float64(-0.029), 'hi': np.float64(0.011)}
+fragment ph_fleshy none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(0.022), 'lo': np.float64(0.006), 'hi': np.float64(0.04)}
+fragment ph_fleshy rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.018), 'lo': np.float64(-0.005), 'hi': np.float64(0.04)}
+fragment ph_fleshy rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.019), 'lo': np.float64(-0.006), 'hi': np.float64(0.041)}
+fragment ph_fleshy rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(0.02), 'lo': np.float64(-0.007), 'hi': np.float64(0.042)}
+fragment ph_seed_length none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(0.012), 'lo': np.float64(-0.002), 'hi': np.float64(0.031)}
+fragment ph_seed_length rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.01), 'lo': np.float64(-0.006), 'hi': np.float64(0.03)}
+fragment ph_seed_length rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(0.014), 'lo': np.float64(-0.006), 'hi': np.float64(0.038)}
+fragment ph_seed_length rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(0.005), 'lo': np.float64(-0.01), 'hi': np.float64(0.022)}
+fragment ph_flower_diameter none {'genera': 742, 'n_island': 4470, 'coef_island': np.float64(-0.016), 'lo': np.float64(-0.026), 'hi': np.float64(-0.007)}
+fragment ph_flower_diameter rainfall, temperature {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.002), 'lo': np.float64(-0.018), 'hi': np.float64(0.014)}
+fragment ph_flower_diameter rainfall, temperature, latitude {'genera': 687, 'n_island': 4217, 'coef_island': np.float64(-0.002), 'lo': np.float64(-0.021), 'hi': np.float64(0.019)}
+fragment ph_flower_diameter rainfall, temperature, woody {'genera': 632, 'n_island': 3459, 'coef_island': np.float64(-0.004), 'lo': np.float64(-0.019), 'hi': np.float64(0.01)}
+fragment ph_opposite none {'genera': 610, 'n_island': 3027, 'coef_island': np.float64(0.023), 'lo': np.float64(0.002), 'hi': np.float64(0.043)}
+fragment ph_opposite rainfall, temperature {'genera': 563, 'n_island': 2843, 'coef_island': np.float64(0.018), 'lo': np.float64(-0.001), 'hi': np.float64(0.038)}
+fragment ph_opposite rainfall, temperature, latitude {'genera': 563, 'n_island': 2843, 'coef_island': np.float64(0.022), 'lo': np.float64(0.004), 'hi': np.float64(0.043)}
+fragment ph_opposite rainfall, temperature, woody {'genera': 510, 'n_island': 2305, 'coef_island': np.float64(0.006), 'lo': np.float64(-0.013), 'hi': np.float64(0.024)}
+contisl ph_spiny none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.004), 'lo': np.float64(-0.016), 'hi': np.float64(0.006)}
+contisl ph_spiny rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.001), 'lo': np.float64(-0.013), 'hi': np.float64(0.015)}
+contisl ph_spiny rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.01), 'lo': np.float64(-0.002), 'hi': np.float64(0.023)}
+contisl ph_spiny rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(0.006), 'lo': np.float64(-0.01), 'hi': np.float64(0.022)}
+contisl ph_spiny_p none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.015), 'hi': np.float64(0.001)}
+contisl ph_spiny_p rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.008), 'lo': np.float64(-0.016), 'hi': np.float64(0.001)}
+contisl ph_spiny_p rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.002), 'lo': np.float64(-0.01), 'hi': np.float64(0.006)}
+contisl ph_spiny_p rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.003), 'lo': np.float64(-0.012), 'hi': np.float64(0.005)}
+contisl ph_spiny_hi none {'genera': 891, 'n_island': 2734, 'coef_island': np.float64(-0.011), 'lo': np.float64(-0.023), 'hi': np.float64(0.0)}
+contisl ph_spiny_hi rainfall, temperature {'genera': 891, 'n_island': 2728, 'coef_island': np.float64(0.001), 'lo': np.float64(-0.012), 'hi': np.float64(0.014)}
+contisl ph_spiny_hi rainfall, temperature, latitude {'genera': 891, 'n_island': 2728, 'coef_island': np.float64(0.005), 'lo': np.float64(-0.007), 'hi': np.float64(0.017)}
+contisl ph_spiny_hi rainfall, temperature, woody {'genera': 774, 'n_island': 2250, 'coef_island': np.float64(0.005), 'lo': np.float64(-0.009), 'hi': np.float64(0.018)}
+contisl ph_spiny_20 none {'genera': 829, 'n_island': 2353, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.027), 'hi': np.float64(0.009)}
+contisl ph_spiny_20 rainfall, temperature {'genera': 829, 'n_island': 2346, 'coef_island': np.float64(0.001), 'lo': np.float64(-0.019), 'hi': np.float64(0.022)}
+contisl ph_spiny_20 rainfall, temperature, latitude {'genera': 829, 'n_island': 2346, 'coef_island': np.float64(0.014), 'lo': np.float64(-0.007), 'hi': np.float64(0.034)}
+contisl ph_spiny_20 rainfall, temperature, woody {'genera': 723, 'n_island': 1973, 'coef_island': np.float64(0.005), 'lo': np.float64(-0.018), 'hi': np.float64(0.026)}
+contisl ph_spiny_held none {'genera': 1257, 'n_island': 6095, 'coef_island': np.float64(-0.0), 'lo': np.float64(-0.012), 'hi': np.float64(0.013)}
+contisl ph_spiny_held rainfall, temperature {'genera': 1256, 'n_island': 6082, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.011), 'hi': np.float64(0.018)}
+contisl ph_spiny_held rainfall, temperature, latitude {'genera': 1256, 'n_island': 6082, 'coef_island': np.float64(0.012), 'lo': np.float64(-0.001), 'hi': np.float64(0.025)}
+contisl ph_spiny_held rainfall, temperature, woody {'genera': 1102, 'n_island': 4796, 'coef_island': np.float64(0.009), 'lo': np.float64(-0.006), 'hi': np.float64(0.027)}
+contisl d3_spiny none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.01), 'hi': np.float64(0.017)}
+contisl d3_spiny rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.015), 'lo': np.float64(-0.001), 'hi': np.float64(0.029)}
+contisl d3_spiny rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.013), 'lo': np.float64(-0.0), 'hi': np.float64(0.027)}
+contisl d3_spiny rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(0.026), 'lo': np.float64(0.012), 'hi': np.float64(0.039)}
+contisl d3_spiny_p none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.004), 'lo': np.float64(-0.012), 'hi': np.float64(0.003)}
+contisl d3_spiny_p rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.003), 'lo': np.float64(-0.011), 'hi': np.float64(0.007)}
+contisl d3_spiny_p rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.004), 'lo': np.float64(-0.014), 'hi': np.float64(0.006)}
+contisl d3_spiny_p rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.006), 'hi': np.float64(0.012)}
+contisl cw_spiny none {'genera': 583, 'n_island': 2097, 'coef_island': np.float64(0.007), 'lo': np.float64(-0.012), 'hi': np.float64(0.032)}
+contisl cw_spiny rainfall, temperature {'genera': 583, 'n_island': 2096, 'coef_island': np.float64(0.01), 'lo': np.float64(-0.013), 'hi': np.float64(0.038)}
+contisl cw_spiny rainfall, temperature, latitude {'genera': 583, 'n_island': 2096, 'coef_island': np.float64(0.011), 'lo': np.float64(-0.008), 'hi': np.float64(0.038)}
+contisl cw_spiny rainfall, temperature, woody {'genera': 544, 'n_island': 1885, 'coef_island': np.float64(0.011), 'lo': np.float64(-0.011), 'hi': np.float64(0.042)}
+contisl ph_woody none {'genera': 1281, 'n_island': 5593, 'coef_island': np.float64(0.022), 'lo': np.float64(0.009), 'hi': np.float64(0.034)}
+contisl ph_woody rainfall, temperature {'genera': 1280, 'n_island': 5582, 'coef_island': np.float64(0.026), 'lo': np.float64(0.011), 'hi': np.float64(0.039)}
+contisl ph_woody rainfall, temperature, latitude {'genera': 1280, 'n_island': 5582, 'coef_island': np.float64(0.033), 'lo': np.float64(0.017), 'hi': np.float64(0.046)}
+contisl d3_woody none {'genera': 1264, 'n_island': 5343, 'coef_island': np.float64(0.025), 'lo': np.float64(0.015), 'hi': np.float64(0.036)}
+contisl d3_woody rainfall, temperature {'genera': 1263, 'n_island': 5331, 'coef_island': np.float64(0.027), 'lo': np.float64(0.014), 'hi': np.float64(0.039)}
+contisl d3_woody rainfall, temperature, latitude {'genera': 1263, 'n_island': 5331, 'coef_island': np.float64(0.034), 'lo': np.float64(0.019), 'hi': np.float64(0.047)}
+contisl wc_woody none {'genera': 1928, 'n_island': 26559, 'coef_island': np.float64(0.002), 'lo': np.float64(-0.007), 'hi': np.float64(0.01)}
+contisl wc_woody rainfall, temperature {'genera': 1928, 'n_island': 26490, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.015), 'hi': np.float64(0.001)}
+contisl wc_woody rainfall, temperature, latitude {'genera': 1928, 'n_island': 26490, 'coef_island': np.float64(-0.006), 'lo': np.float64(-0.015), 'hi': np.float64(0.003)}
+contisl ph_whitegreen none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.015), 'hi': np.float64(0.02)}
+contisl ph_whitegreen rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.01), 'lo': np.float64(-0.031), 'hi': np.float64(0.009)}
+contisl ph_whitegreen rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.017), 'lo': np.float64(-0.038), 'hi': np.float64(0.003)}
+contisl ph_whitegreen rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.016), 'lo': np.float64(-0.038), 'hi': np.float64(0.006)}
+contisl d3_whitegreen none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(0.008), 'lo': np.float64(-0.007), 'hi': np.float64(0.025)}
+contisl d3_whitegreen rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.0), 'lo': np.float64(-0.019), 'hi': np.float64(0.021)}
+contisl d3_whitegreen rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.026), 'hi': np.float64(0.012)}
+contisl d3_whitegreen rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.002), 'lo': np.float64(-0.023), 'hi': np.float64(0.021)}
+contisl ph_bluepurple none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.012), 'lo': np.float64(-0.022), 'hi': np.float64(-0.004)}
+contisl ph_bluepurple rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.009), 'lo': np.float64(-0.022), 'hi': np.float64(0.002)}
+contisl ph_bluepurple rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.011), 'lo': np.float64(-0.024), 'hi': np.float64(0.001)}
+contisl ph_bluepurple rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.008), 'lo': np.float64(-0.02), 'hi': np.float64(0.006)}
+contisl d3_bluepurple none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.015), 'lo': np.float64(-0.025), 'hi': np.float64(-0.006)}
+contisl d3_bluepurple rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.016), 'lo': np.float64(-0.028), 'hi': np.float64(-0.003)}
+contisl d3_bluepurple rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.018), 'lo': np.float64(-0.031), 'hi': np.float64(-0.005)}
+contisl d3_bluepurple rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.012), 'lo': np.float64(-0.025), 'hi': np.float64(0.002)}
+contisl ph_redorange none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(0.015), 'lo': np.float64(0.001), 'hi': np.float64(0.028)}
+contisl ph_redorange rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.003), 'lo': np.float64(-0.012), 'hi': np.float64(0.018)}
+contisl ph_redorange rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.009), 'lo': np.float64(-0.004), 'hi': np.float64(0.026)}
+contisl ph_redorange rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(0.006), 'lo': np.float64(-0.009), 'hi': np.float64(0.02)}
+contisl ph_fleshy none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(0.02), 'lo': np.float64(0.009), 'hi': np.float64(0.032)}
+contisl ph_fleshy rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.014), 'lo': np.float64(0.002), 'hi': np.float64(0.027)}
+contisl ph_fleshy rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(0.015), 'lo': np.float64(0.003), 'hi': np.float64(0.027)}
+contisl ph_fleshy rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(0.018), 'lo': np.float64(0.002), 'hi': np.float64(0.033)}
+contisl ph_seed_length none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.007), 'lo': np.float64(-0.014), 'hi': np.float64(0.0)}
+contisl ph_seed_length rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.01), 'lo': np.float64(-0.017), 'hi': np.float64(-0.003)}
+contisl ph_seed_length rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.009), 'lo': np.float64(-0.017), 'hi': np.float64(-0.002)}
+contisl ph_seed_length rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.009), 'lo': np.float64(-0.017), 'hi': np.float64(-0.001)}
+contisl ph_flower_diameter none {'genera': 1391, 'n_island': 6439, 'coef_island': np.float64(-0.025), 'lo': np.float64(-0.033), 'hi': np.float64(-0.017)}
+contisl ph_flower_diameter rainfall, temperature {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.015), 'lo': np.float64(-0.023), 'hi': np.float64(-0.008)}
+contisl ph_flower_diameter rainfall, temperature, latitude {'genera': 1390, 'n_island': 6426, 'coef_island': np.float64(-0.017), 'lo': np.float64(-0.024), 'hi': np.float64(-0.009)}
+contisl ph_flower_diameter rainfall, temperature, woody {'genera': 1215, 'n_island': 5097, 'coef_island': np.float64(-0.016), 'lo': np.float64(-0.024), 'hi': np.float64(-0.008)}
+contisl ph_opposite none {'genera': 1096, 'n_island': 4482, 'coef_island': np.float64(0.011), 'lo': np.float64(-0.003), 'hi': np.float64(0.025)}
+contisl ph_opposite rainfall, temperature {'genera': 1094, 'n_island': 4475, 'coef_island': np.float64(0.002), 'lo': np.float64(-0.012), 'hi': np.float64(0.016)}
+contisl ph_opposite rainfall, temperature, latitude {'genera': 1094, 'n_island': 4475, 'coef_island': np.float64(0.008), 'lo': np.float64(-0.006), 'hi': np.float64(0.022)}
+contisl ph_opposite rainfall, temperature, woody {'genera': 934, 'n_island': 3477, 'coef_island': np.float64(0.005), 'lo': np.float64(-0.01), 'hi': np.float64(0.022)}
+contisl fl_opposite none {'genera': 107, 'n_island': 343, 'coef_island': np.float64(0.085), 'lo': np.float64(0.024), 'hi': np.float64(0.152)}
+contisl fl_opposite rainfall, temperature {'genera': 107, 'n_island': 343, 'coef_island': np.float64(0.07), 'lo': np.float64(0.011), 'hi': np.float64(0.13)}
+contisl fl_opposite rainfall, temperature, latitude {'genera': 107, 'n_island': 343, 'coef_island': np.float64(0.063), 'lo': np.float64(0.007), 'hi': np.float64(0.123)}
+contisl fl_opposite rainfall, temperature, woody {'genera': 99, 'n_island': 326, 'coef_island': np.float64(0.068), 'lo': np.float64(0.004), 'hi': np.float64(0.135)}
+Hawaii 1063 [('ph_spiny', 479, np.float64(0.51)), ('ph_spiny_hi', 307, np.float64(0.19)), ('d3_spiny', 479, np.float64(0.78)), ('cw_spiny', 15, np.float64(0.5)), ('ph_woody', 443, np.float64(8.28)), ('wc_woody', 382, np.float64(7.96)), ('ph_whitegreen', 479, np.float64(1.0)), ('ph_bluepurple', 479, np.float64(0.29)), ('ph_fleshy', 479, np.float64(2.36)), ('ph_seed_length', 479, np.float64(0.034)), ('ph_opposite', 330, np.float64(1.51))]
+Macaronesia 1097 [('ph_spiny', 668, np.float64(0.56)), ('ph_spiny_hi', 341, np.float64(0.25)), ('d3_spiny', 668, np.float64(0.56)), ('cw_spiny', 11, np.float64(3.76)), ('ph_woody', 638, np.float64(5.32)), ('wc_woody', 321, np.float64(20.62)), ('ph_whitegreen', 668, np.float64(1.04)), ('ph_bluepurple', 668, np.float64(0.91)), ('ph_fleshy', 668, np.float64(2.16)), ('ph_seed_length', 668, np.float64(0.024)), ('ph_opposite', 545, np.float64(0.47))]
+Mascarenes, Comoros, W Indian Ocean 946 [('ph_spiny', 265, np.float64(0.45)), ('ph_spiny_hi', 119, np.float64(0.33)), ('d3_spiny', 265, np.float64(0.44)), ('ph_woody', 239, np.float64(1.34)), ('wc_woody', 549, np.float64(4.86)), ('ph_whitegreen', 265, np.float64(1.24)), ('ph_bluepurple', 265, np.float64(0.85)), ('ph_fleshy', 265, np.float64(1.58)), ('ph_seed_length', 265, np.float64(0.012)), ('ph_opposite', 202, np.float64(0.8))]
+Galapagos, Juan Fernandez, E Pacific 414 [('ph_spiny', 188, np.float64(0.3)), ('ph_spiny_hi', 96, np.float64(0.07)), ('d3_spiny', 188, np.float64(0.32)), ('cw_spiny', 23, np.float64(0.0)), ('ph_woody', 170, np.float64(3.15)), ('wc_woody', 153, np.float64(6.99)), ('ph_whitegreen', 188, np.float64(1.88)), ('ph_bluepurple', 188, np.float64(0.44)), ('ph_fleshy', 188, np.float64(2.76)), ('ph_seed_length', 188, np.float64(0.007)), ('ph_opposite', 139, np.float64(0.9))]
+Fiji, Samoa, Tonga, Vanuatu 1448 [('ph_spiny', 94, np.float64(0.71)), ('ph_spiny_hi', 41, np.float64(0.0)), ('d3_spiny', 94, np.float64(1.27)), ('ph_woody', 88, np.float64(1.41)), ('wc_woody', 940, np.float64(3.0)), ('ph_whitegreen', 94, np.float64(1.42)), ('ph_bluepurple', 94, np.float64(0.48)), ('ph_fleshy', 94, np.float64(1.72)), ('ph_seed_length', 94, np.float64(0.053)), ('ph_opposite', 68, np.float64(2.05))]
+Polynesia, Micronesia (east and north) 1051 [('ph_spiny', 235, np.float64(0.33)), ('ph_spiny_hi', 108, np.float64(0.07)), ('d3_spiny', 235, np.float64(0.6)), ('cw_spiny', 5, np.float64(0.0)), ('ph_woody', 209, np.float64(3.81)), ('wc_woody', 598, np.float64(5.97)), ('ph_whitegreen', 235, np.float64(1.22)), ('ph_bluepurple', 235, np.float64(0.27)), ('ph_fleshy', 235, np.float64(1.64)), ('ph_seed_length', 235, np.float64(0.044)), ('ph_opposite', 167, np.float64(1.6))]
+Atlantic (St Helena, Ascension, Tristan, Bermuda, Gulf of Guinea) 289 [('ph_spiny', 79, np.float64(0.44)), ('ph_spiny_hi', 27, np.float64(0.0)), ('d3_spiny', 79, np.float64(0.38)), ('ph_woody', 71, np.float64(0.89)), ('wc_woody', 158, np.float64(0.91)), ('ph_whitegreen', 79, np.float64(2.21)), ('ph_bluepurple', 79, np.float64(1.38)), ('ph_fleshy', 79, np.float64(0.93)), ('ph_seed_length', 79, np.float64(0.02)), ('ph_opposite', 56, np.float64(0.45))]
+Norfolk, Lord Howe, Kermadec, subantarctic 167 [('ph_spiny', 102, np.float64(0.27)), ('ph_spiny_hi', 55, np.float64(0.1)), ('d3_spiny', 102, np.float64(0.74)), ('ph_woody', 96, np.float64(1.45)), ('wc_woody', 88, np.float64(9.32)), ('ph_whitegreen', 102, np.float64(1.44)), ('ph_bluepurple', 102, np.float64(0.83)), ('ph_fleshy', 102, np.float64(2.22)), ('ph_seed_length', 102, np.float64(0.042)), ('ph_opposite', 58, np.float64(2.58))]
+fragment: Madagascar 9907 [('ph_spiny', 2087, np.float64(0.91)), ('ph_spiny_hi', 867, np.float64(1.31)), ('d3_spiny', 2087, np.float64(0.99)), ('cw_spiny', 48, np.float64(2.43)), ('ph_woody', 1756, np.float64(3.1)), ('wc_woody', 4083, np.float64(1.91)), ('ph_whitegreen', 2087, np.float64(0.84)), ('ph_bluepurple', 2087, np.float64(0.8)), ('ph_fleshy', 2087, np.float64(1.51)), ('ph_seed_length', 2087, np.float64(0.032)), ('ph_opposite', 1533, np.float64(0.96))]
+fragment: New Zealand 1925 [('ph_spiny', 1270, np.float64(0.78)), ('ph_spiny_hi', 762, np.float64(0.41)), ('d3_spiny', 1270, np.float64(1.33)), ('ph_woody', 1233, np.float64(2.08)), ('wc_woody', 879, np.float64(3.55)), ('ph_whitegreen', 1270, np.float64(3.08)), ('ph_bluepurple', 1270, np.float64(0.14)), ('ph_fleshy', 1270, np.float64(1.73)), ('ph_seed_length', 1270, np.float64(-0.025)), ('ph_opposite', 888, np.float64(2.5))]
+fragment: New Caledonia 2577 [('ph_spiny', 911, np.float64(0.29)), ('ph_spiny_hi', 593, np.float64(0.05)), ('d3_spiny', 911, np.float64(0.37)), ('ph_woody', 832, np.float64(1.89)), ('wc_woody', 1420, np.float64(2.72)), ('ph_whitegreen', 911, np.float64(0.73)), ('ph_bluepurple', 911, np.float64(0.57)), ('ph_fleshy', 911, np.float64(1.01)), ('ph_seed_length', 911, np.float64(0.014)), ('ph_opposite', 456, np.float64(1.33))]
+fragment: Seychelles, Socotra 374 [('ph_spiny', 200, np.float64(0.88)), ('ph_spiny_hi', 91, np.float64(0.77)), ('d3_spiny', 200, np.float64(0.76)), ('ph_woody', 184, np.float64(2.17)), ('wc_woody', 183, np.float64(7.33)), ('ph_whitegreen', 200, np.float64(0.92)), ('ph_bluepurple', 200, np.float64(0.6)), ('ph_fleshy', 200, np.float64(0.89)), ('ph_seed_length', 200, np.float64(-0.005)), ('ph_opposite', 149, np.float64(0.99))]
+continental: Caribbean 7477 [('ph_spiny', 1716, np.float64(0.93)), ('ph_spiny_hi', 814, np.float64(0.65)), ('d3_spiny', 1716, np.float64(1.0)), ('cw_spiny', 899, np.float64(1.74)), ('ph_woody', 1452, np.float64(2.5)), ('wc_woody', 4037, np.float64(1.31)), ('ph_whitegreen', 1716, np.float64(0.96)), ('ph_bluepurple', 1716, np.float64(0.66)), ('ph_fleshy', 1716, np.float64(1.37)), ('ph_seed_length', 1716, np.float64(-0.005)), ('ph_opposite', 1239, np.float64(0.97))]
+continental: Malesia, Philippines, New Guinea 29668 [('ph_spiny', 1914, np.float64(1.23)), ('ph_spiny_hi', 472, np.float64(1.32)), ('d3_spiny', 1914, np.float64(0.99)), ('cw_spiny', 357, np.float64(4.3)), ('ph_woody', 1562, np.float64(1.0)), ('wc_woody', 16903, np.float64(1.08)), ('ph_whitegreen', 1914, np.float64(0.77)), ('ph_bluepurple', 1914, np.float64(0.51)), ('ph_fleshy', 1914, np.float64(1.39)), ('ph_seed_length', 1914, np.float64(0.007)), ('ph_opposite', 1208, np.float64(1.71))]
+continental: Japan, Taiwan, Hainan 4236 [('ph_spiny', 1519, np.float64(0.89)), ('ph_spiny_hi', 807, np.float64(0.59)), ('d3_spiny', 1519, np.float64(1.25)), ('cw_spiny', 743, np.float64(0.34)), ('ph_woody', 1385, np.float64(0.53)), ('wc_woody', 2874, np.float64(0.54)), ('ph_whitegreen', 1519, np.float64(1.39)), ('ph_bluepurple', 1519, np.float64(1.03)), ('ph_fleshy', 1519, np.float64(0.91)), ('ph_seed_length', 1519, np.float64(-0.01)), ('ph_opposite', 1118, np.float64(1.01))]
+continental: Mediterranean 1119 [('ph_spiny', 550, np.float64(1.01)), ('ph_spiny_hi', 256, np.float64(1.34)), ('d3_spiny', 550, np.float64(1.22)), ('ph_woody', 542, np.float64(2.33)), ('wc_woody', 584, np.float64(1.06)), ('ph_whitegreen', 550, np.float64(0.71)), ('ph_bluepurple', 550, np.float64(0.84)), ('ph_fleshy', 550, np.float64(0.87)), ('ph_seed_length', 550, np.float64(-0.011)), ('ph_opposite', 415, np.float64(0.95))]
+continental: Sri Lanka, Andaman, Nicobar 1084 [('ph_spiny', 161, np.float64(0.83)), ('ph_spiny_hi', 56, np.float64(2.19)), ('d3_spiny', 161, np.float64(0.41)), ('cw_spiny', 7, np.float64(2.17)), ('ph_woody', 141, np.float64(1.97)), ('wc_woody', 722, np.float64(2.13)), ('ph_whitegreen', 161, np.float64(1.33)), ('ph_bluepurple', 161, np.float64(1.07)), ('ph_fleshy', 161, np.float64(1.3)), ('ph_seed_length', 161, np.float64(-0.01)), ('ph_opposite', 116, np.float64(1.44))]
+continental: Tasmania 456 [('ph_spiny', 319, np.float64(0.45)), ('ph_spiny_hi', 190, np.float64(0.18)), ('d3_spiny', 319, np.float64(0.38)), ('ph_woody', 314, np.float64(0.63)), ('wc_woody', 235, np.float64(0.89)), ('ph_whitegreen', 319, np.float64(1.5)), ('ph_bluepurple', 319, np.float64(0.85)), ('ph_fleshy', 319, np.float64(0.6)), ('ph_seed_length', 319, np.float64(-0.047)), ('ph_opposite', 168, np.float64(1.59))]
+post hoc: oceanic with giant tortoises or moa-nalo 1951 [('ph_spiny', 746, np.float64(0.49)), ('ph_spiny_hi', 438, np.float64(0.25)), ('d3_spiny', 746, np.float64(0.64)), ('cw_spiny', 22, np.float64(0.73)), ('ph_woody', 686, np.float64(4.89)), ('wc_woody', 863, np.float64(6.45)), ('ph_whitegreen', 746, np.float64(1.16)), ('ph_bluepurple', 746, np.float64(0.35)), ('ph_fleshy', 746, np.float64(2.3)), ('ph_seed_length', 746, np.float64(0.024)), ('ph_opposite', 531, np.float64(1.16))]
+post hoc: oceanic without large native browsers 4302 [('ph_spiny', 1275, np.float64(0.44)), ('ph_spiny_hi', 606, np.float64(0.12)), ('d3_spiny', 1275, np.float64(0.52)), ('cw_spiny', 34, np.float64(0.78)), ('ph_woody', 1184, np.float64(3.8)), ('wc_woody', 2193, np.float64(6.16)), ('ph_whitegreen', 1275, np.float64(1.28)), ('ph_bluepurple', 1275, np.float64(0.7)), ('ph_fleshy', 1275, np.float64(1.81)), ('ph_seed_length', 1275, np.float64(0.031)), ('ph_opposite', 966, np.float64(0.8))]

@@ -1,0 +1,5 @@
+set	tests	beyond3	expected3	beyond2	expected2	positive	median_abs_z
+sizes x 11 outcomes	77	40	0.21	47	3.5	75	3.076
+sizes x 11 outcomes + attention	77	26	0.21	39	3.5	71	2.14
+5 sizes x continents x 2	52	14	0.14	30	2.4	51	2.114
+placebo: leaf apex and base states x 11	110	5	0.3	15	5	48	0.8058

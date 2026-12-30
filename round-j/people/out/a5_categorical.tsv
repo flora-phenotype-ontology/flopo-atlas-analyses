@@ -1,0 +1,595 @@
+trait	state	outcome	model	n	genera	n_state	b	rel	z	p	q_bh
+fruit_type	achene	any use	+ attention	24135	2222	5555	-0.09131	-0.3197	-6.55	5.76e-11	1.14e-08
+flower_colour	white	any use	+ attention	53959	3837	1.552e+04	-0.014	-0.05864	-3.034	0.002416	0.04008
+leaf_hair	glabrous	any use	+ attention	46747	3455	2.267e+04	-0.01173	-0.04596	-2.668	0.00763	0.1079
+life_span	annual	any use	+ attention	24045	1771	6013	-0.02596	-0.1012	-2.326	0.02002	0.2332
+leaf_margin	entire	any use	+ attention	26156	2212	1.19e+04	-0.01076	-0.04213	-1.723	0.08497	0.5801
+inflorescence	raceme	any use	+ attention	32607	2737	1.128e+04	-0.0142	-0.05654	-1.635	0.102	0.6514
+leaf_apex	acuminate	any use	+ attention	37963	3036	1.411e+04	-0.008518	-0.0354	-1.617	0.106	0.6557
+leaf_base	cuneate	any use	+ attention	34751	2949	1.919e+04	-0.007698	-0.0292	-1.549	0.1214	0.7058
+leaf_texture	membranous	any use	+ attention	29775	2420	6501	-0.008918	-0.03882	-1.547	0.1218	0.7058
+habit	shrub	any use	+ attention	53036	3702	1.795e+04	-0.0169	-0.0633	-1.522	0.1279	0.7058
+corolla_shape	tubular	any use	+ attention	11144	1002	3273	-0.0154	-0.07424	-1.366	0.172	0.7595
+posture	prostrate	any use	+ attention	32494	2407	3709	-0.01331	-0.05494	-1.34	0.1804	0.7595
+stem_hair	hairy	any use	+ attention	24593	2082	1.642e+04	-0.009339	-0.03694	-1.328	0.1841	0.7595
+leaf_shape	linear	any use	+ attention	58760	3991	6787	-0.008123	-0.03647	-1.301	0.1932	0.7661
+stem_shape	terete	any use	+ attention	9170	1029	6143	-0.01352	-0.05568	-1.201	0.2299	0.838
+habit	climber	any use	+ attention	53036	3702	5330	-0.01502	-0.05625	-1.18	0.238	0.838
+leaf_attachment	sessile	any use	+ attention	10343	1204	5770	-0.01163	-0.04709	-1.142	0.2533	0.838
+corolla_shape	bell	any use	+ attention	11144	1002	2997	-0.01259	-0.06067	-1.076	0.2818	0.8719
+leaf_arrangement	opposite	any use	+ attention	10877	1182	5511	-0.01713	-0.063	-0.9425	0.3459	0.9204
+flower_colour	brown	any use	+ attention	53959	3837	957.3	-0.01384	-0.05798	-0.9233	0.3559	0.9204
+fruit_colour	black	any use	+ attention	17504	1653	1757	-0.01054	-0.03136	-0.9167	0.3593	0.9204
+leaf_shape	elliptic	any use	+ attention	58760	3991	1.272e+04	-0.003969	-0.01782	-0.9141	0.3607	0.9204
+leaf_persistence	evergreen	any use	+ attention	4521	498	2710	-0.01224	-0.03351	-0.8303	0.4064	0.9204
+leaf_complexity	simple	any use	+ attention	19701	1329	2963	-0.03981	-0.1481	-0.823	0.4105	0.9204
+leaf_apex	mucronate	any use	+ attention	37963	3036	1326	-0.01039	-0.04318	-0.7953	0.4264	0.9204
+branching	branched	any use	+ attention	12112	1162	8990	-0.007024	-0.03057	-0.7774	0.437	0.9204
+leaf_texture	fleshy	any use	+ attention	29775	2420	1896	-0.007608	-0.03312	-0.5987	0.5494	0.9962
+inflorescence	umbel	any use	+ attention	32607	2737	2536	-0.006117	-0.02436	-0.5068	0.6123	0.9962
+substrate	terrestrial	any use	+ attention	3725	298	1344	-0.007225	-0.06061	-0.4623	0.6438	0.9962
+fruit_shape	elongate	any use	+ attention	37557	2910	1.599e+04	-0.002628	-0.009253	-0.4451	0.6563	0.9962
+fruit_colour	white	any use	+ attention	17504	1653	903.7	-0.008834	-0.02629	-0.4293	0.6677	0.9962
+fruit_type	drupe	any use	+ attention	24135	2222	2145	-0.01191	-0.04169	-0.3849	0.7003	0.9962
+leaf_shape	oblong	any use	+ attention	58760	3991	8333	-0.002025	-0.009091	-0.3649	0.7152	0.9962
+fruit_colour	brown	any use	+ attention	17504	1653	6463	-0.002946	-0.00877	-0.2827	0.7774	0.9962
+fruit_colour	green	any use	+ attention	17504	1653	2090	-0.00199	-0.005923	-0.2005	0.8411	0.9962
+spines	present	any use	+ attention	5080	407	4433	-0.003253	-0.01043	-0.193	0.8469	0.9962
+flower_position	terminal	any use	+ attention	20227	1937	1.146e+04	-0.001824	-0.00666	-0.1914	0.8482	0.9962
+leaf_base	truncate	any use	+ attention	34751	2949	2318	-0.001883	-0.00714	-0.1683	0.8664	0.9962
+leaf_position	cauline	any use	+ attention	4561	408	1383	-0.002789	-0.0168	-0.1464	0.8836	0.9962
+leaf_shape	round	any use	+ attention	58760	3991	1579	-0.001749	-0.007853	-0.1262	0.8995	0.9962
+leaf_base	clasping	any use	+ attention	34751	2949	1272	-0.001398	-0.005302	-0.1049	0.9164	0.9962
+fruit_colour	red	any use	+ attention	17504	1653	3045	-0.0008014	-0.002385	-0.07977	0.9364	0.9962
+flower_colour	blue	any use	+ attention	53959	3837	2626	-0.0004448	-0.001863	-0.05649	0.955	0.9962
+fruit_shape	globose	any use	+ attention	37557	2910	1.049e+04	-0.0006024	-0.002121	-0.05164	0.9588	0.9962
+leaf_base	rounded	any use	+ attention	34751	2949	7936	-1.044e-05	-3.959e-05	-0.001734	0.9986	0.9986
+leaf_margin	lobed	any use	+ attention	26156	2212	1552	0.000265	0.001038	0.01806	0.9856	0.9962
+habit	herb	any use	+ attention	53036	3702	1.965e+04	0.000786	0.002944	0.04585	0.9634	0.9962
+posture	erect	any use	+ attention	32494	2407	1.919e+04	0.0004276	0.001765	0.06848	0.9454	0.9962
+leaf_base	decurrent	any use	+ attention	34751	2949	1636	0.0009478	0.003595	0.08091	0.9355	0.9962
+leaf_shape	lanceolate	any use	+ attention	58760	3991	1.248e+04	0.0004257	0.001911	0.08442	0.9327	0.9962
+inflorescence	capitulum	any use	+ attention	32607	2737	1320	0.001599	0.006367	0.09322	0.9257	0.9962
+leaf_texture	papery	any use	+ attention	29775	2420	8981	0.0008562	0.003727	0.1459	0.884	0.9962
+leaf_position	basal	any use	+ attention	4561	408	3602	0.002789	0.0168	0.1464	0.8836	0.9962
+flower_position	axillary	any use	+ attention	20227	1937	1.027e+04	0.001824	0.00666	0.1914	0.8482	0.9962
+inflorescence	spike	any use	+ attention	32607	2737	3824	0.002133	0.008491	0.1915	0.8481	0.9962
+spines	absent	any use	+ attention	5080	407	1017	0.003253	0.01043	0.193	0.8469	0.9962
+flower_colour	green	any use	+ attention	53959	3837	4219	0.001783	0.007468	0.2504	0.8023	0.9962
+inflorescence	panicle	any use	+ attention	32607	2737	6846	0.002026	0.008067	0.2632	0.7924	0.9962
+leaf_shape	ovate	any use	+ attention	58760	3991	1.097e+04	0.001432	0.006428	0.2687	0.7881	0.9962
+fruit_shape	ovoid	any use	+ attention	37557	2910	1.209e+04	0.00227	0.007991	0.3524	0.7245	0.9962
+stem_shape	angular	any use	+ attention	9170	1029	2542	0.005603	0.02307	0.3732	0.709	0.9962
+flower_colour	orange	any use	+ attention	53959	3837	1264	0.003951	0.01655	0.4136	0.6792	0.9962
+fruit_shape	flattened	any use	+ attention	37557	2910	991.8	0.008565	0.03015	0.4322	0.6656	0.9962
+fruit_colour	purple	any use	+ attention	17504	1653	1070	0.005841	0.01738	0.4453	0.6561	0.9962
+substrate	epiphytic	any use	+ attention	3725	298	2600	0.007225	0.06061	0.4623	0.6438	0.9962
+inflorescence	corymb	any use	+ attention	32607	2737	2048	0.005265	0.02097	0.4978	0.6186	0.9962
+leaf_apex	acute	any use	+ attention	37963	3036	1.334e+04	0.002546	0.01058	0.55	0.5823	0.9962
+leaf_shape	obovate	any use	+ attention	58760	3991	4154	0.004972	0.02232	0.6175	0.5369	0.9843
+fruit_type	legume	any use	+ attention	24135	2222	2784	0.02041	0.07145	0.628	0.53	0.9807
+flower_colour	purple	any use	+ attention	53959	3837	6889	0.004024	0.01685	0.648	0.517	0.9807
+fruit_colour	yellow	any use	+ attention	17504	1653	1869	0.008722	0.02596	0.6577	0.5108	0.9807
+branching	unbranched	any use	+ attention	12112	1162	4152	0.007024	0.03057	0.7774	0.437	0.9204
+fruit_colour	orange	any use	+ attention	17504	1653	1252	0.01431	0.0426	0.7924	0.4281	0.9204
+flower_colour	yellow	any use	+ attention	53959	3837	1.46e+04	0.0039	0.01634	0.7936	0.4274	0.9204
+posture	ascending	any use	+ attention	32494	2407	4753	0.00516	0.02131	0.8163	0.4143	0.9204
+leaf_complexity	compound	any use	+ attention	19701	1329	1.772e+04	0.03981	0.1481	0.823	0.4105	0.9204
+leaf_persistence	deciduous	any use	+ attention	4521	498	2470	0.01224	0.03351	0.8303	0.4064	0.9204
+leaf_apex	obtuse	any use	+ attention	37963	3036	1.079e+04	0.004382	0.01821	0.832	0.4054	0.9204
+flower_colour	red	any use	+ attention	53959	3837	4546	0.005754	0.02411	0.9928	0.3208	0.9132
+posture	climbing	any use	+ attention	32494	2407	6554	0.01305	0.05389	1.038	0.2994	0.887
+leaf_arrangement	alternate	any use	+ attention	10877	1182	6075	0.01869	0.06875	1.066	0.2864	0.8723
+leaf_texture	coriaceous	any use	+ attention	29775	2420	1.416e+04	0.006515	0.02836	1.121	0.2624	0.838
+fruit_type	capsule	any use	+ attention	24135	2222	9119	0.05281	0.1849	1.126	0.2603	0.838
+fruit_type	berry	any use	+ attention	24135	2222	3045	0.03288	0.1151	1.135	0.2562	0.838
+leaf_attachment	petiolate	any use	+ attention	10343	1204	5738	0.01163	0.04709	1.142	0.2533	0.838
+corolla_shape	funnel	any use	+ attention	11144	1002	2899	0.0126	0.06075	1.151	0.2496	0.838
+corolla_shape	salverform	any use	+ attention	11144	1002	920.7	0.02537	0.1223	1.245	0.2133	0.828
+stem_hair	glabrous	any use	+ attention	24593	2082	9640	0.009339	0.03694	1.328	0.1841	0.7595
+inflorescence	cyme	any use	+ attention	32607	2737	6730	0.0158	0.0629	1.468	0.142	0.74
+stem_shape	quadrangular	any use	+ attention	9170	1029	1467	0.02105	0.08666	1.473	0.1407	0.74
+leaf_margin	toothed	any use	+ attention	26156	2212	1.438e+04	0.0104	0.04072	1.808	0.07055	0.4989
+flower_colour	pink	any use	+ attention	53959	3837	5491	0.01273	0.05333	1.875	0.06076	0.4456
+leaf_shape	cordate	any use	+ attention	58760	3991	4121	0.01512	0.06788	1.954	0.0507	0.4015
+corolla_shape	rotate	any use	+ attention	11144	1002	925.7	0.044	0.2121	1.996	0.04595	0.3791
+life_span	perennial	any use	+ attention	24045	1771	1.875e+04	0.02361	0.09208	2.043	0.04104	0.3533
+leaf_base	cordate	any use	+ attention	34751	2949	4320	0.02017	0.07651	2.636	0.008392	0.1108
+leaf_hair	hairy	any use	+ attention	46747	3455	2.618e+04	0.01173	0.04596	2.668	0.00763	0.1079
+habit	tree	any use	+ attention	53036	3702	1.262e+04	0.04757	0.1781	4.761	1.926e-06	0.0001271
+fruit_type	nut	any use	+ attention	24135	2222	1660	0.07274	0.2547	5.649	1.616e-08	1.6e-06
+life_span	annual	medicine	+ attention	24045	1771	6013	-0.03825	-0.1848	-4.692	2.71e-06	0.0001342
+leaf_complexity	compound	medicine	+ attention	19701	1329	1.772e+04	-0.03387	-0.163	-3.31	0.0009316	0.02193
+flower_colour	white	medicine	+ attention	53959	3837	1.552e+04	-0.012	-0.06256	-3.291	0.0009967	0.02193
+fruit_type	achene	medicine	+ attention	24135	2222	5555	-0.06396	-0.2738	-3.032	0.002429	0.04008
+leaf_base	cuneate	medicine	+ attention	34751	2949	1.919e+04	-0.01224	-0.0591	-2.396	0.01657	0.2051
+leaf_apex	acuminate	medicine	+ attention	37963	3036	1.411e+04	-0.01006	-0.0533	-2.23	0.02577	0.2835
+leaf_hair	glabrous	medicine	+ attention	46747	3455	2.267e+04	-0.00813	-0.04146	-2.139	0.03241	0.2917
+habit	herb	medicine	+ attention	53036	3702	1.965e+04	-0.01649	-0.0796	-1.909	0.0563	0.4287
+habit	climber	medicine	+ attention	53036	3702	5330	-0.0226	-0.1091	-1.706	0.088	0.5808
+leaf_texture	membranous	medicine	+ attention	29775	2420	6501	-0.009292	-0.05375	-1.521	0.1283	0.7058
+leaf_margin	entire	medicine	+ attention	26156	2212	1.19e+04	-0.00891	-0.04354	-1.406	0.1596	0.7595
+leaf_persistence	deciduous	medicine	+ attention	4521	498	2470	-0.01539	-0.05454	-1.333	0.1827	0.7595
+inflorescence	spike	medicine	+ attention	32607	2737	3824	-0.01093	-0.05477	-1.036	0.3002	0.887
+leaf_shape	linear	medicine	+ attention	58760	3991	6787	-0.004784	-0.02711	-1.018	0.3088	0.8991
+fruit_colour	brown	medicine	+ attention	17504	1653	6463	-0.007875	-0.02973	-0.9398	0.3473	0.9204
+stem_hair	hairy	medicine	+ attention	24593	2082	1.642e+04	-0.004356	-0.02185	-0.8868	0.3752	0.9204
+leaf_texture	fleshy	medicine	+ attention	29775	2420	1896	-0.008316	-0.04811	-0.8287	0.4073	0.9204
+leaf_shape	elliptic	medicine	+ attention	58760	3991	1.272e+04	-0.003642	-0.02064	-0.8237	0.4101	0.9204
+spines	absent	medicine	+ attention	5080	407	1017	-0.01185	-0.04727	-0.7451	0.4562	0.9312
+branching	branched	medicine	+ attention	12112	1162	8990	-0.005992	-0.03067	-0.7186	0.4724	0.9448
+leaf_attachment	sessile	medicine	+ attention	10343	1204	5770	-0.006674	-0.03025	-0.7008	0.4834	0.945
+leaf_arrangement	opposite	medicine	+ attention	10877	1182	5511	-0.009776	-0.04305	-0.6954	0.4868	0.945
+flower_position	terminal	medicine	+ attention	20227	1937	1.146e+04	-0.005544	-0.02561	-0.5838	0.5594	0.9962
+stem_shape	terete	medicine	+ attention	9170	1029	6143	-0.005189	-0.02596	-0.5762	0.5645	0.9962
+inflorescence	umbel	medicine	+ attention	32607	2737	2536	-0.009106	-0.04561	-0.5633	0.5732	0.9962
+corolla_shape	bell	medicine	+ attention	11144	1002	2997	-0.004629	-0.02852	-0.464	0.6427	0.9962
+leaf_apex	mucronate	medicine	+ attention	37963	3036	1326	-0.005422	-0.02872	-0.4162	0.6773	0.9962
+fruit_colour	green	medicine	+ attention	17504	1653	2090	-0.0051	-0.01925	-0.3903	0.6963	0.9962
+inflorescence	raceme	medicine	+ attention	32607	2737	1.128e+04	-0.002752	-0.01379	-0.3408	0.7332	0.9962
+fruit_colour	white	medicine	+ attention	17504	1653	903.7	-0.005583	-0.02108	-0.3277	0.7431	0.9962
+posture	prostrate	medicine	+ attention	32494	2407	3709	-0.002379	-0.01217	-0.3066	0.7591	0.9962
+stem_shape	angular	medicine	+ attention	9170	1029	2542	-0.003332	-0.01667	-0.2736	0.7844	0.9962
+leaf_position	cauline	medicine	+ attention	4561	408	1383	-0.004866	-0.03651	-0.267	0.7895	0.9962
+flower_colour	blue	medicine	+ attention	53959	3837	2626	-0.001606	-0.008373	-0.2567	0.7974	0.9962
+substrate	epiphytic	medicine	+ attention	3725	298	2600	-0.003809	-0.0402	-0.2399	0.8104	0.9962
+fruit_shape	elongate	medicine	+ attention	37557	2910	1.599e+04	-0.0007448	-0.003369	-0.1512	0.8798	0.9962
+posture	climbing	medicine	+ attention	32494	2407	6554	-0.001592	-0.008147	-0.1358	0.892	0.9962
+flower_colour	brown	medicine	+ attention	53959	3837	957.3	-0.00153	-0.007975	-0.1248	0.9007	0.9962
+leaf_base	truncate	medicine	+ attention	34751	2949	2318	-0.001068	-0.005157	-0.1193	0.905	0.9962
+leaf_shape	ovate	medicine	+ attention	58760	3991	1.097e+04	-0.0006344	-0.003595	-0.1155	0.9081	0.9962
+inflorescence	corymb	medicine	+ attention	32607	2737	2048	-0.0008524	-0.00427	-0.0846	0.9326	0.9962
+fruit_colour	black	medicine	+ attention	17504	1653	1757	-0.0001857	-0.0007012	-0.01743	0.9861	0.9962
+posture	ascending	medicine	+ attention	32494	2407	4753	4.601e-05	0.0002355	0.008431	0.9933	0.9983
+fruit_shape	flattened	medicine	+ attention	37557	2910	991.8	0.0003531	0.001597	0.01909	0.9848	0.9962
+corolla_shape	tubular	medicine	+ attention	11144	1002	3273	0.0004814	0.002966	0.03467	0.9723	0.9962
+flower_colour	green	medicine	+ attention	53959	3837	4219	0.0002489	0.001298	0.03725	0.9703	0.9962
+fruit_shape	ovoid	medicine	+ attention	37557	2910	1.209e+04	0.0003286	0.001486	0.06106	0.9513	0.9962
+leaf_apex	obtuse	medicine	+ attention	37963	3036	1.079e+04	0.0004155	0.002201	0.08531	0.932	0.9962
+fruit_shape	globose	medicine	+ attention	37557	2910	1.049e+04	0.0005535	0.002504	0.09285	0.926	0.9962
+leaf_shape	lanceolate	medicine	+ attention	58760	3991	1.248e+04	0.0003886	0.002202	0.09375	0.9253	0.9962
+leaf_shape	oblong	medicine	+ attention	58760	3991	8333	0.0005216	0.002956	0.09763	0.9222	0.9962
+fruit_colour	yellow	medicine	+ attention	17504	1653	1869	0.001497	0.005651	0.1244	0.901	0.9962
+leaf_shape	round	medicine	+ attention	58760	3991	1579	0.001569	0.008892	0.1314	0.8955	0.9962
+fruit_type	drupe	medicine	+ attention	24135	2222	2145	0.003977	0.01702	0.1317	0.8952	0.9962
+habit	shrub	medicine	+ attention	53036	3702	1.795e+04	0.001037	0.005008	0.1545	0.8772	0.9962
+inflorescence	cyme	medicine	+ attention	32607	2737	6730	0.002009	0.01006	0.1788	0.8581	0.9962
+substrate	terrestrial	medicine	+ attention	3725	298	1344	0.003809	0.0402	0.2399	0.8104	0.9962
+leaf_position	basal	medicine	+ attention	4561	408	3602	0.004866	0.03651	0.267	0.7895	0.9962
+leaf_texture	papery	medicine	+ attention	29775	2420	8981	0.001476	0.008541	0.2877	0.7736	0.9962
+corolla_shape	salverform	medicine	+ attention	11144	1002	920.7	0.005146	0.0317	0.2928	0.7697	0.9962
+corolla_shape	rotate	medicine	+ attention	11144	1002	925.7	0.006826	0.04205	0.314	0.7535	0.9962
+posture	erect	medicine	+ attention	32494	2407	1.919e+04	0.001641	0.008399	0.3186	0.75	0.9962
+corolla_shape	funnel	medicine	+ attention	11144	1002	2899	0.003518	0.02167	0.3603	0.7186	0.9962
+flower_colour	purple	medicine	+ attention	53959	3837	6889	0.001701	0.008866	0.3902	0.6964	0.9962
+leaf_shape	obovate	medicine	+ attention	58760	3991	4154	0.003254	0.01844	0.4241	0.6715	0.9962
+fruit_colour	orange	medicine	+ attention	17504	1653	1252	0.006779	0.02559	0.4299	0.6673	0.9962
+fruit_colour	red	medicine	+ attention	17504	1653	3045	0.003961	0.01495	0.4435	0.6574	0.9962
+fruit_type	berry	medicine	+ attention	24135	2222	3045	0.01766	0.0756	0.4858	0.6271	0.9962
+leaf_base	clasping	medicine	+ attention	34751	2949	1272	0.007858	0.03794	0.502	0.6157	0.9962
+leaf_base	rounded	medicine	+ attention	34751	2949	7936	0.002675	0.01292	0.5057	0.6131	0.9962
+flower_position	axillary	medicine	+ attention	20227	1937	1.027e+04	0.005544	0.02561	0.5838	0.5594	0.9962
+flower_colour	red	medicine	+ attention	53959	3837	4546	0.003537	0.01844	0.6322	0.5273	0.9807
+inflorescence	capitulum	medicine	+ attention	32607	2737	1320	0.009011	0.04513	0.6411	0.5214	0.9807
+leaf_attachment	petiolate	medicine	+ attention	10343	1204	5738	0.006674	0.03025	0.7008	0.4834	0.945
+branching	unbranched	medicine	+ attention	12112	1162	4152	0.005992	0.03067	0.7186	0.4724	0.9448
+spines	present	medicine	+ attention	5080	407	4433	0.01185	0.04727	0.7451	0.4562	0.9312
+fruit_type	legume	medicine	+ attention	24135	2222	2784	0.0301	0.1288	0.7612	0.4466	0.9307
+fruit_colour	purple	medicine	+ attention	17504	1653	1070	0.01071	0.04045	0.8083	0.4189	0.9204
+leaf_margin	lobed	medicine	+ attention	26156	2212	1552	0.01303	0.06367	0.8534	0.3934	0.9204
+leaf_arrangement	alternate	medicine	+ attention	10877	1182	6075	0.0128	0.05635	0.8575	0.3912	0.9204
+stem_hair	glabrous	medicine	+ attention	24593	2082	9640	0.004356	0.02185	0.8868	0.3752	0.9204
+leaf_margin	toothed	medicine	+ attention	26156	2212	1.438e+04	0.005204	0.02543	0.9199	0.3576	0.9204
+inflorescence	panicle	medicine	+ attention	32607	2737	6846	0.00725	0.03631	0.9886	0.3229	0.9132
+fruit_type	capsule	medicine	+ attention	24135	2222	9119	0.05341	0.2286	1.097	0.2728	0.8574
+flower_colour	orange	medicine	+ attention	53959	3837	1264	0.01187	0.06189	1.121	0.2623	0.838
+flower_colour	yellow	medicine	+ attention	53959	3837	1.46e+04	0.005331	0.02779	1.215	0.2244	0.838
+flower_colour	pink	medicine	+ attention	53959	3837	5491	0.007648	0.03987	1.228	0.2196	0.8362
+leaf_texture	coriaceous	medicine	+ attention	29775	2420	1.416e+04	0.006354	0.03676	1.3	0.1934	0.7661
+leaf_persistence	evergreen	medicine	+ attention	4521	498	2710	0.01539	0.05454	1.333	0.1827	0.7595
+leaf_base	decurrent	medicine	+ attention	34751	2949	1636	0.01584	0.07645	1.338	0.1808	0.7595
+stem_shape	quadrangular	medicine	+ attention	9170	1029	1467	0.01712	0.08565	1.363	0.173	0.7595
+leaf_shape	cordate	medicine	+ attention	58760	3991	4121	0.01043	0.0591	1.431	0.1525	0.7595
+leaf_hair	hairy	medicine	+ attention	46747	3455	2.618e+04	0.00813	0.04146	2.139	0.03241	0.2917
+leaf_base	cordate	medicine	+ attention	34751	2949	4320	0.017	0.08205	2.169	0.0301	0.2917
+leaf_apex	acute	medicine	+ attention	37963	3036	1.334e+04	0.007979	0.04227	2.186	0.02881	0.2917
+fruit_type	nut	medicine	+ attention	24135	2222	1660	0.05665	0.2425	3.26	0.001113	0.02205
+leaf_complexity	simple	medicine	+ attention	19701	1329	2963	0.03387	0.163	3.31	0.0009316	0.02193
+life_span	perennial	medicine	+ attention	24045	1771	1.875e+04	0.03241	0.1565	3.426	0.0006125	0.02021
+habit	tree	medicine	+ attention	53036	3702	1.262e+04	0.03748	0.181	3.527	0.0004198	0.01662
+fruit_type	achene	any use	+ height	16930	1751	5555	-0.1401	-0.4423	-7.238	4.547e-13	9.003e-11
+flower_colour	white	any use	+ height	35610	2957	1.552e+04	-0.02249	-0.08366	-4.164	3.122e-05	0.001236
+leaf_apex	acuminate	any use	+ height	25005	2338	1.411e+04	-0.02026	-0.07327	-3.141	0.001682	0.03331
+leaf_hair	glabrous	any use	+ height	31358	2723	2.267e+04	-0.01803	-0.0624	-3.021	0.002518	0.04154
+life_span	annual	any use	+ height	18749	1491	6013	-0.03064	-0.1125	-2.444	0.01453	0.1514
+posture	erect	any use	+ height	21332	1834	1.919e+04	-0.02185	-0.08052	-2.357	0.01844	0.1659
+leaf_shape	elliptic	any use	+ height	37966	3057	1.272e+04	-0.01282	-0.04987	-2.031	0.04226	0.3347
+flower_colour	brown	any use	+ height	35610	2957	957.3	-0.0312	-0.1161	-1.873	0.06102	0.3788
+leaf_apex	mucronate	any use	+ height	25005	2338	1326	-0.02783	-0.1007	-1.853	0.06392	0.3788
+inflorescence	raceme	any use	+ height	21428	2149	1.128e+04	-0.02439	-0.08321	-1.81	0.07024	0.3788
+leaf_base	decurrent	any use	+ height	23072	2295	1636	-0.02333	-0.07695	-1.76	0.07846	0.3983
+corolla_shape	tubular	any use	+ height	6942	725	3273	-0.02622	-0.1057	-1.703	0.08864	0.4179
+leaf_attachment	sessile	any use	+ height	7028	936	5770	-0.02026	-0.06767	-1.618	0.1056	0.4548
+leaf_margin	entire	any use	+ height	16747	1699	1.19e+04	-0.01787	-0.05922	-1.606	0.1083	0.4564
+leaf_shape	linear	any use	+ height	37966	3057	6787	-0.01165	-0.04531	-1.435	0.1514	0.5523
+habit	climber	any use	+ height	38351	3022	5330	-0.03364	-0.1178	-1.398	0.1623	0.5523
+fruit_colour	brown	any use	+ height	12823	1330	6463	-0.01695	-0.04753	-1.363	0.173	0.5535
+fruit_shape	elongate	any use	+ height	26557	2300	1.599e+04	-0.01051	-0.03425	-1.354	0.1756	0.5535
+fruit_colour	black	any use	+ height	12823	1330	1757	-0.02057	-0.05769	-1.201	0.2297	0.6381
+leaf_persistence	evergreen	any use	+ height	3471	411	2710	-0.02319	-0.0561	-1.174	0.2405	0.6381
+leaf_complexity	simple	any use	+ height	11484	984	2963	-0.07527	-0.2293	-1.072	0.2839	0.6537
+leaf_texture	membranous	any use	+ height	18229	1763	6501	-0.008418	-0.03126	-0.9878	0.3233	0.6882
+inflorescence	panicle	any use	+ height	21428	2149	6846	-0.005946	-0.02029	-0.5844	0.559	0.8801
+stem_shape	terete	any use	+ height	6027	778	6143	-0.008433	-0.03058	-0.5428	0.5872	0.8801
+substrate	epiphytic	any use	+ height	1703	160	2600	-0.02033	-0.1656	-0.5416	0.5881	0.8801
+fruit_shape	flattened	any use	+ height	26557	2300	991.8	-0.01151	-0.03748	-0.5307	0.5956	0.8801
+branching	branched	any use	+ height	9206	979	8990	-0.004919	-0.01938	-0.4768	0.6335	0.9156
+leaf_shape	lanceolate	any use	+ height	37966	3057	1.248e+04	-0.003229	-0.01256	-0.4697	0.6386	0.9162
+leaf_texture	papery	any use	+ height	18229	1763	8981	-0.003536	-0.01313	-0.4575	0.6473	0.9221
+leaf_base	cuneate	any use	+ height	23072	2295	1.919e+04	-0.002785	-0.009187	-0.4301	0.6671	0.927
+flower_position	terminal	any use	+ height	13314	1479	1.146e+04	-0.004718	-0.0148	-0.4034	0.6866	0.927
+fruit_colour	green	any use	+ height	12823	1330	2090	-0.004753	-0.01333	-0.3405	0.7335	0.927
+corolla_shape	bell	any use	+ height	6942	725	2997	-0.003375	-0.0136	-0.2922	0.7701	0.927
+fruit_type	drupe	any use	+ height	16930	1751	2145	-0.01287	-0.04063	-0.2886	0.7729	0.927
+stem_hair	hairy	any use	+ height	17200	1603	1.642e+04	-0.002453	-0.008772	-0.2585	0.796	0.927
+inflorescence	umbel	any use	+ height	21428	2149	2536	-0.004986	-0.01701	-0.2343	0.8148	0.9325
+leaf_arrangement	opposite	any use	+ height	6807	904	5511	-0.003257	-0.009165	-0.2173	0.828	0.9395
+spines	absent	any use	+ height	3391	309	1017	-0.004669	-0.01296	-0.2059	0.8368	0.9395
+leaf_texture	fleshy	any use	+ height	18229	1763	1896	-0.003238	-0.01203	-0.1816	0.8559	0.9403
+stem_shape	angular	any use	+ height	6027	778	2542	-0.003348	-0.01214	-0.1618	0.8715	0.9403
+habit	shrub	any use	+ height	38351	3022	1.795e+04	-0.002518	-0.008817	-0.1528	0.8786	0.9403
+flower_colour	green	any use	+ height	35610	2957	4219	-0.0007111	-0.002646	-0.07346	0.9414	0.979
+leaf_position	cauline	any use	+ height	3112	296	1383	-0.001295	-0.006663	-0.05718	0.9544	0.979
+leaf_base	rounded	any use	+ height	23072	2295	7936	-0.0004448	-0.001467	-0.05108	0.9593	0.979
+leaf_shape	cordate	any use	+ height	37966	3057	4121	-0.0001388	-0.00054	-0.012	0.9904	0.9904
+leaf_position	basal	any use	+ height	3112	296	3602	0.001295	0.006663	0.05718	0.9544	0.979
+flower_colour	yellow	any use	+ height	35610	2957	1.46e+04	0.0004179	0.001555	0.06879	0.9452	0.979
+fruit_colour	white	any use	+ height	12823	1330	903.7	0.003389	0.009502	0.1559	0.8761	0.9403
+habit	herb	any use	+ height	38351	3022	1.965e+04	0.003706	0.01298	0.1596	0.8732	0.9403
+fruit_type	legume	any use	+ height	16930	1751	2784	0.01198	0.03781	0.1954	0.845	0.9395
+spines	present	any use	+ height	3391	309	4433	0.004669	0.01296	0.2059	0.8368	0.9395
+stem_hair	glabrous	any use	+ height	17200	1603	9640	0.002453	0.008772	0.2585	0.796	0.927
+leaf_base	clasping	any use	+ height	23072	2295	1272	0.004824	0.01591	0.2823	0.7777	0.927
+leaf_margin	lobed	any use	+ height	16747	1699	1552	0.007513	0.0249	0.3009	0.7635	0.927
+leaf_base	truncate	any use	+ height	23072	2295	2318	0.00506	0.01669	0.334	0.7384	0.927
+posture	climbing	any use	+ height	21332	1834	6554	0.006781	0.02499	0.3401	0.7338	0.927
+leaf_shape	oblong	any use	+ height	37966	3057	8333	0.003344	0.01301	0.3973	0.6911	0.927
+flower_position	axillary	any use	+ height	13314	1479	1.027e+04	0.004718	0.0148	0.4034	0.6866	0.927
+fruit_shape	globose	any use	+ height	26557	2300	1.049e+04	0.006768	0.02205	0.4185	0.6756	0.927
+leaf_arrangement	alternate	any use	+ height	6807	904	6075	0.00662	0.01863	0.4253	0.6706	0.927
+branching	unbranched	any use	+ height	9206	979	4152	0.004919	0.01938	0.4768	0.6335	0.9156
+inflorescence	spike	any use	+ height	21428	2149	3824	0.008079	0.02756	0.5322	0.5946	0.8801
+leaf_apex	acute	any use	+ height	25005	2338	1.334e+04	0.003277	0.01185	0.5384	0.5903	0.8801
+substrate	terrestrial	any use	+ height	1703	160	1344	0.02033	0.1656	0.5416	0.5881	0.8801
+fruit_colour	yellow	any use	+ height	12823	1330	1869	0.01089	0.03052	0.6534	0.5135	0.8544
+fruit_colour	orange	any use	+ height	12823	1330	1252	0.01624	0.04554	0.6805	0.4962	0.8397
+flower_colour	purple	any use	+ height	35610	2957	6889	0.005118	0.01904	0.7842	0.4329	0.7701
+fruit_shape	ovoid	any use	+ height	26557	2300	1.209e+04	0.007234	0.02357	0.8078	0.4192	0.7685
+flower_colour	blue	any use	+ height	35610	2957	2626	0.01029	0.03827	0.8747	0.3817	0.7184
+corolla_shape	salverform	any use	+ height	6942	725	920.7	0.02904	0.117	0.9061	0.3649	0.7111
+inflorescence	cyme	any use	+ height	21428	2149	6730	0.01485	0.05066	0.9389	0.3478	0.7111
+fruit_type	berry	any use	+ height	16930	1751	3045	0.03865	0.122	1.035	0.3007	0.6615
+corolla_shape	funnel	any use	+ height	6942	725	2899	0.01189	0.0479	1.041	0.2977	0.6615
+leaf_complexity	compound	any use	+ height	11484	984	1.772e+04	0.07527	0.2293	1.072	0.2839	0.6537
+habit	tree	any use	+ height	38351	3022	1.262e+04	0.01364	0.04777	1.087	0.2772	0.6537
+stem_shape	quadrangular	any use	+ height	6027	778	1467	0.02453	0.08894	1.138	0.2551	0.6475
+fruit_colour	purple	any use	+ height	12823	1330	1070	0.02178	0.06109	1.159	0.2465	0.6422
+leaf_texture	coriaceous	any use	+ height	18229	1763	1.416e+04	0.009028	0.03353	1.171	0.2417	0.6381
+leaf_persistence	deciduous	any use	+ height	3471	411	2470	0.02319	0.0561	1.174	0.2405	0.6381
+fruit_colour	red	any use	+ height	12823	1330	3045	0.01523	0.0427	1.2	0.2303	0.6381
+inflorescence	capitulum	any use	+ height	21428	2149	1320	0.02105	0.0718	1.244	0.2134	0.6214
+leaf_shape	obovate	any use	+ height	37966	3057	4154	0.01194	0.04645	1.315	0.1887	0.566
+leaf_base	cordate	any use	+ height	23072	2295	4320	0.01592	0.05251	1.39	0.1645	0.5523
+leaf_shape	ovate	any use	+ height	37966	3057	1.097e+04	0.01121	0.04361	1.479	0.1392	0.5302
+posture	prostrate	any use	+ height	21332	1834	3709	0.02438	0.08986	1.496	0.1345	0.5223
+inflorescence	corymb	any use	+ height	21428	2149	2048	0.02239	0.07638	1.514	0.13	0.5147
+leaf_shape	round	any use	+ height	37966	3057	1579	0.02649	0.1031	1.553	0.1204	0.4864
+leaf_attachment	petiolate	any use	+ height	7028	936	5738	0.02026	0.06767	1.618	0.1056	0.4548
+leaf_margin	toothed	any use	+ height	16747	1699	1.438e+04	0.01519	0.05035	1.742	0.08154	0.3988
+fruit_type	capsule	any use	+ height	16930	1751	9119	0.08017	0.253	1.807	0.07078	0.3788
+flower_colour	orange	any use	+ height	35610	2957	1264	0.03264	0.1214	1.843	0.06533	0.3788
+flower_colour	pink	any use	+ height	35610	2957	5491	0.01672	0.06221	1.965	0.04942	0.3495
+posture	ascending	any use	+ height	21332	1834	4753	0.01857	0.06843	2	0.04548	0.3394
+corolla_shape	rotate	any use	+ height	6942	725	925.7	0.05613	0.2262	2.037	0.04167	0.3347
+flower_colour	red	any use	+ height	35610	2957	4546	0.01889	0.07029	2.36	0.01825	0.1659
+leaf_apex	obtuse	any use	+ height	25005	2338	1.079e+04	0.01838	0.06649	2.789	0.00528	0.07468
+life_span	perennial	any use	+ height	18749	1491	1.875e+04	0.03351	0.123	2.818	0.004839	0.0737
+leaf_hair	hairy	any use	+ height	31358	2723	2.618e+04	0.01803	0.0624	3.021	0.002518	0.04154
+fruit_type	nut	any use	+ height	16930	1751	1660	0.1113	0.3512	6.715	1.876e-11	1.857e-09
+life_span	annual	medicine	+ height	18749	1491	6013	-0.04578	-0.2077	-4.547	5.434e-06	0.0003587
+flower_colour	white	medicine	+ height	35610	2957	1.552e+04	-0.01979	-0.09044	-4.317	1.579e-05	0.0007815
+fruit_type	achene	medicine	+ height	16930	1751	5555	-0.09605	-0.3707	-3.95	7.83e-05	0.002215
+leaf_apex	acuminate	medicine	+ height	25005	2338	1.411e+04	-0.0198	-0.09101	-3.158	0.001591	0.03331
+leaf_complexity	compound	medicine	+ height	11484	984	1.772e+04	-0.04284	-0.166	-2.733	0.00627	0.07759
+leaf_hair	glabrous	medicine	+ height	31358	2723	2.267e+04	-0.01392	-0.06272	-2.586	0.009715	0.1069
+fruit_colour	brown	medicine	+ height	12823	1330	6463	-0.02235	-0.07951	-2.132	0.03303	0.2843
+habit	climber	medicine	+ height	38351	3022	5330	-0.04939	-0.2229	-1.91	0.05607	0.3788
+posture	erect	medicine	+ height	21332	1834	1.919e+04	-0.01463	-0.06682	-1.889	0.05887	0.3788
+habit	herb	medicine	+ height	38351	3022	1.965e+04	-0.02151	-0.09707	-1.847	0.06473	0.3788
+leaf_margin	entire	medicine	+ height	16747	1699	1.19e+04	-0.01867	-0.07666	-1.83	0.06727	0.3788
+leaf_base	cuneate	medicine	+ height	23072	2295	1.919e+04	-0.01095	-0.0457	-1.577	0.1147	0.4731
+leaf_shape	elliptic	medicine	+ height	37966	3057	1.272e+04	-0.008166	-0.04	-1.417	0.1564	0.5523
+leaf_texture	membranous	medicine	+ height	18229	1763	6501	-0.01184	-0.05832	-1.407	0.1594	0.5523
+leaf_shape	linear	medicine	+ height	37966	3057	6787	-0.007655	-0.03749	-1.182	0.2372	0.6381
+fruit_colour	black	medicine	+ height	12823	1330	1757	-0.0152	-0.05407	-1.12	0.2625	0.6498
+fruit_shape	elongate	medicine	+ height	26557	2300	1.599e+04	-0.007645	-0.0319	-1.1	0.2711	0.6537
+leaf_apex	mucronate	medicine	+ height	25005	2338	1326	-0.01502	-0.06904	-1.046	0.2954	0.6615
+leaf_attachment	sessile	medicine	+ height	7028	936	5770	-0.01272	-0.04717	-1.016	0.3097	0.6664
+flower_colour	brown	medicine	+ height	35610	2957	957.3	-0.01506	-0.06885	-0.9309	0.3519	0.7111
+leaf_persistence	deciduous	medicine	+ height	3471	411	2470	-0.0149	-0.04594	-0.929	0.3529	0.7111
+flower_position	terminal	medicine	+ height	13314	1479	1.146e+04	-0.0103	-0.04077	-0.9034	0.3663	0.7111
+substrate	epiphytic	medicine	+ height	1703	160	2600	-0.02988	-0.3141	-0.7839	0.4331	0.7701
+posture	climbing	medicine	+ height	21332	1834	6554	-0.01419	-0.06481	-0.7796	0.4356	0.7701
+spines	absent	medicine	+ height	3391	309	1017	-0.01705	-0.05827	-0.7596	0.4475	0.7772
+leaf_position	cauline	medicine	+ height	3112	296	1383	-0.01519	-0.09705	-0.6908	0.4897	0.8359
+leaf_shape	lanceolate	medicine	+ height	37966	3057	1.248e+04	-0.00365	-0.01788	-0.6467	0.5178	0.8544
+branching	branched	medicine	+ height	9206	979	8990	-0.004557	-0.02094	-0.5337	0.5936	0.8801
+corolla_shape	tubular	medicine	+ height	6942	725	3273	-0.009303	-0.04812	-0.5185	0.6041	0.8861
+inflorescence	panicle	medicine	+ height	21428	2149	6846	-0.004207	-0.01787	-0.4161	0.6773	0.927
+inflorescence	umbel	medicine	+ height	21428	2149	2536	-0.008492	-0.03607	-0.3685	0.7125	0.927
+inflorescence	raceme	medicine	+ height	21428	2149	1.128e+04	-0.003912	-0.01662	-0.3579	0.7204	0.927
+stem_hair	glabrous	medicine	+ height	17200	1603	9640	-0.0027	-0.01222	-0.3537	0.7236	0.927
+stem_shape	terete	medicine	+ height	6027	778	6143	-0.005075	-0.02207	-0.349	0.7271	0.927
+fruit_colour	green	medicine	+ height	12823	1330	2090	-0.007254	-0.0258	-0.3385	0.735	0.927
+leaf_texture	fleshy	medicine	+ height	18229	1763	1896	-0.004701	-0.02316	-0.2993	0.7647	0.927
+leaf_base	decurrent	medicine	+ height	23072	2295	1636	-0.003366	-0.01405	-0.2526	0.8006	0.927
+fruit_shape	flattened	medicine	+ height	26557	2300	991.8	-0.004411	-0.0184	-0.1902	0.8491	0.9395
+flower_colour	green	medicine	+ height	35610	2957	4219	-0.001533	-0.007006	-0.163	0.8706	0.9403
+leaf_arrangement	opposite	medicine	+ height	6807	904	5511	-0.001224	-0.004067	-0.0866	0.931	0.979
+inflorescence	cyme	medicine	+ height	21428	2149	6730	-0.001203	-0.005109	-0.07139	0.9431	0.979
+inflorescence	spike	medicine	+ height	21428	2149	3824	-0.0009911	-0.00421	-0.06442	0.9486	0.979
+leaf_texture	papery	medicine	+ height	18229	1763	8981	0.0001714	0.0008447	0.02424	0.9807	0.9856
+stem_shape	angular	medicine	+ height	6027	778	2542	0.0006001	0.00261	0.03056	0.9756	0.9856
+leaf_shape	cordate	medicine	+ height	37966	3057	4121	0.0004301	0.002106	0.04124	0.9671	0.982
+corolla_shape	salverform	medicine	+ height	6942	725	920.7	0.003692	0.0191	0.1232	0.9019	0.9601
+corolla_shape	rotate	medicine	+ height	6942	725	925.7	0.003424	0.01771	0.19	0.8493	0.9395
+corolla_shape	bell	medicine	+ height	6942	725	2997	0.002414	0.01249	0.2352	0.8141	0.9325
+fruit_colour	white	medicine	+ height	12823	1330	903.7	0.004816	0.01713	0.2621	0.7932	0.927
+fruit_type	drupe	medicine	+ height	16930	1751	2145	0.01221	0.04711	0.2755	0.7829	0.927
+fruit_colour	yellow	medicine	+ height	12823	1330	1869	0.004478	0.01593	0.2757	0.7828	0.927
+fruit_type	legume	medicine	+ height	16930	1751	2784	0.02246	0.08669	0.3017	0.7628	0.927
+flower_colour	yellow	medicine	+ height	35610	2957	1.46e+04	0.001732	0.007919	0.3253	0.745	0.927
+corolla_shape	funnel	medicine	+ height	6942	725	2899	0.003737	0.01933	0.3275	0.7433	0.927
+fruit_type	berry	medicine	+ height	16930	1751	3045	0.01334	0.05149	0.3378	0.7355	0.927
+stem_hair	hairy	medicine	+ height	17200	1603	1.642e+04	0.0027	0.01222	0.3537	0.7236	0.927
+leaf_shape	oblong	medicine	+ height	37966	3057	8333	0.002954	0.01447	0.3781	0.7054	0.927
+branching	unbranched	medicine	+ height	9206	979	4152	0.004557	0.02094	0.5337	0.5936	0.8801
+fruit_shape	ovoid	medicine	+ height	26557	2300	1.209e+04	0.003744	0.01562	0.5542	0.5795	0.8801
+leaf_base	rounded	medicine	+ height	23072	2295	7936	0.004341	0.01812	0.566	0.5714	0.8801
+stem_shape	quadrangular	medicine	+ height	6027	778	1467	0.01038	0.04515	0.6114	0.5409	0.8707
+leaf_base	clasping	medicine	+ height	23072	2295	1272	0.01336	0.05575	0.6181	0.5365	0.8707
+leaf_base	truncate	medicine	+ height	23072	2295	2318	0.007423	0.03098	0.6238	0.5328	0.8707
+leaf_arrangement	alternate	medicine	+ height	6807	904	6075	0.01034	0.03435	0.6476	0.5173	0.8544
+leaf_position	basal	medicine	+ height	3112	296	3602	0.01519	0.09705	0.6908	0.4897	0.8359
+spines	present	medicine	+ height	3391	309	4433	0.01705	0.05827	0.7596	0.4475	0.7772
+substrate	terrestrial	medicine	+ height	1703	160	1344	0.02988	0.3141	0.7839	0.4331	0.7701
+flower_colour	blue	medicine	+ height	35610	2957	2626	0.008556	0.03911	0.822	0.4111	0.7607
+inflorescence	corymb	medicine	+ height	21428	2149	2048	0.01166	0.04951	0.8695	0.3846	0.7184
+fruit_colour	orange	medicine	+ height	12823	1330	1252	0.01769	0.06292	0.8763	0.3809	0.7184
+fruit_shape	globose	medicine	+ height	26557	2300	1.049e+04	0.006638	0.0277	0.8956	0.3704	0.7121
+flower_position	axillary	medicine	+ height	13314	1479	1.027e+04	0.0103	0.04077	0.9034	0.3663	0.7111
+leaf_shape	ovate	medicine	+ height	37966	3057	1.097e+04	0.007056	0.03456	0.9053	0.3653	0.7111
+leaf_shape	obovate	medicine	+ height	37966	3057	4154	0.008485	0.04156	0.9254	0.3548	0.7111
+leaf_persistence	evergreen	medicine	+ height	3471	411	2710	0.0149	0.04594	0.929	0.3529	0.7111
+leaf_attachment	petiolate	medicine	+ height	7028	936	5738	0.01272	0.04717	1.016	0.3097	0.6664
+fruit_colour	red	medicine	+ height	12823	1330	3045	0.01478	0.05257	1.06	0.2891	0.658
+flower_colour	purple	medicine	+ height	35610	2957	6889	0.006246	0.02855	1.075	0.2825	0.6537
+habit	tree	medicine	+ height	38351	3022	1.262e+04	0.01322	0.05965	1.103	0.2702	0.6537
+leaf_margin	lobed	medicine	+ height	16747	1699	1552	0.02572	0.1056	1.12	0.2625	0.6498
+inflorescence	capitulum	medicine	+ height	21428	2149	1320	0.02089	0.08875	1.144	0.2528	0.6475
+posture	ascending	medicine	+ height	21332	1834	4753	0.009319	0.04255	1.234	0.2172	0.6234
+leaf_base	cordate	medicine	+ height	23072	2295	4320	0.01483	0.0619	1.292	0.1964	0.5804
+flower_colour	orange	medicine	+ height	35610	2957	1264	0.0253	0.1156	1.329	0.1839	0.5603
+leaf_apex	obtuse	medicine	+ height	25005	2338	1.079e+04	0.009899	0.04551	1.342	0.1797	0.5561
+leaf_margin	toothed	medicine	+ height	16747	1699	1.438e+04	0.0109	0.04473	1.353	0.1761	0.5535
+leaf_shape	round	medicine	+ height	37966	3057	1579	0.02117	0.1037	1.362	0.1732	0.5535
+flower_colour	pink	medicine	+ height	35610	2957	5491	0.01122	0.0513	1.39	0.1646	0.5523
+leaf_texture	coriaceous	medicine	+ height	18229	1763	1.416e+04	0.008455	0.04165	1.427	0.1535	0.5523
+habit	shrub	medicine	+ height	38351	3022	1.795e+04	0.01486	0.06707	1.629	0.1033	0.4548
+flower_colour	red	medicine	+ height	35610	2957	4546	0.01415	0.06467	1.641	0.1009	0.4548
+fruit_type	capsule	medicine	+ height	16930	1751	9119	0.08094	0.3124	1.736	0.08258	0.3988
+fruit_colour	purple	medicine	+ height	12823	1330	1070	0.03193	0.1136	1.767	0.07717	0.3983
+leaf_apex	acute	medicine	+ height	25005	2338	1.334e+04	0.01025	0.0471	1.993	0.04628	0.3394
+posture	prostrate	medicine	+ height	21332	1834	3709	0.03103	0.1417	2.37	0.0178	0.1659
+leaf_hair	hairy	medicine	+ height	31358	2723	2.618e+04	0.01392	0.06272	2.586	0.009715	0.1069
+leaf_complexity	simple	medicine	+ height	11484	984	2963	0.04284	0.166	2.733	0.00627	0.07759
+fruit_type	nut	medicine	+ height	16930	1751	1660	0.07654	0.2954	3.636	0.0002766	0.006845
+life_span	perennial	medicine	+ height	18749	1491	1.875e+04	0.04183	0.1898	4.069	4.718e-05	0.001557
+fruit_type	achene	any use	base	24135	2222	5555	-0.1272	-0.4454	-8.298	1.063e-16	2.105e-14
+flower_colour	white	any use	base	53959	3837	1.552e+04	-0.01991	-0.0834	-3.831	0.0001276	0.003159
+leaf_apex	acuminate	any use	base	37964	3036	1.411e+04	-0.01651	-0.06861	-3.151	0.001626	0.02477
+leaf_hair	glabrous	any use	base	46749	3455	2.267e+04	-0.0146	-0.05719	-2.954	0.003136	0.03881
+leaf_shape	elliptic	any use	base	58762	3991	1.272e+04	-0.01327	-0.05958	-2.934	0.003344	0.03895
+leaf_margin	entire	any use	base	26156	2212	1.19e+04	-0.01776	-0.06953	-2.461	0.01384	0.09891
+leaf_texture	membranous	any use	base	29775	2420	6501	-0.0147	-0.06398	-2.414	0.01577	0.1069
+life_span	annual	any use	base	24046	1771	6013	-0.02832	-0.1104	-2.266	0.02347	0.1328
+leaf_shape	linear	any use	base	58762	3991	6787	-0.01413	-0.06343	-2.224	0.02618	0.1401
+inflorescence	raceme	any use	base	32609	2737	1.128e+04	-0.01953	-0.07776	-1.88	0.06013	0.2706
+leaf_attachment	sessile	any use	base	10343	1204	5770	-0.01641	-0.06643	-1.622	0.1047	0.4146
+corolla_shape	tubular	any use	base	11144	1002	3273	-0.01875	-0.09038	-1.568	0.1168	0.4523
+flower_colour	brown	any use	base	53959	3837	957.3	-0.02656	-0.1112	-1.488	0.1367	0.4921
+leaf_base	cuneate	any use	base	34753	2949	1.919e+04	-0.007473	-0.02834	-1.399	0.1618	0.5524
+fruit_colour	green	any use	base	17504	1653	2090	-0.01516	-0.04511	-1.354	0.1757	0.582
+habit	climber	any use	base	53037	3702	5330	-0.01843	-0.06902	-1.322	0.186	0.595
+habit	herb	any use	base	53037	3702	1.965e+04	-0.02105	-0.07882	-1.206	0.2278	0.6732
+leaf_persistence	evergreen	any use	base	4521	498	2710	-0.01901	-0.05201	-1.145	0.2522	0.6766
+corolla_shape	bell	any use	base	11144	1002	2997	-0.01418	-0.06835	-1.126	0.2601	0.6766
+stem_hair	hairy	any use	base	24595	2083	1.642e+04	-0.007976	-0.03155	-1.119	0.2631	0.6766
+leaf_arrangement	opposite	any use	base	10878	1182	5511	-0.01823	-0.06703	-1.102	0.2703	0.682
+fruit_shape	elongate	any use	base	37559	2910	1.599e+04	-0.007003	-0.02465	-1.098	0.2721	0.682
+leaf_complexity	simple	any use	base	19702	1329	2963	-0.04998	-0.1859	-1.021	0.3071	0.7416
+fruit_colour	black	any use	base	17504	1653	1757	-0.01267	-0.0377	-0.9373	0.3486	0.7426
+posture	prostrate	any use	base	32495	2407	3709	-0.009831	-0.04059	-0.9297	0.3525	0.7426
+stem_shape	terete	any use	base	9170	1029	6143	-0.009426	-0.03881	-0.7533	0.4513	0.8273
+leaf_shape	oblong	any use	base	58762	3991	8333	-0.004429	-0.01988	-0.7106	0.4773	0.8364
+branching	branched	any use	base	12112	1162	8990	-0.005737	-0.02497	-0.6437	0.5198	0.8544
+leaf_base	rounded	any use	base	34753	2949	7936	-0.004218	-0.016	-0.6169	0.5373	0.8615
+fruit_colour	brown	any use	base	17504	1653	6463	-0.006604	-0.01966	-0.5439	0.5865	0.8615
+flower_position	axillary	any use	base	20227	1937	1.027e+04	-0.00548	-0.02001	-0.5363	0.5917	0.8615
+leaf_base	decurrent	any use	base	34753	2949	1636	-0.005725	-0.02171	-0.5182	0.6043	0.864
+inflorescence	umbel	any use	base	32609	2737	2536	-0.005548	-0.02209	-0.4297	0.6674	0.876
+leaf_texture	fleshy	any use	base	29775	2420	1896	-0.005163	-0.02248	-0.4038	0.6864	0.8783
+flower_colour	green	any use	base	53959	3837	4219	-0.002497	-0.01046	-0.3251	0.7451	0.9122
+posture	erect	any use	base	32495	2407	1.919e+04	-0.001997	-0.008246	-0.29	0.7718	0.9199
+substrate	epiphytic	any use	base	3725	298	2600	-0.004609	-0.03867	-0.2808	0.7788	0.9199
+fruit_type	drupe	any use	base	24135	2222	2145	-0.008956	-0.03136	-0.275	0.7834	0.9199
+habit	shrub	any use	base	53037	3702	1.795e+04	-0.003221	-0.01206	-0.2593	0.7954	0.9211
+fruit_colour	white	any use	base	17504	1653	903.7	-0.004965	-0.01478	-0.2406	0.8098	0.9247
+leaf_apex	mucronate	any use	base	37964	3036	1326	-0.003341	-0.01388	-0.2371	0.8126	0.9247
+leaf_position	cauline	any use	base	4561	408	1383	-0.004229	-0.02548	-0.2033	0.8389	0.9375
+inflorescence	capitulum	any use	base	32609	2737	1320	-0.002015	-0.008024	-0.1274	0.8987	0.9618
+spines	present	any use	base	5081	407	4433	-0.00144	-0.004615	-0.08622	0.9313	0.9741
+leaf_base	clasping	any use	base	34753	2949	1272	-0.000185	-0.0007017	-0.01384	0.989	0.9971
+flower_colour	yellow	any use	base	53959	3837	1.46e+04	1.932e-05	8.094e-05	0.003638	0.9971	0.9971
+spines	absent	any use	base	5081	407	1017	0.00144	0.004615	0.08622	0.9313	0.9741
+leaf_shape	round	any use	base	58762	3991	1579	0.002559	0.01149	0.1662	0.868	0.9548
+leaf_position	basal	any use	base	4561	408	3602	0.004229	0.02548	0.2033	0.8389	0.9375
+fruit_type	legume	any use	base	24135	2222	2784	0.006492	0.02273	0.2178	0.8276	0.9364
+stem_shape	angular	any use	base	9170	1029	2542	0.004476	0.01843	0.2726	0.7851	0.9199
+leaf_margin	lobed	any use	base	26156	2212	1552	0.004377	0.01714	0.2743	0.7838	0.9199
+substrate	terrestrial	any use	base	3725	298	1344	0.004609	0.03867	0.2808	0.7788	0.9199
+fruit_shape	globose	any use	base	37559	2910	1.049e+04	0.003613	0.01272	0.2939	0.7689	0.9199
+inflorescence	spike	any use	base	32609	2737	3824	0.005142	0.02047	0.4021	0.6876	0.8783
+fruit_colour	red	any use	base	17504	1653	3045	0.004181	0.01244	0.4125	0.68	0.8783
+leaf_base	truncate	any use	base	34753	2949	2318	0.005098	0.01933	0.4227	0.6725	0.876
+leaf_texture	papery	any use	base	29775	2420	8981	0.002625	0.01143	0.4255	0.6705	0.876
+leaf_shape	lanceolate	any use	base	58762	3991	1.248e+04	0.002385	0.01071	0.4563	0.6481	0.876
+fruit_shape	ovoid	any use	base	37559	2910	1.209e+04	0.00317	0.01116	0.4673	0.6403	0.876
+flower_colour	blue	any use	base	53959	3837	2626	0.005044	0.02113	0.5146	0.6069	0.864
+flower_position	terminal	any use	base	20227	1937	1.146e+04	0.00548	0.02001	0.5363	0.5917	0.8615
+branching	unbranched	any use	base	12112	1162	4152	0.005737	0.02497	0.6437	0.5198	0.8544
+inflorescence	panicle	any use	base	32609	2737	6846	0.005092	0.02027	0.6437	0.5198	0.8544
+flower_colour	purple	any use	base	53959	3837	6889	0.004038	0.01692	0.6475	0.5173	0.8544
+inflorescence	cyme	any use	base	32609	2737	6730	0.007684	0.03059	0.6908	0.4897	0.8505
+fruit_colour	orange	any use	base	17504	1653	1252	0.01385	0.04123	0.7107	0.4773	0.8364
+posture	ascending	any use	base	32495	2407	4753	0.005102	0.02106	0.7113	0.4769	0.8364
+fruit_shape	flattened	any use	base	37559	2910	991.8	0.01424	0.05014	0.7233	0.4695	0.8364
+fruit_colour	purple	any use	base	17504	1653	1070	0.01202	0.03577	0.8223	0.4109	0.7976
+corolla_shape	salverform	any use	base	11144	1002	920.7	0.01928	0.09291	0.8767	0.3806	0.7731
+stem_shape	quadrangular	any use	base	9170	1029	1467	0.01373	0.05655	0.9181	0.3586	0.7473
+fruit_colour	yellow	any use	base	17504	1653	1869	0.01452	0.04321	0.954	0.3401	0.7426
+fruit_type	capsule	any use	base	24135	2222	9119	0.04503	0.1577	0.9729	0.3306	0.7426
+leaf_complexity	compound	any use	base	19702	1329	1.772e+04	0.04998	0.1859	1.021	0.3071	0.7416
+leaf_apex	acute	any use	base	37964	3036	1.334e+04	0.005347	0.02222	1.076	0.282	0.698
+stem_hair	glabrous	any use	base	24595	2083	9640	0.007976	0.03155	1.119	0.2631	0.6766
+leaf_persistence	deciduous	any use	base	4521	498	2470	0.01901	0.05201	1.145	0.2522	0.6766
+posture	climbing	any use	base	32495	2407	6554	0.0155	0.06399	1.153	0.249	0.6766
+leaf_arrangement	alternate	any use	base	10878	1182	6075	0.01974	0.07258	1.224	0.2208	0.6726
+leaf_shape	ovate	any use	base	58762	3991	1.097e+04	0.007607	0.03415	1.322	0.1863	0.595
+leaf_texture	coriaceous	any use	base	29775	2420	1.416e+04	0.008518	0.03708	1.352	0.1764	0.582
+leaf_apex	obtuse	any use	base	37964	3036	1.079e+04	0.008344	0.03468	1.479	0.1392	0.4921
+corolla_shape	funnel	any use	base	11144	1002	2899	0.01756	0.08466	1.546	0.1222	0.4565
+leaf_shape	obovate	any use	base	58762	3991	4154	0.01235	0.05542	1.56	0.1188	0.4523
+leaf_attachment	petiolate	any use	base	10343	1204	5738	0.01641	0.06643	1.622	0.1047	0.4146
+fruit_type	berry	any use	base	24135	2222	3045	0.05687	0.1991	1.754	0.07949	0.3349
+inflorescence	corymb	any use	base	32609	2737	2048	0.02129	0.08477	1.861	0.06281	0.2763
+corolla_shape	rotate	any use	base	11144	1002	925.7	0.04827	0.2327	2.267	0.02339	0.1328
+life_span	perennial	any use	base	24046	1771	1.875e+04	0.02573	0.1003	2.303	0.02128	0.1317
+leaf_shape	cordate	any use	base	58762	3991	4121	0.02123	0.09532	2.404	0.0162	0.1069
+flower_colour	orange	any use	base	53959	3837	1264	0.02677	0.1121	2.458	0.01399	0.09891
+leaf_margin	toothed	any use	base	26156	2212	1.438e+04	0.01612	0.06313	2.482	0.01307	0.09891
+flower_colour	pink	any use	base	53959	3837	5491	0.01953	0.08182	2.581	0.009839	0.08855
+flower_colour	red	any use	base	53959	3837	4546	0.01659	0.06951	2.589	0.009628	0.08855
+leaf_hair	hairy	any use	base	46749	3455	2.618e+04	0.0146	0.05719	2.954	0.003136	0.03881
+leaf_base	cordate	any use	base	34753	2949	4320	0.02502	0.09491	3.041	0.002358	0.03335
+habit	tree	any use	base	53037	3702	1.262e+04	0.05014	0.1878	4.37	1.241e-05	0.0004095
+fruit_type	nut	any use	base	24135	2222	1660	0.1007	0.3527	6.004	1.931e-09	1.912e-07
+fruit_type	achene	medicine	base	24135	2222	5555	-0.09637	-0.4125	-4.646	3.385e-06	0.0001676
+life_span	annual	medicine	base	24046	1771	6013	-0.03996	-0.193	-4.401	1.075e-05	0.0004095
+flower_colour	white	medicine	base	53959	3837	1.552e+04	-0.01698	-0.08854	-4.163	3.147e-05	0.0008901
+habit	herb	medicine	base	53037	3702	1.965e+04	-0.03333	-0.1609	-3.712	0.0002053	0.004516
+leaf_apex	acuminate	medicine	base	37964	3036	1.411e+04	-0.01644	-0.08707	-3.546	0.000391	0.007038
+leaf_shape	elliptic	medicine	base	58762	3991	1.272e+04	-0.01107	-0.06276	-2.53	0.01141	0.09826
+leaf_hair	glabrous	medicine	base	46749	3455	2.267e+04	-0.01053	-0.05371	-2.482	0.01307	0.09891
+leaf_texture	membranous	medicine	base	29775	2420	6501	-0.01401	-0.08103	-2.353	0.01861	0.1189
+leaf_base	cuneate	medicine	base	34753	2949	1.919e+04	-0.01223	-0.05904	-2.27	0.02321	0.1328
+leaf_margin	entire	medicine	base	26156	2212	1.19e+04	-0.015	-0.0733	-2.253	0.02423	0.1333
+leaf_complexity	compound	medicine	base	19702	1329	1.772e+04	-0.02486	-0.1196	-2.145	0.03195	0.1622
+leaf_shape	linear	medicine	base	58762	3991	6787	-0.01037	-0.05879	-2.081	0.03747	0.1855
+habit	climber	medicine	base	53037	3702	5330	-0.02508	-0.1211	-1.692	0.09061	0.3738
+fruit_colour	brown	medicine	base	17504	1653	6463	-0.0111	-0.0419	-1.18	0.238	0.6766
+leaf_attachment	sessile	medicine	base	10343	1204	5770	-0.0113	-0.05122	-1.172	0.2412	0.6766
+fruit_colour	green	medicine	base	17504	1653	2090	-0.01567	-0.05914	-0.9507	0.3418	0.7426
+leaf_persistence	deciduous	medicine	base	4521	498	2470	-0.01246	-0.04416	-0.932	0.3513	0.7426
+substrate	epiphytic	medicine	base	3725	298	2600	-0.01425	-0.1504	-0.8659	0.3865	0.7731
+leaf_arrangement	opposite	medicine	base	10878	1182	5511	-0.01089	-0.04794	-0.8289	0.4072	0.7976
+flower_colour	brown	medicine	base	53959	3837	957.3	-0.01176	-0.06131	-0.8281	0.4076	0.7976
+fruit_shape	elongate	medicine	base	37559	2910	1.599e+04	-0.00422	-0.01909	-0.7761	0.4377	0.8184
+inflorescence	raceme	medicine	base	32609	2737	1.128e+04	-0.007107	-0.03559	-0.7754	0.4381	0.8184
+inflorescence	spike	medicine	base	32609	2737	3824	-0.008529	-0.04272	-0.6836	0.4943	0.851
+branching	branched	medicine	base	12112	1162	8990	-0.005005	-0.02562	-0.6357	0.525	0.8544
+stem_hair	hairy	medicine	base	24595	2083	1.642e+04	-0.003065	-0.01538	-0.6016	0.5474	0.8615
+inflorescence	umbel	medicine	base	32609	2737	2536	-0.009203	-0.04609	-0.5882	0.5564	0.8615
+corolla_shape	bell	medicine	base	11144	1002	2997	-0.00615	-0.03789	-0.5661	0.5713	0.8615
+spines	absent	medicine	base	5081	407	1017	-0.01001	-0.03994	-0.5611	0.5747	0.8615
+leaf_texture	fleshy	medicine	base	29775	2420	1896	-0.005329	-0.03083	-0.5032	0.6148	0.864
+flower_colour	green	medicine	base	53959	3837	4219	-0.003541	-0.01846	-0.5026	0.6152	0.864
+inflorescence	cyme	medicine	base	32609	2737	6730	-0.005398	-0.02703	-0.4434	0.6575	0.876
+leaf_position	cauline	medicine	base	4561	408	1383	-0.007515	-0.05638	-0.3797	0.7042	0.8816
+stem_shape	angular	medicine	base	9170	1029	2542	-0.004487	-0.02245	-0.3235	0.7463	0.9122
+leaf_shape	oblong	medicine	base	58762	3991	8333	-0.001492	-0.008457	-0.2532	0.8002	0.9211
+stem_shape	terete	medicine	base	9170	1029	6143	-0.001919	-0.009602	-0.1802	0.857	0.9479
+leaf_base	rounded	medicine	base	34753	2949	7936	-0.0008992	-0.004341	-0.1584	0.8742	0.9557
+corolla_shape	tubular	medicine	base	11144	1002	3273	-0.001963	-0.01209	-0.1369	0.8911	0.9618
+fruit_colour	black	medicine	base	17504	1653	1757	-0.001393	-0.005257	-0.1282	0.898	0.9618
+fruit_colour	white	medicine	base	17504	1653	903.7	-0.001879	-0.007092	-0.108	0.914	0.973
+flower_position	axillary	medicine	base	20227	1937	1.027e+04	-0.0008185	-0.003782	-0.08193	0.9347	0.9741
+posture	ascending	medicine	base	32495	2407	4753	-0.0003585	-0.001834	-0.05955	0.9525	0.9823
+posture	prostrate	medicine	base	32495	2407	3709	-0.000234	-0.001197	-0.02858	0.9772	0.9971
+corolla_shape	salverform	medicine	base	11144	1002	920.7	0.0001831	0.001128	0.009134	0.9927	0.9971
+leaf_apex	mucronate	medicine	base	37964	3036	1326	0.0001686	0.0008931	0.01219	0.9903	0.9971
+posture	erect	medicine	base	32495	2407	1.919e+04	0.0001109	0.0005676	0.01911	0.9848	0.9971
+posture	climbing	medicine	base	32495	2407	6554	0.0007659	0.003919	0.06026	0.9519	0.9823
+flower_position	terminal	medicine	base	20227	1937	1.146e+04	0.0008185	0.003782	0.08193	0.9347	0.9741
+fruit_shape	ovoid	medicine	base	37559	2910	1.209e+04	0.0008614	0.003896	0.1529	0.8785	0.9557
+fruit_type	drupe	medicine	base	24135	2222	2145	0.006338	0.02713	0.1983	0.8428	0.9375
+fruit_shape	flattened	medicine	base	37559	2910	991.8	0.005022	0.02272	0.2576	0.7967	0.9211
+flower_colour	blue	medicine	base	53959	3837	2626	0.002755	0.01436	0.341	0.7331	0.9072
+fruit_colour	orange	medicine	base	17504	1653	1252	0.006607	0.02494	0.3746	0.708	0.8816
+leaf_position	basal	medicine	base	4561	408	3602	0.007515	0.05638	0.3797	0.7042	0.8816
+leaf_shape	round	medicine	base	58762	3991	1579	0.005052	0.02863	0.3926	0.6946	0.8816
+flower_colour	purple	medicine	base	53959	3837	6889	0.001864	0.00972	0.429	0.6679	0.876
+inflorescence	capitulum	medicine	base	32609	2737	1320	0.006052	0.03031	0.4365	0.6625	0.876
+leaf_shape	lanceolate	medicine	base	58762	3991	1.248e+04	0.002011	0.0114	0.4558	0.6485	0.876
+flower_colour	yellow	medicine	base	53959	3837	1.46e+04	0.00218	0.01137	0.4669	0.6406	0.876
+fruit_colour	yellow	medicine	base	17504	1653	1869	0.00658	0.02484	0.478	0.6327	0.876
+fruit_type	legume	medicine	base	24135	2222	2784	0.019	0.08131	0.5028	0.6151	0.864
+corolla_shape	rotate	medicine	base	11144	1002	925.7	0.01045	0.06435	0.5397	0.5894	0.8615
+leaf_base	truncate	medicine	base	34753	2949	2318	0.005214	0.02517	0.5463	0.5849	0.8615
+leaf_texture	papery	medicine	base	29775	2420	8981	0.00294	0.01701	0.5497	0.5825	0.8615
+leaf_base	clasping	medicine	base	34753	2949	1272	0.008985	0.04338	0.5583	0.5766	0.8615
+spines	present	medicine	base	5081	407	4433	0.01001	0.03994	0.5611	0.5747	0.8615
+stem_hair	glabrous	medicine	base	24595	2083	9640	0.003065	0.01538	0.6016	0.5474	0.8615
+fruit_shape	globose	medicine	base	37559	2910	1.049e+04	0.004139	0.01872	0.6334	0.5265	0.8544
+branching	unbranched	medicine	base	12112	1162	4152	0.005005	0.02562	0.6357	0.525	0.8544
+leaf_apex	obtuse	medicine	base	37964	3036	1.079e+04	0.003671	0.01944	0.7148	0.4747	0.8364
+fruit_colour	red	medicine	base	17504	1653	3045	0.007076	0.02671	0.7638	0.445	0.8234
+leaf_shape	ovate	medicine	base	58762	3991	1.097e+04	0.004596	0.02605	0.7819	0.4343	0.8184
+corolla_shape	funnel	medicine	base	11144	1002	2899	0.007462	0.04597	0.7922	0.4282	0.8184
+substrate	terrestrial	medicine	base	3725	298	1344	0.01425	0.1504	0.8659	0.3865	0.7731
+leaf_base	decurrent	medicine	base	34753	2949	1636	0.009943	0.048	0.8748	0.3817	0.7731
+fruit_type	capsule	medicine	base	24135	2222	9119	0.04618	0.1977	0.9306	0.352	0.7426
+stem_shape	quadrangular	medicine	base	9170	1029	1467	0.0117	0.05853	0.931	0.3519	0.7426
+leaf_persistence	evergreen	medicine	base	4521	498	2710	0.01246	0.04416	0.932	0.3513	0.7426
+leaf_margin	lobed	medicine	base	26156	2212	1552	0.0159	0.0777	0.9939	0.3203	0.7426
+leaf_arrangement	alternate	medicine	base	10878	1182	6075	0.01392	0.06129	1.004	0.3156	0.7426
+fruit_type	berry	medicine	base	24135	2222	3045	0.03825	0.1637	1.009	0.3128	0.7426
+fruit_colour	purple	medicine	base	17504	1653	1070	0.01549	0.05849	1.127	0.2597	0.6766
+leaf_attachment	petiolate	medicine	base	10343	1204	5738	0.0113	0.05122	1.172	0.2412	0.6766
+inflorescence	corymb	medicine	base	32609	2737	2048	0.01284	0.06433	1.213	0.2251	0.6732
+leaf_shape	obovate	medicine	base	58762	3991	4154	0.009461	0.05362	1.245	0.2132	0.6595
+inflorescence	panicle	medicine	base	32609	2737	6846	0.01017	0.05092	1.31	0.1901	0.5973
+habit	shrub	medicine	base	53037	3702	1.795e+04	0.01115	0.05384	1.401	0.1611	0.5524
+leaf_texture	coriaceous	medicine	base	29775	2420	1.416e+04	0.00781	0.04518	1.496	0.1346	0.4921
+leaf_margin	toothed	medicine	base	26156	2212	1.438e+04	0.01037	0.05068	1.794	0.07287	0.3137
+flower_colour	pink	medicine	base	53959	3837	5491	0.01344	0.07004	1.989	0.04667	0.2149
+leaf_shape	cordate	medicine	base	58762	3991	4121	0.01541	0.08731	2.003	0.04522	0.2132
+flower_colour	red	medicine	base	53959	3837	4546	0.01247	0.06502	2.03	0.04235	0.2045
+leaf_complexity	simple	medicine	base	19702	1329	2963	0.02486	0.1196	2.145	0.03195	0.1622
+leaf_hair	hairy	medicine	base	46749	3455	2.618e+04	0.01053	0.05371	2.482	0.01307	0.09891
+leaf_apex	acute	medicine	base	37964	3036	1.334e+04	0.01019	0.05395	2.628	0.008592	0.08506
+leaf_base	cordate	medicine	base	34753	2949	4320	0.02143	0.1035	2.65	0.008056	0.08395
+flower_colour	orange	medicine	base	53959	3837	1264	0.03058	0.1594	2.662	0.007776	0.08395
+habit	tree	medicine	base	53037	3702	1.262e+04	0.04033	0.1947	3.354	0.000796	0.01313
+life_span	perennial	medicine	base	24046	1771	1.875e+04	0.03336	0.1611	3.618	0.0002966	0.005873
+fruit_type	nut	medicine	base	24135	2222	1660	0.08095	0.3465	5.006	5.554e-07	3.666e-05

@@ -1,0 +1,148 @@
+model	fit	term	n	n_pos	iterations	max_abs_score	max_abs_effect	coef	se	OR	OR_lo	OR_hi
+present-natural richness	ml	z_pn10	55968	3452	199	1.7904e-08	18.405	-0.12137	0.061966	0.88571	0.78441	1.0001
+present-natural richness	ml	logmap	55968	3452	199	1.7904e-08	18.405	-1.1795	0.23226	0.30744	0.19501	0.4847
+present-natural richness	ml	mat	55968	3452	199	1.7904e-08	18.405	0.054638	0.010592	1.0562	1.0345	1.0783
+present-natural richness	ml	lognveg	55968	3452	199	1.7904e-08	18.405	1.4726	0.23919	4.3607	2.7287	6.9688
+present-natural richness	levels with both outcomes	z_pn10	55943	3452	9	5.1159e-12	5.2031	-0.12137	0.061966	0.88571	0.78441	1.0001
+present-natural richness	levels with both outcomes	logmap	55943	3452	9	5.1159e-12	5.2031	-1.1795	0.23226	0.30744	0.19501	0.4847
+present-natural richness	levels with both outcomes	mat	55943	3452	9	5.1159e-12	5.2031	0.054638	0.010592	1.0562	1.0345	1.0783
+present-natural richness	levels with both outcomes	lognveg	55943	3452	9	5.1159e-12	5.2031	1.4726	0.23919	4.3607	2.7287	6.9688
+present-natural richness	ridge	z_pn10	55968	3452	8	2.3022e-12	4.7195	-0.11514	0.060309	0.89124	0.79188	1.0031
+present-natural richness	ridge	logmap	55968	3452	8	2.3022e-12	4.7195	-1.1686	0.22565	0.31082	0.19972	0.48371
+present-natural richness	ridge	mat	55968	3452	8	2.3022e-12	4.7195	0.054639	0.010437	1.0562	1.0348	1.078
+present-natural richness	ridge	lognveg	55968	3452	8	2.3022e-12	4.7195	1.4414	0.24095	4.2267	2.6357	6.778
+current richness	ml	z_cur10	55968	3452	199	1.7875e-08	18.397	-0.082094	0.062039	0.92119	0.81572	1.0403
+current richness	ml	logmap	55968	3452	199	1.7875e-08	18.397	-1.1756	0.25287	0.30865	0.18802	0.50665
+current richness	ml	mat	55968	3452	199	1.7875e-08	18.397	0.056506	0.011597	1.0581	1.0344	1.0825
+current richness	ml	lognveg	55968	3452	199	1.7875e-08	18.397	1.4864	0.23754	4.4212	2.7755	7.0427
+current richness	levels with both outcomes	z_cur10	55943	3452	9	6.8159e-12	5.1548	-0.082094	0.062039	0.92119	0.81572	1.0403
+current richness	levels with both outcomes	logmap	55943	3452	9	6.8159e-12	5.1548	-1.1756	0.25287	0.30865	0.18802	0.50665
+current richness	levels with both outcomes	mat	55943	3452	9	6.8159e-12	5.1548	0.056506	0.011597	1.0581	1.0344	1.0825
+current richness	levels with both outcomes	lognveg	55943	3452	9	6.8159e-12	5.1548	1.4864	0.23754	4.4212	2.7755	7.0427
+current richness	ridge	z_cur10	55968	3452	8	1.5064e-11	4.6709	-0.079701	0.060487	0.92339	0.82016	1.0396
+current richness	ridge	logmap	55968	3452	8	1.5064e-11	4.6709	-1.1668	0.24508	0.31136	0.1926	0.50336
+current richness	ridge	mat	55968	3452	8	1.5064e-11	4.6709	0.056464	0.011392	1.0581	1.0347	1.082
+current richness	ridge	lognveg	55968	3452	8	1.5064e-11	4.6709	1.4547	0.2394	4.2833	2.6791	6.8479
+current and lost richness	ml	z_cur10	55968	3452	199	1.79e-08	18.422	-0.11181	0.065409	0.89422	0.78662	1.0165
+current and lost richness	ml	z_lost10	55968	3452	199	1.79e-08	18.422	-0.13489	0.080355	0.87381	0.74648	1.0229
+current and lost richness	ml	logmap	55968	3452	199	1.79e-08	18.422	-1.1704	0.23156	0.31023	0.19705	0.48842
+current and lost richness	ml	mat	55968	3452	199	1.79e-08	18.422	0.054328	0.010574	1.0558	1.0342	1.0779
+current and lost richness	ml	lognveg	55968	3452	199	1.79e-08	18.422	1.4707	0.23598	4.3523	2.7407	6.9118
+current and lost richness	levels with both outcomes	z_cur10	55943	3452	9	2.2146e-11	5.2153	-0.11181	0.065409	0.89422	0.78662	1.0165
+current and lost richness	levels with both outcomes	z_lost10	55943	3452	9	2.2146e-11	5.2153	-0.13489	0.080355	0.87381	0.74648	1.0229
+current and lost richness	levels with both outcomes	logmap	55943	3452	9	2.2146e-11	5.2153	-1.1704	0.23156	0.31023	0.19705	0.48842
+current and lost richness	levels with both outcomes	mat	55943	3452	9	2.2146e-11	5.2153	0.054328	0.010574	1.0558	1.0342	1.0779
+current and lost richness	levels with both outcomes	lognveg	55943	3452	9	2.2146e-11	5.2153	1.4707	0.23598	4.3523	2.7407	6.9118
+current and lost richness	ridge	z_cur10	55968	3452	8	1.1937e-11	4.7284	-0.10752	0.063722	0.89805	0.79261	1.0175
+current and lost richness	ridge	z_lost10	55968	3452	8	1.1937e-11	4.7284	-0.12601	0.078299	0.88161	0.75618	1.0278
+current and lost richness	ridge	logmap	55968	3452	8	1.1937e-11	4.7284	-1.1612	0.22528	0.31311	0.20134	0.48691
+current and lost richness	ridge	mat	55968	3452	8	1.1937e-11	4.7284	0.054385	0.010414	1.0559	1.0346	1.0777
+current and lost richness	ridge	lognveg	55968	3452	8	1.1937e-11	4.7284	1.4398	0.23775	4.22	2.6481	6.725
+Old World	ml	z_pn10	28554	1682	21	5.4934e-09	19.556	-0.049689	0.049482	0.95153	0.86358	1.0484
+Old World	ml	logmap	28554	1682	21	5.4934e-09	19.556	-1.6313	0.20796	0.19567	0.13017	0.29413
+Old World	ml	mat	28554	1682	21	5.4934e-09	19.556	0.057548	0.0095305	1.0592	1.0396	1.0792
+Old World	ml	lognveg	28554	1682	21	5.4934e-09	19.556	1.6099	0.36851	5.0024	2.4294	10.3
+Old World	levels with both outcomes	z_pn10	28530	1682	9	7.2475e-13	4.5025	-0.049689	0.049482	0.95153	0.86358	1.0484
+Old World	levels with both outcomes	logmap	28530	1682	9	7.2475e-13	4.5025	-1.6313	0.20796	0.19567	0.13017	0.29413
+Old World	levels with both outcomes	mat	28530	1682	9	7.2475e-13	4.5025	0.057548	0.0095305	1.0592	1.0396	1.0792
+Old World	levels with both outcomes	lognveg	28530	1682	9	7.2475e-13	4.5025	1.6099	0.36851	5.0024	2.4294	10.3
+Old World	ridge	z_pn10	28554	1682	8	1.0392e-11	4.344	-0.04426	0.044082	0.95671	0.87751	1.043
+Old World	ridge	logmap	28554	1682	8	1.0392e-11	4.344	-1.5638	0.19811	0.20935	0.14198	0.30867
+Old World	ridge	mat	28554	1682	8	1.0392e-11	4.344	0.057563	0.0091003	1.0593	1.0405	1.0783
+Old World	ridge	lognveg	28554	1682	8	1.0392e-11	4.344	1.5782	0.36604	4.846	2.3649	9.9303
+New World and Australasia	ml	z_pn10	23180	1767	9	5.9686e-13	6.7238	-0.13371	0.10745	0.87484	0.70871	1.0799
+New World and Australasia	ml	logmap	23180	1767	9	5.9686e-13	6.7238	-0.51421	0.37041	0.59798	0.28933	1.2359
+New World and Australasia	ml	mat	23180	1767	9	5.9686e-13	6.7238	0.053108	0.020111	1.0545	1.0138	1.0969
+New World and Australasia	ml	lognveg	23180	1767	9	5.9686e-13	6.7238	1.2652	0.22524	3.5438	2.279	5.5106
+New World and Australasia	levels with both outcomes	z_pn10	23180	1767	9	5.9686e-13	6.7238	-0.13371	0.10745	0.87484	0.70871	1.0799
+New World and Australasia	levels with both outcomes	logmap	23180	1767	9	5.9686e-13	6.7238	-0.51421	0.37041	0.59798	0.28933	1.2359
+New World and Australasia	levels with both outcomes	mat	23180	1767	9	5.9686e-13	6.7238	0.053108	0.020111	1.0545	1.0138	1.0969
+New World and Australasia	levels with both outcomes	lognveg	23180	1767	9	5.9686e-13	6.7238	1.2652	0.22524	3.5438	2.279	5.5106
+New World and Australasia	ridge	z_pn10	23180	1767	8	6.3949e-13	4.776	-0.12769	0.10393	0.88013	0.71792	1.079
+New World and Australasia	ridge	logmap	23180	1767	8	6.3949e-13	4.776	-0.54905	0.36878	0.5775	0.28031	1.1898
+New World and Australasia	ridge	mat	23180	1767	8	6.3949e-13	4.776	0.051795	0.019751	1.0532	1.0132	1.0947
+New World and Australasia	ridge	lognveg	23180	1767	8	6.3949e-13	4.776	1.2181	0.21766	3.3807	2.2067	5.1794
+woody species	ml	z_pn10	23701	2275	199	1.2311e-08	17.419	-0.16798	0.067378	0.84537	0.74079	0.96472
+woody species	ml	logmap	23701	2275	199	1.2311e-08	17.419	-1.3298	0.24587	0.26453	0.16338	0.42832
+woody species	ml	mat	23701	2275	199	1.2311e-08	17.419	0.028407	0.014602	1.0288	0.99979	1.0587
+woody species	ml	lognveg	23701	2275	199	1.2311e-08	17.419	1.3839	0.3105	3.9905	2.1713	7.3337
+woody species	levels with both outcomes	z_pn10	23682	2275	9	4.6381e-12	4.999	-0.16798	0.067378	0.84537	0.74079	0.96472
+woody species	levels with both outcomes	logmap	23682	2275	9	4.6381e-12	4.999	-1.3298	0.24587	0.26453	0.16338	0.42832
+woody species	levels with both outcomes	mat	23682	2275	9	4.6381e-12	4.999	0.028407	0.014602	1.0288	0.99979	1.0587
+woody species	levels with both outcomes	lognveg	23682	2275	9	4.6381e-12	4.999	1.3839	0.3105	3.9905	2.1713	7.3337
+woody species	ridge	z_pn10	23701	2275	8	1.6318e-12	4.2842	-0.16009	0.065794	0.85207	0.74898	0.96935
+woody species	ridge	logmap	23701	2275	8	1.6318e-12	4.2842	-1.3181	0.22891	0.26763	0.17088	0.41917
+woody species	ridge	mat	23701	2275	8	1.6318e-12	4.2842	0.026816	0.013508	1.0272	1.0003	1.0547
+woody species	ridge	lognveg	23701	2275	8	1.6318e-12	4.2842	1.3578	0.30548	3.8877	2.1363	7.0748
+herbivores of at least 1,000 kg	ml	z_pn1000	55968	3452	199	1.7861e-08	18.502	-0.077781	0.06207	0.92517	0.81919	1.0449
+herbivores of at least 1,000 kg	ml	logmap	55968	3452	199	1.7861e-08	18.502	-1.0973	0.22195	0.33375	0.21602	0.51565
+herbivores of at least 1,000 kg	ml	mat	55968	3452	199	1.7861e-08	18.502	0.05448	0.010402	1.056	1.0347	1.0777
+herbivores of at least 1,000 kg	ml	lognveg	55968	3452	199	1.7861e-08	18.502	1.4653	0.23383	4.329	2.7375	6.8459
+herbivores of at least 1,000 kg	levels with both outcomes	z_pn1000	55943	3452	9	2.0552e-12	5.2331	-0.077781	0.06207	0.92517	0.81919	1.0449
+herbivores of at least 1,000 kg	levels with both outcomes	logmap	55943	3452	9	2.0552e-12	5.2331	-1.0973	0.22195	0.33375	0.21602	0.51565
+herbivores of at least 1,000 kg	levels with both outcomes	mat	55943	3452	9	2.0552e-12	5.2331	0.05448	0.010402	1.056	1.0347	1.0777
+herbivores of at least 1,000 kg	levels with both outcomes	lognveg	55943	3452	9	2.0552e-12	5.2331	1.4653	0.23383	4.329	2.7375	6.8459
+herbivores of at least 1,000 kg	ridge	z_pn1000	55968	3452	8	1.5064e-11	4.7429	-0.072684	0.060488	0.92989	0.82593	1.0469
+herbivores of at least 1,000 kg	ridge	logmap	55968	3452	8	1.5064e-11	4.7429	-1.0908	0.21705	0.33595	0.21954	0.51407
+herbivores of at least 1,000 kg	ridge	mat	55968	3452	8	1.5064e-11	4.7429	0.054518	0.010256	1.056	1.035	1.0775
+herbivores of at least 1,000 kg	ridge	lognveg	55968	3452	8	1.5064e-11	4.7429	1.4347	0.2359	4.1984	2.6441	6.6663
+no family effects	ml	z_pn10	64598	3471	21	3.4885e-09	20.01	0.016007	0.080644	1.0161	0.86757	1.1901
+no family effects	ml	logmap	64598	3471	21	3.4885e-09	20.01	-0.91241	0.18156	0.40156	0.28132	0.57318
+no family effects	ml	mat	64598	3471	21	3.4885e-09	20.01	0.036943	0.01069	1.0376	1.0161	1.0596
+no family effects	ml	lognveg	64598	3471	21	3.4885e-09	20.01	1.2962	0.289	3.6553	2.0746	6.4405
+no family effects	levels with both outcomes	z_pn10	64566	3471	5	1.2005e-11	0.77792	0.016007	0.080644	1.0161	0.86757	1.1901
+no family effects	levels with both outcomes	logmap	64566	3471	5	1.2005e-11	0.77792	-0.91241	0.18156	0.40156	0.28132	0.57318
+no family effects	levels with both outcomes	mat	64566	3471	5	1.2005e-11	0.77792	0.036943	0.01069	1.0376	1.0161	1.0596
+no family effects	levels with both outcomes	lognveg	64566	3471	5	1.2005e-11	0.77792	1.2962	0.289	3.6553	2.0746	6.4405
+no family effects	ridge	z_pn10	64598	3471	5	5.3824e-12	0.83147	0.01557	0.080594	1.0157	0.86728	1.1895
+no family effects	ridge	logmap	64598	3471	5	5.3824e-12	0.83147	-0.91544	0.18055	0.40034	0.28103	0.57031
+no family effects	ridge	mat	64598	3471	5	5.3824e-12	0.83147	0.03704	0.010615	1.0377	1.0164	1.0596
+no family effects	ridge	lognveg	64598	3471	5	5.3824e-12	0.83147	1.2949	0.28895	3.6505	2.072	6.4315
+family effects, no source effects	ml	z_pn10	55968	3452	9	3.3253e-12	5.2543	-0.13039	0.061115	0.87775	0.77866	0.98945
+family effects, no source effects	ml	logmap	55968	3452	9	3.3253e-12	5.2543	-1.2422	0.19581	0.28874	0.19671	0.42382
+family effects, no source effects	ml	mat	55968	3452	9	3.3253e-12	5.2543	0.061152	0.0072393	1.0631	1.0481	1.0783
+family effects, no source effects	ml	lognveg	55968	3452	9	3.3253e-12	5.2543	1.4783	0.24393	4.3854	2.7188	7.0736
+family effects, no source effects	levels with both outcomes	z_pn10	55968	3452	9	3.3253e-12	5.2543	-0.13039	0.061115	0.87775	0.77866	0.98945
+family effects, no source effects	levels with both outcomes	logmap	55968	3452	9	3.3253e-12	5.2543	-1.2422	0.19581	0.28874	0.19671	0.42382
+family effects, no source effects	levels with both outcomes	mat	55968	3452	9	3.3253e-12	5.2543	0.061152	0.0072393	1.0631	1.0481	1.0783
+family effects, no source effects	levels with both outcomes	lognveg	55968	3452	9	3.3253e-12	5.2543	1.4783	0.24393	4.3854	2.7188	7.0736
+family effects, no source effects	ridge	z_pn10	55968	3452	8	9.5497e-12	4.7449	-0.12454	0.059991	0.8829	0.78496	0.99306
+family effects, no source effects	ridge	logmap	55968	3452	8	9.5497e-12	4.7449	-1.2275	0.18948	0.29302	0.20212	0.4248
+family effects, no source effects	ridge	mat	55968	3452	8	9.5497e-12	4.7449	0.060644	0.007327	1.0625	1.0474	1.0779
+family effects, no source effects	ridge	lognveg	55968	3452	8	9.5497e-12	4.7449	1.4446	0.24562	4.2402	2.62	6.8622
+one global source (WFO)	ml	z_pn10	28904	2004	9	1.2164e-11	4.7704	-0.13749	0.069329	0.87154	0.76081	0.9984
+one global source (WFO)	ml	logmap	28904	2004	9	1.2164e-11	4.7704	-1.4352	0.28426	0.23806	0.13637	0.41558
+one global source (WFO)	ml	mat	28904	2004	9	1.2164e-11	4.7704	0.059373	0.013041	1.0612	1.0344	1.0886
+one global source (WFO)	ml	lognveg	28904	2004	9	1.2164e-11	4.7704	1.4554	0.40457	4.2862	1.9395	9.4721
+one global source (WFO)	levels with both outcomes	z_pn10	28904	2004	9	1.2164e-11	4.7704	-0.13749	0.069329	0.87154	0.76081	0.9984
+one global source (WFO)	levels with both outcomes	logmap	28904	2004	9	1.2164e-11	4.7704	-1.4352	0.28426	0.23806	0.13637	0.41558
+one global source (WFO)	levels with both outcomes	mat	28904	2004	9	1.2164e-11	4.7704	0.059373	0.013041	1.0612	1.0344	1.0886
+one global source (WFO)	levels with both outcomes	lognveg	28904	2004	9	1.2164e-11	4.7704	1.4554	0.40457	4.2862	1.9395	9.4721
+one global source (WFO)	ridge	z_pn10	28904	2004	8	1.2449e-11	4.1563	-0.13148	0.068115	0.8768	0.76722	1.002
+one global source (WFO)	ridge	logmap	28904	2004	8	1.2449e-11	4.1563	-1.3934	0.27268	0.24822	0.14545	0.4236
+one global source (WFO)	ridge	mat	28904	2004	8	1.2449e-11	4.1563	0.057016	0.013104	1.0587	1.0318	1.0862
+one global source (WFO)	ridge	lognveg	28904	2004	8	1.2449e-11	4.1563	1.4152	0.40197	4.1171	1.8725	9.0522
+Africa, woody species, current richness	ml	z_cur10	4189	506	8	1.0659e-12	3.9624	-0.08313	0.065104	0.92023	0.80999	1.0455
+Africa, woody species, current richness	ml	logmap	4189	506	8	1.0659e-12	3.9624	-1.8289	0.39103	0.16059	0.07462	0.34559
+Africa, woody species, current richness	ml	mat	4189	506	8	1.0659e-12	3.9624	0.018153	0.039944	1.0183	0.94164	1.1012
+Africa, woody species, current richness	ml	lognveg	4189	506	8	1.0659e-12	3.9624	1.7108	0.81009	5.5332	1.1309	27.073
+Africa, woody species, current richness	levels with both outcomes	z_cur10	4189	506	8	1.0659e-12	3.9624	-0.08313	0.065104	0.92023	0.80999	1.0455
+Africa, woody species, current richness	levels with both outcomes	logmap	4189	506	8	1.0659e-12	3.9624	-1.8289	0.39103	0.16059	0.07462	0.34559
+Africa, woody species, current richness	levels with both outcomes	mat	4189	506	8	1.0659e-12	3.9624	0.018153	0.039944	1.0183	0.94164	1.1012
+Africa, woody species, current richness	levels with both outcomes	lognveg	4189	506	8	1.0659e-12	3.9624	1.7108	0.81009	5.5332	1.1309	27.073
+Africa, woody species, current richness	ridge	z_cur10	4189	506	10	4.7482e-12	2.5352	-0.086764	0.06813	0.91689	0.80228	1.0479
+Africa, woody species, current richness	ridge	logmap	4189	506	10	4.7482e-12	2.5352	-1.7939	0.37993	0.16631	0.078978	0.35019
+Africa, woody species, current richness	ridge	mat	4189	506	10	4.7482e-12	2.5352	0.025947	0.033318	1.0263	0.96141	1.0955
+Africa, woody species, current richness	ridge	lognveg	4189	506	10	4.7482e-12	2.5352	1.7143	0.73859	5.5527	1.3056	23.616
+Africa, current richness	ml	z_cur10	7726	660	8	2.7462e-12	3.6711	-0.011822	0.10255	0.98825	0.8083	1.2083
+Africa, current richness	ml	logmap	7726	660	8	2.7462e-12	3.6711	-2.0329	0.32997	0.13095	0.068586	0.25003
+Africa, current richness	ml	mat	7726	660	8	2.7462e-12	3.6711	0.02227	0.039774	1.0225	0.94583	1.1054
+Africa, current richness	ml	lognveg	7726	660	8	2.7462e-12	3.6711	1.7742	0.71143	5.8958	1.462	23.775
+Africa, current richness	levels with both outcomes	z_cur10	7726	660	8	2.7462e-12	3.6711	-0.011822	0.10255	0.98825	0.8083	1.2083
+Africa, current richness	levels with both outcomes	logmap	7726	660	8	2.7462e-12	3.6711	-2.0329	0.32997	0.13095	0.068586	0.25003
+Africa, current richness	levels with both outcomes	mat	7726	660	8	2.7462e-12	3.6711	0.02227	0.039774	1.0225	0.94583	1.1054
+Africa, current richness	levels with both outcomes	lognveg	7726	660	8	2.7462e-12	3.6711	1.7742	0.71143	5.8958	1.462	23.775
+Africa, current richness	ridge	z_cur10	7726	660	8	2.3768e-12	2.5921	-0.030854	0.098924	0.96962	0.79872	1.1771
+Africa, current richness	ridge	logmap	7726	660	8	2.3768e-12	2.5921	-1.9826	0.32483	0.13771	0.072857	0.2603
+Africa, current richness	ridge	mat	7726	660	8	2.3768e-12	2.5921	0.0312	0.034741	1.0317	0.96378	1.1044
+Africa, current richness	ridge	lognveg	7726	660	8	2.3768e-12	2.5921	1.7901	0.66165	5.99	1.6376	21.91

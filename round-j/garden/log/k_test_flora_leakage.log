@@ -1,0 +1,36 @@
+=== 1. RECIPIENT-FLORA INCLUSION LEAKAGE (foreign species on other continents) ===
+  NORTHERN AMERICA  : grown_only in recipient flora = 0.181 (n= 25534), recorded = 0.641 (n= 6050)
+  ASIA-TEMPERATE    : grown_only in recipient flora = 0.136 (n= 12725), recorded = 0.697 (n= 1576)
+  AFRICA            : grown_only in recipient flora = 0.352 (n=  8296), recorded = 0.721 (n= 2434)
+  ASIA-TROPICAL     : grown_only in recipient flora = 0.024 (n=  4533), recorded = 0.104 (n= 1524)
+  SOUTHERN AMERICA  : grown_only in recipient flora = 0.206 (n=  6891), recorded = 0.303 (n= 2856)
+  ALL 5 continents  : grown_only = 0.186, recorded = 0.537
+
+=== 2. GARDEN SLOPES BY RECIPIENT CONTINENT (raw FTI) ===
+  AFRICA             (n=31, MAT  16.6.. 27.3): grown_only=+0.074, recorded=+0.249, native=+0.233, gap=+0.175
+  ASIA-TEMPERATE     (n=19, MAT  -3.4.. 27.2): grown_only=+0.124, recorded=+0.162, native=+0.125, gap=+0.038
+  ASIA-TROPICAL      (n=14, MAT  14.5.. 26.7): grown_only=+0.055, recorded=+0.052, native=+0.194, gap=-0.003
+  AUSTRALASIA        (n= 8, MAT   8.8.. 23.1): grown_only=+0.095, recorded=+0.125, native=+0.088, gap=+0.030
+  EUROPE             (n=31, MAT   1.0.. 15.7): grown_only=+0.136, recorded=+0.171, native=+0.079, gap=+0.035
+  NORTHERN AMERICA   (n=52, MAT -18.9.. 25.1): grown_only=+0.105, recorded=+0.141, native=+0.102, gap=+0.036
+  SOUTHERN AMERICA   (n=31, MAT   9.8.. 26.2): grown_only=+0.152, recorded=+0.290, native=+0.144, gap=+0.138
+
+=== 3. BUILD FORM INDEX FROM STRUCTURED PREDICTED TRAITS (photos-only evidence vs all pred) ===
+master.parquet ph_cols: ['ph_height', 'ph_leaf_length', 'ph_leaf_width', 'ph_leaf_area', 'ph_seed_length', 'ph_fruit_length', 'ph_flower_diameter', 'ph_woody', 'ph_annual', 'ph_spiny', 'ph_fleshy', 'ph_compound']
+master.parquet fl_cols: ['fl_height', 'fl_leaf_area', 'fl_leaf_length', 'fl_leaf_width', 'fl_fruit_length', 'fl_seed_length', 'fl_flower_diameter', 'fl_woody', 'fl_annual', 'fl_compound', 'fl_spiny', 'fl_fleshy']
+predicted-traits photo_value rows: 2997449 species: 145712
+Species in garden S with >=5 photo-predicted traits: 56407 of 102397
+Photo-only trait form index: n=56407, r(fti_photo, Th)=0.4759, r(fti_photo, fti)=0.4501
+  fti       : within-fam R2(Th)=0.1347, R2(sources)=0.1799, max|src shift|=2.545 C
+  fti_photo : within-fam R2(Th)=0.1258, R2(sources)=0.0547, max|src shift|=1.254 C
+
+Garden slopes with PHOTO-ONLY form index (n=186 countries):
+  grown_only=0.1214, recorded=0.1390, native=0.1875, gap=+0.0176, ratio g0/g1=0.873
+  MAT < 15   (n= 90): grown_only=0.0833, recorded=0.1011, native=0.0623
+  MAT >= 15  (n= 96): grown_only=0.1019, recorded=0.0982, native=0.2667
+  Continent FE (n=186): grown_only=0.0995, recorded=0.1158, native=0.1121
+
+Fig 3a with PHOTO-ONLY form index (n=266 countries): native=0.1782, introduced=0.1130, ratio=0.634
+
+Garden slopes (other-continent pairs, EXCLUDING species in recipient-continent flora, n=128):
+  grown_only=0.0941, recorded=0.1878, gap=+0.0936, ratio=0.501

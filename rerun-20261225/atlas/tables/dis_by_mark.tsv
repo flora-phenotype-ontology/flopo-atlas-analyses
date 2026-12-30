@@ -1,0 +1,5 @@
+mark	statements	disagree	species	lo	hi
+both	248037	0.0674	52463	0.0664	0.0684
+no table	203	0.0394	78	0.0126	0.0662
+not compared	5401	0.1033	1516	0.0952	0.1114
+qwen_only	42155	0.1182	12994	0.1151	0.1213

@@ -1,0 +1,11 @@
+test	trait	outcome	n	genera	b	rel	z	rate
+use -> attention	photographs	log2 or years	103228	5697	1.767		35.08	3.582
+medicine -> attention	photographs	log2 or years	103228	5697	1.679		39.96	3.582
+use -> attention	specimens	log2 or years	103228	5697	1.107		33.19	6.787
+medicine -> attention	specimens	log2 or years	103228	5697	0.9787		29.07	6.787
+use -> attention	wikipedia	log2 or years	103228	5697	0.318		24.12	2.505
+medicine -> attention	wikipedia	log2 or years	103228	5697	0.312		22.89	2.505
+use -> attention	year of description	log2 or years	103226	5697	-28.16		-28.34	1896
+medicine -> attention	year of description	log2 or years	103226	5697	-26.48		-27.29	1896
+use -> attention	sequence	log2 or years	103228	5697	0.1331		20.01	0.3136
+medicine -> attention	sequence	log2 or years	103228	5697	0.1242		18.92	0.3136

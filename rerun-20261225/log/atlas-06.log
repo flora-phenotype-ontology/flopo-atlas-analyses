@@ -1,0 +1,124 @@
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/home/leechuck/tmp/paper-d/flowering/venv/lib/python3.13/site-packages/pandas/core/arraylike.py:438: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+atlas species per trait {'fruit_length': 40361, 'fruit_width': 23975, 'height': 71056, 'leaf_length': 77607, 'leaf_width': 70249, 'petal_length': 31875, 'seed_length': 19800}
+measurements {('AusTraits raw field', 'fruit_length'): 336, ('AusTraits raw field', 'fruit_width'): 336, ('AusTraits raw field', 'leaf_length'): 1898, ('AusTraits raw field', 'leaf_width'): 1838, ('AusTraits raw field', 'seed_length'): 2574, ('TRY single', 'fruit_length'): 15559, ('TRY single', 'fruit_width'): 5596, ('TRY single', 'height'): 225860, ('TRY single', 'leaf_length'): 48326, ('TRY single', 'leaf_width'): 37363, ('TRY single', 'seed_length'): 8955}
+           measurements  replicated_only       range         trait  species_two_bounds  n_two_bounds    inside  inside_lo  inside_hi     below     above  under_max  median_species_share_inside  species_mean_inside  within_25pct
+0            TRY single            False      pooled        height                6066        112492  0.593820   0.572902   0.616879  0.306546  0.099634   0.896892                     0.692308             0.664359      0.705135
+1            TRY single            False      pooled   leaf_length                1348         25665  0.703994   0.670235   0.735211  0.167271  0.128736   0.872993                     0.846154             0.717359      0.825638
+2            TRY single            False      pooled    leaf_width                1257         19472  0.671220   0.639731   0.698731  0.146878  0.181902   0.818224                     0.785714             0.673031      0.796888
+3            TRY single            False      pooled   seed_length                 131          2775  0.458739   0.267941   0.700831  0.330090  0.211171   0.784363                     0.633333             0.450382      0.904865
+4            TRY single            False      pooled  fruit_length                 260          3973  0.403473   0.319154   0.494118  0.386358  0.210169   0.771449                     0.400000             0.492308      0.657689
+5            TRY single            False      pooled   fruit_width                  88           686  0.412536   0.292362   0.523876  0.415452  0.172012   0.791962                     0.100000             0.409091      0.669096
+6            TRY single            False  pooled_ext        height                6066        112492  0.615484   0.593528   0.636712  0.300075  0.084442   0.908833                     0.733333             0.664359      0.718878
+7            TRY single            False  pooled_ext   leaf_length                1348         25665  0.729593   0.695162   0.761154  0.161972  0.108436   0.892112                     0.875000             0.717359      0.841184
+8            TRY single            False  pooled_ext    leaf_width                1257         19472  0.696179   0.667180   0.727603  0.139585  0.164236   0.835833                     0.833333             0.673031      0.811884
+9            TRY single            False  pooled_ext   seed_length                 131          2775  0.458739   0.252884   0.700539  0.330090  0.211171   0.784363                     0.633333             0.450382      0.904865
+10           TRY single            False  pooled_ext  fruit_length                 260          3973  0.406746   0.322231   0.491298  0.386358  0.206897   0.776371                     0.432749             0.492308      0.657941
+11           TRY single            False  pooled_ext   fruit_width                  88           686  0.412536   0.298305   0.527611  0.415452  0.172012   0.791962                     0.100000             0.409091      0.669096
+12           TRY single            False      single        height                2634         34839  0.443296   0.409144   0.477775  0.370074  0.186630   0.839302                     0.450000             0.533409      0.584661
+13           TRY single            False      single   leaf_length                 545          8947  0.550017   0.487416   0.611622  0.228233  0.221750   0.788994                     0.600000             0.557798      0.712082
+14           TRY single            False      single    leaf_width                 565          6573  0.485471   0.436744   0.537712  0.184847  0.329682   0.672042                     0.500000             0.506195      0.646889
+15           TRY single            False      single   seed_length                  88          1517  0.356625   0.152318   0.698898  0.323665  0.319710   0.674012                     0.556522             0.454545      0.858932
+16           TRY single            False      single  fruit_length                 198          3179  0.363636   0.266951   0.456110  0.420258  0.216106   0.760222                     0.393878             0.454545      0.637936
+17           TRY single            False      single   fruit_width                  75           645  0.410853   0.286420   0.531274  0.412403  0.176744   0.789607                     0.100000             0.373333      0.669767
+18           TRY single             True      pooled        height                2788         99444  0.586591   0.564209   0.611592  0.319738  0.093671   0.902542                     0.680000             0.656026      0.697076
+19           TRY single             True      pooled   leaf_length                 894         24814  0.707504   0.677432   0.739870  0.168050  0.124446   0.877396                     0.850000             0.782998      0.828766
+20           TRY single             True      pooled    leaf_width                 804         18667  0.674024   0.644812   0.702745  0.144694  0.181282   0.818818                     0.785714             0.723881      0.799968
+21           TRY single             True      pooled   seed_length                  40          2647  0.462032   0.263011   0.723897  0.332830  0.205138   0.789809                     0.633333             0.550000      0.914243
+22           TRY single             True      pooled  fruit_length                 120          3742  0.398717   0.304548   0.488759  0.399519  0.201764   0.780415                     0.410526             0.458333      0.652859
+23           TRY single             True      pooled   fruit_width                  37           592  0.417230   0.284445   0.528158  0.423986  0.158784   0.804709                     0.100000             0.351351      0.670608
+24           TRY single             True  pooled_ext        height                2788         99444  0.607568   0.586172   0.629333  0.313473  0.078959   0.913981                     0.728990             0.656026      0.710038
+25           TRY single             True  pooled_ext   leaf_length                 894         24814  0.732651   0.699920   0.765565  0.162932  0.104417   0.896264                     0.877605             0.782998      0.843677
+26           TRY single             True  pooled_ext    leaf_width                 804         18667  0.699041   0.666530   0.728749  0.137248  0.163711   0.836333                     0.833333             0.723881      0.815182
+27           TRY single             True  pooled_ext   seed_length                  40          2647  0.462032   0.236489   0.722395  0.332830  0.205138   0.789809                     0.633333             0.550000      0.914243
+28           TRY single             True  pooled_ext  fruit_length                 120          3742  0.401657   0.306011   0.496478  0.399519  0.198824   0.785161                     0.444444             0.458333      0.653127
+29           TRY single             True  pooled_ext   fruit_width                  37           592  0.417230   0.278659   0.540913  0.423986  0.158784   0.804709                     0.100000             0.351351      0.670608
+30           TRY single             True      single        height                1120         30420  0.432150   0.395064   0.470823  0.385240  0.182610   0.845337                     0.433809             0.495536      0.573406
+31           TRY single             True      single   leaf_length                 333          8568  0.552988   0.486028   0.618022  0.229575  0.217437   0.793625                     0.600000             0.600601      0.714753
+32           TRY single             True      single    leaf_width                 331          6160  0.484740   0.432280   0.534981  0.178409  0.336851   0.664952                     0.500000             0.525680      0.646753
+33           TRY single             True      single   seed_length                  26          1422  0.353727   0.135709   0.732132  0.325598  0.320675   0.671745                     0.556522             0.538462      0.869902
+34           TRY single             True      single  fruit_length                  98          2998  0.358906   0.266036   0.455831  0.434290  0.206805   0.769445                     0.393878             0.428571      0.633756
+35           TRY single             True      single   fruit_width                  35           563  0.419183   0.282879   0.540974  0.419183  0.161634   0.800866                     0.100000             0.342857      0.671403
+36  AusTraits raw field            False      pooled   leaf_length                  29           209  0.598086   0.396318   0.802838  0.325359  0.076555   0.942238                     0.600000             0.689655      0.674641
+37  AusTraits raw field            False      pooled    leaf_width                  27           155  0.600000   0.453457   0.776726  0.309677  0.090323   0.924324                     0.650000             0.777778      0.741935
+38  AusTraits raw field            False      pooled   seed_length                   1           100  0.000000   0.000000   0.000000  0.040000  0.960000   0.040000                     0.000000             0.000000      0.710000
+39  AusTraits raw field            False      pooled  fruit_length                   4            45  0.533333   0.186047   0.950000  0.000000  0.466667   0.533333                     0.614286             0.500000      0.977778
+40  AusTraits raw field            False      pooled   fruit_width                   4            45  0.955556   0.853659   1.000000  0.044444  0.000000   1.000000                     1.000000             1.000000      0.977778
+41  AusTraits raw field            False  pooled_ext   leaf_length                  29           209  0.612440   0.393158   0.832617  0.311005  0.076555   0.942238                     0.700000             0.689655      0.674641
+42  AusTraits raw field            False  pooled_ext    leaf_width                  27           155  0.619355   0.452373   0.793401  0.303226  0.077419   0.935135                     0.650000             0.777778      0.741935
+43  AusTraits raw field            False  pooled_ext   seed_length                   1           100  0.000000   0.000000   0.000000  0.040000  0.960000   0.040000                     0.000000             0.000000      0.710000
+44  AusTraits raw field            False  pooled_ext  fruit_length                   4            45  0.533333   0.127660   0.900000  0.000000  0.466667   0.533333                     0.614286             0.500000      0.977778
+45  AusTraits raw field            False  pooled_ext   fruit_width                   4            45  0.955556   0.853659   1.000000  0.044444  0.000000   1.000000                     1.000000             1.000000      0.977778
+46  AusTraits raw field            False      single   leaf_length                  12           101  0.356436   0.159977   0.660167  0.524752  0.118812   0.927711                     0.386842             0.583333      0.465347
+47  AusTraits raw field            False      single    leaf_width                  11            84  0.452381   0.247051   0.640000  0.416667  0.130952   0.903509                     0.486842             0.545455      0.666667
+48  AusTraits raw field            False      single   seed_length                   1           100  0.000000   0.000000   0.000000  0.040000  0.960000   0.040000                     0.000000             0.000000      0.710000
+49  AusTraits raw field            False      single  fruit_length                   3            35  0.400000   0.000000   0.800000  0.000000  0.600000   0.400000                     0.428571             0.333333      0.971429
+50  AusTraits raw field            False      single   fruit_width                   4            45  0.955556   0.850000   1.000000  0.044444  0.000000   1.000000                     1.000000             1.000000      0.977778
+51  AusTraits raw field             True      pooled   leaf_length                  14           162  0.537037   0.258017   0.797101  0.401235  0.061728   0.955947                     0.600000             0.642857      0.623457
+52  AusTraits raw field             True      pooled    leaf_width                  12           107  0.523364   0.323577   0.731543  0.411215  0.065421   0.948905                     0.650000             0.666667      0.626168
+53  AusTraits raw field             True      pooled   seed_length                   1           100  0.000000   0.000000   0.000000  0.040000  0.960000   0.040000                     0.000000             0.000000      0.710000
+54  AusTraits raw field             True      pooled  fruit_length                   4            45  0.533333   0.186047   0.900000  0.000000  0.466667   0.533333                     0.614286             0.500000      0.977778
+55  AusTraits raw field             True      pooled   fruit_width                   4            45  0.955556   0.853659   1.000000  0.044444  0.000000   1.000000                     1.000000             1.000000      0.977778
+56  AusTraits raw field             True  pooled_ext   leaf_length                  14           162  0.555556   0.278416   0.838491  0.382716  0.061728   0.955947                     0.700000             0.642857      0.623457
+57  AusTraits raw field             True  pooled_ext    leaf_width                  12           107  0.523364   0.311311   0.731433  0.411215  0.065421   0.948905                     0.650000             0.666667      0.626168
+58  AusTraits raw field             True  pooled_ext   seed_length                   1           100  0.000000   0.000000   0.000000  0.040000  0.960000   0.040000                     0.000000             0.000000      0.710000
+59  AusTraits raw field             True  pooled_ext  fruit_length                   4            45  0.533333   0.186047   0.900000  0.000000  0.466667   0.533333                     0.614286             0.500000      0.977778
+60  AusTraits raw field             True  pooled_ext   fruit_width                   4            45  0.955556   0.853659   1.000000  0.044444  0.000000   1.000000                     1.000000             1.000000      0.977778
+61  AusTraits raw field             True      single   leaf_length                   6            83  0.277108   0.070175   0.583456  0.614458  0.108434   0.939189                     0.386842             0.500000      0.397590
+62  AusTraits raw field             True      single    leaf_width                   6            68  0.441176   0.171619   0.666667  0.470588  0.088235   0.938776                     0.486842             0.500000      0.588235
+63  AusTraits raw field             True      single   seed_length                   1           100  0.000000   0.000000   0.000000  0.040000  0.960000   0.040000                     0.000000             0.000000      0.710000
+64  AusTraits raw field             True      single  fruit_length                   3            35  0.400000   0.000000   0.800000  0.000000  0.600000   0.400000                     0.428571             0.333333      0.971429
+65  AusTraits raw field             True      single   fruit_width                   4            45  0.955556   0.863387   1.000000  0.044444  0.000000   1.000000                     1.000000             1.000000      0.977778
+          trait  species  median_flora_range_factor  median_measured_p5_p95_factor  spearman_widths  share_flora_range_wider  share_median_inside
+0        height     1327                   3.888889                       4.727273         0.098039                 0.385833             0.663904
+1   leaf_length      448                   3.407555                       2.442275         0.172770                 0.651786             0.779018
+2    leaf_width      325                   3.048000                       2.646228         0.147805                 0.575385             0.741538
+3   seed_length       21                   1.428571                       1.279545         0.100392                 0.619048             0.619048
+4  fruit_length       59                   1.500000                       1.574257         0.211413                 0.389831             0.559322
+5   fruit_width       11                   1.600000                       1.594340         0.168952                 0.454545             0.636364

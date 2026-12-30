@@ -1,0 +1,21 @@
+use	model	contrast	n	diff_rel	z
+human food	base	fruit_length minus mean of the other three	8418	0.1633	2.458
+human food	+ attention	fruit_length minus mean of the other three	8418	0.1674	2.709
+materials	base	height minus mean of the other three	8418	0.09378	2.721
+materials	+ attention	height minus mean of the other three	8418	0.09887	3.014
+fuel	base	height minus mean of the other three	8418	-0.06198	-0.8411
+fuel	+ attention	height minus mean of the other three	8418	-0.05672	-0.7462
+environmental (incl. ornamental)	base	petal_length minus mean of the other three	8418	0.1962	3.829
+environmental (incl. ornamental)	+ attention	petal_length minus mean of the other three	8418	0.1299	2.581
+medicine	base	equality of the four organ effects (Wald chi2, 3 df; z column = p)	8418	2.809	0.422
+medicine	base	mean effect of the four organs	8418	0.04066	5.039
+medicine	+ attention	equality of the four organ effects (Wald chi2, 3 df; z column = p)	8418	1.769	0.6217
+medicine	+ attention	mean effect of the four organs	8418	0.01865	2.726
+poison	base	equality of the four organ effects (Wald chi2, 3 df; z column = p)	8418	3.966	0.2651
+poison	base	mean effect of the four organs	8418	0.06998	3.016
+poison	+ attention	equality of the four organ effects (Wald chi2, 3 df; z column = p)	8418	5.105	0.1643
+poison	+ attention	mean effect of the four organs	8418	0.0396	1.717
+any use	base	equality of the four organ effects (Wald chi2, 3 df; z column = p)	8418	9.313	0.02541
+any use	base	mean effect of the four organs	8418	0.04599	6.098
+any use	+ attention	equality of the four organ effects (Wald chi2, 3 df; z column = p)	8418	2.861	0.4136
+any use	+ attention	mean effect of the four organs	8418	0.02508	3.483

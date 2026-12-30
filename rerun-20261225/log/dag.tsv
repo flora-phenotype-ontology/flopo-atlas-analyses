@@ -1,0 +1,173 @@
+atlas/02	0	231s
+labels	0	274s
+fruit/07_traits	0	6s
+atlas/10	0	71s
+clim/b1	0	71s
+fruit/09_who	0	26s
+fruit/10_figure	0	13s
+atlas/04	0	93s
+tsens/01	0	27s
+tsens/01h	0	12s
+morph/01	0	50s
+macro/01_build	0	80s
+atlas/06	0	39s
+atlas/09	0	31s
+macro/03_coverage	0	24s
+atlas/07	0	59s
+macro/04_shrinkage	0	17s
+atlas/12	0	29s
+macro/05_spectrum	0	32s
+macro/07_weight_sensitivity	0	20s
+atlas/08	0	102s
+atlas/13	0	6s
+macro/02_patterns	0	111s
+vision/01_build	0	197s
+macro/06_figure	0	7s
+morph/04_combos_r	1	2s
+synd/01_build	0	63s
+vision/02_species	0	63s
+vision/03_sanity	0	26s
+morph/04_combos	0	120s
+morph/05_saturation	0	90s
+morph/03_pairs	0	221s
+vision/07_calib	0	95s
+vision/05_factors	0	203s
+vision/09_gate	0	29s
+vision/08_photo_sheet	0	226s
+morph/02	0	600s
+synd/06d_pairs_posthoc	0	105s
+vision/04_where	0	697s
+synd/07b_contisl_flora	0	10s
+synd/08_herb_extra	0	43s
+synd/07_island_checks	0	205s
+synd/10_herb_checks	0	70s
+synd/11_herb_refit	0	91s
+synd/12_herb_r4	0	109s
+morph/02b	0	18s
+morph/05_saturation_r	0	99s
+synd/06c_perm	0	195s
+morph/06_packing	0	167s
+morph/06_packing_r	0	171s
+vision/06_bias	0	1329s
+vision/10_fig	0	9s
+vision/11_note_tables	0	1s
+morph/07_convergence	0	209s
+morph/07_convergence_r	0	214s
+morph/06b_distance	0	105s
+morph/03b	0	2s
+morph/10_family_matched	0	22s
+morph/06c_within	0	71s
+tsens/02	0	16s
+morph/08	0	96s
+synd/03_island	0	1634s
+tsens/04_winter	0	23s
+leaf/02_species	0	112s
+morph/08b	0	30s
+morph/09	0	7s
+leaf/03_feasibility	0	17s
+leaf/04_country_P	0	14s
+tsens/07_followup	0	171s
+tsens/05_pairs	0	199s
+leaf/07_composition	0	18s
+leaf/10_checks	0	30s
+synd/06_colour	0	1415s
+leaf/14_south_units	0	2s
+tsens/03_main	0	307s
+leaf/05_regional	0	210s
+leaf/16_south_landmass	0	2s
+leaf/17_dependence	0	8s
+leaf/06_species	0	19s
+leaf/18_dependence_reference	0	29s
+leaf/09_phylo	0	12s
+leaf/15	0	5s
+tsens/07b_followup_sheets	0	41s
+leaf/12_benchmark	0	118s
+leaf/08_traits	0	154s
+res/vision	0	13s
+tsens/06_herb	0	88s
+tsens/08	0	9s
+clim/b2	1	54s
+clim/pl1	skipped
+clim/pl5	skipped
+clim/pl3	skipped
+clim/pl9	skipped
+clim/s1_photo_onset_Eur	skipped
+clim/s1_photo_end	skipped
+clim/pl7	skipped
+clim/s1_photo_onset_NAm	skipped
+clim/pl10	skipped
+clim/s1_photo_rain_dry	skipped
+clim/s1_photo_onset_family	skipped
+clim/pl8	skipped
+clim/s1_photo_winter	skipped
+clim/s2	skipped
+clim/pl2	skipped
+clim/s1_photo_onset	skipped
+clim/s1_sheet_day	skipped
+clim/pl6	skipped
+clim/s1_sheet_day_family	skipped
+clim/pl4	skipped
+clim/s1_photo_median	skipped
+clim/s3	skipped
+sort/a2	skipped
+sort/a3	skipped
+sort/b1	skipped
+res/ontology	0	14s
+sort/h1	skipped
+sort/c3	skipped
+sort/c5	skipped
+sort/g1	skipped
+sort/a4	skipped
+sort/c2	skipped
+sort/d1	skipped
+sort/c1	skipped
+sort/f1	skipped
+sort/c1scan	skipped
+sort/c4	skipped
+sort/c6	skipped
+sort/zc4b	skipped
+res/height	0	42s
+leaf/11_composition2	0	170s
+leaf/13	0	6s
+morph/04_combos_r	0	135s
+done 135 failed or skipped []
+clim/b2	0	242s
+clim/s1_photo_onset_Eur	0	12s
+clim/s1_photo_onset_NAm	0	31s
+clim/s1_photo_end	0	55s
+clim/s1_photo_onset	0	56s
+clim/s1_photo_onset_family	0	66s
+clim/s1_photo_median	0	58s
+clim/s1_photo_rain_dry	0	25s
+clim/s1_photo_winter	0	63s
+clim/pl1	0	54s
+clim/pl2	0	51s
+clim/pl3	0	53s
+clim/pl4	0	56s
+clim/pl5	0	62s
+clim/pl6	0	64s
+clim/pl7	0	50s
+clim/pl8	0	55s
+clim/pl9	0	53s
+clim/pl10	0	43s
+clim/s1_sheet_day	0	222s
+clim/s1_sheet_day_family	0	255s
+clim/s2	0	261s
+clim/s3	0	3s
+sort/a2	0	481s
+sort/a3	0	44s
+sort/d1	0	2s
+sort/b1	0	178s
+sort/c3	0	33s
+sort/c1	0	52s
+sort/f1	0	36s
+sort/a4	0	216s
+sort/g1	0	92s
+sort/c5	0	239s
+sort/c6	0	31s
+sort/c4	0	302s
+sort/h1	0	558s
+sort/c2	0	796s
+sort/zc4b	0	1606s
+sort/c1scan	0	9608s
+done 135 failed or skipped []

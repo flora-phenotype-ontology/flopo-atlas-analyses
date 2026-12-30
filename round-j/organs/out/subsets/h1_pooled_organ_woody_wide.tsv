@@ -1,0 +1,12 @@
+organ	traits	pooled r_G/r_S	pooled r_F/r_S	pooled r_F/r_G	mean r_S
+androecium	1	1.176	0.330	0.281	0.701
+calyx	18	0.523	0.188	0.359	0.347
+corolla	29	0.517	0.181	0.350	0.315
+flower	8	0.450	0.105	0.232	0.250
+fruit	44	0.544	0.244	0.449	0.346
+gynoecium	7	0.407	0.163	0.400	0.394
+inflorescence	34	0.542	0.172	0.317	0.347
+leaf	129	0.437	0.167	0.382	0.237
+seed	19	0.565	0.189	0.335	0.298
+stem	11	0.288	0.057	0.199	0.199
+whole plant	12	0.624	0.228	0.365	0.325

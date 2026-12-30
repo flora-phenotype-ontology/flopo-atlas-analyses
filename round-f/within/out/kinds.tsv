@@ -1,0 +1,22 @@
+variant	kind	outcomes	median_abs_effect	median_abs_z	responding
+T	leaf size and height	5	0.0571	16.4	5
+T	other traits	79	0.0169	5.7	67
+T	flower and fruit characters	59	0.0119	4.7	48
+T_observer	leaf size and height	5	0.0556	8.7	5
+T_observer	other traits	79	0.0199	4.1	59
+T_observer	flower and fruit characters	59	0.0124	3.3	38
+T_leaf	leaf size and height	5	0.0452	8.9	5
+T_leaf	other traits	79	0.0153	3.4	53
+T_leaf	flower and fruit characters	59	0.0146	2.8	36
+T_shuffle	leaf size and height	5	0.004	0.9	0
+T_shuffle	other traits	79	0.0022	0.8	0
+T_shuffle	flower and fruit characters	59	0.0016	0.6	2
+J_rain	leaf size and height	5	0.0605	16.5	5
+J_rain	other traits	79	0.0186	6.2	68
+J_rain	flower and fruit characters	59	0.0118	4.7	51
+T_fx	leaf size and height	5	0.0598	17.9	5
+T_fx	other traits	79	0.0172	6.1	68
+T_fx	flower and fruit characters	59	0.0122	6.6	48
+T_leaf_fx	leaf size and height	5	0.0504	10.1	5
+T_leaf_fx	other traits	79	0.0162	3.7	52
+T_leaf_fx	flower and fruit characters	59	0.0138	3.5	40

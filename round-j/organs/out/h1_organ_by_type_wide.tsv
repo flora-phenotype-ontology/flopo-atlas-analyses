@@ -1,0 +1,34 @@
+organ	colour	habit	other	position	shape	size	structure	surface	measure
+leaf	0.316	0.333	0.547	0.707	0.450	0.683	0.494	0.352	r_G/r_S
+stem	0.163			0.220	0.496	0.499		0.354	r_G/r_S
+whole plant		0.572		0.618	0.455	0.806		0.567	r_G/r_S
+inflorescence			0.839	0.461	0.409	0.581		0.342	r_G/r_S
+flower	0.502		0.443	0.683					r_G/r_S
+calyx					0.493	0.710		0.257	r_G/r_S
+corolla	0.431				0.389	0.724		0.308	r_G/r_S
+androecium			1.003			0.718			r_G/r_S
+gynoecium					0.231	0.683		0.202	r_G/r_S
+fruit	0.425		0.833		0.527	0.616	0.529	0.457	r_G/r_S
+seed	0.265		0.478		0.526	0.709		0.440	r_G/r_S
+leaf	0.102	0.010	0.223	0.299	0.171	0.280	0.169	0.112	r_F/r_S
+stem	0.016			0.077	0.234	0.146		0.091	r_F/r_S
+whole plant		0.273		0.323	0.172	0.480		0.272	r_F/r_S
+inflorescence			0.384	0.167	0.139	0.227		0.115	r_F/r_S
+flower	0.142		0.167	0.443					r_F/r_S
+calyx					0.214	0.343		0.100	r_F/r_S
+corolla	0.159				0.131	0.229		0.073	r_F/r_S
+androecium			0.511			0.317			r_F/r_S
+gynoecium					0.163	0.370		0.042	r_F/r_S
+fruit	0.133		0.407		0.185	0.347	0.269	0.130	r_F/r_S
+seed	0.107		0.128		0.175	0.392		0.312	r_F/r_S
+leaf	1.000	2.000	2.000	3.000	44.000	8.000	3.000	16.000	traits
+stem	1.000			3.000	4.000	3.000		9.000	traits
+whole plant		8.000		4.000	3.000	1.000		2.000	traits
+inflorescence			4.000	5.000	15.000	5.000		5.000	traits
+flower	6.000		1.000	1.000					traits
+calyx					13.000	3.000		5.000	traits
+corolla	11.000				12.000	3.000		3.000	traits
+androecium			1.000			2.000			traits
+gynoecium					4.000	2.000		3.000	traits
+fruit	8.000		3.000		10.000	3.000	5.000	3.000	traits
+seed	4.000		1.000		6.000	2.000		1.000	traits

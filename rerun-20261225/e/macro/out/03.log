@@ -1,0 +1,135 @@
+global coverage (share of 365809 WCVP species)
+  height           curated 0.192  +flora 0.313  all 0.554
+  leaf_area        curated 0.059  +flora 0.230  all 0.532
+  leaf_length      curated 0.062  +flora 0.259  all 0.536
+  seed_length      curated 0.033  +flora 0.090  all 0.477
+  fruit_length     curated 0.043  +flora 0.145  all 0.515
+  flower_diameter  curated 0.000  +flora 0.027  all 0.457
+  woody            curated 0.654  +flora 0.672  all 0.740
+  annual           curated 0.278  +flora 0.326  all 0.582
+  spiny            curated 0.023  +flora 0.040  all 0.450
+  fleshy           curated 0.017  +flora 0.086  all 0.500
+  compound         curated 0.043  +flora 0.097  all 0.469
+                           zone        lifeform  species  share_of_all  share_of_curated_height_sample  coverage_curated  share_of_cur+flora_height_sample  coverage_cur+flora  share_of_all_height_sample  coverage_all
+0   range mean latitude < 23.44          annual     6842         0.043                           0.065             0.271                             0.070               0.467                       0.055         0.690
+1   range mean latitude < 23.44         climber    15809         0.100                           0.051             0.093                             0.054               0.157                       0.103         0.551
+2   range mean latitude < 23.44        epiphyte    29802         0.189                           0.026             0.025                             0.058               0.089                       0.138         0.395
+3   range mean latitude < 23.44        geophyte    13327         0.085                           0.050             0.107                             0.066               0.228                       0.075         0.476
+4   range mean latitude < 23.44           other      698         0.004                           0.001             0.030                             0.002               0.146                       0.005         0.613
+5   range mean latitude < 23.44  perennial herb    12341         0.078                           0.050             0.117                             0.079               0.292                       0.083         0.571
+6   range mean latitude < 23.44           shrub    14949         0.095                           0.071             0.136                             0.089               0.271                       0.087         0.497
+7   range mean latitude < 23.44        subshrub    15555         0.099                           0.058             0.107                             0.086               0.252                       0.109         0.594
+8   range mean latitude < 23.44            tree    48013         0.305                           0.628             0.375                             0.496               0.473                       0.345         0.611
+9                      >= 23.44          annual    10919         0.092                           0.099             0.285                             0.104               0.504                       0.107         0.797
+10                     >= 23.44         climber     4247         0.036                           0.019             0.143                             0.021               0.260                       0.032         0.616
+11                     >= 23.44        epiphyte     2216         0.019                           0.004             0.058                             0.010               0.232                       0.018         0.663
+12                     >= 23.44        geophyte    17983         0.151                           0.178             0.311                             0.158               0.464                       0.162         0.731
+13                     >= 23.44           other      682         0.006                           0.002             0.081                             0.002               0.158                       0.004         0.490
+14                     >= 23.44  perennial herb    42943         0.361                           0.207             0.152                             0.270               0.332                       0.293         0.554
+15                     >= 23.44           shrub    10114         0.085                           0.135             0.419                             0.128               0.666                       0.101         0.811
+16                     >= 23.44        subshrub    20586         0.173                           0.226             0.345                             0.184               0.472                       0.190         0.751
+17                     >= 23.44            tree     9309         0.078                           0.130             0.438                             0.122               0.690                       0.092         0.807
+    band  species  woody_all  woody_height_curated  n_height_curated  woody_height_cur+flora  n_height_cur+flora  woody_height_all  n_height_all  woody_leaf_area_curated  n_leaf_area_curated  woody_leaf_area_cur+flora  n_leaf_area_cur+flora  woody_leaf_area_all  n_leaf_area_all  woody_seed_length_curated  n_seed_length_curated  woody_seed_length_cur+flora  n_seed_length_cur+flora  woody_seed_length_all  n_seed_length_all
+0   0-10    66302      0.521                 0.896             12124                   0.774               18800             0.609         31460                    0.742                  519                      0.620                  12990                0.566            27644                      0.950                    640                        0.753                     5474                  0.587              24008
+1  10-20    53125      0.515                 0.714             10403                   0.626               16370             0.527         31164                    0.474                 2262                      0.479                  12684                0.510            30049                      0.783                   1817                        0.669                     5512                  0.534              27102
+2  20-30    46937      0.444                 0.574             12703                   0.518               22780             0.460         34303                    0.595                 6544                      0.493                  19864                0.459            33855                      0.735                   3895                        0.616                     7457                  0.465              29295
+3  30-40    35925      0.177                 0.311              9099                   0.258               15919             0.202         25517                    0.372                 3609                      0.276                  10489                0.204            25022                      0.457                   1664                        0.279                     4573                  0.207              23654
+4  40-50    20214      0.115                 0.167              5123                   0.136                7871             0.113         12796                    0.174                 1881                      0.136                   4866                0.112            12393                      0.169                   1074                        0.134                     2424                  0.114              12072
+5    50+    10221      0.108                 0.160               974                   0.130                1438             0.124          2600                    0.095                  305                      0.098                    881                0.117             2546                      0.029                    104                        0.058                      329                  0.118               2516
+dark (no trait record in any layer): 79531 of 365809 ; no size value in any layer: 158583
+layers any-trait: {'any_cu': 260051, 'any_fl': 116586, 'any_pl': 104761, 'any_ph': 144435} curated only 90270
+                  species   dark  dark_share  no_size  no_size_share  share_of_all_dark
+continent                                                                              
+ASIA-TROPICAL       62421  20810       0.333    41312          0.662              0.262
+ASIA-TEMPERATE      53688  17268       0.322    22856          0.426              0.217
+SOUTHERN AMERICA   104407  15370       0.147    47164          0.452              0.193
+EUROPE              23486  12026       0.512    14223          0.606              0.151
+AFRICA              59895   7499       0.125    20039          0.335              0.094
+NORTHERN AMERICA    31818   4449       0.140     7068          0.222              0.056
+AUSTRALASIA         22288    867       0.039     1847          0.083              0.011
+PACIFIC              6585    839       0.127     3321          0.504              0.011
+NaN                  1106    382       0.345      713          0.645              0.005
+ANTARCTICA            115     21       0.183       40          0.348              0.000
+                       species  dark  dark_share  no_size  no_size_share  share_of_all_dark
+region                                                                                     
+Malesia                  25636  8232       0.321    17347          0.677              0.104
+Western Asia             11892  6362       0.535     8505          0.715              0.080
+Western South America    35391  5649       0.160    21104          0.596              0.071
+Northern Europe           5365  4774       0.890     4970          0.926              0.060
+Indo-China               11984  4473       0.373     7522          0.628              0.056
+Indian Subcontinent      13424  4068       0.303     7147          0.532              0.051
+Papuasia                 10969  4064       0.370     9348          0.852              0.051
+China                    23569  4024       0.171     5176          0.220              0.051
+Mexico                   17128  3222       0.188     5395          0.315              0.041
+Brazil                   28583  3160       0.111     9268          0.324              0.040
+Caribbean                 9368  2387       0.255     4714          0.503              0.030
+Central Asia              5955  2383       0.400     3353          0.563              0.030
+                 species   dark  dark_share  no_size  no_size_share  share_of_all_dark
+family                                                                                
+Asteraceae         35482  13279       0.374    17476          0.493              0.167
+Orchidaceae        31892   5085       0.159    19585          0.614              0.064
+Fabaceae           22808   4311       0.189     7062          0.310              0.054
+Rubiaceae          14400   2837       0.197     8237          0.572              0.036
+Rosaceae            5936   2179       0.367     3029          0.510              0.027
+Acanthaceae         5603   2012       0.359     3031          0.541              0.025
+Apocynaceae         6758   1972       0.292     3300          0.488              0.025
+Gesneriaceae        4070   1892       0.465     2269          0.557              0.024
+Ranunculaceae       4071   1871       0.460     2055          0.505              0.024
+Melastomataceae     6033   1767       0.293     3425          0.568              0.022
+Aspleniaceae        3534   1618       0.458     2036          0.576              0.020
+Polypodiaceae       4577   1570       0.343     2416          0.528              0.020
+                species   dark  dark_share  no_size  no_size_share  share_of_all_dark
+lfclass                                                                              
+unknown           86730  35260       0.407    50432          0.581              0.443
+perennial herb    55698  16164       0.290    24132          0.433              0.203
+subshrub          36553   5505       0.151    11274          0.308              0.069
+epiphyte          32345   4862       0.150    18658          0.577              0.061
+geophyte          31531   4334       0.137    11593          0.368              0.054
+tree              58075   4035       0.069    20339          0.350              0.051
+shrub             25408   3717       0.146     9218          0.363              0.047
+climber           20166   3448       0.171     8050          0.399              0.043
+annual            17917   1811       0.101     4339          0.242              0.023
+other              1386    395       0.285      548          0.395              0.005
+            species   dark  dark_share  no_size  no_size_share  share_of_all_dark
+rangeclass                                                                       
+1            206904  64205       0.310   121985          0.590              0.807
+2-3           82390  11740       0.142    27450          0.333              0.148
+4-9           51137   2738       0.054     7494          0.147              0.034
+10+           24272    466       0.019      941          0.039              0.006
+none           1106    382       0.345      713          0.645              0.005
+                      species   dark  dark_share  no_size  no_size_share  share_of_all_dark
+trop                                                                                       
+wholly tropical        185903  41190       0.222   103324          0.556              0.518
+wholly extratropical   134917  36254       0.269    49526          0.367              0.456
+both                    43883   1705       0.039     5020          0.114              0.021
+no range                 1106    382       0.345      713          0.645              0.005
+       species   dark  dark_share  no_size  no_size_share  share_of_all_dark
+band                                                                        
+0-10    101880  20808       0.204    57765          0.567              0.262
+10-20    85413  17186       0.201    39314          0.460              0.216
+30-40    58133  12465       0.214    18175          0.313              0.157
+20-30    76664  12119       0.158    22076          0.288              0.152
+40-50    28841   8730       0.303    11092          0.385              0.110
+50+      11437   7340       0.642     8211          0.718              0.092
+NaN       3441    883       0.257     1950          0.567              0.011
+{
+ "dark": 79531,
+ "with_lit_congener": 0.9866844375149313,
+ "with_congener_height": 0.9815292150230728,
+ "dark_congener_height_log10": -0.024625312736555643,
+ "lit_species_height_log10": 0.07138787312984038,
+ "lit_species_genus_mean_height_log10": 0.07138787312984037,
+ "dark_congener_woody": 0.36027758501199025,
+ "lit_woody": 0.4567479674796748,
+ "dark_wcvp_woody": 0.2609559613319012,
+ "all_wcvp_woody": 0.39860491047679036,
+ "dark_wcvp_annual": 0.03782093407963018,
+ "all_wcvp_annual": 0.05551637716852372,
+ "dark_lifeform_known": 0.5566508657001672,
+ "dark_median_areas": 1.0,
+ "all_median_areas": 1.0,
+ "dark_single_area": 0.8120984270284544,
+ "all_single_area": 0.5686300774447868,
+ "dark_wholly_tropical": 0.5179112547308596,
+ "all_wholly_tropical": 0.5081969005683293
+}

@@ -1,0 +1,65 @@
+species 64207 with family 63166 growth {nan: 49486, 'woody': 7630, 'herb': 5717, 'climber': 992, 'mixed': 382}
+atlas statements on timing species 1928495 31282
+presence values {'': 1927246, 'variable': 1249}
+bulb species 339
+corm species 176
+tuber species 222
+rhizome species 3783
+stolon species 606
+corolla_tube species 2083
+corolla species 20585
+spikelet species 1802
+catkin species 107
+underground species 8216
+symmetry statements {1.0: 188, 0.0: 187}
+sp                         64207
+taxon                      64207
+genus                      64207
+family                     63166
+growth                     14721
+annual                      9139
+pale_flower                11603
+height                     20031
+petal_length                9760
+flower_diameter             3128
+seed_length                 8386
+f_corolla_shape             3781
+f_tubular                   3529
+f_tubular_strict            1485
+f_colour                   17357
+f_beecolour                12129
+f_redbluepurple             9462
+f_green                    15597
+f_deciduous                 1765
+f_annual_lab                8936
+f_habit                    15535
+f_petals_absent            12739
+n_statements               64207
+a_bulb                     64207
+a_corm                     64207
+a_tuber                    64207
+a_rhizome                  64207
+a_stolon                   64207
+a_corolla_tube             64207
+a_corolla                  64207
+a_spikelet                 64207
+a_catkin                   64207
+a_underground              64207
+a_zygo                       375
+a_tube_len                  1694
+wind_family                63166
+wind_group                 64207
+wind_form                  29186
+woody                      13347
+geophyte                   64207
+zygo_family                24231
+p_corolla_shape            13440
+p_corolla_shape_conf       13440
+p_flower_colour            10582
+p_flower_colour_conf       10582
+p_leaf_persistence         16782
+p_leaf_persistence_conf    16782
+p_life_span                14559
+p_life_span_conf           14559
+p_habit                    14862
+p_habit_conf               14862

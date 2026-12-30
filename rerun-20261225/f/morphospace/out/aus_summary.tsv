@@ -1,0 +1,7 @@
+pairs	level	n_pairs	median	median_veg	median_rep	median_cross	share_above_0_2
+all pairs	all	120	0.1439	0.1275	0.2421	0.1369	0.2917
+all pairs	family	120	0.0503	0.0563	0.0537	0.0450	0.0250
+all pairs	genus	120	0.0051	0.0170	0.0074	0.0018	0.0000
+without pairs among fruit type, fleshiness, dehiscence, dispersal	all	114	0.1387	0.1275	0.1731	0.1369	0.2544
+without pairs among fruit type, fleshiness, dehiscence, dispersal	family	114	0.0481	0.0563	0.0411	0.0450	0.0000
+without pairs among fruit type, fleshiness, dehiscence, dispersal	genus	114	0.0051	0.0170	0.0074	0.0018	0.0000

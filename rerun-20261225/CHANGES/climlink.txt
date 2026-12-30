@@ -1,0 +1,71 @@
+data/classes.tsv: shape (14809, 6) -> (14810, 6)
+data/classes.tsv: paired 14804 of 14809/14810 rows by text columns
+data/classes.tsv: 14804 rows, 59216 numbers, 15235 moved, 1042 by more than 5%
+out/climate_labels_pred.tsv: 93 rows, 930 numbers, 851 moved, 42 by more than 5%
+out/climate_scan.tsv: shape (3414, 23) -> (3415, 23)
+out/climate_scan.tsv: paired 3406 of 3414/3415 rows by text columns
+out/climate_scan.tsv: 3406 rows, 70968 numbers, 66413 moved, 5200 by more than 5%
+out/fti_tests.tsv: paired 16 of 17/17 rows by text columns
+out/fti_tests.tsv: 16 rows, 100 numbers, 72 moved, 10 by more than 5%
+out/s1_table.tsv: shape (1566, 35) -> (1559, 35)
+out/s1_table.tsv: paired 1557 of 1566/1559 rows by text columns
+out/s1_table.tsv: 1557 rows, 45294 numbers, 37221 moved, 9807 by more than 5%
+out/scan_photo_end.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_end.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_end.tsv: 1557 rows, 10899 numbers, 5978 moved, 1500 by more than 5%
+out/scan_photo_median.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_median.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_median.tsv: 1557 rows, 10899 numbers, 5980 moved, 1907 by more than 5%
+out/scan_photo_onset.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_onset.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_onset.tsv: 1557 rows, 10899 numbers, 5976 moved, 1539 by more than 5%
+out/scan_photo_onset_Eur.tsv: paired 674 of 674/674 rows by text columns
+out/scan_photo_onset_Eur.tsv: 674 rows, 4718 numbers, 2197 moved, 972 by more than 5%
+out/scan_photo_onset_NAm.tsv: shape (1456, 11) -> (1455, 11)
+out/scan_photo_onset_NAm.tsv: paired 1453 of 1456/1455 rows by text columns
+out/scan_photo_onset_NAm.tsv: 1453 rows, 10171 numbers, 5562 moved, 967 by more than 5%
+out/scan_photo_onset_family.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_onset_family.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_onset_family.tsv: 1557 rows, 10899 numbers, 5978 moved, 1405 by more than 5%
+out/scan_photo_placebo_1.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_1.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_1.tsv: 1557 rows, 10899 numbers, 5971 moved, 1042 by more than 5%
+out/scan_photo_placebo_10.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_10.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_10.tsv: 1557 rows, 10899 numbers, 5964 moved, 776 by more than 5%
+out/scan_photo_placebo_2.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_2.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_2.tsv: 1557 rows, 10899 numbers, 5967 moved, 686 by more than 5%
+out/scan_photo_placebo_3.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_3.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_3.tsv: 1557 rows, 10899 numbers, 5975 moved, 879 by more than 5%
+out/scan_photo_placebo_4.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_4.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_4.tsv: 1557 rows, 10899 numbers, 5971 moved, 1130 by more than 5%
+out/scan_photo_placebo_5.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_5.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_5.tsv: 1557 rows, 10899 numbers, 5966 moved, 961 by more than 5%
+out/scan_photo_placebo_6.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_6.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_6.tsv: 1557 rows, 10899 numbers, 5972 moved, 744 by more than 5%
+out/scan_photo_placebo_7.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_7.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_7.tsv: 1557 rows, 10899 numbers, 5971 moved, 820 by more than 5%
+out/scan_photo_placebo_8.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_8.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_8.tsv: 1557 rows, 10899 numbers, 5963 moved, 808 by more than 5%
+out/scan_photo_placebo_9.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_placebo_9.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_placebo_9.tsv: 1557 rows, 10899 numbers, 5972 moved, 1017 by more than 5%
+out/scan_photo_rain_dry.tsv: shape (1331, 11) -> (1329, 11)
+out/scan_photo_rain_dry.tsv: paired 1328 of 1331/1329 rows by text columns
+out/scan_photo_rain_dry.tsv: 1328 rows, 9296 numbers, 4619 moved, 609 by more than 5%
+out/scan_photo_winter.tsv: shape (1566, 11) -> (1559, 11)
+out/scan_photo_winter.tsv: paired 1557 of 1566/1559 rows by text columns
+out/scan_photo_winter.tsv: 1557 rows, 10899 numbers, 5973 moved, 1266 by more than 5%
+out/scan_sheet_day.tsv: shape (2302, 11) -> (2301, 11)
+out/scan_sheet_day.tsv: paired 2298 of 2302/2301 rows by text columns
+out/scan_sheet_day.tsv: 2298 rows, 16086 numbers, 8224 moved, 1103 by more than 5%
+out/scan_sheet_day_family.tsv: shape (2302, 11) -> (2301, 11)
+out/scan_sheet_day_family.tsv: paired 2298 of 2302/2301 rows by text columns
+out/scan_sheet_day_family.tsv: 2298 rows, 16086 numbers, 8221 moved, 1071 by more than 5%

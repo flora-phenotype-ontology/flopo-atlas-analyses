@@ -1,0 +1,48 @@
+measure	model	diff	lo	hi	interval	n_traits
+noise ceiling r_S	raw	0.0661	-0.0074	0.1343	families and traits resampled	267
+noise ceiling r_S	equal quality type	0.0612	-0.0043	0.1154	families and traits resampled	267
+signal between genera r_G/r_S	raw	0.0133	-0.0822	0.0781	families and traits resampled	267
+signal between genera r_G/r_S	equal quality type	0.0029	-0.0703	0.0562	families and traits resampled	267
+signal between families r_F/r_S	raw	0.0101	-0.0587	0.0599	families and traits resampled	267
+signal between families r_F/r_S	equal quality type	0.0102	-0.0812	0.0577	families and traits resampled	267
+uncorrected r_G	raw	0.0462	-0.0011	0.0902	families and traits resampled	267
+uncorrected r_G	equal quality type	0.0364	-0.0004	0.0701	families and traits resampled	267
+uncorrected r_F	raw	0.0232	-0.0126	0.0507	families and traits resampled	267
+uncorrected r_F	equal quality type	0.0220	-0.0131	0.0438	families and traits resampled	267
+r_G/r_S, pooled ratio over all traits with 300+ species in two floras	equal quality type	-0.0157	-0.0883	0.0399	families and traits resampled	519
+r_F/r_S, pooled ratio over all traits with 300+ species in two floras	equal quality type	-0.0087	-0.0723	0.0447	families and traits resampled	519
+r_F/r_G, pooled ratio over all traits with 300+ species in two floras	equal quality type	-0.0078	-0.1293	0.0766	families and traits resampled	519
+r_G/r_S, traits with r_S>=0.3	raw	0.0210	-0.0692	0.0935	families and traits resampled	161
+r_G/r_S, traits with r_S>=0.3	equal quality type	0.0264	-0.0694	0.0873	families and traits resampled	161
+r_F/r_S, traits with r_S>=0.3	raw	0.0165	-0.0645	0.0777	families and traits resampled	161
+r_F/r_S, traits with r_S>=0.3	equal quality type	0.0299	-0.1050	0.0825	families and traits resampled	161
+share of the between-genus signal that lies between families r_F/r_G (traits with r_G>=0.05)	raw	0.0225	-0.1621	0.1475	families and traits resampled	252
+share of the between-genus signal that lies between families r_F/r_G (traits with r_G>=0.05)	equal quality type	0.0257	-0.1462	0.1669	families and traits resampled	252
+between orders r_O/r_S	raw	-0.0403	-0.0637	-0.0189	traits resampled	267
+between orders r_O/r_S	equal quality type	-0.0401	-0.0639	-0.0182	traits resampled	267
+1 - D uncorrected (species tree)	raw	0.0472	-0.0011	0.0912	traits resampled	230
+1 - D uncorrected (species tree)	equal quality type	0.0724	0.0379	0.1119	traits resampled	230
+(1 - D)/r_S (species tree)	raw	0.0100	-0.1115	0.1274	traits resampled	223
+(1 - D)/r_S (species tree)	equal quality type	0.0699	-0.0442	0.1939	traits resampled	223
+species tree, pairs younger than 10 My	raw	0.0281	-0.0252	0.0800	traits resampled	259
+species tree, pairs younger than 10 My	equal quality type	0.0201	-0.0381	0.0730	traits resampled	259
+species tree, pairs 10-40 My	raw	0.0013	-0.0375	0.0412	traits resampled	259
+species tree, pairs 10-40 My	equal quality type	0.0040	-0.0385	0.0395	traits resampled	259
+genus tree, pairs younger than 30 My	raw	-0.0224	-0.0772	0.0428	traits resampled	267
+genus tree, pairs younger than 30 My	equal quality type	-0.0141	-0.0766	0.0421	traits resampled	267
+genus tree, pairs 30-50 My	raw	-0.0057	-0.0506	0.0366	traits resampled	267
+genus tree, pairs 30-50 My	equal quality type	-0.0077	-0.0516	0.0337	traits resampled	267
+family_excess_genus_tree (rank excess)	raw	0.0413	0.0049	0.0843	traits resampled	266
+family_excess_genus_tree (rank excess)	equal quality type	0.0551	0.0129	0.0946	traits resampled	266
+family_excess_species_tree (rank excess)	raw	0.0611	0.0186	0.1022	traits resampled	266
+family_excess_species_tree (rank excess)	equal quality type	0.0562	0.0137	0.0976	traits resampled	266
+genus_excess_species_tree (rank excess)	raw	0.0338	-0.0421	0.1119	traits resampled	267
+genus_excess_species_tree (rank excess)	equal quality type	0.0265	-0.0650	0.1075	traits resampled	267
+climate share within genus (adjusted R2)	raw	-0.0012	-0.0021	-0.0004	families and traits resampled	267
+climate share within genus (adjusted R2)	equal quality type	-0.0013	-0.0024	-0.0006	families and traits resampled	267
+climate share within family (adjusted R2)	raw	-0.0056	-0.0092	-0.0024	families and traits resampled	267
+climate share within family (adjusted R2)	equal quality type	-0.0060	-0.0100	-0.0028	families and traits resampled	267
+climate share within genus, corrected for noise	raw	-0.0032	-0.0048	-0.0019	traits resampled	257
+climate share within genus, corrected for noise	equal quality type	-0.0036	-0.0053	-0.0019	traits resampled	257
+log10 climate share within family (floored at 1e-4)	raw	-0.4359	-0.5710	-0.1662	families and traits resampled	267
+log10 climate share within family (floored at 1e-4)	equal quality type	-0.3849	-0.5322	-0.1082	families and traits resampled	267

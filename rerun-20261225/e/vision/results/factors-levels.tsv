@@ -1,0 +1,42 @@
+factor	level	pairs	species	accuracy
+value is the most common one of the family	no	110421	47488	0.5538
+value is the most common one of the family	yes	175288	53316	0.7439
+share of the value among other genera of the family	(-0.01, 0.1]	25524	19911	0.4232
+share of the value among other genera of the family	(0.1, 0.3]	55420	34587	0.5501
+share of the value among other genera of the family	(0.3, 0.5]	55109	33558	0.6352
+share of the value among other genera of the family	(0.5, 0.7]	53078	32160	0.7119
+share of the value among other genera of the family	(0.7, 0.9]	59942	34407	0.7701
+share of the value among other genera of the family	(0.9, 1.0]	36636	28088	0.8549
+class frequency in the trait	(0.0, 0.02]	1990	1961	0.5643
+class frequency in the trait	(0.02, 0.05]	5786	5557	0.5467
+class frequency in the trait	(0.05, 0.1]	23609	19799	0.5256
+class frequency in the trait	(0.1, 0.2]	33417	25045	0.6902
+class frequency in the trait	(0.2, 0.4]	89257	46375	0.6215
+class frequency in the trait	(0.4, 1.0]	154329	53379	0.7168
+trait varies within the genus (share of congeners off the mode)	(-0.01, 0.0]	62798	33852	0.8013
+trait varies within the genus (share of congeners off the mode)	(0.0, 0.1]	31308	19992	0.7533
+trait varies within the genus (share of congeners off the mode)	(0.1, 0.25]	53307	30963	0.6701
+trait varies within the genus (share of congeners off the mode)	(0.25, 0.5]	70208	35465	0.5888
+trait varies within the genus (share of congeners off the mode)	(0.5, 1.0]	17955	14298	0.4403
+photographs	(0.0, 2.0]	19961	3950	0.5699
+photographs	(2.0, 9.0]	46013	9317	0.6183
+photographs	(9.0, 29.0]	49019	10164	0.6541
+photographs	(29.0, 99.0]	54509	11251	0.6748
+photographs	(99.0, 999.0]	81876	16175	0.6966
+photographs	(999.0, 1000000000.0]	57010	9809	0.7042
+organ in view, share of photographs (flower and fruit traits)	(-0.01, 0.0]	16853	11031	0.4641
+organ in view, share of photographs (flower and fruit traits)	(0.0, 0.1]	19833	13035	0.5513
+organ in view, share of photographs (flower and fruit traits)	(0.1, 0.3]	16500	10133	0.5727
+organ in view, share of photographs (flower and fruit traits)	(0.3, 0.6]	16721	10640	0.6265
+organ in view, share of photographs (flower and fruit traits)	(0.6, 1.0]	27385	18473	0.6473
+organ size within organ (z)	(-9.0, -1.0]	46314	18323	0.6453
+organ size within organ (z)	(-1.0, -0.3]	74792	28510	0.6946
+organ size within organ (z)	(-0.3, 0.3]	77741	30104	0.6751
+organ size within organ (z)	(0.3, 1.0]	63723	26521	0.6467
+organ size within organ (z)	(1.0, 9.0]	45818	21584	0.6618
+sources	1	253139	58702	0.6529
+sources	2	45482	16133	0.7192
+sources	3	7077	4102	0.7896
+sources	4	2690	1443	0.8468
+only source is WFO	0.0	193513	36548	0.6812
+only source is WFO	1.0	114875	31855	0.6445

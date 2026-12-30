@@ -1,0 +1,13 @@
+quantity	value	lo	hi	regions	note
+observed slope: grown only	0.1372			187	lo/hi: spread over 200 random draws, not a sampling interval
+observed slope: grown and established	0.2274			187	lo/hi: spread over 200 random draws, not a sampling interval
+observed slope: all grown	0.156			187	lo/hi: spread over 200 random draws, not a sampling interval
+observed slope: native	0.2121			187	lo/hi: spread over 200 random draws, not a sampling interval
+planting at random from the global grown pool	-1.554e-05	-0.004381	0.004508	187	lo/hi: spread over 200 random draws, not a sampling interval
+planting at random within home class	0.1056	0.1011	0.1094	187	lo/hi: spread over 200 random draws, not a sampling interval
+established drawn at random among the grown of the region	0.1558	0.1475	0.1644	187	lo/hi: spread over 200 random draws, not a sampling interval
+established drawn among the grown of the region within home class	0.1909	0.1828	0.1992	187	lo/hi: spread over 200 random draws, not a sampling interval
+matched share	1	1	1	187	lo/hi: spread over 200 random draws, not a sampling interval
+establishment step: observed minus random among grown	0.07167	0.06302	0.07988	187	lo/hi: spread over 200 random draws, not a sampling interval
+establishment step beyond home class	0.03652	0.02823	0.04462	187	lo/hi: spread over 200 random draws, not a sampling interval
+planting step beyond home class (observed grown only minus random within home class)	0.03157			187	lo/hi: spread over 200 random draws, not a sampling interval

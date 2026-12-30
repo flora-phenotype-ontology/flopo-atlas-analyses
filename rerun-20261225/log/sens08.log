@@ -1,0 +1,29 @@
+effort 2188 mean -3.5029920966512145 between-species SD 1.1391613012840882 raw SD 3.2202762745967513 reliability 0.1251365511350417
+equal 2028 mean -3.505680288809824 between-species SD 1.171472837378397 raw SD 3.3159986823508345 reliability 0.12480608143210925
+main 2195 mean -3.6033253436019708 between-species SD 1.1385837738125582 raw SD 3.2107582014462293 reliability 0.12575196482309428
+control          family  species  mean    lo    hi  sd_between  share_negative
+   main       Ericaceae       43 -4.58 -5.24 -3.91        1.45            0.93
+   main    Gentianaceae       28 -4.44 -5.21 -3.67        1.02            0.93
+   main     Orchidaceae       67 -4.30 -4.64 -3.95        0.89            0.97
+   main     Primulaceae       25 -4.24 -4.85 -3.64        1.13            1.00
+   main  Plantaginaceae       35 -4.24 -4.70 -3.78        0.89            1.00
+   main     Apocynaceae       34 -4.22 -4.76 -3.69        0.94            0.88
+   main   Saxifragaceae       25 -4.20 -4.95 -3.44        1.02            0.96
+   main        Rosaceae       87 -4.18 -4.47 -3.88        0.81            0.97
+   main Caryophyllaceae       42 -4.04 -4.37 -3.72        0.47            0.95
+   main    Brassicaceae       45 -3.95 -4.34 -3.57        0.79            0.89
+   main       Iridaceae       34 -3.92 -4.51 -3.33        1.07            0.94
+   main       Liliaceae       59 -3.91 -4.33 -3.50        0.92            0.93
+control        family  species  mean    lo    hi  sd_between  share_negative
+   main Ranunculaceae       73 -3.37 -3.72 -3.03        1.01            0.93
+   main     Rubiaceae       17 -3.35 -4.13 -2.57        1.24            0.94
+   main   Geraniaceae       23 -3.29 -3.88 -2.69        1.00            0.96
+   main     Lamiaceae       67 -3.27 -3.66 -2.87        1.12            0.88
+   main  Boraginaceae       34 -3.26 -3.71 -2.81        0.81            1.00
+   main      Apiaceae       45 -3.24 -3.74 -2.75        1.05            0.93
+   main     Malvaceae       15 -3.21 -3.98 -2.44        0.57            0.93
+   main     Violaceae       27 -3.15 -3.69 -2.60        1.05            0.93
+   main  Polygonaceae       19 -3.02 -4.13 -1.92        1.47            0.74
+   main  Papaveraceae       31 -2.99 -3.28 -2.69        0.36            0.90
+   main    Asteraceae      291 -2.65 -2.89 -2.40        1.32            0.81
+   main Melanthiaceae       20 -2.62 -3.19 -2.06        0.96            0.95

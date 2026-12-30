@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-f/climlink/orix/s2_climate.py", line 6, in <module>
+    from sklearn.linear_model import Ridge
+ModuleNotFoundError: No module named 'sklearn'
+
+real	0m1.108s
+user	0m1.890s
+sys	0m0.114s

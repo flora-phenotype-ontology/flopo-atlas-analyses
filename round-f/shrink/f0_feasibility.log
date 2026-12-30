@@ -1,0 +1,18 @@
+records 2333375
+dated 1902-2024 1297219 species 104459
+and georeferenced 579968 species 89610
+species x 2-degree cell: units with >= 2 sheets 98053 (311362 sheets); spanning >= 30 years 27477 (112362 sheets); mean SD of year 11.7
+species x 2-degree cell: units with >= 5 sheets 14849 (106868 sheets); spanning >= 30 years 7794 (59877 sheets); mean SD of year 13.7
+species x 2-degree cell: units with >= 10 sheets 2362 (29781 sheets); spanning >= 30 years 1655 (21156 sheets); mean SD of year 14.5
+species x country: units with >= 2 sheets 186386 (1141178 sheets); spanning >= 30 years 112664 (894731 sheets); mean SD of year 19.3
+species x country: units with >= 5 sheets 83546 (865859 sheets); spanning >= 30 years 70757 (772353 sheets); mean SD of year 22.3
+species x country: units with >= 10 sheets 37090 (560613 sheets); spanning >= 30 years 34907 (532890 sheets); mean SD of year 23.8
+species: units with >= 2 sheets 98268 (1291028 sheets); spanning >= 30 years 85868 (1230109 sheets); mean SD of year 24.1
+species: units with >= 5 sheets 84959 (1252154 sheets); spanning >= 30 years 80367 (1212493 sheets); mean SD of year 25.3
+species: units with >= 10 sheets 67446 (1129341 sheets); spanning >= 30 years 66046 (1110177 sheets); mean SD of year 25.8
+species (georeferenced): units with >= 2 sheets 78644 (569002 sheets); spanning >= 30 years 57840 (472919 sheets); mean SD of year 20.4
+species (georeferenced): units with >= 5 sheets 54051 (495949 sheets); spanning >= 30 years 46373 (435976 sheets); mean SD of year 21.3
+species (georeferenced): units with >= 10 sheets 20955 (270835 sheets); spanning >= 30 years 19230 (248963 sheets); mean SD of year 20.5
+{'US': 111729, 'BR': 80577, 'CN': 26195, 'MX': 24694, 'CR': 24533, 'GA': 16542, 'PE': 16270, 'TZ': 15225, 'EC': 13626, 'RU': 11703, 'VE': 11483, 'PA': 10768}
+{Interval(1901, 1930, closed='right'): 141998, Interval(1930, 1950, closed='right'): 161345, Interval(1950, 1970, closed='right'): 247355, Interval(1970, 1990, closed='right'): 355906, Interval(1990, 2010, closed='right'): 290609, Interval(2010, 2024, closed='right'): 100006}
+institutions 802 {'K': 165436, 'MO': 128227, '': 116666, 'US': 87820, 'NY': 68208, 'JBRJ': 49260, 'MeiseBG': 45042, 'CAS': 43087, 'F': 28010, 'RBGE': 22349}

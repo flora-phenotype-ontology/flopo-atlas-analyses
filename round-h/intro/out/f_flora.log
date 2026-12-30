@@ -1,0 +1,29 @@
+/mnt/data2/leechuck/paper-h/intro/f_states.py:23: RuntimeWarning: invalid value encountered in divide
+  k=np.isfinite(Y)&np.isfinite(T)[:,None]; n=k.sum(0); y=np.where(k,Y,0); x=np.where(k,T[:,None],0); mx=x.sum(0)/n; my=y.sum(0)/n; xc=np.where(k,T[:,None]-mx,0); s=(xc*np.where(k,Y-my,0)).sum(0)/(xc**2).sum(0); return np.where(n>=30,s,np.nan)
+flora labels 839480 species 117063 traits 33
+states 113
+all introduced {'states': 111, 'r': np.float64(0.779), 'slope': np.float64(0.762), 'same_sign': np.float64(0.811)}
+  placebo within-continent shuffle: slope mean 0.406 sd 0.026 max 0.475
+   recipient Old World {'states': 111, 'r': np.float64(0.662), 'slope': np.float64(0.642), 'same_sign': np.float64(0.748)} ; native slopes of the other hemisphere {'states': 111, 'r': np.float64(0.785), 'slope': np.float64(0.686), 'same_sign': np.float64(0.829)}
+   recipient New World {'states': 111, 'r': np.float64(0.784), 'slope': np.float64(0.74), 'same_sign': np.float64(0.811)} ; native slopes of the other hemisphere {'states': 111, 'r': np.float64(0.722), 'slope': np.float64(0.729), 'same_sign': np.float64(0.802)}
+other continents only {'states': 111, 'r': np.float64(0.782), 'slope': np.float64(0.801), 'same_sign': np.float64(0.793)}
+  placebo within-continent shuffle: slope mean 0.402 sd 0.025 max 0.461
+   recipient Old World {'states': 109, 'r': np.float64(0.588), 'slope': np.float64(0.627), 'same_sign': np.float64(0.633)} ; native slopes of the other hemisphere {'states': 109, 'r': np.float64(0.712), 'slope': np.float64(0.672), 'same_sign': np.float64(0.716)}
+   recipient New World {'states': 111, 'r': np.float64(0.77), 'slope': np.float64(0.743), 'same_sign': np.float64(0.82)} ; native slopes of the other hemisphere {'states': 111, 'r': np.float64(0.672), 'slope': np.float64(0.694), 'same_sign': np.float64(0.793)}
+                  set            trait      value   nat  intro
+other continents only  flower_position   axillary  1.33   1.18
+other continents only  flower_position   terminal -1.33  -1.18
+other continents only  leaf_attachment  petiolate  1.31   1.16
+other continents only  leaf_attachment    sessile -1.31  -1.16
+other continents only       fruit_type     achene -1.05  -0.71
+other continents only          posture      erect -0.94  -0.73
+other continents only            habit       herb -0.94  -0.42
+other continents only     fruit_colour      brown -0.86  -0.66
+other continents only        life_span     annual  0.79   0.17
+other continents only          posture   climbing  0.76   0.44
+other continents only        life_span  perennial -0.70  -0.04
+other continents only        leaf_apex  acuminate  0.69   0.67
+other continents only            habit       tree  0.68   0.33
+other continents only      fruit_shape      ovoid -0.65  -0.47
+other continents only     leaf_texture membranous -0.64   0.52
+other continents only leaf_arrangement  alternate -0.61  -0.79

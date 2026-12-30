@@ -1,0 +1,42 @@
+rows 900132 species 9554 r D, Df 0.506 sd 3.65 5.93
+rows_set model                 spec  term     est  z_block  z_species
+     all     A           form alone  form -0.0005  -1.2188    -0.9169
+     all     A          range alone range  0.0048   6.1580     7.1981
+     all     A                 both  form -0.0011  -2.4598    -1.8849
+     all     A                 both range  0.0051   6.3602     7.4681
+     all     A form, following year  form -0.0009  -1.9372    -1.5993
+     all     B           form alone  form -0.0009  -1.5955    -1.6794
+     all     B          range alone range  0.0034   3.3846     4.2316
+     all     B                 both  form -0.0014  -2.4495    -2.5229
+     all     B                 both range  0.0037   3.7096     4.6648
+     all     B form, following year  form -0.0005  -0.7906    -0.8029
+     NAm     A           form alone  form -0.0006  -1.2480    -0.9670
+     NAm     A          range alone range  0.0015   1.5439     1.7836
+     NAm     A                 both  form -0.0008  -1.6103    -1.2614
+     NAm     A                 both range  0.0017   1.7190     1.9990
+     NAm     A form, following year  form -0.0013  -2.4194    -1.9235
+     NAm     B           form alone  form -0.0000  -0.0607    -0.0634
+     NAm     B          range alone range  0.0033   2.4022     2.7268
+     NAm     B                 both  form -0.0006  -0.7758    -0.7775
+     NAm     B                 both range  0.0035   2.5294     2.7861
+     NAm     B form, following year  form -0.0007  -0.8756    -0.7710
+     Eur     A           form alone  form -0.0018  -2.1064    -1.7527
+     Eur     A          range alone range  0.0096   6.6534     7.7487
+     Eur     A                 both  form -0.0026  -3.0331    -2.5688
+     Eur     A                 both range  0.0101   6.6857     7.9941
+     Eur     A form, following year  form -0.0019  -1.7969    -1.8465
+     Eur     B           form alone  form  0.0009   0.7589     0.8289
+     Eur     B          range alone range  0.0040   1.6321     2.2029
+     Eur     B                 both  form  0.0006   0.4601     0.5237
+     Eur     B                 both range  0.0039   1.5431     2.1315
+     Eur     B form, following year  form -0.0014  -1.1981    -1.1662
+    rest     A           form alone  form  0.0049   2.4324     3.4924
+    rest     A          range alone range  0.0118   5.3349     7.8639
+    rest     A                 both  form  0.0039   2.0604     2.8067
+    rest     A                 both range  0.0114   5.2916     7.5394
+    rest     A form, following year  form  0.0061   3.0905     3.8925
+    rest     B           form alone  form  0.0002   0.0756     0.0617
+    rest     B          range alone range  0.0088   3.4491     3.1728
+    rest     B                 both  form -0.0016  -0.7514    -0.6255
+    rest     B                 both range  0.0091   3.4604     3.2331
+    rest     B form, following year  form  0.0013   0.5290     0.4720

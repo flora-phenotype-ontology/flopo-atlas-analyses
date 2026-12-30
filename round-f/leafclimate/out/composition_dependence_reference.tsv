@@ -1,0 +1,13 @@
+growth	design	species	families	share_margin	share_temperature	difference	south_share_margin	south_share_temperature	south_difference	replicates	share_of_replicates_difference_positive
+tree	estimate	6182.0	173.0	0.643	0.427	0.217	0.777	0.629	0.149		
+tree	country			0.619 to 0.672	0.413 to 0.440	0.190 to 0.246	0.716 to 0.855	0.578 to 0.687	0.078 to 0.243	1000.0	1.000
+tree	species			0.586 to 0.737	0.405 to 0.471	0.161 to 0.292	0.663 to 0.921	0.561 to 0.705	0.019 to 0.290	1000.0	1.000
+tree	family			0.319 to 0.803	0.282 to 0.541	0.011 to 0.403	0.516 to 0.979	0.365 to 0.872	-0.015 to 0.368	1000.0	0.980
+tree	family x country			0.320 to 0.807	0.277 to 0.535	0.011 to 0.401	0.507 to 1.026	0.359 to 0.856	-0.045 to 0.414	1000.0	0.981
+tree	family x continental group			0.209 to 0.861	0.256 to 0.539	-0.061 to 0.468	0.488 to 1.101	0.366 to 0.908	-0.082 to 0.535	1000.0	0.944
+woody	estimate	12327.0	207.0	0.749	0.384	0.365	0.642	0.622	0.020		
+woody	country			0.711 to 0.790	0.375 to 0.393	0.322 to 0.409	0.547 to 0.734	0.574 to 0.679	-0.106 to 0.132	1000.0	1.000
+woody	species			0.667 to 0.860	0.367 to 0.418	0.278 to 0.460	0.542 to 0.781	0.570 to 0.689	-0.087 to 0.138	1000.0	1.000
+woody	family			0.311 to 0.970	0.259 to 0.474	0.042 to 0.601	0.145 to 0.864	0.368 to 0.796	-0.309 to 0.207	1000.0	0.982
+woody	family x country			0.318 to 0.987	0.255 to 0.470	0.015 to 0.609	0.088 to 0.913	0.369 to 0.803	-0.383 to 0.257	1000.0	0.984
+woody	family x continental group			0.285 to 1.131	0.249 to 0.481	0.008 to 0.768	-0.064 to 1.263	0.352 to 0.809	-0.564 to 0.665	1000.0	0.976

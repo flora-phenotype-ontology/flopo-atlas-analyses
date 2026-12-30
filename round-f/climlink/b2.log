@@ -1,0 +1,25 @@
+photo units 305587 8421 {'NAm': 165769, 'Eur': 92959, 'S': 25178, 'N23-30': 13080, 'EAs': 5983, 'tropics': 2618}
+sheet cell-decade-species 1166895
+sheet rows 872973 16082 {'NAm': 721768, 'other': 150821, 'Eur': 312, 'EAs': 72}
+pool 365809 {'SOUTHERN AMERICA': 104407, 'ASIA-TROPICAL': 62421, 'AFRICA': 59895, 'ASIA-TEMPERATE': 53688, 'NORTHERN AMERICA': 31818, 'EUROPE': 23486, 'AUSTRALASIA': 22288, 'PACIFIC': 6585, 'ANTARCTICA': 115}
+Traceback (most recent call last):
+  File "/mnt/data1/leechuck/paper-f/climlink/b2_units.py", line 35, in <module>
+    Pd = pd.read_csv(TV + 'predicted-layer/predicted-traits.tsv.gz', sep='\t', usecols=['taxon', 'family', 'trait', 'value', 'evidence', 'expected_accuracy', 'confidence', 'flora_value']); Pd.to_parquet('data/pred.parquet', index=False); print('labels', len(L), 'pred', len(Pd), flush=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1876, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 425, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2731, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 3016, in _make_engine
+    return mapping[engine](f, **self.options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 152, in __init__
+    self._validate_usecols_names(usecols, self.orig_names)
+  File "/mnt/data1/leechuck/paper-f/syndromes/venv/lib/python3.12/site-packages/pandas/io/parsers/base_parser.py", line 674, in _validate_usecols_names
+    raise ValueError(
+ValueError: Usecols do not match columns, columns expected but not found: ['flora_value']

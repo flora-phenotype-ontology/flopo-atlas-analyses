@@ -1,0 +1,17 @@
+comparison	cls	outcome	pairs	early_pairs	species	regions	early_minus_late	se_twoway	z
+before 1900 against 1990 or later	grown only	form mismatch |fti - T| (C)	105576	48889	23564	64	0.1662	0.145	1.146
+before 1900 against 1990 or later	grown only	home mismatch |Th - T| (C)	105576	48889	23564	64	0.7021	0.3548	1.979
+before 1900 against 1990 or later	grown only	form mismatch at fixed home mismatch	105576	48889	23564	64	-0.04609	0.08246	-0.5589
+before 1900 against 1990 or later	grown only	form index minus T, signed (C)	105576	48889	23564	64	0.0006062	0.1519	0.003991
+before 1900 against 1990 or later	grown and established	form mismatch |fti - T| (C)	14929	9738	3692	62	0.06866	0.1355	0.5066
+before 1900 against 1990 or later	grown and established	home mismatch |Th - T| (C)	14929	9738	3692	62	0.1622	0.2034	0.7974
+before 1900 against 1990 or later	grown and established	form mismatch at fixed home mismatch	14929	9738	3692	62	0.02438	0.1368	0.1782
+before 1900 against 1990 or later	grown and established	form index minus T, signed (C)	14929	9738	3692	62	-0.04622	0.172	-0.2687
+before 1950 against 1990 or later	grown only	form mismatch |fti - T| (C)	123165	57681	24222	91	0.1469	0.1315	1.117
+before 1950 against 1990 or later	grown only	home mismatch |Th - T| (C)	123165	57681	24222	91	0.6637	0.3185	2.084
+before 1950 against 1990 or later	grown only	form mismatch at fixed home mismatch	123165	57681	24222	91	-0.04854	0.07671	-0.6328
+before 1950 against 1990 or later	grown only	form index minus T, signed (C)	123165	57681	24222	91	-0.03824	0.1409	-0.2714
+before 1950 against 1990 or later	grown and established	form mismatch |fti - T| (C)	18180	11937	3838	89	-0.01231	0.1269	-0.09703
+before 1950 against 1990 or later	grown and established	home mismatch |Th - T| (C)	18180	11937	3838	89	0.1765	0.1782	0.9905
+before 1950 against 1990 or later	grown and established	form mismatch at fixed home mismatch	18180	11937	3838	89	-0.05964	0.1281	-0.4658
+before 1950 against 1990 or later	grown and established	form index minus T, signed (C)	18180	11937	3838	89	-0.101	0.1648	-0.6127

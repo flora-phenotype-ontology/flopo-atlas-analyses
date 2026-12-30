@@ -1,0 +1,88 @@
+plant 221776 4806 530
+plant        10th percentile (d/yr)       as Huang: species and cell effects                            -1.361 (-1.718, -1.005) n=221776
+plant        10th percentile (d/yr)       species x cell fixed effects                                  -1.594 (-1.938, -1.250) n=221776
+plant        10th percentile (d/yr)       species x cell fixed effects + log records + log effort       -1.149 (-1.637, -0.660) n=221776
+plant        10th percentile (d/yr)       same, species x cells with >= 5 years                         -0.948 (-1.492, -0.404) n=90314
+plant        10th percentile (d/yr)       same, >= 20 records per unit                                  -0.903 (-1.596, -0.210) n=27261
+plant        median (d/yr)                as Huang: species and cell effects                            -0.972 (-1.326, -0.618) n=221776
+plant        median (d/yr)                species x cell fixed effects                                  -1.048 (-1.391, -0.705) n=221776
+plant        median (d/yr)                species x cell fixed effects + log records + log effort       -1.013 (-1.500, -0.527) n=221776
+plant        median (d/yr)                same, species x cells with >= 5 years                         -0.895 (-1.425, -0.365) n=90314
+plant        median (d/yr)                same, >= 20 records per unit                                  -0.877 (-1.565, -0.189) n=27261
+plant        90th percentile (d/yr)       as Huang: species and cell effects                            -0.083 (-0.423, 0.257) n=221776
+plant        90th percentile (d/yr)       species x cell fixed effects                                   0.271 (-0.073, 0.616) n=221776
+plant        90th percentile (d/yr)       species x cell fixed effects + log records + log effort       -0.709 (-1.164, -0.255) n=221776
+plant        90th percentile (d/yr)       same, species x cells with >= 5 years                         -0.731 (-1.252, -0.209) n=90314
+plant        90th percentile (d/yr)       same, >= 20 records per unit                                  -0.816 (-1.568, -0.064) n=27261
+plant        window width (d/yr)          as Huang: species and cell effects                             1.278 (1.011, 1.545) n=221776
+plant        window width (d/yr)          species x cell fixed effects                                   1.865 (1.577, 2.154) n=221776
+plant        window width (d/yr)          species x cell fixed effects + log records + log effort        0.440 (0.042, 0.837) n=221776
+plant        window width (d/yr)          same, species x cells with >= 5 years                          0.218 (-0.309, 0.744) n=90314
+plant        window width (d/yr)          same, >= 20 records per unit                                   0.087 (-0.692, 0.866) n=27261
+lep 1134970 3995 839
+lep          10th percentile (d/yr)       as Huang: species and cell effects                            -0.265 (-0.388, -0.142) n=1134970
+lep          10th percentile (d/yr)       species x cell fixed effects                                  -0.352 (-0.478, -0.227) n=1134970
+lep          10th percentile (d/yr)       species x cell fixed effects + log records + log effort       -0.188 (-0.314, -0.061) n=1134970
+lep          10th percentile (d/yr)       same, species x cells with >= 5 years                         -0.186 (-0.317, -0.055) n=911090
+lep          10th percentile (d/yr)       same, >= 20 records per unit                                  -0.179 (-0.346, -0.012) n=429960
+lep          median (d/yr)                as Huang: species and cell effects                            -0.030 (-0.135, 0.074) n=1134970
+lep          median (d/yr)                species x cell fixed effects                                  -0.067 (-0.171, 0.037) n=1134970
+lep          median (d/yr)                species x cell fixed effects + log records + log effort       -0.033 (-0.142, 0.076) n=1134970
+lep          median (d/yr)                same, species x cells with >= 5 years                         -0.036 (-0.148, 0.077) n=911090
+lep          median (d/yr)                same, >= 20 records per unit                                  -0.085 (-0.229, 0.059) n=429960
+lep          90th percentile (d/yr)       as Huang: species and cell effects                             0.123 (0.040, 0.207) n=1134970
+lep          90th percentile (d/yr)       species x cell fixed effects                                   0.148 (0.060, 0.235) n=1134970
+lep          90th percentile (d/yr)       species x cell fixed effects + log records + log effort        0.068 (-0.018, 0.153) n=1134970
+lep          90th percentile (d/yr)       same, species x cells with >= 5 years                          0.062 (-0.026, 0.150) n=911090
+lep          90th percentile (d/yr)       same, >= 20 records per unit                                  -0.017 (-0.121, 0.087) n=429960
+lep          window width (d/yr)          as Huang: species and cell effects                             0.388 (0.292, 0.485) n=1134970
+lep          window width (d/yr)          species x cell fixed effects                                   0.500 (0.388, 0.612) n=1134970
+lep          window width (d/yr)          species x cell fixed effects + log records + log effort        0.255 (0.164, 0.346) n=1134970
+lep          window width (d/yr)          same, species x cells with >= 5 years                          0.248 (0.155, 0.342) n=911090
+lep          window width (d/yr)          same, >= 20 records per unit                                   0.162 (0.036, 0.287) n=429960
+overlap      overlap days (d/yr)          raw medians; as Huang: year, latitude, longitude, interactions   1.346 (0.812, 1.881) n=2012
+overlap      overlap days (d/yr)          raw medians; cell fixed effects                                1.301 (0.877, 1.725) n=2012
+overlap      Lepidoptera minus plant 10th percentile (d/yr) raw medians; as Huang: year, latitude, longitude, interactions   0.884 (0.372, 1.395) n=2012
+overlap      Lepidoptera minus plant 10th percentile (d/yr) raw medians; cell fixed effects                                0.939 (0.380, 1.499) n=2012
+overlap      cell median plant 10th percentile (d/yr) raw medians; as Huang: year, latitude, longitude, interactions  -1.868 (-2.532, -1.203) n=2012
+overlap      cell median plant 10th percentile (d/yr) raw medians; cell fixed effects                               -1.501 (-2.035, -0.968) n=2012
+overlap      cell median Lepidoptera 10th percentile (d/yr) raw medians; as Huang: year, latitude, longitude, interactions  -0.984 (-1.497, -0.471) n=2012
+overlap      cell median Lepidoptera 10th percentile (d/yr) raw medians; cell fixed effects                               -0.562 (-0.928, -0.196) n=2012
+raw medians 2012 cell-years 316 cells mean overlap 33.710511928429426
+overlap      overlap days (d/yr)          fixed composition (species x cell anomalies, >= 5 years); as Huang: year, latitude, longitude, interactions   1.437 (0.947, 1.926) n=1598
+overlap      overlap days (d/yr)          fixed composition (species x cell anomalies, >= 5 years); cell fixed effects   1.570 (1.282, 1.858) n=1598
+overlap      Lepidoptera minus plant 10th percentile (d/yr) fixed composition (species x cell anomalies, >= 5 years); as Huang: year, latitude, longitude, interactions   0.717 (0.337, 1.097) n=1598
+overlap      Lepidoptera minus plant 10th percentile (d/yr) fixed composition (species x cell anomalies, >= 5 years); cell fixed effects   0.492 (0.271, 0.714) n=1598
+overlap      cell median plant 10th percentile (d/yr) fixed composition (species x cell anomalies, >= 5 years); as Huang: year, latitude, longitude, interactions  -1.941 (-2.506, -1.376) n=1598
+overlap      cell median plant 10th percentile (d/yr) fixed composition (species x cell anomalies, >= 5 years); cell fixed effects  -1.284 (-1.542, -1.026) n=1598
+overlap      cell median Lepidoptera 10th percentile (d/yr) fixed composition (species x cell anomalies, >= 5 years); as Huang: year, latitude, longitude, interactions  -1.224 (-1.722, -0.727) n=1598
+overlap      cell median Lepidoptera 10th percentile (d/yr) fixed composition (species x cell anomalies, >= 5 years); cell fixed effects  -0.792 (-1.110, -0.475) n=1598
+fixed composition (species x cell anomalies, >= 5 years) 1598 cell-years 242 cells mean overlap 44.883867383434655
+pairs        pair interval (d/yr)         Europe, host plant; pair fixed effects                         0.410 (0.086, 0.734) n=230448
+pairs        pair interval (d/yr)         Europe, host plant; pair fixed effects + records and effort   -0.247 (-0.616, 0.121) n=230448
+pairs        insect onset in pairs (d/yr) Europe, host plant; pair fixed effects                        -0.857 (-1.386, -0.328) n=230448
+pairs        insect onset in pairs (d/yr) Europe, host plant; pair fixed effects + records and effort   -0.993 (-1.880, -0.106) n=230448
+pairs        plant onset in pairs (d/yr)  Europe, host plant; pair fixed effects                        -1.259 (-1.731, -0.788) n=230448
+pairs        plant onset in pairs (d/yr)  Europe, host plant; pair fixed effects + records and effort   -0.740 (-1.570, 0.091) n=230448
+pairs        pair interval (d/yr)         Europe, host plant; + temperature                             -0.363 (-0.755, 0.028) n=230448
+pairs        pair interval (d/yr)         Europe, flower visit; pair fixed effects                       0.607 (0.310, 0.904) n=1004414
+pairs        pair interval (d/yr)         Europe, flower visit; pair fixed effects + records and effort   0.037 (-0.349, 0.424) n=1004414
+pairs        insect onset in pairs (d/yr) Europe, flower visit; pair fixed effects                      -0.577 (-1.027, -0.127) n=1004414
+pairs        insect onset in pairs (d/yr) Europe, flower visit; pair fixed effects + records and effort  -0.612 (-1.386, 0.162) n=1004414
+pairs        plant onset in pairs (d/yr)  Europe, flower visit; pair fixed effects                      -1.182 (-1.581, -0.782) n=1004414
+pairs        plant onset in pairs (d/yr)  Europe, flower visit; pair fixed effects + records and effort  -0.649 (-1.389, 0.091) n=1004414
+pairs        pair interval (d/yr)         Europe, flower visit; + temperature                           -0.120 (-0.539, 0.298) n=1004414
+pairs        pair interval (d/yr)         North America, host plant; pair fixed effects                 -0.109 (-0.720, 0.501) n=62371
+pairs        pair interval (d/yr)         North America, host plant; pair fixed effects + records and effort  -1.263 (-2.149, -0.378) n=62371
+pairs        insect onset in pairs (d/yr) North America, host plant; pair fixed effects                 -1.049 (-1.966, -0.132) n=62371
+pairs        insect onset in pairs (d/yr) North America, host plant; pair fixed effects + records and effort  -2.258 (-3.503, -1.013) n=62371
+pairs        plant onset in pairs (d/yr)  North America, host plant; pair fixed effects                 -0.927 (-1.458, -0.397) n=62371
+pairs        plant onset in pairs (d/yr)  North America, host plant; pair fixed effects + records and effort  -0.949 (-1.729, -0.169) n=62371
+pairs        pair interval (d/yr)         North America, host plant; + temperature                      -0.893 (-1.867, 0.080) n=62371
+pairs        pair interval (d/yr)         North America, flower visit; pair fixed effects               -0.383 (-0.757, -0.008) n=737144
+pairs        pair interval (d/yr)         North America, flower visit; pair fixed effects + records and effort  -0.910 (-1.487, -0.332) n=737144
+pairs        insect onset in pairs (d/yr) North America, flower visit; pair fixed effects               -1.417 (-1.932, -0.903) n=737144
+pairs        insect onset in pairs (d/yr) North America, flower visit; pair fixed effects + records and effort  -2.214 (-2.949, -1.480) n=737144
+pairs        plant onset in pairs (d/yr)  North America, flower visit; pair fixed effects               -1.033 (-1.297, -0.770) n=737144
+pairs        plant onset in pairs (d/yr)  North America, flower visit; pair fixed effects + records and effort  -1.283 (-1.748, -0.819) n=737144
+pairs        pair interval (d/yr)         North America, flower visit; + temperature                    -0.737 (-1.377, -0.098) n=737144

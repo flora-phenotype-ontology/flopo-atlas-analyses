@@ -1,0 +1,16 @@
+trait	model	coef	a	b	diff	lo	hi	p_boot	ratio	n_a	n_b
+height	latitude	per 10 deg latitude	all layers	curated	0.1233	0.1098	0.1382	0.0	0.6269	201340	69804
+height	latitude	per 10 deg latitude	curated+flora	curated	0.0645	0.0535	0.0778	0.0	0.8048	114114	69804
+height	latitude	per 10 deg latitude	flora only	curated	0.1207	0.1011	0.1413	0.0	0.6348	66388	69804
+height	latitude	per 10 deg latitude	flora+predicted (no curated values)	curated	0.1441	0.1288	0.1599	0.0	0.5643	189551	69804
+height	latitude	per 10 deg latitude	curated, reweighted	curated	0.1039	0.0812	0.1266	0.0	0.6857	69804	69804
+height	latitude	per 10 deg latitude	curated, reweighted with life form	curated	0.1045	0.081	0.1294	0.0	0.684	69804	69804
+height	latitude	per 10 deg latitude	all layers, reweighted	curated	0.1638	0.1453	0.1848	0.0	0.5045	201340	69804
+height	latitude	per 10 deg latitude	all layers, reweighted	curated, reweighted	0.0599	0.0348	0.0826	0.0	0.7357	201340	69804
+height	latitude	per 10 deg latitude	all layers, reweighted with life form	curated, reweighted with life form	0.067	0.039	0.092	0.0	0.7038	201340	69804
+height	latitude	per 10 deg latitude	flora only, reweighted	curated, reweighted	0.0667	0.0345	0.0941	0.0	0.7057	66388	69804
+height	latitude	per 10 deg latitude	all layers, within genus	curated, within genus	0.015	0.0066	0.0241	0.0	0.746	197477	67029
+height	latitude	per 10 deg latitude	flora only, within genus	curated, within genus	0.0162	0.0056	0.029	0.0067	0.7272	63739	67029
+height	latitude	per 10 deg latitude	same species curated&flora: flora	same species curated&flora: curated	0.0066	0.0032	0.01	0.0	0.9781	22078	22078
+height	latitude	per 10 deg latitude	same species flora&photo: photo	same species flora&photo: flora	0.0167	0.011	0.0212	0.0	0.9168	39557	39557
+height	latitude	per 10 deg latitude	same species curated&photo: photo	same species curated&photo: curated	0.0426	0.0384	0.0472	0.0	0.8607	50766	50766

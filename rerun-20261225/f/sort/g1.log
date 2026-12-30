@@ -1,0 +1,31 @@
+/mnt/data1/leechuck/paper-f/sort/g1_timing.py:8: RuntimeWarning: Mean of empty slice
+  Tm = np.load('/mnt/data1/leechuck/paper-e/sens/data/cru2_tmp.npy'); ct = np.nanmean(Tm[12:372].reshape(30, 12, 90, 180), 0); A = C.groupby(['sp', 'cy', 'cx', mcol]).nf.sum().reset_index()
+species with season position 12423 {'count': 12423.0, 'mean': -1.48, 'std': 2.45, 'min': -5.99, '25%': -3.3, '50%': -1.74, '75%': -0.06, 'max': 6.0}
+{'check': 'primary: other photographs, trends removed', 'predictor': 'P1 season position (months after the warmest month)', 'est': 0.00083, 'sd_null': 0.00079, 'z': 1.05439, 'p': 0.29185, 'species': 12423, 'families': 278}
+{'check': 'primary: other photographs, trends removed', 'predictor': 'P1 late third against early third', 'est': 0.0197, 'sd_null': 0.00508, 'z': 3.88061, 'p': 0.0005, 'species': 8281, 'families': 250}
+{'check': 'primary: other photographs, trends removed', 'predictor': 'P2 tracking (days per C)', 'est': -0.00122, 'sd_null': 0.00093, 'z': -1.30436, 'p': 0.2004, 'species': 1775, 'families': 115}
+{'check': 'primary: other photographs, trends removed', 'predictor': 'P2 control: mean onset day', 'est': -5e-05, 'sd_null': 6e-05, 'z': -0.85495, 'p': 0.3973, 'species': 1775, 'families': 115}
+{'check': 'all photographs, trends removed', 'predictor': 'P1 season position (months after the warmest month)', 'est': 0.00686, 'sd_null': 0.00075, 'z': 9.15348, 'p': 0.0005, 'species': 12423, 'families': 278}
+{'check': 'all photographs, trends removed', 'predictor': 'P1 late third against early third', 'est': 0.05657, 'sd_null': 0.00533, 'z': 10.61132, 'p': 0.0005, 'species': 8281, 'families': 250}
+{'check': 'all photographs, trends removed', 'predictor': 'P2 tracking (days per C)', 'est': -0.0022, 'sd_null': 0.00088, 'z': -2.49216, 'p': 0.01499, 'species': 1775, 'families': 115}
+{'check': 'all photographs, trends removed', 'predictor': 'P2 control: mean onset day', 'est': 0.00021, 'sd_null': 6e-05, 'z': 3.55126, 'p': 0.001, 'species': 1775, 'families': 115}
+{'check': 'flowering photographs, trends removed', 'predictor': 'P1 season position (months after the warmest month)', 'est': 0.00841, 'sd_null': 0.0008, 'z': 10.45476, 'p': 0.0005, 'species': 12423, 'families': 278}
+{'check': 'flowering photographs, trends removed', 'predictor': 'P1 late third against early third', 'est': 0.06254, 'sd_null': 0.00539, 'z': 11.61053, 'p': 0.0005, 'species': 8281, 'families': 250}
+{'check': 'flowering photographs, trends removed', 'predictor': 'P2 tracking (days per C)', 'est': -0.00173, 'sd_null': 0.00091, 'z': -1.90745, 'p': 0.06247, 'species': 1775, 'families': 115}
+{'check': 'flowering photographs, trends removed', 'predictor': 'P2 control: mean onset day', 'est': 0.00028, 'sd_null': 6e-05, 'z': 4.54671, 'p': 0.0005, 'species': 1775, 'families': 115}
+{'check': 'other photographs, trends kept', 'predictor': 'P1 season position (months after the warmest month)', 'est': 0.0046, 'sd_null': 0.00211, 'z': 2.18455, 'p': 0.02699, 'species': 12423, 'families': 278}
+{'check': 'other photographs, trends kept', 'predictor': 'P1 late third against early third', 'est': 0.03367, 'sd_null': 0.01309, 'z': 2.5724, 'p': 0.009, 'species': 8281, 'families': 250}
+{'check': 'other photographs, trends kept', 'predictor': 'P2 tracking (days per C)', 'est': -0.00788, 'sd_null': 0.00276, 'z': -2.8534, 'p': 0.005, 'species': 1775, 'families': 115}
+{'check': 'other photographs, trends kept', 'predictor': 'P2 control: mean onset day', 'est': 0.00023, 'sd_null': 0.00018, 'z': 1.27612, 'p': 0.2069, 'species': 1775, 'families': 115}
+{'check': 'following year, other photographs', 'predictor': 'P1 season position (months after the warmest month)', 'est': -0.00328, 'sd_null': 0.00085, 'z': -3.87866, 'p': 0.0005, 'species': 12423, 'families': 278}
+{'check': 'following year, other photographs', 'predictor': 'P1 late third against early third', 'est': -0.00729, 'sd_null': 0.0055, 'z': -1.32537, 'p': 0.18991, 'species': 8281, 'families': 250}
+{'check': 'following year, other photographs', 'predictor': 'P2 tracking (days per C)', 'est': 0.00077, 'sd_null': 0.00101, 'z': 0.75581, 'p': 0.44078, 'species': 1775, 'families': 115}
+{'check': 'following year, other photographs', 'predictor': 'P2 control: mean onset day', 'est': -0.0002, 'sd_null': 7e-05, 'z': -2.96124, 'p': 0.0025, 'species': 1775, 'families': 115}
+{'check': 'region NAm, primary', 'predictor': 'P1 season position (months after the warmest month)', 'est': 0.00015, 'sd_null': 0.00105, 'z': 0.13959, 'p': 0.89105, 'species': 5719, 'families': 211}
+{'check': 'region NAm, primary', 'predictor': 'P1 late third against early third', 'est': 0.01858, 'sd_null': 0.00661, 'z': 2.81024, 'p': 0.0045, 'species': 3638, 'families': 186}
+{'check': 'region NAm, primary', 'predictor': 'P2 tracking (days per C)', 'est': -0.00205, 'sd_null': 0.00117, 'z': -1.75468, 'p': 0.07946, 'species': 1364, 'families': 111}
+{'check': 'region NAm, primary', 'predictor': 'P2 control: mean onset day', 'est': -0.00013, 'sd_null': 8e-05, 'z': -1.63662, 'p': 0.10445, 'species': 1364, 'families': 111}
+{'check': 'region Eur, primary', 'predictor': 'P1 season position (months after the warmest month)', 'est': 0.00698, 'sd_null': 0.00208, 'z': 3.35891, 'p': 0.001, 'species': 2700, 'families': 143}
+{'check': 'region Eur, primary', 'predictor': 'P1 late third against early third', 'est': 0.03921, 'sd_null': 0.01095, 'z': 3.5805, 'p': 0.001, 'species': 1598, 'families': 122}
+{'check': 'region rest, primary', 'predictor': 'P1 season position (months after the warmest month)', 'est': -0.00313, 'sd_null': 0.00217, 'z': -1.44039, 'p': 0.15442, 'species': 5749, 'families': 245}
+{'check': 'region rest, primary', 'predictor': 'P1 late third against early third', 'est': -0.01829, 'sd_null': 0.01492, 'z': -1.22585, 'p': 0.21739, 'species': 4126, 'families': 209}

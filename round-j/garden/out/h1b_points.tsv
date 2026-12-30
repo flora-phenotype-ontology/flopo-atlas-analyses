@@ -1,0 +1,19 @@
+test	locations	countries	slope grown only	slope grown and established	gap	gap lo (countries)	gap hi (countries)	gap lo (blocks)	gap hi (blocks)	planting share
+all point lists | fti | own coordinates	892	135	0.184	0.2775	0.09342	0.07273	0.1146	0.07092	0.1302	0.6633
+all point lists | fti | temperature of the botanical country, same locations	892	135	0.1614	0.2515	0.0901	0.07046	0.112	0.06912	0.1238	0.6418
+all point lists | fti | own coordinates, within botanical country (country effects)	892	135	0.1659	0.1058	-0.06019	-0.09678	-0.01541	-0.09447	-0.007645	1.569
+all point lists | fti_gen | own coordinates	892	135	0.04758	0.08834	0.04076	0.0299	0.05349	0.02609	0.06293	0.5386
+all point lists | fti_gen | temperature of the botanical country, same locations	892	135	0.04284	0.08112	0.03828	0.02817	0.05057	0.02489	0.05822	0.5281
+all point lists | fti_gen | own coordinates, within botanical country (country effects)	892	135	0.01883	0.01482	-0.004007	-0.02284	0.0183	-0.02133	0.01922	1.27
+point lists, botanic gardens removed | fti | own coordinates	535	99	0.2123	0.3089	0.09664	0.06949	0.1271	0.06367	0.1477	0.6871
+point lists, botanic gardens removed | fti | temperature of the botanical country, same locations	535	99	0.178	0.2689	0.09093	0.06622	0.1216	0.06343	0.1358	0.6619
+point lists, botanic gardens removed | fti | own coordinates, within botanical country (country effects)	535	99	0.1913	0.1155	-0.07583	-0.127	-0.01318	-0.1201	-0.003636	1.657
+point lists, botanic gardens removed | fti_gen | own coordinates	535	99	0.052	0.09188	0.03988	0.02531	0.05665	0.01918	0.0678	0.5659
+point lists, botanic gardens removed | fti_gen | temperature of the botanical country, same locations	535	99	0.04571	0.0828	0.03709	0.02346	0.05348	0.02052	0.06274	0.5521
+point lists, botanic gardens removed | fti_gen | own coordinates, within botanical country (country effects)	535	99	0.03372	0.00966	-0.02406	-0.05013	0.003435	-0.0464	0.004296	3.491
+point lists, botanic gardens only | fti | own coordinates	357	87	0.1597	0.2463	0.08661	0.06594	0.1097	0.06456	0.115	0.6484
+point lists, botanic gardens only | fti | temperature of the botanical country, same locations	357	87	0.147	0.2334	0.0864	0.06629	0.1075	0.06515	0.1129	0.6299
+point lists, botanic gardens only | fti | own coordinates, within botanical country (country effects)	357	87	0.09895	0.0886	-0.01035	-0.08159	0.0558	-0.08352	0.07248	1.117
+point lists, botanic gardens only | fti_gen | own coordinates	357	87	0.04158	0.08525	0.04367	0.03144	0.05674	0.03108	0.06026	0.4877
+point lists, botanic gardens only | fti_gen | temperature of the botanical country, same locations	357	87	0.03815	0.07969	0.04153	0.0306	0.05283	0.02958	0.05613	0.4788
+point lists, botanic gardens only | fti_gen | own coordinates, within botanical country (country effects)	357	87	0.005258	0.03793	0.03267	-0.0128	0.06853	-0.005168	0.06659	0.1386

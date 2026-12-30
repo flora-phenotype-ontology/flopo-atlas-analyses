@@ -1,0 +1,182 @@
+/mnt/data1/leechuck/paper-f/winners/02_models.py:26: RuntimeWarning: Mean of empty slice
+  clim = np.nanmean(np.load(lib2.SENS + 'cru2_tmp.npy')[12:372].reshape(30, 12, 90, 180), (0, 1)); B = pd.read_parquet('spcell.parquet'); B = B[B.n_all >= 5].copy()
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.01), np.float64(0.11))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.15), np.float64(0.08))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.15), np.float64(0.08)), 'T_intro_other': (np.float64(11.49), np.float64(9.91))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.07), np.float64(0.08))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.0), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(4.21), np.float64(2.33)), 'T_nt': (np.float64(-0.53), np.float64(0.74))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.09), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.06), np.float64(0.05))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.05), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.05), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.02), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.02), np.float64(0.09)), 'T_intro_other': (np.float64(-1.54), np.float64(7.42))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.08), np.float64(0.08))} 198437
+    2s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.02), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(1.7), np.float64(1.97)), 'T_nt': (np.float64(0.49), np.float64(0.65))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.09), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.04), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.02), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.15), np.float64(0.11))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.02), np.float64(0.08))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.02), np.float64(0.08)), 'T_intro_other': (np.float64(5.45), np.float64(7.37))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.1), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.04), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-1.07), np.float64(1.3)), 'T_nt': (np.float64(1.21), np.float64(0.97))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.11), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.0), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.01), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.15), np.float64(0.13))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.02), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.01), np.float64(0.09)), 'T_intro_other': (np.float64(-3.15), np.float64(6.61))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.1), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.03), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-0.34), np.float64(2.15)), 'T_nt': (np.float64(1.44), np.float64(0.6))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.09), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.02), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.03), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.04), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.02), np.float64(0.08))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.02), np.float64(0.08)), 'T_intro_other': (np.float64(-5.16), np.float64(6.88))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.07), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.01), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-0.58), np.float64(1.58)), 'T_nt': (np.float64(-0.75), np.float64(0.58))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.1), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.01), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.01), np.float64(0.05))} 196667
+    1s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.17), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.02), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.02), np.float64(0.09)), 'T_intro_other': (np.float64(14.95), np.float64(7.73))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.01), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.02), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(2.36), np.float64(1.96)), 'T_nt': (np.float64(0.62), np.float64(0.58))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.05), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.13), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.1), np.float64(0.05))} 196667
+    1s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.08), np.float64(0.14))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.07), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.07), np.float64(0.09)), 'T_intro_other': (np.float64(-2.91), np.float64(6.89))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.0), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.03), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-0.93), np.float64(1.3)), 'T_nt': (np.float64(0.76), np.float64(0.64))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.05), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.08), np.float64(0.05))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.05), np.float64(0.06))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.02), np.float64(0.13))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.0), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.0), np.float64(0.09)), 'T_intro_other': (np.float64(1.16), np.float64(4.05))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.14), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.04), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(0.3), np.float64(1.85)), 'T_nt': (np.float64(0.38), np.float64(0.61))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.06), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.1), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.09), np.float64(0.05))} 196667
+    1s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.11), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.0), np.float64(0.08))} 243041
+    2s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.0), np.float64(0.08)), 'T_intro_other': (np.float64(3.48), np.float64(6.32))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.04), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.01), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(0.15), np.float64(1.21)), 'T_nt': (np.float64(-0.56), np.float64(0.72))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.1), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.03), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.04), np.float64(0.06))} 196667
+    3s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.06), np.float64(0.13))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.08), np.float64(0.08))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.08), np.float64(0.08)), 'T_intro_other': (np.float64(7.51), np.float64(7.23))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.05), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.01), np.float64(0.02))} 198437
+    2s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(0.11), np.float64(1.13)), 'T_nt': (np.float64(-0.65), np.float64(0.54))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.16), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.02), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.07), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.19), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.08), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.08), np.float64(0.09)), 'T_intro_other': (np.float64(10.04), np.float64(9.12))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.07), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.0), np.float64(0.02))} 198437
+    2s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-2.32), np.float64(1.28)), 'T_nt': (np.float64(0.1), np.float64(0.56))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.07), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.0), np.float64(0.05))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.03), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.06), np.float64(0.14))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.01), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.01), np.float64(0.09)), 'T_intro_other': (np.float64(-0.88), np.float64(8.56))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.05), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.02), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(1.6), np.float64(1.54)), 'T_nt': (np.float64(0.25), np.float64(0.6))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.04), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.09), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.0), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.19), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.0), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.01), np.float64(0.09)), 'T_intro_other': (np.float64(12.79), np.float64(9.41))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.05), np.float64(0.08))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.02), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-0.5), np.float64(1.75)), 'T_nt': (np.float64(-1.28), np.float64(0.76))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.26), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.14), np.float64(0.05))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.0), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.18), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.11), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.11), np.float64(0.09)), 'T_intro_other': (np.float64(-5.29), np.float64(5.68))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.04), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.01), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(1.81), np.float64(1.61)), 'T_nt': (np.float64(-0.19), np.float64(0.59))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.05), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.04), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.02), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.15), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.06), np.float64(0.1))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.05), np.float64(0.1)), 'T_intro_other': (np.float64(11.36), np.float64(6.53))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.04), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.01), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(1.56), np.float64(2.29)), 'T_nt': (np.float64(-0.32), np.float64(0.9))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.22), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.01), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.08), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.08), np.float64(0.11))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.03), np.float64(0.08))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.03), np.float64(0.08)), 'T_intro_other': (np.float64(1.09), np.float64(7.67))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.07), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.0), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(1.02), np.float64(1.62)), 'T_nt': (np.float64(-0.28), np.float64(0.68))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(-0.16), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.0), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.04), np.float64(0.05))} 196667
+    1s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.33), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.09), np.float64(0.07))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.09), np.float64(0.07)), 'T_intro_other': (np.float64(-5.27), np.float64(4.55))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.02), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.03), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(-1.5), np.float64(1.7)), 'T_nt': (np.float64(0.71), np.float64(0.56))} 198437
+    2s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.17), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.02), np.float64(0.05))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.03), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.1), np.float64(0.14))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.09), np.float64(0.09))} 243041
+    1s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.1), np.float64(0.09)), 'T_intro_other': (np.float64(-8.38), np.float64(11.41))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(0.14), np.float64(0.07))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.03), np.float64(0.02))} 198437
+    1s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(2.36), np.float64(1.66)), 'T_nt': (np.float64(-0.6), np.float64(0.81))} 198437
+    1s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.19), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.02), np.float64(0.05))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(-0.01), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(0.16), np.float64(0.11))} 243041
+    2s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(-0.07), np.float64(0.08))} 243041
+    2s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(-0.07), np.float64(0.08)), 'T_intro_other': (np.float64(-0.19), np.float64(3.0))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.05), np.float64(0.07))} 198437
+    2s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(-0.04), np.float64(0.02))} 198437
+    2s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(2.14), np.float64(1.5)), 'T_nt': (np.float64(0.19), np.float64(0.54))} 198437
+    3s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.09), np.float64(0.15))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(0.05), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.04), np.float64(0.05))} 196667
+    2s H1 same species, introduced vs native cell | M1s | q10 {'T_intro': (np.float64(-0.02), np.float64(0.12))} 243041
+    1s H2 introduced vs native species | M2 | q10 {'T_intro': (np.float64(0.06), np.float64(0.08))} 243041
+    2s H2 dose: naturalised (GloNAF) / introduced not in GloNAF | M2 | q10 {'T_intro_glonaf': (np.float64(0.05), np.float64(0.08)), 'T_intro_other': (np.float64(22.83), np.float64(7.79))} 243041
+    1s H3 native units: naturalised elsewhere (binary) | M2 | q10 {'T_natelse': (np.float64(-0.06), np.float64(0.08))} 198437
+    1s H3 native units: per unit log(1 + GloNAF regions) | M2 | q10 {'T_lglon': (np.float64(0.0), np.float64(0.02))} 198437
+    2s H4 native units: threatened / near threatened vs least concern | M2 | q10 {'T_thr': (np.float64(1.52), np.float64(1.89)), 'T_nt': (np.float64(0.32), np.float64(0.53))} 198437
+    3s H6 thermal position (0 cold edge, 1 warm edge), native units | M1s | q10 {'T_pos': (np.float64(0.03), np.float64(0.14))} 186235
+    1s H5 native units: per SD of occupancy trend [relative reporting (Mantel-Haenszel), all cells] | M2 | q10 {'T_trend': (np.float64(-0.0), np.float64(0.06))} 198437
+    1s H5 native units: per SD of occupancy trend [rarefied occupancy, all cells] | M2 | q10 {'T_trend': (np.float64(0.02), np.float64(0.05))} 196667

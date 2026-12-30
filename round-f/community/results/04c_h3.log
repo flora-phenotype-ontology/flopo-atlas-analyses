@@ -1,0 +1,48 @@
+N reversals per 100 pairs, 5-30 d apart rev Tc est 0.550 (0.344, 0.757) pair-halves 1438396 mean 9.72
+   placebo [-0.006 -0.142  0.122]
+N reversals per 100 pairs, 5-30 d apart rev Tcal est 0.225 (0.083, 0.367) pair-halves 1438396 mean 9.72
+N reversals per 100 pairs (equal numbers), 5-30 d apart rev10 Tc est 0.561 (0.364, 0.758) pair-halves 1291385 mean 12.49
+N reversals per 100 pairs on |T deviation|, 5-30 d apart rev Tabs est 0.178 (-0.100, 0.456) pair-halves 1438396 mean 9.72
+N oriented onset distance, 5-30 d apart gapo Tc est -0.461 (-0.653, -0.269) pair-halves 1438396 mean 16.82
+N reversals per 100 pairs, 5-15 d rev Tc est 0.615 (0.352, 0.878) pair-halves 620206 mean 16.49
+N reversals per 100 pairs, 5-15 d rev Tcal est 0.183 (0.006, 0.361) pair-halves 620206 mean 16.49
+N reversals per 100 pairs (equal numbers), 5-15 d rev10 Tc est 0.613 (0.384, 0.841) pair-halves 495456 mean 19.52
+N reversals per 100 pairs on |T deviation|, 5-15 d rev Tabs est 0.489 (0.124, 0.854) pair-halves 620206 mean 16.49
+N oriented onset distance, 5-15 d gapo Tc est -0.302 (-0.423, -0.181) pair-halves 620206 mean 9.92
+N reversals per 100 pairs, 15-30 d rev Tc est 0.502 (0.297, 0.708) pair-halves 818190 mean 4.59
+N reversals per 100 pairs, 15-30 d rev Tcal est 0.258 (0.117, 0.399) pair-halves 818190 mean 4.59
+N reversals per 100 pairs (equal numbers), 15-30 d rev10 Tc est 0.527 (0.328, 0.727) pair-halves 795929 mean 8.11
+N reversals per 100 pairs on |T deviation|, 15-30 d rev Tabs est -0.060 (-0.314, 0.194) pair-halves 818190 mean 4.59
+N oriented onset distance, 15-30 d gapo Tc est -0.584 (-0.836, -0.331) pair-halves 818190 mean 22.05
+N reversals per 100 pairs, 30-60 d rev Tc est 0.218 (0.060, 0.376) pair-halves 1209455 mean 1.12
+N reversals per 100 pairs, 30-60 d rev Tcal est 0.127 (0.026, 0.228) pair-halves 1209455 mean 1.12
+N reversals per 100 pairs (equal numbers), 30-60 d rev10 Tc est 0.313 (0.176, 0.450) pair-halves 1125677 mean 2.26
+N reversals per 100 pairs on |T deviation|, 30-60 d rev Tabs est -0.098 (-0.257, 0.062) pair-halves 1209455 mean 1.12
+N oriented onset distance, 30-60 d gapo Tc est -1.085 (-1.592, -0.578) pair-halves 1209455 mean 43.35
+S reversals per 100 pairs, 5-30 d apart rev Tc est 0.472 (-1.223, 2.166) pair-halves 88735 mean 20.26
+   placebo [-0.249 -1.53   1.458]
+S reversals per 100 pairs, 5-30 d apart rev Tcal est 1.006 (0.174, 1.838) pair-halves 88735 mean 20.26
+S reversals per 100 pairs (equal numbers), 5-30 d apart rev10 Tc est -0.158 (-1.809, 1.492) pair-halves 78736 mean 23.53
+S reversals per 100 pairs on |T deviation|, 5-30 d apart rev Tabs est -4.132 (-7.307, -0.958) pair-halves 88735 mean 20.26
+S oriented onset distance, 5-30 d apart gapo Tc est -0.441 (-1.970, 1.088) pair-halves 88735 mean 16.74
+S reversals per 100 pairs, 5-15 d rev Tc est 1.113 (-0.701, 2.927) pair-halves 37429 mean 28.39
+S reversals per 100 pairs, 5-15 d rev Tcal est 1.538 (0.647, 2.430) pair-halves 37429 mean 28.39
+S reversals per 100 pairs (equal numbers), 5-15 d rev10 Tc est -0.344 (-1.711, 1.023) pair-halves 30066 mean 31.02
+S reversals per 100 pairs on |T deviation|, 5-15 d rev Tabs est -4.086 (-7.995, -0.176) pair-halves 37429 mean 28.39
+S oriented onset distance, 5-15 d gapo Tc est -0.596 (-1.510, 0.317) pair-halves 37429 mean 9.78
+S reversals per 100 pairs, 15-30 d rev Tc est 0.003 (-1.756, 1.763) pair-halves 51306 mean 14.32
+S reversals per 100 pairs, 15-30 d rev Tcal est 0.621 (-0.270, 1.512) pair-halves 51306 mean 14.32
+S reversals per 100 pairs (equal numbers), 15-30 d rev10 Tc est -0.040 (-2.024, 1.944) pair-halves 48670 mean 18.91
+S reversals per 100 pairs on |T deviation|, 15-30 d rev Tabs est -4.175 (-7.387, -0.963) pair-halves 51306 mean 14.32
+S oriented onset distance, 15-30 d gapo Tc est -0.334 (-2.376, 1.708) pair-halves 51306 mean 21.82
+S reversals per 100 pairs, 30-60 d rev Tc est -0.169 (-1.079, 0.741) pair-halves 76382 mean 6.19
+S reversals per 100 pairs, 30-60 d rev Tcal est 0.003 (-0.475, 0.481) pair-halves 76382 mean 6.19
+S reversals per 100 pairs (equal numbers), 30-60 d rev10 Tc est -0.694 (-2.436, 1.048) pair-halves 65382 mean 9.98
+S reversals per 100 pairs on |T deviation|, 30-60 d rev Tabs est -2.304 (-4.337, -0.270) pair-halves 76382 mean 6.19
+S oriented onset distance, 30-60 d gapo Tc est -1.994 (-5.525, 1.537) pair-halves 76382 mean 42.32
+NAm reversals per 100 pairs, 5-30 d apart rev Tc est 0.457 (0.175, 0.739) pair-halves 820135 mean 9.29
+NAm oriented onset distance, 5-30 d apart gapo Tc est -0.406 (-0.703, -0.109) pair-halves 820135 mean 16.90
+Eur reversals per 100 pairs, 5-30 d apart rev Tc est 0.743 (0.390, 1.097) pair-halves 574519 mean 10.48
+Eur oriented onset distance, 5-30 d apart gapo Tc est -0.615 (-0.870, -0.360) pair-halves 574519 mean 16.73
+N 2008-2019 reversals per 100 pairs, 5-30 d apart rev Tc est 0.303 (-0.282, 0.888) pair-halves 334234 mean 12.66
+N 2020-2025 reversals per 100 pairs, 5-30 d apart rev Tc est 0.352 (0.113, 0.591) pair-halves 1438385 mean 9.44

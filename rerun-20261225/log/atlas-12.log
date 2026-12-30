@@ -1,0 +1,43 @@
+                                      trait                                 marks  species_pairs     agree        lo        hi
+0                                fruit_type        one or both found by Qwen only            884  0.955882  0.943411  0.968326
+1                                     habit  both statements found by both models           5229  0.936317  0.930006  0.942628
+2                                     habit                            not marked           1128  0.841312  0.818262  0.862589
+3                                     habit        one or both found by Qwen only            971  0.820803  0.797091  0.845520
+4                          leaf_arrangement  both statements found by both models            556  0.947842  0.928058  0.965827
+5                          leaf_arrangement                            not marked             74  0.837838  0.743243  0.918919
+6                           leaf_complexity  both statements found by both models            228  0.934211  0.903399  0.964912
+7                           leaf_complexity                            not marked             63  0.984127  0.952381  1.000000
+8                           leaf_complexity        one or both found by Qwen only            199  0.979899  0.959799  0.995101
+9                          leaf_persistence  both statements found by both models            374  0.991979  0.981283  1.000000
+10                         leaf_persistence                            not marked             42  0.857143  0.738095  0.952381
+11                                life_span  both statements found by both models           3452  0.949884  0.942642  0.956837
+12                                life_span                            not marked             55  0.927273  0.854545  0.981818
+13                                life_span        one or both found by Qwen only            192  0.880208  0.833333  0.921875
+14                                      sex  both statements found by both models            256  0.972656  0.953125  0.992188
+15                                substrate  both statements found by both models             48  0.812500  0.708333  0.916667
+16                                substrate                            not marked             51  0.941176  0.882353  1.000000
+17                                substrate        one or both found by Qwen only             31  0.741935  0.580645  0.870968
+18                   all categorical traits  both statements found by both models          10150  0.943842  0.939310  0.948374
+19                   all categorical traits                            not marked           1435  0.857143  0.838328  0.875976
+20                   all categorical traits        one or both found by Qwen only           2320  0.888362  0.875431  0.901293
+21                             fruit_length  both statements found by both models            878  0.952164  0.938497  0.964692
+22                             fruit_length                            not marked             81  0.790123  0.703704  0.876543
+23                             fruit_length        one or both found by Qwen only           2467  0.930280  0.919335  0.939603
+24                              fruit_width  both statements found by both models            303  0.947195  0.920792  0.970297
+25                              fruit_width        one or both found by Qwen only            893  0.940649  0.924972  0.956327
+26                                   height  both statements found by both models           6905  0.867053  0.858219  0.875163
+27                                   height                            not marked            950  0.592632  0.562105  0.625263
+28                                   height        one or both found by Qwen only           1616  0.861386  0.844678  0.878110
+29                              leaf_length  both statements found by both models           7767  0.920561  0.914764  0.926487
+30                              leaf_length                            not marked            113  0.823009  0.752212  0.893805
+31                              leaf_length        one or both found by Qwen only            157  0.872611  0.821656  0.923567
+32                               leaf_width  both statements found by both models           6162  0.902791  0.895647  0.910256
+33                               leaf_width                            not marked             71  0.873239  0.802817  0.943662
+34                               leaf_width        one or both found by Qwen only             92  0.836957  0.760870  0.902174
+35                             petal_length  both statements found by both models           1825  0.968767  0.960548  0.976452
+36                             petal_length        one or both found by Qwen only            178  0.870787  0.820084  0.921348
+37                              seed_length  both statements found by both models           1597  0.959299  0.948028  0.968081
+38                              seed_length        one or both found by Qwen only             42  0.952381  0.880952  1.000000
+39  all sizes (maxima within a factor of 2)  both statements found by both models          25437  0.909030  0.905413  0.912491
+40  all sizes (maxima within a factor of 2)                            not marked           1261  0.651864  0.624901  0.675654
+41  all sizes (maxima within a factor of 2)        one or both found by Qwen only           5445  0.906520  0.898067  0.914054

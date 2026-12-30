@@ -1,0 +1,44 @@
+test	trait	outcome	n	genera	b	se	z
+total: range not in model	petal_length	photographs (log2 n+1)	28687	2317	0.1406	0.03767	3.731
+direct: range in model	petal_length	photographs (log2 n+1)	28687	2317	0.2417	0.03932	6.147
+total: range not in model	petal_length	photographed (0/1)	28687	2317	0.01438	0.006736	2.135
+direct: range in model	petal_length	photographed (0/1)	28687	2317	0.02108	0.006321	3.335
+total: range not in model	petal_length	specimens (log2 n+1)	28687	2317	0.008775	0.02708	0.324
+direct: range in model	petal_length	specimens (log2 n+1)	28687	2317	0.08955	0.02236	4.006
+total: range not in model	petal_length	wikipedia (log2 n+1)	28687	2317	0.02811	0.006933	4.055
+direct: range in model	petal_length	wikipedia (log2 n+1)	28687	2317	0.0389	0.007421	5.242
+range on size	petal_length	log2 countries	28687	2317	-0.06554	0.01508	-4.347
+photographs per country (log2) on size	petal_length	log2 (photographs+1) - log2 countries	28687	2317	0.2061	0.03773	5.462
+total: range not in model	flower_diameter	photographs (log2 n+1)	8586	850	0.1643	0.04698	3.497
+direct: range in model	flower_diameter	photographs (log2 n+1)	8586	850	0.2176	0.04314	5.044
+total: range not in model	flower_diameter	photographed (0/1)	8586	850	0.0222	0.005457	4.068
+direct: range in model	flower_diameter	photographed (0/1)	8586	850	0.02322	0.004827	4.811
+total: range not in model	flower_diameter	specimens (log2 n+1)	8586	850	0.05754	0.03755	1.533
+direct: range in model	flower_diameter	specimens (log2 n+1)	8586	850	0.08781	0.03401	2.582
+total: range not in model	flower_diameter	wikipedia (log2 n+1)	8586	850	0.07434	0.01215	6.118
+direct: range in model	flower_diameter	wikipedia (log2 n+1)	8586	850	0.08191	0.01181	6.934
+range on size	flower_diameter	log2 countries	8586	850	-0.02977	0.02228	-1.336
+photographs per country (log2) on size	flower_diameter	log2 (photographs+1) - log2 countries	8586	850	0.1941	0.04188	4.634
+total: range not in model	height	photographs (log2 n+1)	60905	4177	0.366	0.02532	14.45
+direct: range in model	height	photographs (log2 n+1)	60905	4177	0.1606	0.02084	7.709
+total: range not in model	height	photographed (0/1)	60905	4177	0.03842	0.002541	15.12
+direct: range in model	height	photographed (0/1)	60905	4177	0.01514	0.001776	8.524
+total: range not in model	height	specimens (log2 n+1)	60905	4177	0.4344	0.01894	22.94
+direct: range in model	height	specimens (log2 n+1)	60905	4177	0.2218	0.01168	18.98
+total: range not in model	height	wikipedia (log2 n+1)	60905	4177	0.04134	0.004078	10.14
+direct: range in model	height	wikipedia (log2 n+1)	60905	4177	0.02554	0.003844	6.644
+range on size	height	log2 countries	60905	4177	0.1662	0.009731	17.08
+photographs per country (log2) on size	height	log2 (photographs+1) - log2 countries	60905	4177	0.1998	0.02196	9.099
+total: range not in model	leaf_length	photographs (log2 n+1)	69679	4478	0.1378	0.02198	6.269
+direct: range in model	leaf_length	photographs (log2 n+1)	69679	4478	0.03073	0.01696	1.813
+total: range not in model	leaf_length	photographed (0/1)	69679	4478	0.01373	0.002414	5.686
+direct: range in model	leaf_length	photographed (0/1)	69679	4478	0.001279	0.00193	0.6626
+total: range not in model	leaf_length	specimens (log2 n+1)	69679	4478	0.1749	0.01768	9.895
+direct: range in model	leaf_length	specimens (log2 n+1)	69679	4478	0.06127	0.01117	5.484
+total: range not in model	leaf_length	wikipedia (log2 n+1)	69679	4478	0.02236	0.004084	5.474
+direct: range in model	leaf_length	wikipedia (log2 n+1)	69679	4478	0.01376	0.003677	3.743
+range on size	leaf_length	log2 countries	69679	4478	0.08634	0.009078	9.512
+photographs per country (log2) on size	leaf_length	log2 (photographs+1) - log2 countries	69679	4478	0.05147	0.01822	2.825
+attention on range (per doubling of countries)	log2 countries	photographs (log2 n+1)	28687	2317	1.257	0.03341	37.63
+attention on range (per doubling of countries)	log2 countries	specimens (log2 n+1)	28687	2317	1.271	0.0202	62.92
+photographs per country on range (per doubling of countries)	log2 countries	log2 (photographs+1) - log2 countries	103228	5697	0.3013	0.01939	15.54

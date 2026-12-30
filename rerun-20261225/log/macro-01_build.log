@@ -1,0 +1,24 @@
+/mnt/data2/leechuck/paper-g/e/macro/01_build.py:127: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  M['any_pl'] = M.index.isin(anyp); M['any_ph'] = M.photographs.notna()
+WCVP accepted species 365809
+any {'any_cu': 260051, 'any_fl': 116625, 'any_pl': 104761, 'any_ph': 144435} dark 79517
+              trait      cu     fl     pl      ph      d3      wc
+0            height   70147  66564  43813  144435  144435       0
+1       leaf_length   22751  76346  35994  144435  144435       0
+2        leaf_width   27087  69142  42079  144435  144435       0
+3         leaf_area   21703  66192  42641       0       0       0
+4       seed_length   12103  22302  50902  144435  144435       0
+5      fruit_length   15612  39865  62884  144435  144435       0
+6   flower_diameter       0   9888  50642  144435  144435       0
+7             woody  239240  49269  46919  131200  129175  234967
+8            annual  101806  24782  53747  144435  144435  276513
+9             spiny    8517   6427  42065  144435  144435       0
+10           fleshy    6370  26458  69867  144435  144435       0
+11         compound   15646  20830  39214  144435  144435       0
+12        seed_mass   27185      0      0       0       0       0
+abslat       362368
+mat          362368
+logmap       362368
+region       364660
+continent    364703
+dtype: int64

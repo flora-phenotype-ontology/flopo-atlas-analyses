@@ -1,0 +1,121 @@
+/mnt/data1/leechuck/paper-f/community/scripts/clib.py:21: RuntimeWarning: Mean of empty slice
+  G = np.load(SENS + 'cru2_tmp.npy'); clim = np.nanmean(G[12:372].reshape(30, 12, 90, 180), 0); i = (g.cy.values.astype(int) + 45).clip(0, 89); j = (g.cx.values.astype(int) + 90).clip(0, 179)
+         units  species           E        dur
+reg cls                                       
+N   0.0  36489     1564   68.345083  57.788355
+    1.0  49612     1958  106.523331  50.177286
+    2.0  50671     2004  135.002183  60.789661
+    3.0  63850     1900  165.447418  63.066810
+    4.0  41843     1312  191.704735  56.534237
+    5.0  11933      500  222.876833  48.086366
+    6.0   4415      234  255.220105  43.920566
+S   0.0  10140     1082   62.033996  63.935996
+    1.0   3428      508  103.588925  74.533810
+    2.0   2035      341  133.681521  85.441916
+    3.0   1580      246  164.135246  89.358734
+    4.0    781      152  192.728212  89.928041
+    5.0    582      101  223.316137  88.999485
+    6.0   1171      146  275.386748  76.365243
+N 30 on onsetwin -2.59 endwin -0.31 (-1.39, 0.77) both -2.90 (-3.88, -1.92) sp 1564 n 36489
+N 30 en onsetwin 0.13 endwin -4.16 (-4.74, -3.59) both -4.03 (-4.50, -3.56) sp 1564 n 36489
+N 30 dur onsetwin 2.72 endwin -3.85 (-4.89, -2.82) both -1.13 (-2.25, -0.00) sp 1564 n 36489
+N 90 on onsetwin -3.10 endwin -0.24 (-0.78, 0.30) both -3.34 (-3.83, -2.86) sp 1958 n 49612
+N 90 en onsetwin -0.85 endwin -2.97 (-3.61, -2.33) both -3.81 (-4.27, -3.36) sp 1958 n 49612
+N 90 dur onsetwin 2.26 endwin -2.73 (-3.48, -1.97) both -0.47 (-1.02, 0.08) sp 1958 n 49612
+N 120 on onsetwin -3.57 endwin -0.31 (-0.62, -0.01) both -3.89 (-4.27, -3.50) sp 2004 n 50671
+N 120 en onsetwin -1.18 endwin -2.65 (-3.19, -2.11) both -3.83 (-4.37, -3.30) sp 2004 n 50671
+N 120 dur onsetwin 2.39 endwin -2.34 (-2.87, -1.81) both 0.05 (-0.41, 0.51) sp 2004 n 50671
+N 150 on onsetwin -3.36 endwin -0.23 (-0.58, 0.12) both -3.60 (-4.03, -3.17) sp 1900 n 63850
+N 150 en onsetwin -1.22 endwin -1.81 (-2.36, -1.25) both -3.03 (-3.67, -2.38) sp 1900 n 63850
+N 150 dur onsetwin 2.15 endwin -1.58 (-2.15, -1.00) both 0.57 (-0.04, 1.18) sp 1900 n 63850
+N 180 on onsetwin -2.86 endwin -0.14 (-0.58, 0.30) both -3.00 (-3.53, -2.46) sp 1312 n 41843
+N 180 en onsetwin -2.15 endwin -0.31 (-0.86, 0.24) both -2.46 (-3.05, -1.87) sp 1312 n 41843
+N 180 dur onsetwin 0.70 endwin -0.17 (-0.79, 0.46) both 0.54 (-0.05, 1.13) sp 1312 n 41843
+N 210 on onsetwin -1.42 endwin -1.08 (-1.88, -0.29) both -2.51 (-3.42, -1.59) sp 500 n 11933
+N 210 en onsetwin -1.19 endwin 0.81 (-0.03, 1.65) both -0.38 (-1.32, 0.57) sp 500 n 11933
+N 210 dur onsetwin 0.23 endwin 1.90 (0.75, 3.05) both 2.13 (1.03, 3.22) sp 500 n 11933
+N 240 on onsetwin 3.72 endwin -1.84 (-2.95, -0.73) both 1.88 (0.27, 3.49) sp 234 n 4415
+N 240 en onsetwin 1.96 endwin 1.07 (0.11, 2.03) both 3.03 (1.35, 4.71) sp 234 n 4415
+N 240 dur onsetwin -1.76 endwin 2.91 (1.54, 4.28) both 1.15 (-0.59, 2.88) sp 234 n 4415
+N on cell-year FE, end window by class [np.float64(1.22), np.float64(-0.15), np.float64(-0.67), np.float64(-0.79), np.float64(-0.22), np.float64(-0.62), np.float64(-1.47)]
+N en cell-year FE, end window by class [np.float64(-2.17), np.float64(-2.28), np.float64(-2.17), np.float64(-1.17), np.float64(0.1), np.float64(0.99), np.float64(0.89)]
+N dur cell-year FE, end window by class [np.float64(-3.39), np.float64(-2.13), np.float64(-1.5), np.float64(-0.38), np.float64(0.32), np.float64(1.61), np.float64(2.36)]
+N dur10 cell-year FE, end window by class [np.float64(-3.44), np.float64(-1.9), np.float64(-1.05), np.float64(-0.56), np.float64(-0.12), np.float64(1.08), np.float64(2.56)]
+NAm 30 on onsetwin -2.58 endwin 0.21 (-1.19, 1.62) both -2.37 (-3.55, -1.19) sp 1151 n 24160
+NAm 30 en onsetwin 0.05 endwin -3.76 (-4.45, -3.06) both -3.70 (-4.26, -3.14) sp 1151 n 24160
+NAm 30 dur onsetwin 2.64 endwin -3.97 (-5.33, -2.60) both -1.33 (-2.64, -0.02) sp 1151 n 24160
+NAm 90 on onsetwin -3.39 endwin 0.34 (-0.45, 1.14) both -3.05 (-3.75, -2.35) sp 1456 n 32358
+NAm 90 en onsetwin -1.37 endwin -2.49 (-3.33, -1.64) both -3.86 (-4.44, -3.28) sp 1456 n 32358
+NAm 90 dur onsetwin 2.02 endwin -2.83 (-3.84, -1.82) both -0.81 (-1.57, -0.05) sp 1456 n 32358
+NAm 120 on onsetwin -3.94 endwin -0.30 (-0.80, 0.20) both -4.24 (-4.76, -3.71) sp 1434 n 29368
+NAm 120 en onsetwin -2.21 endwin -2.03 (-2.64, -1.42) both -4.24 (-4.79, -3.69) sp 1434 n 29368
+NAm 120 dur onsetwin 1.73 endwin -1.73 (-2.42, -1.04) both -0.00 (-0.63, 0.63) sp 1434 n 29368
+NAm 150 on onsetwin -3.68 endwin -0.82 (-1.30, -0.35) both -4.50 (-5.05, -3.95) sp 1294 n 35771
+NAm 150 en onsetwin -2.33 endwin -1.52 (-2.27, -0.78) both -3.85 (-4.73, -2.97) sp 1294 n 35771
+NAm 150 dur onsetwin 1.35 endwin -0.70 (-1.48, 0.07) both 0.65 (-0.16, 1.45) sp 1294 n 35771
+NAm 180 on onsetwin -3.32 endwin -0.30 (-1.03, 0.43) both -3.62 (-4.48, -2.77) sp 917 n 26155
+NAm 180 en onsetwin -3.36 endwin -0.23 (-0.96, 0.50) both -3.59 (-4.48, -2.70) sp 917 n 26155
+NAm 180 dur onsetwin -0.03 endwin 0.07 (-0.92, 1.06) both 0.04 (-0.89, 0.96) sp 917 n 26155
+NAm 210 on onsetwin -1.17 endwin -1.00 (-1.96, -0.05) both -2.17 (-3.37, -0.97) sp 409 n 10324
+NAm 210 en onsetwin -0.75 endwin 1.02 (0.02, 2.02) both 0.27 (-0.92, 1.46) sp 409 n 10324
+NAm 210 dur onsetwin 0.42 endwin 2.02 (0.64, 3.41) both 2.44 (1.04, 3.84) sp 409 n 10324
+NAm 240 on onsetwin 4.42 endwin -2.05 (-3.22, -0.88) both 2.37 (0.48, 4.26) sp 192 n 3837
+NAm 240 en onsetwin 2.83 endwin 0.95 (-0.05, 1.95) both 3.78 (1.88, 5.67) sp 192 n 3837
+NAm 240 dur onsetwin -1.60 endwin 3.00 (1.58, 4.42) both 1.40 (-0.68, 3.49) sp 192 n 3837
+NAm on cell-year FE, end window by class [np.float64(1.53), np.float64(-0.07), np.float64(-0.75), np.float64(-0.94), np.float64(-0.05), np.float64(-0.52), np.float64(-1.68)]
+NAm en cell-year FE, end window by class [np.float64(-1.6), np.float64(-1.64), np.float64(-1.38), np.float64(-0.65), np.float64(0.11), np.float64(1.26), np.float64(0.74)]
+NAm dur cell-year FE, end window by class [np.float64(-3.13), np.float64(-1.57), np.float64(-0.63), np.float64(0.29), np.float64(0.16), np.float64(1.79), np.float64(2.43)]
+NAm dur10 cell-year FE, end window by class [np.float64(-3.22), np.float64(-1.54), np.float64(0.14), np.float64(0.08), np.float64(-0.35), np.float64(1.09), np.float64(2.72)]
+Eur 30 on onsetwin -3.35 endwin -0.61 (-1.54, 0.32) both -3.95 (-4.82, -3.09) sp 493 n 12194
+Eur 30 en onsetwin 0.42 endwin -4.47 (-5.34, -3.61) both -4.06 (-4.84, -3.28) sp 493 n 12194
+Eur 30 dur onsetwin 3.76 endwin -3.87 (-4.83, -2.90) both -0.11 (-0.96, 0.75) sp 493 n 12194
+Eur 90 on onsetwin -2.60 endwin -0.70 (-1.15, -0.26) both -3.30 (-3.74, -2.87) sp 618 n 16688
+Eur 90 en onsetwin 0.44 endwin -3.57 (-4.53, -2.61) both -3.13 (-3.76, -2.50) sp 618 n 16688
+Eur 90 dur onsetwin 3.04 endwin -2.87 (-3.99, -1.74) both 0.17 (-0.51, 0.86) sp 618 n 16688
+Eur 120 on onsetwin -3.23 endwin -0.21 (-0.57, 0.15) both -3.45 (-3.97, -2.92) sp 671 n 20119
+Eur 120 en onsetwin -0.31 endwin -3.27 (-4.14, -2.40) both -3.58 (-4.56, -2.59) sp 671 n 20119
+Eur 120 dur onsetwin 2.93 endwin -3.06 (-3.87, -2.25) both -0.13 (-0.90, 0.63) sp 671 n 20119
+Eur 150 on onsetwin -2.93 endwin -0.00 (-0.48, 0.47) both -2.93 (-3.49, -2.37) sp 708 n 25775
+Eur 150 en onsetwin -0.06 endwin -2.61 (-3.41, -1.82) both -2.67 (-3.65, -1.70) sp 708 n 25775
+Eur 150 dur onsetwin 2.87 endwin -2.61 (-3.42, -1.80) both 0.26 (-0.69, 1.21) sp 708 n 25775
+Eur 180 on onsetwin -2.52 endwin -0.10 (-0.64, 0.44) both -2.62 (-3.24, -2.00) sp 427 n 14096
+Eur 180 en onsetwin -1.11 endwin -0.88 (-1.67, -0.08) both -1.99 (-2.83, -1.14) sp 427 n 14096
+Eur 180 dur onsetwin 1.40 endwin -0.77 (-1.54, -0.01) both 0.63 (-0.23, 1.49) sp 427 n 14096
+Eur 210 on onsetwin -2.20 endwin -1.00 (-2.16, 0.16) both -3.20 (-4.67, -1.73) sp 93 n 1484
+Eur 210 en onsetwin -2.37 endwin 0.53 (-0.66, 1.72) both -1.84 (-3.31, -0.37) sp 93 n 1484
+Eur 210 dur onsetwin -0.17 endwin 1.53 (0.34, 2.72) both 1.36 (-0.10, 2.83) sp 93 n 1484
+Eur 240 on onsetwin -3.17 endwin 1.79 (-0.66, 4.24) both -1.38 (-3.79, 1.04) sp 40 n 545
+Eur 240 en onsetwin -5.13 endwin 4.19 (0.38, 8.00) both -0.95 (-3.15, 1.26) sp 40 n 545
+Eur 240 dur onsetwin -1.97 endwin 2.39 (-1.87, 6.66) both 0.43 (-2.04, 2.90) sp 40 n 545
+Eur on cell-year FE, end window by class [np.float64(0.51), np.float64(-0.23), np.float64(-0.52), np.float64(-0.68), np.float64(-0.45), np.float64(-0.87), np.float64(1.96)]
+Eur en cell-year FE, end window by class [np.float64(-3.43), np.float64(-3.3), np.float64(-3.32), np.float64(-2.17), np.float64(-0.36), np.float64(0.39), np.float64(4.78)]
+Eur dur cell-year FE, end window by class [np.float64(-3.93), np.float64(-3.07), np.float64(-2.81), np.float64(-1.49), np.float64(0.08), np.float64(1.26), np.float64(2.82)]
+Eur dur10 cell-year FE, end window by class [np.float64(-3.81), np.float64(-2.58), np.float64(-2.53), np.float64(-1.53), np.float64(-0.12), np.float64(1.62), np.float64(1.34)]
+S 30 on onsetwin -3.55 endwin -2.90 (-5.14, -0.66) both -6.45 (-10.42, -2.49) sp 1082 n 10140
+S 30 en onsetwin -0.68 endwin -6.06 (-8.09, -4.04) both -6.74 (-8.44, -5.04) sp 1082 n 10140
+S 30 dur onsetwin 2.87 endwin -3.16 (-6.03, -0.29) both -0.29 (-3.95, 3.37) sp 1082 n 10140
+S 90 on onsetwin -2.15 endwin -3.50 (-5.15, -1.85) both -5.65 (-7.93, -3.38) sp 508 n 3428
+S 90 en onsetwin -3.68 endwin -7.17 (-9.93, -4.40) both -10.85 (-13.81, -7.88) sp 508 n 3428
+S 90 dur onsetwin -1.53 endwin -3.67 (-6.28, -1.05) both -5.20 (-8.17, -2.22) sp 508 n 3428
+S 120 on onsetwin -4.65 endwin -0.27 (-1.88, 1.35) both -4.91 (-6.82, -3.01) sp 341 n 2035
+S 120 en onsetwin -3.52 endwin -5.45 (-7.83, -3.08) both -8.98 (-12.24, -5.71) sp 341 n 2035
+S 120 dur onsetwin 1.12 endwin -5.18 (-7.96, -2.40) both -4.06 (-7.59, -0.54) sp 341 n 2035
+S 150 on onsetwin -4.42 endwin -0.64 (-3.79, 2.52) both -5.05 (-7.87, -2.23) sp 246 n 1580
+S 150 en onsetwin -3.51 endwin -2.57 (-4.65, -0.49) both -6.08 (-8.40, -3.75) sp 246 n 1580
+S 150 dur onsetwin 0.91 endwin -1.94 (-4.68, 0.81) both -1.02 (-3.90, 1.85) sp 246 n 1580
+S 180 on onsetwin -4.02 endwin 0.75 (-4.07, 5.57) both -3.27 (-6.76, 0.21) sp 152 n 781
+S 180 en onsetwin -2.49 endwin 1.26 (-2.61, 5.13) both -1.23 (-4.51, 2.05) sp 152 n 781
+S 180 dur onsetwin 1.53 endwin 0.51 (-4.26, 5.28) both 2.04 (-1.46, 5.55) sp 152 n 781
+S 210 on onsetwin -1.09 endwin -2.57 (-8.04, 2.90) both -3.66 (-9.93, 2.60) sp 101 n 582
+S 210 en onsetwin -1.51 endwin -0.49 (-4.75, 3.77) both -2.00 (-6.01, 2.02) sp 101 n 582
+S 210 dur onsetwin -0.41 endwin 2.08 (-3.64, 7.80) both 1.66 (-5.39, 8.72) sp 101 n 582
+S 240 on onsetwin -0.92 endwin -0.86 (-3.94, 2.22) both -1.78 (-4.35, 0.79) sp 146 n 1171
+S 240 en onsetwin 5.34 endwin -3.42 (-8.45, 1.60) both 1.91 (-4.66, 8.49) sp 146 n 1171
+S 240 dur onsetwin 6.26 endwin -2.56 (-6.77, 1.64) both 3.70 (-3.03, 10.43) sp 146 n 1171
+S on cell-year FE, end window by class [np.float64(-0.83), np.float64(-1.0), np.float64(0.74), np.float64(-4.71), np.float64(-2.01), np.float64(-3.86), np.float64(0.02)]
+S en cell-year FE, end window by class [np.float64(-2.18), np.float64(-3.97), np.float64(-3.39), np.float64(-3.51), np.float64(-0.02), np.float64(1.56), np.float64(-3.23)]
+S dur cell-year FE, end window by class [np.float64(-1.35), np.float64(-2.97), np.float64(-4.12), np.float64(1.2), np.float64(2.0), np.float64(5.42), np.float64(-3.26)]
+S dur10 cell-year FE, end window by class [np.float64(-0.86), np.float64(0.01), np.float64(-4.19), np.float64(3.07), np.float64(2.77), np.float64(5.96), np.float64(-6.14)]
+placebo en A9xE [ 0.007 -0.085  0.116]
+placebo en A9 [ 0.01  -0.133  0.137]
+placebo dur A9xE [-0.001 -0.115  0.106]

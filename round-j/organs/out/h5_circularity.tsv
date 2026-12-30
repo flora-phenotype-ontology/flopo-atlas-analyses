@@ -1,0 +1,10 @@
+test	group	inside	outside	excess	traits	lo	hi
+family_excess_genus_tree	vegetative	0.125	0.107	0.017	53		
+family_excess_genus_tree	reproductive	0.184	0.102	0.083	59		
+family_excess_genus_tree	reproductive minus vegetative, equal quality type			0.092	112	0.024	0.161
+family_excess_species_tree	vegetative	0.194	0.125	0.069	53		
+family_excess_species_tree	reproductive	0.217	0.086	0.131	59		
+family_excess_species_tree	reproductive minus vegetative, equal quality type			0.061	112	0.005	0.122
+genus_excess_species_tree	vegetative	0.529	0.353	0.176	53		
+genus_excess_species_tree	reproductive	0.597	0.395	0.202	59		
+genus_excess_species_tree	reproductive minus vegetative, equal quality type			0.023	112	-0.052	0.105

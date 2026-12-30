@@ -1,0 +1,4 @@
+{'Trochilidae': 5289, 'Nectariniidae': 5259, 'Meliphagidae': 9319}
+FAILED https://api.gbif.org/v1/occurrence/search?familyKey=5289&geometry=POLYGON%28%28-180.000+-84.305%2C-180.000+-90.000%2C180.000+-90.000%2C180.000+-84.302%2C170.994+-71.864%2C170.357+-71.309%2C167.661+-70 HTTP Error 400: Bad Request
+FAILED https://api.gbif.org/v1/occurrence/search?familyKey=5259&geometry=POLYGON%28%28-180.000+-84.305%2C-180.000+-90.000%2C180.000+-90.000%2C180.000+-84.302%2C170.994+-71.864%2C170.357+-71.309%2C167.661+-70 HTTP Error 400: Bad Request
+FAILED https://api.gbif.org/v1/occurrence/search?familyKey=9319&geometry=POLYGON%28%28-180.000+-84.305%2C-180.000+-90.000%2C180.000+-90.000%2C180.000+-84.302%2C170.994+-71.864%2C170.357+-71.309%2C167.661+-70 HTTP Error 400: Bad Request
